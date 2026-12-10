@@ -37,6 +37,7 @@
     CULTURALVERSE_DATA.cultures.forEach(culture => {
       (culture.modules || []).forEach(module => {
         (module.lessons || []).forEach(lesson => {
+          if (lesson.sharedPortal) return;
           const prompts = extractReflectPrompts(lesson.content || '');
           index[lesson.id] = {
             id: lesson.id,

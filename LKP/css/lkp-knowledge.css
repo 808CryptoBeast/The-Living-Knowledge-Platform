@@ -1,0 +1,81 @@
+/* LKP Knowledge widgets: Evidence Explorer, timeline, genealogy graph, voyaging map */
+.lkp-ev, .lkp-tl, .lkp-gg, .lkp-map {
+  margin: 1.6rem 0; padding: 1rem 1.1rem; border-radius: 14px;
+  border: 1px solid rgba(156, 200, 255, 0.28); background: rgba(10, 18, 36, 0.72); color: #e7eefc;
+}
+.lkp-ev__eyebrow { display: block; font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; color: #9cc8ff; margin-bottom: .4rem; }
+.lkp-ev__head { cursor: pointer; list-style: none; display: grid; gap: .3rem; }
+.lkp-ev__head::-webkit-details-marker { display: none; }
+.lkp-ev__q { font-size: 1.05rem; font-weight: 600; }
+.lkp-ev__status { justify-self: start; font-size: .75rem; padding: .15rem .55rem; border-radius: 999px; background: rgba(255, 217, 168, .16); color: #ffd9a8; }
+.lkp-ev__status--proposed-identification { background: rgba(162, 155, 254, .18); color: #c7b8ff; }
+.lkp-ev__summary { margin: .7rem 0; line-height: 1.55; }
+.lkp-ev__cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+.lkp-ev__cols h5 { margin: .2rem 0 .5rem; font-size: .85rem; color: #9cc8ff; }
+.lkp-ev__cols ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; }
+.lkp-ev__item { padding: .6rem .7rem; border-radius: 10px; background: rgba(255, 255, 255, .04); border-left: 3px solid #9cc8ff; }
+.lkp-ev__item--conflicts { border-left-color: #ff8a65; }
+.lkp-ev__item--alternative { border-left-color: #c7b8ff; }
+.lkp-ev__item--supports { border-left-color: #2ecc87; }
+.lkp-ev__tags { display: flex; flex-wrap: wrap; gap: .35rem; font-size: .7rem; }
+.lkp-ev__tags span { padding: .1rem .45rem; border-radius: 6px; background: rgba(255, 255, 255, .08); }
+.lkp-ev__says { margin: .45rem 0; font-size: .92rem; line-height: 1.5; }
+.lkp-ev__src { display: block; font-size: .78rem; opacity: .85; }
+.lkp-ev__src a { color: #9cc8ff; }
+.lkp-ev__review { margin-left: .3rem; padding: 0 .4rem; border-radius: 5px; font-size: .68rem; background: rgba(46, 204, 135, .18); }
+.lkp-ev__review--record-only, .lkp-ev__review--secondary { background: rgba(240, 201, 106, .2); }
+.lkp-ev__review--not-consulted { background: rgba(255, 138, 101, .22); }
+.lkp-ev__foot { margin-top: .8rem; font-size: .75rem; opacity: .7; }
+
+.lkp-tl ol { list-style: none; margin: 0; padding: 0 0 0 1rem; border-left: 2px solid rgba(156, 200, 255, .35); }
+.lkp-tl__row { position: relative; padding: .5rem 0 .7rem .8rem; }
+.lkp-tl__row::before { content: ''; position: absolute; left: -1.42rem; top: .9rem; width: 10px; height: 10px; border-radius: 50%; background: #3f8efc; }
+.lkp-tl__row--alt::before { background: #ffd9a8; }
+.lkp-tl__label { font-weight: 600; }
+.lkp-tl__flag { font-size: .7rem; padding: .05rem .4rem; border-radius: 6px; background: rgba(255, 217, 168, .18); color: #ffd9a8; }
+.lkp-tl__readings { list-style: none; padding: 0; margin: .3rem 0 0; font-size: .86rem; }
+.lkp-tl__when { display: inline-block; min-width: 7.5rem; font-variant-numeric: tabular-nums; color: #9cc8ff; }
+.lkp-tl__src { opacity: .7; }
+.lkp-tl__ev { font: inherit; font-size: .72rem; padding: .15rem .5rem; border-radius: 6px; border: 1px solid #9cc8ff; background: transparent; color: #9cc8ff; cursor: pointer; }
+.lkp-tl__ev:focus-visible, .lkp-gg__n:focus-visible, .lkp-map__p:focus-visible { outline: 2px solid #ffd9a8; outline-offset: 2px; }
+
+.lkp-gg__layers { display: flex; flex-wrap: wrap; gap: .4rem 1rem; border: 0; padding: 0; margin: .3rem 0 .6rem; font-size: .82rem; }
+.lkp-gg__layers legend { font-size: .72rem; opacity: .7; }
+.lkp-gg__legend, .lkp-map__legend { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .72rem; opacity: .85; margin-bottom: .5rem; }
+.lkp-gg__legend span, .lkp-map__legend span { display: inline-flex; align-items: center; gap: .3rem; }
+.lkp-gg__scroll { overflow-x: auto; border-radius: 10px; background: rgba(0, 0, 0, .25); }
+.lkp-gg__svg { min-width: 900px; width: 100%; height: auto; display: block; }
+.lkp-gg__col { fill: #9cc8ff; font-size: 13px; text-anchor: middle; letter-spacing: .08em; }
+.lkp-gg__e { fill: none; stroke: #9cc8ff; stroke-width: 1.4; opacity: .75; cursor: pointer; }
+.lkp-gg__e--marriage, .lkp-gg__e--sibling { stroke: #ffd9a8; }
+.lkp-gg__e--succession, .lkp-gg__e--priestly-succession, .lkp-gg__e--installs-ruler { stroke: #e6b84a; }
+.lkp-gg__e--proposed-identity { stroke: #c7b8ff; stroke-width: 2; }
+.lkp-gg__e--usurps, .lkp-gg__e--allied-in { stroke: #ff8a65; }
+.lkp-gg__e.is-gap { opacity: .45; }
+.lkp-gg__n { cursor: pointer; }
+.lkp-gg__n rect { fill: #13284a; stroke: #3f8efc; }
+.lkp-gg__n--hawaii rect { fill: #0f2e22; stroke: #2ecc87; }
+.lkp-gg__n text { fill: #e7eefc; font-size: 11px; pointer-events: none; }
+.lkp-gg__n.is-dim { opacity: .35; }
+.lkp-gg__n.is-focus rect { stroke: #ffd9a8; stroke-width: 2.5; }
+.lkp-gg__detail, .lkp-map__detail { margin-top: .7rem; font-size: .88rem; line-height: 1.5; }
+.lkp-gg__detail ul { padding-left: 1.1rem; }
+.lkp-gg__conflict { color: #ffb199; }
+
+.lkp-map__svg { width: 100%; height: auto; display: block; border-radius: 10px; background: radial-gradient(circle at 50% 40%, #0d2b55, #06142b); }
+.lkp-map__grid { stroke: rgba(156, 200, 255, .12); }
+.lkp-map__gl { fill: rgba(156, 200, 255, .5); font-size: 11px; }
+.lkp-map__v { fill: none; stroke-width: 2; cursor: pointer; }
+.lkp-map__v--documented { stroke: #2ecc87; }
+.lkp-map__v--oral-tradition { stroke: #ffd9a8; stroke-dasharray: 6 4; }
+.lkp-map__v--proposed { stroke: #c7b8ff; stroke-dasharray: 2 4; }
+.lkp-map__v--modern { stroke: #54c6ee; stroke-dasharray: 10 3 2 3; }
+.lkp-map__p { cursor: pointer; }
+.lkp-map__p circle { fill: #3f8efc; stroke: #fff; stroke-width: 1; }
+.lkp-map__p.is-sacred circle { fill: #ffd9a8; }
+.lkp-map__p.is-focus circle { stroke: #ffd9a8; stroke-width: 3; }
+.lkp-map__list { margin-top: .6rem; font-size: .82rem; }
+
+body.profile-theme-light .lkp-ev, body[data-theme="light"] .lkp-ev { background: rgba(255, 255, 255, .92); color: #10213f; }
+@media (max-width: 640px) { .lkp-ev, .lkp-tl, .lkp-gg, .lkp-map { padding: .8rem; } .lkp-tl__when { min-width: 0; display: block; } }
+@media (prefers-reduced-motion: reduce) { .lkp-ev * { transition: none !important; } }

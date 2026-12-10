@@ -69,6 +69,8 @@
     { id: "bridge_walker",     name: "Bridge Walker",     icon: "🌐",  desc: "Completed a Bridge lesson.",         test: ctx => (ctx.completedByCulture.bridge || 0) > 0 },
     { id: "kanaka_path",       name: "Kānaka Maoli Path", icon: "🌺",  desc: "Completed a Kānaka Maoli lesson.",   test: ctx => (ctx.completedByCulture.kanaka || 0) > 0 },
     { id: "kemet_path",        name: "Kemet Path",        icon: "☥",  desc: "Completed a Kemet lesson.",          test: ctx => (ctx.completedByCulture.kemet  || 0) > 0 },
+    { id: "tahiti_path",       name: "Society Islands Path", icon: "🛶", desc: "Completed a Tahiti & Society Islands lesson.", test: ctx => (ctx.completedByCulture.tahiti || 0) > 0 },
+    { id: "source_seeker",     name: "Source Seeker",     icon: "📜",  desc: "Completed the Pāʻao & Pilikaʻaiea evidence study.", test: ctx => ctx.completedSet.has("pol-paao-pili") },
     { id: "daily_flame",       name: "Daily Flame",       icon: "🔥",  desc: "Checked in for learning today.",     test: ctx => ctx.checkedInToday },
     { id: "seven_day_current", name: "Seven Day Current", icon: "🌊",  desc: "Built a 7-day learning rhythm.",     test: ctx => ctx.streak >= 7 }
   ];
@@ -412,11 +414,15 @@
             sourceRefs,
             sourceSummary: summarizeSourceRefs(sourceRefs),
             sourceCount: sourceRefs.length,
-            contentText: stripTags(lesson.content || "")
+            contentText: stripTags(lesson.content || ""),
+            portal: Boolean(lesson.sharedPortal)
           };
           moduleRecord.lessons.push(record);
           cultureLessons.push(record);
-          lessons.push(record);
+          /* Shared-lesson portals (same id, another journey) count toward that
+             journey's module/culture completion, but are NEVER added to the
+             platform-wide lesson list: one lesson id = one reward. */
+          if (!lesson.sharedPortal) lessons.push(record);
         });
 
         cultureRecord.modules.push(moduleRecord);
@@ -700,10 +706,13 @@
       if (!(c.id in completedByCulture)) completedByCulture[c.id] = 0;
     });
 
+    /* A module/culture earns its bonus only through lessons it owns: a module
+       made entirely of shared-lesson portals cannot pay out a second time. */
+    const ownsLessons = list => list.some(l => !l.portal);
     const completedModules  = flat.modules.filter(m =>
-      m.lessons.length > 0 && m.lessons.every(l => completedSet.has(l.id)));
+      m.lessons.length > 0 && ownsLessons(m.lessons) && m.lessons.every(l => completedSet.has(l.id)));
     const completedCultures = flat.cultures.filter(c =>
-      c.lessons.length > 0 && c.lessons.every(l => completedSet.has(l.id)));
+      c.lessons.length > 0 && ownsLessons(c.lessons) && c.lessons.every(l => completedSet.has(l.id)));
 
     // FIX 2: Use _cache.totalsLoaded — no mana > 0 requirement.
     // New users with 0 mana are valid and must not fall back to local calc.

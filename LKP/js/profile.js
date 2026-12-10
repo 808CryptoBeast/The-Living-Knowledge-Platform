@@ -778,6 +778,16 @@
     chinese:   { color: '#e74c3c', secondaryColor: '#f1c40f' }   /* imperial red + imperial gold */
   };
 
+  /* Registry (lkp-culture-registry.js) is the source of truth; the map above
+     is the offline fallback. Any culture added to the registry appears here. */
+  (function mergeRegistryPalettes() {
+    const reg = window.LKP_CULTURE_REGISTRY;
+    if (!reg) return;
+    reg.cultures.forEach(c => {
+      CULTURE_PLANET_COLORS[c.id] = { color: c.palette.main, secondaryColor: c.palette.secondary };
+    });
+  })();
+
   function hexToRgba(hex, alpha) {
     const clean = String(hex || '#ffffff').replace('#', '');
     const full =
@@ -1132,6 +1142,7 @@
         const moduleLessons = Array.isArray(module.lessons) ? module.lessons : [];
 
         moduleLessons.forEach(lesson => {
+          if (lesson.sharedPortal) return;
           const flatLesson = {
             cultureId:   culture.id,
             cultureName: culture.name,
@@ -4444,6 +4455,9 @@
         const nL = lessons.length;
 
         lessons.forEach((lesson, lIdx) => {
+          /* Shared-lesson portal: the star orbits its home culture; this
+             culture gets a thread to it via buildConnectionThreads. */
+          if (lesson.sharedPortal) return;
           const isDone   = completedSet.has(lesson.id);
           const isOn     = !isDone && startedSet.has(lesson.id);
           const readPct  = isDone ? 100 : Math.max(0, Math.min(100, Number(readProgress[lesson.id] || 0)));
@@ -4535,6 +4549,10 @@
     const axisColors = {
       'Cosmology':   0x54c6ee,
       'Bridge':      0xa29bfe,
+      'Genealogy':   0xffd9a8,
+      'Governance':  0xe6b84a,
+      'Architecture':0xc7b8ff,
+      'Religion':    0xff8a65,
       'Ecology':     0x2ecc87,
       'Navigation':  0xf0c96a,
       'Epistemology':0xf39c12,
@@ -4546,6 +4564,25 @@
 
     const seenPairs = new Set();
     state.three.connectionLines = [];
+
+    /* Portal threads: culture core → shared lesson star in its home culture. */
+    const coreByName = new Map();
+    state.three.nodes.forEach(node => { if (node.isCultureCore) coreByName.set(node.item?.name, node); });
+    cultures.forEach(culture => {
+      const core = coreByName.get(culture.name);
+      culture.modules.forEach(module => (module.lessons || []).forEach(lesson => {
+        if (!lesson.sharedPortal || !core) return;
+        const star = lessonNodeMap.get(lesson.id);
+        if (!star) return;
+        const done = completedSet.has(lesson.id);
+        const geo = new THREE.BufferGeometry().setFromPoints([core.mesh.position.clone(), star.mesh.position.clone()]);
+        const mat = new THREE.LineBasicMaterial({ color: 0xa29bfe, transparent: true, opacity: done ? 0.4 : 0.12, depthWrite: false });
+        const line = new THREE.Line(geo, mat);
+        line.userData.profileGalaxyGenerated = true;
+        scene.add(line);
+        state.three.connectionLines.push({ line, nodeA: core, nodeB: star, baseOpacity: done ? 0.4 : 0.12 });
+      }));
+    });
 
     cultures.forEach(culture => {
       culture.modules.forEach(module => {

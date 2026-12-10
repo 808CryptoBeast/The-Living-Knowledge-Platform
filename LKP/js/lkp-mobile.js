@@ -99,6 +99,7 @@
     { id:'maori',     name:'Māori',         emoji:'🌿', tagline:'Whakapapa, Navigation & Ecology',  theme:'emerald',  status:'live', intro:'Māori whakapapa, celestial navigation, ecology, and traditional knowledge.',                       modules:[] },
     { id:'yoruba',    name:'Yoruba',        emoji:'🌺', tagline:'Ifá, Oshun & Sacred Systems',      theme:'gold',     status:'live', intro:'Yoruba Ifá divination, Oshun, the Orishas, and sacred philosophical systems.',                     modules:[] },
     { id:'chinese',   name:'Chinese',       emoji:'☯',  tagline:'Taoism, Five Elements & Astronomy', theme:'cyan',   status:'live', intro:'Chinese Taoism, Five Element theory, classical astronomy, and natural philosophy.',                 modules:[] },
+    { id:'tahiti',    name:'Tahiti & the Society Islands', emoji:'🛶', tagline:'Taʻaroa, Marae, Ariʻi & Voyaging', theme:'lagoon', status:'live', intro:'Society Islands creation, genealogy, marae, voyaging, and ties with Hawaiʻi.', modules:[] },
     { id:'bridge',    name:'The Bridge',    emoji:'🌐', tagline:'Cross-Cultural Connections',        theme:'bridge',  status:'live', intro:'Shared cosmological and ethical patterns across living knowledge systems.',                        modules:[] }
   ];
 

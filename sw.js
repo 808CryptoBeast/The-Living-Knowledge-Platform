@@ -8,7 +8,7 @@
      • Everything else              — Network with cache fallback
 ═══════════════════════════════════════════════════════════════════════════ */
 
-const CACHE_VERSION = 'lkp-v8';
+const CACHE_VERSION = 'lkp-v9';
 const SHELL_CACHE   = CACHE_VERSION + '-shell';
 const DATA_CACHE    = CACHE_VERSION + '-data';
 const IMAGE_CACHE   = CACHE_VERSION + '-images';
@@ -32,8 +32,8 @@ const SHELL_URLS = [
 
   /* Core JS */
   '/LKP/js/lkp-cursor.js',
-  '/LKP/js/lkp-site.js',
   '/LKP/js/lkp-mobile.js',
+  '/LKP/js/lkp-three.js',
   '/LKP/js/lkp-signout.js',
   '/LKP/js/lkp-rewards.js',
   '/LKP/js/lkp-profile-sync.js',
@@ -45,6 +45,9 @@ const SHELL_URLS = [
   '/LKP/js/lkp-xrpl.js',
   '/LKP/js/profile.js',
   '/LKP/css/lkp-journal.css',
+  '/LKP/css/lkp-knowledge.css',
+  '/LKP/js/knowledge/lkp-knowledge-widgets.js',
+  '/LKP/js/knowledge/lkp-knowledge-graph-ui.js',
 
   /* Brand images */
   '/LKP/assets/images/LKP-1.png',
@@ -56,7 +59,8 @@ const SHELL_URLS = [
 
 /* Large lesson data files — cached separately so shell installs fast */
 const DATA_URLS = [
-  /* Culture files — load order matters: kanaka first (defines KUMULIPO helpers) */
+  /* Registry + culture files — load order matters: registry, then kanaka first */
+  '/LKP/js/lkp-culture-registry.js',
   '/LKP/js/cultures/kanaka/lkp-culture-kanaka.js',
   '/LKP/js/cultures/kemet/lkp-culture-kemet.js',
   '/LKP/js/cultures/bridge/lkp-culture-bridge.js',
@@ -66,6 +70,17 @@ const DATA_URLS = [
   '/LKP/js/cultures/maori/lkp-culture-maori.js',
   '/LKP/js/cultures/yoruba/lkp-culture-yoruba.js',
   '/LKP/js/cultures/chinese/lkp-culture-chinese.js',
+  '/LKP/js/cultures/tahiti/lkp-culture-tahiti.js',
+  '/LKP/js/cultures/tahiti/lkp-tahiti-origins.js',
+  '/LKP/js/cultures/tahiti/lkp-tahiti-authority.js',
+  '/LKP/js/cultures/tahiti/lkp-tahiti-ocean.js',
+  '/LKP/js/cultures/tahiti/lkp-tahiti-hawaii.js',
+  '/LKP/js/shared/lkp-lesson-paao-pili.js',
+  '/LKP/js/knowledge/lkp-sources.js',
+  '/LKP/js/knowledge/lkp-evidence-claims.js',
+  '/LKP/js/knowledge/lkp-evidence-claims-2.js',
+  '/LKP/js/knowledge/lkp-polynesia-graph.js',
+  '/LKP/js/knowledge/lkp-polynesia-atlas.js',
   /* Assembler + supplemental data */
   '/LKP/js/lkp-data.js',
   '/LKP/js/lkp-data-rich-additions.js',
@@ -105,9 +120,9 @@ self.addEventListener('install', event => {
         console.warn('[SW] Shell pre-cache partial failure:', err.message);
       });
 
-      /* Cache lesson data without blocking install */
+      /* Keep the install event alive until lesson data is cached. */
       const dataCache = await caches.open(DATA_CACHE);
-      dataCache.addAll(DATA_URLS).catch(err => {
+      await dataCache.addAll(DATA_URLS).catch(err => {
         console.warn('[SW] Data pre-cache partial failure:', err.message);
       });
 
@@ -154,7 +169,7 @@ self.addEventListener('fetch', event => {
 
   /* Lesson data JS: cache-first (they change rarely) */
   if (DATA_URLS.some(u => url.pathname === u)) {
-    event.respondWith(cacheFirst(event.request, DATA_CACHE, { maxAge: 86400 }));
+    event.respondWith(cacheFirst(event.request, DATA_CACHE, { maxAge: 86400, offlineFallback: url.pathname }));
     return;
   }
 
@@ -164,7 +179,7 @@ self.addEventListener('fetch', event => {
 
 /* ── Strategies ──────────────────────────────────────────────────────── */
 
-async function cacheFirst(request, cacheName, { maxAge } = {}) {
+async function cacheFirst(request, cacheName, { maxAge, offlineFallback } = {}) {
   const cache    = await caches.open(cacheName);
   const cached   = await cache.match(request);
 
@@ -190,6 +205,10 @@ async function cacheFirst(request, cacheName, { maxAge } = {}) {
     }
     return response;
   } catch {
+    if (offlineFallback) {
+      const fallback = await cache.match(offlineFallback);
+      if (fallback) return fallback;
+    }
     return new Response('Offline', { status: 503, statusText: 'Offline' });
   }
 }

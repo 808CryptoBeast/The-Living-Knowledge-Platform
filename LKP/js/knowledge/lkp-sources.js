@@ -1,0 +1,187 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   LKP SOURCE REGISTRY — provenance for the Historical Evidence Explorer
+   File: LKP/js/knowledge/lkp-sources.js
+
+   Every source carries an honest `review` status:
+     'verified'      — the cited passages were read in this source by the editor
+     'record-only'   — the catalogue/abstract record was read, not the full work
+     'secondary'     — known only through another verified source's citation
+     'not-consulted' — listed for future study; NO claim in the platform rests on it
+
+   Nothing here reproduces copyrighted text beyond short attributed quotation.
+   `access` describes availability, not permission to reproduce or tokenize.
+═══════════════════════════════════════════════════════════════════════════ */
+
+(function registerLkpSources() {
+  'use strict';
+
+  var S = {
+    'malo-emerson-1903': {
+      author: 'Davida Malo (author); Nathaniel B. Emerson (translator, annotator)',
+      title: 'Hawaiian Antiquities (Moolelo Hawaii)',
+      date: '1903 (written c. 1830s–1840s)',
+      edition: 'Honolulu: Hawaiian Gazette Co. / Bernice P. Bishop Museum Special Publication 2',
+      kind: 'historical-testimony',
+      language: 'English translation of a Hawaiian-language manuscript',
+      urls: [
+        { label: 'Internet Archive full text', href: 'https://archive.org/details/hawaiianantiquit00malorich' },
+        { label: 'Scan (ʻAhamoku)', href: 'https://www.ahamoku.org/wp-content/uploads/2011/12/Malo-David-Hawaiian_Antiquities-Moolelo-Hawaii-translated-by-N-B-Emerson-Honolulu-Hawaiian-Gazette-Co-Ltd-1903.pdf' }
+      ],
+      access: 'Public domain.',
+      review: 'verified',
+      note: 'Emerson’s footnotes are his own interpretation and sometimes dispute Malo (e.g. ch. XXXVII n. 31). The platform marks them separately from Malo’s text.'
+    },
+    'malo-chun-2006': {
+      author: 'Davida Malo (author); Malcolm Nāea Chun (translator, editor)',
+      title: 'Ka Moʻolelo Hawaiʻi: Hawaiian Traditions',
+      date: '2006',
+      kind: 'historical-testimony',
+      language: 'English translation with editorial notes',
+      urls: [{ label: 'Course excerpt (UH SOEST)', href: 'https://www.soest.hawaii.edu/earthsciences_archive/FACULTY/ROWLAND/GG104/Readings/Malo_Chun_2006.pdf' }],
+      access: 'In copyright. Only short quotation is used.',
+      review: 'verified',
+      note: 'Only a 24-page excerpt (chs. 1–5 and part of 18) was consulted. Chun’s bracketed insertions, such as “[so to restore the blood lines]”, are editorial and are labelled as such here.'
+    },
+    'malo-langlas-lyon-2020': {
+      author: 'Davida Malo; Charles Langlas and Jeffrey Lyon (eds., trans.)',
+      title: 'The Moʻolelo Hawaiʻi of Davida Malo, Volume 2: Hawaiian Text and Translation',
+      date: '2020',
+      edition: 'University of Hawaiʻi Press',
+      kind: 'historical-testimony',
+      urls: [{ label: 'UH Press', href: 'https://uhpress.hawaii.edu/title/the-mo%CA%BBolelo-hawai%CA%BBi-of-davida-malo-volume-2-hawaiian-text-and-translation/' }],
+      access: 'In copyright.',
+      review: 'not-consulted',
+      note: 'This is the essential Hawaiian-language text for Malo. Comparing the original-language passages against it is the top open research task.'
+    },
+    'mitchell-1988': {
+      author: 'Rudolph Leikaimana Mitchell',
+      title: 'Historian Completes Paper on Kahuna Nui Paʻao',
+      date: 'January 1988',
+      edition: 'Ka Wai Ola O OHA, vol. 5 no. 1, printed page 14 (PDF page 15)',
+      kind: 'scholarly-interpretation',
+      urls: [{ label: 'Ka Wai Ola, Jan. 1988 (article on PDF p. 15)', href: 'https://kawaiola.news/wp-content/uploads/2017/10/KA_WAI_OLA_198801.pdf#page=15' }],
+      access: 'Freely available newspaper archive.',
+      review: 'verified',
+      note: 'The link often circulated as “#page=14” opens printed page 13; the article is on PDF page 15. The article summarizes a fuller 1986–87 research paper that was not located. Mitchell’s Porapora numbering (1–15) is a list of rulers, not generations.'
+    },
+    'mitchell-from-god-to-god': {
+      author: 'Rudolph (Rudy) Leikaimana Mitchell',
+      title: 'From God to God: Hawaiʻi’s Seven Centuries of Religions Influence from Paʻao to Hewahewa',
+      date: '1978 (per Mitchell 1988); the archival folder is dated 1980',
+      edition: 'Photocopy with John Charlot’s comments: John Pierre Charlot Papers, MANUSCRIPT UA00100, Sub-Fonds IV, Series IV.D, Box 36, Folder 13, University of Hawaiʻi at Mānoa Library',
+      kind: 'scholarly-interpretation',
+      urls: [{ label: 'UH Mānoa ArchivesSpace (Box 36)', href: 'https://archivesspace.library.manoa.hawaii.edu/repositories/4/top_containers/9308?page=1' }],
+      access: 'Box marked Restricted / Staff Only in the catalogue.',
+      review: 'record-only',
+      note: 'Per the catalogue scope note, the manuscript focuses on Hewahewa and argues that Hawaiian religion was lost for political rather than spiritual reasons. Its contents have not been read for this platform.'
+    },
+    'fornander-1880': {
+      author: 'Abraham Fornander',
+      title: 'An Account of the Polynesian Race, vol. II',
+      date: '1880',
+      edition: 'London: Trübner & Co.',
+      kind: 'scholarly-interpretation',
+      urls: [{ label: 'Internet Archive', href: 'https://archive.org/details/accountofpolynes02fornuoft' }],
+      access: 'Public domain.',
+      review: 'verified',
+      note: 'Pages 33–40 and 62–63 were consulted. Fornander’s Samoan-origin argument rests largely on place-name similarity, which Mitchell later disputed.'
+    },
+    'henry-1928': {
+      author: 'Teuira Henry (compiler; from the papers of Rev. J. M. Orsmond and others)',
+      title: 'Ancient Tahiti',
+      date: '1928',
+      edition: 'Bernice P. Bishop Museum Bulletin 48',
+      kind: 'recorded-genealogy',
+      urls: [{ label: 'Internet Archive', href: 'https://archive.org/details/30081001140304' }],
+      access: 'Public domain in the U.S.',
+      review: 'verified',
+      note: 'The Porapora genealogy (pp. 263–264) is credited to Mrs. Charlotte Platt (n. 21). Henry records the Paao lineage but makes none of the Hawaiian identifications Mitchell proposes.'
+    },
+    'kawaharada-1999': {
+      author: 'Dennis Kawaharada',
+      title: 'The Discovery and Settlement of Polynesia (with 2011 update notes)',
+      date: '1999; update 2011',
+      edition: 'Polynesian Voyaging Society archive',
+      kind: 'scholarly-interpretation',
+      urls: [{ label: 'Hōkūleʻa archive', href: 'https://archive.hokulea.com/ike/moolelo/discovery_and_settlement.html' }],
+      access: 'Freely available.',
+      review: 'verified'
+    },
+    'kamakau-via-kawaharada': {
+      author: 'Samuel M. Kamakau, as cited by Kawaharada (1999)',
+      title: 'Kamakau’s account of Paʻao and Lonopele (pp. 3–5, 97–100 in the edition Kawaharada cites)',
+      date: '19th-century newspaper serials; modern edition not named on the page',
+      kind: 'historical-testimony',
+      urls: [{ label: 'Kawaharada 1999', href: 'https://archive.hokulea.com/ike/moolelo/discovery_and_settlement.html' }],
+      access: '—',
+      review: 'secondary',
+      note: 'Kamakau’s text has not been read directly. Fornander (1880, p. 34) independently reports Kamakau’s version, which places Paʻao from ʻUpolu with lands at Wawau.'
+    },
+    'wilmshurst-2011': {
+      author: 'Janet M. Wilmshurst, Terry L. Hunt, Carl P. Lipo, Atholl J. Anderson',
+      title: 'High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia',
+      date: '2011',
+      edition: 'Proceedings of the National Academy of Sciences 108(5)',
+      kind: 'archaeological',
+      urls: [{ label: 'PubMed Central', href: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267' }],
+      access: 'Open access.',
+      review: 'record-only',
+      note: 'Abstract consulted: Society Islands c. AD 1025–1120; dispersal to remote East Polynesia, including Hawaiʻi, c. AD 1190–1290. Contested; see Mulrooney et al.'
+    },
+    'athens-2014': {
+      author: 'J. Stephen Athens, Timothy M. Rieth, Thomas S. Dye',
+      title: 'A Paleoenvironmental and Archaeological Model-Based Age Estimate for the Colonization of Hawaiʻi',
+      date: '2014',
+      edition: 'American Antiquity 79(1): 144–155',
+      kind: 'archaeological',
+      urls: [{ label: 'Cambridge Core', href: 'https://www.cambridge.org/core/product/identifier/S0002731600002109/type/journal_article' }],
+      access: 'Subscription.',
+      review: 'record-only',
+      note: 'Abstract consulted: colonization AD 940–1130 (95% HPD), most probably AD 1000–1100.'
+    },
+    'unesco-taputapuatea': {
+      author: 'UNESCO World Heritage Committee',
+      title: 'Taputapuātea (France), inscribed as a cultural landscape',
+      date: '2017',
+      kind: 'scholarly-interpretation',
+      urls: [{ label: 'UNESCO listing 1529', href: 'https://whc.unesco.org/en/list/1529' }],
+      access: 'Public.',
+      review: 'record-only'
+    },
+
+    /* ── Listed for future study. No platform claim rests on these yet. ── */
+    'kamakau-ruling-chiefs': { author: 'Samuel M. Kamakau', title: 'Ruling Chiefs of Hawaii', date: '1961 (rev. 1992)', kind: 'historical-testimony', review: 'not-consulted', urls: [] },
+    'kamakau-works': { author: 'Samuel M. Kamakau', title: 'The Works of the People of Old: Na Hana a ka Poʻe Kahiko', date: '1976', kind: 'historical-testimony', review: 'not-consulted', urls: [] },
+    'ii-fragments': { author: 'John Papa ʻĪʻī', title: 'Fragments of Hawaiian History', date: '1959', kind: 'historical-testimony', review: 'not-consulted', urls: [] },
+    'oliver-1974': { author: 'Douglas L. Oliver', title: 'Ancient Tahitian Society', date: '1974', kind: 'scholarly-interpretation', review: 'not-consulted', urls: [] },
+    'kameeleihiwa-1992': { author: 'Lilikalā Kameʻeleihiwa', title: 'Native Land and Foreign Desires: Pehea Lā E Pono Ai?', date: '1992', kind: 'scholarly-interpretation', review: 'not-consulted', urls: [] },
+    'kirch-2010': { author: 'Patrick Vinton Kirch', title: 'How Chiefs Became Kings: Divine Kingship and the Rise of Archaic States in Ancient Hawaiʻi', date: '2010', kind: 'archaeological', review: 'not-consulted', urls: [] },
+    'valeri-1985': { author: 'Valerio Valeri', title: 'Kingship and Sacrifice: Ritual and Society in Ancient Hawaii', date: '1985', kind: 'scholarly-interpretation', review: 'not-consulted', urls: [] },
+    'ulukau': { author: 'Ulukau: The Hawaiian Electronic Library', title: 'Hawaiian-language texts and dictionaries', date: 'online', kind: 'repository', review: 'not-consulted', urls: [{ label: 'ulukau.org', href: 'https://ulukau.org/' }] },
+    'papakilo': { author: 'Papakilo Database (OHA)', title: 'Hawaiian-language newspapers and historical collections', date: 'online', kind: 'repository', review: 'not-consulted', urls: [{ label: 'papakilodatabase.com', href: 'https://www.papakilodatabase.com/' }] }
+  };
+
+  Object.keys(S).forEach(function (id) { S[id].id = id; });
+
+  window.LKP_SOURCES = S;
+
+  /** Evidence-type vocabulary. These describe the NATURE of evidence, never
+      the cultural value of a knowledge tradition. */
+  window.LKP_EVIDENCE_TYPES = {
+    'oral-tradition':           { label: 'Oral tradition',           desc: 'Knowledge carried in chant, moʻolelo and teaching, often recorded later.' },
+    'recorded-genealogy':       { label: 'Recorded genealogy',       desc: 'A moʻokūʻauhau / papa tupuna written down from a named keeper.' },
+    'historical-testimony':     { label: 'Historical testimony',     desc: 'Writing by a knowledge holder or eyewitness of the period.' },
+    'archaeological':           { label: 'Archaeological finding',   desc: 'Excavation, dating or material analysis.' },
+    'scholarly-interpretation': { label: 'Scholarly interpretation', desc: 'An argument built by a researcher from other evidence.' },
+    'proposed-identification':  { label: 'Proposed identification', desc: 'A researcher’s proposal that two names refer to the same person or place.' },
+    'unresolved':               { label: 'Unresolved question',      desc: 'The sources disagree, or the evidence is not yet available.' },
+    'repository':               { label: 'Research repository',      desc: 'A collection or database rather than a single work.' }
+  };
+
+  window.LKP_REVIEW_STATUS = {
+    'verified':      { label: 'Passage verified',   desc: 'The cited passage was read in this source.' },
+    'record-only':   { label: 'Record consulted',   desc: 'Only the catalogue record or abstract was read.' },
+    'secondary':     { label: 'Secondary citation', desc: 'Known only through another source’s citation.' },
+    'not-consulted': { label: 'Not yet consulted',  desc: 'Listed for future study; no claim rests on it.' }
+  };
+})();

@@ -84,8 +84,8 @@ The Hawaiian line remains the source. The English line is an orientation aid.
 
 Related files:
 
-- `LKP/js/lkp-kumulipo-wa-ui.js`
-- `LKP/js/lkp-kumulipo-full-verses.js`
+- `LKP/js/cultures/kanaka/lkp-kumulipo-wa-ui.js`
+- `LKP/js/cultures/kanaka/lkp-kumulipo-full-verses.js`
 - `LKP/js/lkp-data.js`
 - `LKP/js/lkp-lessons.js`
 - `LKP/css/lkp-lessons.css`

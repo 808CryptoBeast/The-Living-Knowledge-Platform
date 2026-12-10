@@ -87,6 +87,7 @@
       (c.modules || []).forEach(function (m) {
         totalModules++;
         (m.lessons || []).forEach(function (l) {
+          if (l.sharedPortal) return;
           totalLessons++;
           if (l.status === 'live') liveLessons++;
         });
@@ -210,6 +211,7 @@
       (culture.modules || []).forEach(function (module) {
         if (state.filterModuleId && module.id !== state.filterModuleId) return;
         (module.lessons || []).forEach(function (lesson) {
+          if (lesson.sharedPortal) return;
           if (search && !(
             (lesson.title || '').toLowerCase().includes(search) ||
             (lesson.id || '').toLowerCase().includes(search)

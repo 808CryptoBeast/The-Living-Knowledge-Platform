@@ -1,6 +1,6 @@
 # Ka Paepae ʻIke Ola — The Living Knowledge Platform
 
-**An immersive cultural learning platform with a live Three.js knowledge galaxy, nine culture lesson paths, source-grounded study, and a personal progress galaxy that mirrors the learner's journey.**
+**An immersive cultural learning platform with a live Three.js knowledge galaxy, ten culture lesson paths, source-grounded study, and a personal progress galaxy that mirrors the learner's journey.**
 
 Ka Paepae ʻIke Ola is built around living knowledge rather than a flat archive. Learners explore cultural cosmologies, primary sources, long-form lessons, and interdisciplinary connections through an interactive 3D starfield. Their learning is reflected back as a personal galaxy that grows in brightness and complexity as they study.
 
@@ -8,11 +8,13 @@ Ka Paepae ʻIke Ola is built around living knowledge rather than a flat archive.
 
 ## What It Does
 
-Learners enter Cultural Journeys across nine traditions, study source-grounded lessons, write reflections, earn Mana, and watch their progress materialize as stars, nebulae, and connecting threads in a personal galaxy. The main homepage galaxy shows all nine culture nebulae. The profile galaxy shows every lesson from every culture — lit or dim based on how far each one has been read and completed.
+Learners enter Cultural Journeys across ten traditions, study source-grounded lessons, write reflections, earn Mana, and watch their progress materialize as stars, nebulae, and connecting threads in a personal galaxy. The main homepage galaxy shows all ten culture nebulae. The profile galaxy shows every lesson from every culture — lit or dim based on how far each one has been read and completed.
+
+New in December 2026: a **Tahiti & Society Islands** journey, a shared long-form study **Pāʻao and Pilikaʻaiea** (one canonical lesson reachable from Kānaka Maoli, Tahiti and The Bridge, rewarded once), and a source-aware **Historical Evidence Explorer** with a genealogy graph, voyaging map and alternative-chronology timeline.
 
 ---
 
-## Nine Living Culture Traditions
+## Ten Living Culture Traditions
 
 | Culture | Theme | Lessons |
 |---|---|---|
@@ -24,15 +26,16 @@ Learners enter Cultural Journeys across nine traditions, study source-grounded l
 | Māori | Whakapapa, Navigation, Ecology | 6+ |
 | Yoruba | Ifá, Oshun, Divination | 6+ |
 | Chinese | Taoism, Five Elements, Astronomy | 6+ |
-| The Bridge | Cross-cultural connections across all traditions | 7 |
+| Tahiti & the Society Islands | Taʻaroa, Genealogy, Ariʻi, Marae, Voyaging, Hawaiʻi | 10 + shared Pāʻao study |
+| The Bridge | Cross-cultural connections across all traditions | 10 + shared Pāʻao study |
 
 ---
 
 ## Main Features
 
 ### Homepage Galaxy
-- Full-screen Three.js starfield with nine distinct nebula clusters, one per culture
-- Each culture has a unique color palette — no two galaxies share the same hue
+- Full-screen Three.js starfield with ten distinct nebula clusters, one per culture
+- Each culture has a unique color palette, defined once in `lkp-culture-registry.js`
 - Click any star to zoom to that culture's galaxy and open a culture detail panel
 - Culture chip filter pills zoom the camera to the selected nebula and highlight it
 - Double-click a star to navigate directly into that lesson
@@ -46,7 +49,7 @@ Learners enter Cultural Journeys across nine traditions, study source-grounded l
 - Closes on ✕ button, Escape key, or clicking another culture
 
 ### Profile Galaxy — Personal Learning Map
-- Nine culture nebula clusters always visible, positioned around the sun in 3D space
+- Ten culture nebula clusters always visible, positioned around the sun in 3D space
 - **Untouched cultures** appear as dim ghost nebulae — the full shape of what's possible
 - **Engaged cultures** grow brighter as the learner progresses
 - Each lesson in every culture is a star orbiting its culture cluster:
@@ -60,6 +63,19 @@ Learners enter Cultural Journeys across nine traditions, study source-grounded l
 - Double-click any star to open that lesson directly
 - Completion burst — when a lesson is newly completed, 28 particles scatter outward from that star and fade over 900ms
 - Sun and background starfield always visible from the first visit, even before any lessons are started
+
+### Historical Evidence Explorer (new)
+- Claims are questions, not answers: each holds evidence items typed as oral tradition, recorded genealogy, historical testimony, archaeology, scholarly interpretation, proposed identification or unresolved
+- Knowledge holders' words (e.g. Malo) are shown apart from translators, annotators and modern researchers (e.g. Emerson's footnotes)
+- Every source carries a review status: passage verified, record consulted, secondary citation, or not yet consulted
+- Genealogy graph keeps Tahitian and Hawaiian persons as separate nodes; links such as Paao ↔ Pāʻao are `proposed-identity` edges attributed to Mitchell (1988), switchable by source layer
+- Voyaging map distinguishes documented, oral-tradition, proposed and modern routes; sacred sites are shown as points only
+- Timeline shows each dating method's range side by side (e.g. Mitchell c. 936 vs. Athens et al. 940–1130 vs. Wilmshurst et al. 1190–1290)
+
+### Shared Canonical Lessons (new)
+- A lesson can belong to several journeys while being defined once (`LKP/js/shared/`)
+- Portal copies are skipped by the lesson engine, galaxy stars and the platform-wide reward list; a module made only of portals pays no module bonus
+- Profile galaxy draws a thread from each portal culture to the home star instead of a duplicate star
 
 ### Kumulipo Wā Deep Study
 - Full Wā 1–16 verse pairs: numbered Hawaiian source line, English meaning, source metadata
@@ -107,7 +123,7 @@ LKP/js/
     chinese/lkp-culture-chinese.js
 ```
 
-All nine culture files load in parallel via `Promise.all`. A script deduplication cache (`_LKP_SCRIPT_CACHE`) prevents double-execution if `LKP_LOAD_SHARED_DATA` is called from multiple places before data is ready.
+All culture files are listed in `LKP/js/lkp-culture-registry.js`. index.html reads that list and loads the files in insertion order (`async=false`); static pages use ordered `defer` tags. A script deduplication cache (`_LKP_SCRIPT_CACHE`) prevents double-execution if `LKP_LOAD_SHARED_DATA` is called from multiple places before data is ready.
 
 ### 3D Galaxy
 - `lkp-three.js` — main page Three.js renderer; raycasting, camera zoom, star animation
@@ -115,7 +131,7 @@ All nine culture files load in parallel via `Promise.all`. A script deduplicatio
 - `profile.js` — profile galaxy renderer; builds culture clusters at fixed 3D positions, lesson stars with per-state visuals, connection threads, and completion bursts
 
 ### Service Worker
-- Cache version `lkp-v4`
+- Cache version `lkp-v9`
 - Caches shell HTML, all CSS/JS, culture data files, and images
 - Chrome-extension scheme guard prevents caching non-http(s) URLs
 
@@ -141,13 +157,14 @@ profile.html                        ← Wayfinder Passport + personal galaxy
 about.html                          ← Project overview
 admin.html                          ← Admin deck
 presentation.html                   ← Web slideshow presentation
-sw.js                               ← Service worker (lkp-v4)
+sw.js                               ← Service worker (lkp-v9)
 site.webmanifest                    ← PWA manifest
 
 LKP/
   lessons.html                      ← Cultural Journeys lesson experience
   js/
-    lkp-data.js                     ← Culture data assembler
+    lkp-culture-registry.js         ← Culture order, palettes, script list (source of truth)
+    lkp-data.js                     ← Assembler; weaves shared canonical lessons + portals
     lkp-galaxy-builder.js           ← Shared galaxy definition builder
     lkp-three.js                    ← Homepage Three.js galaxy renderer
     lkp-lessons.js                  ← Lesson renderer, read progress, completion
@@ -158,12 +175,22 @@ LKP/
     cultures/
       kanaka/ kemet/ bridge/ dogon/
       vedic/ dreamtime/ maori/
-      yoruba/ chinese/
+      yoruba/ chinese/ tahiti/
+    shared/
+      lkp-lesson-paao-pili.js       ← Canonical shared lesson (Kānaka Maoli home; Tahiti + Bridge portals)
+    knowledge/
+      lkp-sources.js                ← Source registry with review status
+      lkp-evidence-claims*.js       ← Evidence Explorer claim records
+      lkp-polynesia-graph.js        ← Source-layered genealogy graph
+      lkp-polynesia-atlas.js        ← Places, typed voyages, timeline
+      lkp-knowledge-widgets.js      ← Evidence / timeline renderers
+      lkp-knowledge-graph-ui.js     ← Genealogy graph + voyaging map (SVG)
   css/
     lkp.css                         ← Homepage styles
     lkp-brand.css                   ← Shared brand tokens + PWA banner
     lkp-lessons.css                 ← Cultural Journeys styles
     profile.css                     ← Profile and galaxy styles
+    lkp-knowledge.css               ← Evidence Explorer, graph, map, timeline
 ```
 
 ---
@@ -182,7 +209,7 @@ The reward model is built around care, completion, reflection, and stewardship �
 
 ## Documentation
 
-- [APP_REPORT_2026-06-13.md](APP_REPORT_2026-06-13.md) — current implementation report
+- [APP_REPORT_2026-05-12.md](APP_REPORT_2026-05-12.md) — earlier implementation report
 - [WA_UI_PREVIEW.md](WA_UI_PREVIEW.md) — Kumulipo Wā interface reference
 - [presentation.html](presentation.html) — interactive web slideshow
 - [PROJECT_PRESENTATION.md](PROJECT_PRESENTATION.md) — shareable talking points

@@ -90,6 +90,10 @@
       chinese:   { main: 0xe74c3c, dim: 0xb03a2e, border: 0xff8080 }  /* imperial red + vermilion */
     };
 
+    /* Registry is the source of truth; local maps remain as offline fallback. */
+    const reg = window.LKP_CULTURE_REGISTRY && window.LKP_CULTURE_REGISTRY.paletteInt(culture.id);
+    if (reg) return { main: reg.main, dim: reg.dim, border: reg.border };
+
     return cultureMap[culture.id] || themeMap[culture.theme] || { main: 0x54c6ee, dim: 0x247d9b, border: 0x8be8ff };
   }
 
@@ -106,6 +110,8 @@
       if (!Array.isArray(module.lessons)) continue;
 
       for (const lesson of module.lessons) {
+        /* Shared-lesson portals: the star lives in its home culture only. */
+        if (lesson.sharedPortal) continue;
         const seed = hashSeed(`${culture.id}-concept-${conceptIndex}`);
         const az = (culture._galaxyAz || 0) + (seededUnit(seed, 0) - 0.5) * 22;
         const alt = (culture._galaxyAlt || 45) + (seededUnit(seed, 1) - 0.5) * 16;
@@ -202,6 +208,7 @@
       if (!Array.isArray(module.lessons)) continue;
 
       for (const lesson of module.lessons) {
+        if (lesson.sharedPortal) continue;
         const seed = hashSeed(`bridge-concept-${conceptIndex}`);
         const az = 320 + seededUnit(seed, 0) * 40;
         const alt = 50 + seededUnit(seed, 1) * 30;
@@ -279,7 +286,11 @@
                 'Philosophy': 0.60,
                 'Medicine': 0.65,
                 'Language': 0.60,
-                'Future Thread': 0.55
+                'Future Thread': 0.55,
+                'Genealogy': 0.80,
+                'Governance': 0.65,
+                'Architecture': 0.60,
+                'Religion': 0.65
               };
               
               const strength = axisStrengthMap[conn.axis] || 0.50;

@@ -356,6 +356,11 @@
       credit: 'Chinese knowledge traditions',
       placeholder: true
     },
+    tahiti: {
+      pos: 'center center',
+      credit: 'Tahiti & the Society Islands',
+      placeholder: true
+    },
     default: {
       pos: 'center center',
       credit: 'Living Knowledge lesson',
@@ -1363,8 +1368,13 @@
     return data || null;
   }
 
-  function getCultureColor(theme) {
+  function getCultureColor(theme, cultureId) {
+    const registry = window.LKP_CULTURE_REGISTRY;
+    if (registry && (registry.get(cultureId) || registry.get(theme))) {
+      return registry.hex(cultureId || theme);
+    }
     return {
+      lagoon: '#3f8efc',
       emerald: '#3cb371',
       kanaka: '#3cb371',
       gold: '#f0c96a',
@@ -1814,6 +1824,9 @@
                   related: Array.isArray(lesson.related) ? lesson.related : [],
                   connections: normalizeConnections(lesson.connections || lesson.bridges || []),
                   kidVersion: normalizeKidVersion(lesson),
+                  sharedPortal: Boolean(lesson.sharedPortal),
+                  canonicalCultureId: lesson.canonicalCultureId || '',
+                  evidenceClaims: Array.isArray(lesson.evidenceClaims) ? lesson.evidenceClaims : [],
                   cultureId: culture.id || '',
                   cultureName: culture.name || '',
                   cultureEmoji: culture.emoji || '✶',
@@ -1834,6 +1847,9 @@
     cultures.forEach(culture => {
       culture.modules.forEach(module => {
         module.lessons.forEach(lesson => {
+          /* Shared-lesson portals reuse the canonical id; keep one record so
+             findLesson(), progress and rewards resolve to the canonical lesson. */
+          if (lesson.sharedPortal) return;
           lessons.push({
             ...lesson,
             contentText: stripHTML(lesson.content || '')
@@ -1987,7 +2003,7 @@
             type="button"
             data-culture-filter="${escapeHTML(culture.id)}"
             ${disabled ? 'disabled' : ''}
-            style="--culture-color:${getCultureColor(culture.theme)}"
+            style="--culture-color:${getCultureColor(culture.theme, culture.id)}"
           >
             <span>${escapeHTML(culture.emoji)}</span>
             ${escapeHTML(culture.name)}
@@ -2002,7 +2018,7 @@
           class="cv-culture-filter"
           type="button"
           data-culture-filter="${escapeHTML(culture.id)}"
-          style="--culture-color:${getCultureColor(culture.theme)}"
+          style="--culture-color:${getCultureColor(culture.theme, culture.id)}"
         >
           <span>${escapeHTML(culture.emoji)}</span>
           ${escapeHTML(culture.name)}
@@ -2039,7 +2055,7 @@
               .join(' · ');
 
             return `
-              <article class="cv-roadmap-culture" style="--culture-color:${getCultureColor(culture.theme)}">
+              <article class="cv-roadmap-culture" style="--culture-color:${getCultureColor(culture.theme, culture.id)}">
                 <div class="cv-roadmap-culture__top">
                   <span class="cv-roadmap-culture__emoji">${escapeHTML(culture.emoji)}</span>
                   <div>
@@ -2125,7 +2141,7 @@
 
     tree.innerHTML = state.cultures.map(culture => {
       const progress = getCultureProgress(culture);
-      const cultureColor = getCultureColor(culture.theme);
+      const cultureColor = getCultureColor(culture.theme, culture.id);
       const cultureHasActiveLesson = culture.modules.some(module =>
         module.lessons.some(lesson => lesson.id === state.activeLessonId)
       );
@@ -2968,7 +2984,7 @@
         id: item.id,
         title: item.title,
         cultureName: item.cultureName,
-        color: getCultureColor(item.cultureTheme),
+        color: getCultureColor(item.cultureTheme, item.cultureId),
         url: resolved
       };
     })).then(cards => {
@@ -3208,7 +3224,7 @@
             class="cv-related-card"
             type="button"
             data-related-lesson="${escapeHTML(item.id)}"
-            style="--related-color:${getCultureColor(item.cultureTheme)}"
+            style="--related-color:${getCultureColor(item.cultureTheme, item.cultureId)}"
           >
             <span class="cv-related-card__emoji">${escapeHTML(item.cultureEmoji || '✦')}</span>
             <div>
@@ -3427,7 +3443,7 @@
     window.dispatchEvent(new CustomEvent('lkp:culture-changed', {
       detail: {
         cultureId: lesson.cultureId,
-        color: getCultureColor(lesson.cultureTheme)
+        color: getCultureColor(lesson.cultureTheme, lesson.cultureId)
       }
     }));
 
@@ -3837,7 +3853,7 @@
 
     const burst = document.createElement('div');
     burst.className = 'cv-completion-burst';
-    burst.style.setProperty('--burst-color', getCultureColor(lesson.cultureTheme));
+    burst.style.setProperty('--burst-color', getCultureColor(lesson.cultureTheme, lesson.cultureId));
     burst.innerHTML = `
       <div class="cv-completion-burst__core">+${mana}</div>
       ${Array.from({ length: 18 }, (_, index) => `<span style="--i:${index}"></span>`).join('')}
