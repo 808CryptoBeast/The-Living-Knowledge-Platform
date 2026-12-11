@@ -155,6 +155,22 @@
     });
   }
 
+  var paaoGuide = [
+    ['Two brothers in Porapora', 'Henry records Paao and his elder brother as sons of Te-iho-tu-mata-nevaneva and Te-puʻe-tua.', 0, 'th-paao'],
+    ['Rereao connects the households', 'Paao’s aunt married three chiefs. Two were brothers from Huahine, Hua-tere and Piri-raʻau.', 0, 'th-rere-ao'],
+    ['Follow the Huahine branch', 'Henry records Hua-tere’s children Tere-roa and Te-na-niʻa, and Piri-raʻau’s child Varivari, in Rereao’s household.', 0, 'th-hua-tere'],
+    ['Compare the voyage accounts', 'Mitchell identifies Piri-raʻau with the chief Pāʻao recruited from Kahiki. Explore how the other proposed links fit the same family.', 1, 'hi-pili']
+  ];
+
+  var paaoComparisons = {
+    'hi-pili': ['Piri-raʻau is Hua-tere’s brother and Rereao’s third husband. Their child is Varivari.', 'Malo recounts that Pāʻao went to Kahiki for Pili, who came to Hawaiʻi and was installed as ruler.', 'Mitchell links the names and reads Kaʻaiea as referring to chiefly investiture. Malo’s account gives no Huahine marriage or sibling names.', 'malo-emerson-1903', 'ch. IV §§9–11'],
+    'hi-paao': ['Paao is the younger son of Te-iho-tu-mata-nevaneva and Te-puʻe-tua.', 'Fornander attributes a Wawau origin and a quarrel with Lonopele to the variant he reports from Malo.', 'Mitchell identifies Wawau with Porapora’s Vavau and pairs the younger brothers. His alternate spelling Faʻao needs separate attestation.', 'fornander-1880', 'vol. II, pp. 33–35'],
+    'hi-lonopele': ['Te-iho-tu-mata-aroaro is Paao’s elder brother and has children listed in the Porapora genealogy.', 'Fornander’s account identifies Lonopele as Pāʻao’s brother and describes their quarrel.', 'Mitchell pairs the brothers and reads the Porapora succession as context for the departure. He leaves the name change unexplained.', 'fornander-1880', 'vol. II, pp. 33–35'],
+    'hi-huanuikalalailai': ['Hua-tere is Piri-raʻau’s brother and Rereao’s second husband, with two sons in Henry’s record.', 'Huanuikalalailai begins the named line in Mitchell’s published Hawaiian genealogy.', 'The pairing brings a second Huahine brother into the proposed voyage. The Hawaiian line used here is published by Mitchell himself.', 'mitchell-1988', 'p. 14, entry 2'],
+    'hi-kuheailani': ['Tere-roa is a child of Hua-tere and Rereao.', 'Kuheailani follows Huanuikalalailai in the Hawaiian genealogy Mitchell prints.', 'The ordering fits the proposed father–son pairing. A separately transmitted Hawaiian genealogy would allow a stronger comparison.', 'mitchell-1988', 'p. 14, entries 2–3'],
+    'hi-paumakua': ['Te-na-niʻa is another child of Hua-tere and Rereao and a sibling of Tere-roa.', 'Mitchell names Paumakua of Maui among the proposed migrants. The article does not print a Hawaiian genealogy linking him to Kuheailani.', 'Mitchell reads the two children as members of the same voyaging group. The Hawaiian sibling relationship needs independent corroboration.', 'mitchell-1988', 'p. 14, “Pili”']
+  };
+
   function renderPaaoExplorer(el) {
     var graph = window.LKP_POLYNESIA_GRAPH;
     if (!graph) return;
@@ -168,8 +184,13 @@
     var printed = new Map(graph.hewahewa.map(function (entry) { return [entry.id, entry]; }));
     var sourceRegistry = sources();
     var active = 0;
+    var guideIndex = 0;
     var selected = views[0].focus;
     el.innerHTML = '<section class="lkp-paao"><h4>Genealogy Explorer</h4>' +
+      '<section class="lkp-paao__guide" aria-label="Guided genealogy">' +
+      '<div data-guide-text aria-live="polite"></div><div class="lkp-paao__guide-actions">' +
+      '<button type="button" data-guide-back>Back</button><button type="button" data-guide-open>Open profile</button>' +
+      '<button type="button" data-guide-next>Next</button></div></section>' +
       '<nav aria-label="Genealogy views">' + views.map(function (view, i) {
         return '<button type="button" data-view="' + i + '">' + esc(view.title) + '</button>';
       }).join('') + '</nav>' +
@@ -196,6 +217,32 @@
     var documentPicker = panel.querySelector('[data-document]');
     var fullscreen = panel.querySelector('[data-fullscreen]');
     fullscreen.hidden = !document.fullscreenEnabled;
+
+    function showGuide() {
+      var entry = paaoGuide[guideIndex];
+      panel.querySelector('[data-guide-text]').innerHTML = '<small>Guided genealogy · ' +
+        (guideIndex + 1) + ' of ' + paaoGuide.length + '</small><h5>' + esc(entry[0]) + '</h5><p>' + esc(entry[1]) + '</p>';
+      panel.querySelector('[data-guide-back]').disabled = guideIndex === 0;
+      panel.querySelector('[data-guide-next]').disabled = guideIndex === paaoGuide.length - 1;
+    }
+
+    function citation(id, locator) {
+      var source = sourceRegistry[id];
+      return '<a target="_blank" rel="noopener noreferrer" href="' + esc(source.urls[0].href) + '">' +
+        esc(source.author.split(';')[0] + ', ' + locator) + '</a>';
+    }
+
+    function comparison(personId) {
+      var edge = graph.edges.find(function (e) {
+        return e.type === 'proposed-identity' && (e.from === personId || e.to === personId);
+      });
+      var record = edge && paaoComparisons[edge.to];
+      if (!record) return '';
+      return '<section class="lkp-paao__comparison" aria-label="Source comparison">' +
+        '<div><h6>Society Islands record</h6><p>' + esc(record[0]) + '</p>' + citation('henry-1928', 'p. 264') + '</div>' +
+        '<div><h6>Hawaiian account</h6><p>' + esc(record[1]) + '</p>' + citation(record[3], record[4]) + '</div>' +
+        '<div><h6>Mitchell’s interpretation</h6><p>' + esc(record[2]) + '</p>' + citation('mitchell-1988', 'p. 14') + '</div></section>';
+    }
 
     function personButton(id, highlight) {
       var entry = active === 3 && printed.get(id);
@@ -229,6 +276,7 @@
       profile.innerHTML = '<h5>' + esc(person.name) + '</h5>' +
         (original ? '<p>Published entry ' + original.number + ' · ' + esc(original.name) + '</p>' : '') +
         (person.note ? '<p>' + esc(person.note) + '</p>' : '') +
+        (active === 1 ? comparison(selected) : '') +
         '<details open><summary>Recorded relationships and evidence</summary><ul>' + localEdges.map(function (edge) {
           var other = edge.from === selected ? edge.to : edge.from;
           var text = graph.edgeTypes[edge.type].label + ' · ' + people.get(edge.from).name + ' → ' + people.get(edge.to).name;
@@ -256,9 +304,9 @@
       }
     }
 
-    function chooseView(index) {
+    function chooseView(index, focus) {
       active = index;
-      selected = views[active].focus;
+      selected = focus || views[active].focus;
       search.value = '';
       panel.querySelectorAll('[data-view]').forEach(function (button) {
         button.setAttribute('aria-pressed', Number(button.dataset.view) === active);
@@ -287,6 +335,13 @@
       var button = event.target.closest('button');
       if (!button) return;
       event.stopPropagation();
+      if (button.hasAttribute('data-guide-back')) { guideIndex--; showGuide(); }
+      if (button.hasAttribute('data-guide-next')) { guideIndex++; showGuide(); }
+      if (button.hasAttribute('data-guide-open')) {
+        chooseView(paaoGuide[guideIndex][2], paaoGuide[guideIndex][3]);
+        profile.querySelector('h5')?.setAttribute('tabindex', '-1');
+        profile.querySelector('h5')?.focus();
+      }
       if (button.hasAttribute('data-view')) chooseView(Number(button.dataset.view));
       if (button.hasAttribute('data-person')) { selected = button.dataset.person; draw(true); }
     });
@@ -307,6 +362,7 @@
     });
     disclosure.addEventListener('toggle', showSource);
     documentPicker.addEventListener('change', showSource);
+    showGuide();
     chooseView(0);
     showSource();
   }

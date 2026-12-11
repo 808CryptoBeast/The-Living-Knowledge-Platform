@@ -131,7 +131,7 @@ All culture files are listed in `LKP/js/lkp-culture-registry.js`. index.html rea
 - `profile.js` — profile galaxy renderer; builds culture clusters at fixed 3D positions, lesson stars with per-state visuals, connection threads, and completion bursts
 
 ### Service Worker
-- Cache version `lkp-v10`
+- Cache version `lkp-v11`
 - Caches shell HTML, all CSS/JS, culture data files, and images
 - Chrome-extension scheme guard prevents caching non-http(s) URLs
 
@@ -157,7 +157,7 @@ profile.html                        ← Wayfinder Passport + personal galaxy
 about.html                          ← Project overview
 admin.html                          ← Admin deck
 presentation.html                   ← Web slideshow presentation
-sw.js                               ← Service worker (lkp-v10)
+sw.js                               ← Service worker (lkp-v11)
 site.webmanifest                    ← PWA manifest
 
 LKP/

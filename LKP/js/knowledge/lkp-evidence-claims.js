@@ -74,6 +74,8 @@
           says: 'Raʻiatea is “ancient Havaiʻi”, Tahaʻa “ancient Uporu”, and Porapora “(Vavau)”.' },
         { source: 'turner-1884', locator: 'chs. XX–XXI', type: 'oral-tradition', stance: 'alternative', layer: 'author',
           says: 'A Samoan tradition names Vavau in an account of Savaiʻi and ʻUpolu. Turner’s Samoan Pili account traces a distinct family and succession tied to the politics of ʻUpolu.' },
+        { source: 'tuagalu-2023', locator: 'pp. 77–80', type: 'scholarly-interpretation', stance: 'context', layer: 'editor',
+          says: 'The published Pili traditions vary in parentage and itinerary. They trace relationships across Sāmoa and Fiji and explain chiefly offices and regional responsibilities within Sāmoa.' },
         { source: 'henry-1928', locator: 'p. 130', type: 'recorded-genealogy', stance: 'context', layer: 'author',
           says: 'ʻUporu is also a district of Tahiti (Haʻapape). The same name belongs to more than one place.' },
         { source: 'malo-chun-2006', locator: 'ch. 5 §14–16 and notes', type: 'historical-testimony', stance: 'context', layer: 'author',

@@ -88,6 +88,23 @@ body.profile-theme-light .lkp-ev, body[data-theme="light"] .lkp-ev { background:
   color: #eef5fa;
 }
 .lkp-paao:fullscreen { overflow: auto; border-radius: 0; }
+.lkp-paao__guide {
+  padding: .85rem;
+  border-inline-start: 3px solid #86d7d3;
+  background: #192e40;
+  border-radius: .45rem;
+}
+.lkp-paao__guide-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.lkp-paao__guide-actions button:disabled { opacity: .55; cursor: default; }
+.lkp-paao__profile .lkp-paao__comparison {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: .5rem;
+  margin-block: .85rem;
+}
+.lkp-paao__comparison > div { padding: .65rem; background: #192e40; border-radius: .45rem; }
+.lkp-paao__comparison h6 { margin: 0; font-size: 1em; }
+.lkp-paao__comparison a { font-size: .85em; }
 .lkp-paao nav, .lkp-paao__controls {
   display: flex;
   flex-wrap: wrap;

@@ -75,6 +75,16 @@
       review: 'record-only',
       note: 'Per the catalogue scope note, the manuscript focuses on Hewahewa and argues that Hawaiian religion was lost for political rather than spiritual reasons. Its contents have not been read for this platform.'
     },
+    'tuagalu-2023': {
+      author: 'I’uogafa Tuagalu',
+      title: 'Tāla’iga o le gafa o le vā',
+      date: '2023',
+      edition: 'Auckland University of Technology doctoral thesis, pp. 77–80',
+      kind: 'scholarly-interpretation',
+      urls: [{ label: 'Read the Pili gafa discussion', href: 'https://openrepository.aut.ac.nz/server/api/core/bitstreams/cc6d0ba3-5c65-4490-acf4-b8db987a4d29/content#page=81' }],
+      review: 'verified',
+      note: 'Compares several Samoan Pili traditions and discusses the gafa of Lu and Pili documented by Krämer. Its accounts are used here as a published comparison.'
+    },
     'turner-1884': {
       author: 'George Turner',
       title: 'Samoa, A Hundred Years Ago and Long Before',
