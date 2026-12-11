@@ -78,7 +78,7 @@
 
   var edges = [
     /* Henry: direct parentage as printed */
-    E('th-te-fatu', 'th-maro-te-tini', 'parent', H, 'p. 263 gen. 1'),
+    E('th-te-fatu', 'th-maro-te-tini', 'parent', H, 'p. 262, family 1'),
     E('th-maro-te-tini', 'th-puni', 'parent', H, 'p. 263 gen. 2'),
     E('th-puni', 'th-tu', 'parent', H, 'p. 263 gen. 3'),
     E('th-tu', 'th-mehao', 'parent', H, 'p. 263 gen. 4'),
@@ -128,11 +128,6 @@
     E('hi-kanipahu', 'hi-kalapana', 'parent', MA, 'ch. LXII §18'),
     E('hi-kamaiole', 'hi-kanipahu', 'usurps', MA, 'ch. LXII §17'),
     E('hi-paao', 'hi-kalapana', 'installs-ruler', MA, 'ch. LXII §22–24; ch. LXIII', { note: 'A “Paao” acting generations after the first Pāʻao. See claim paao-one-or-many.' }),
-    E('hi-huanuikalalailai', 'hi-kuheailani', 'parent', M, 'p. 14 list #2→#3'),
-    E('hi-kuheailani', 'hi-liloa', 'descent', M, 'p. 14 list #3→#18', { gens: 15 }),
-    E('hi-liloa', 'hi-umi', 'parent', M, 'p. 14 list #18→#19'),
-    E('hi-umi', 'hi-keawenui', 'parent', M, 'p. 14 list #19→#20'),
-    E('hi-keawenui', 'hi-hewahewa', 'descent', M, 'p. 14 list #20→#30', { gens: 10 }),
     E('hi-keawe', 'hi-kamehameha', 'descent', F, 'vol. II p. 38', { gens: 3 }),
     E('hi-paao', 'hi-hewahewa', 'priestly-succession', F, 'vol. II p. 38', { gap: true, claim: 'paao-to-hewahewa' }),
     E('hi-hewahewa', 'hi-liholiho', 'allied-in', F, 'vol. II p. 38 (abrogating the kapu)', { claim: 'ai-noa-date' }),
@@ -142,10 +137,238 @@
     E('hi-papa', 'hi-hoohokukalani', 'parent', MA, 'ch. LIX §16 (one tradition)')
   ];
 
+  // Platt households printed in Henry, including collateral lines.
+  // Existing graph IDs identify people already present in the main line.
+  var households = [
+    [262, 'th-te-fatu', 'Te-ʻura', 'th-maro-te-tini', 'Marô-tau-a-roa'],
+    [263, 'th-maro-te-tini', null, 'th-puni', 'Te-ʻiva (son of Marô-te-tini)', 'Horoi (son of Marô-te-tini)', 'Ma-te-hà', 'På', 'Taha-rae', 'Tahi-rua', 'Ohure-haʻapà'],
+    [263, 'th-tu', 'Tû-teu-veʻa of Raʻiātea', 'th-mehao'],
+    [263, 'th-mehao', 'Te-faepa-ariʻi of Porapora', 'th-te-varua', 'Tamatea'],
+    [263, 'th-te-varua', 'Tuû-te-raʻi-puni-i-te-papa-fau-rua of Tahaʻa', 'th-te-rupe', 'Vai-rua-tua', 'Vai-rua-uri'],
+    [263, 'th-te-rupe', 'Te-purotu-ariʻi-hihae', 'th-te-upoo-huri-tua'],
+    [263, 'th-te-upoo-huri-tua', 'Teriʻi-o-te-pô of Porapora', 'th-oro'],
+    [263, 'th-te-upoo-huri-tua', 'Te-ua-toto of Raʻiātea', 'Te-unuhi-roro'],
+    [263, 'th-te-upoo-huri-tua', 'Mauri-o-roʻo of Porapora', 'th-pua-rai'],
+    [263, 'th-oro', 'Te-pori-o-Tu of Raʻiātea', 'Tu-hoa'],
+    [263, 'Tu-hoa', 'ʻOro-maua', 'Faʻahara-nui-ʻoe-hau'],
+    ['263–264', 'th-pua-rai', 'Te-upoʻo-rau-toa of Moʻorea', 'Varivari (daughter of Pua-raʻi)', 'Mataʻi-reʻa-o-Tane-te-hihio', 'th-te-iva', 'Teriʻi-taumi-hau (son of Pua-raʻi)', 'Faʻa-ipoa', 'Te-o-toʻo', 'Te-varua-hae-pua-raʻi'],
+    [264, 'th-te-iva', 'Faʻahara-nui-ʻoe-hau', 'th-terii-taumi-hau', 'Te-roa', 'Tama'],
+    [264, 'th-terii-taumi-hau', 'Te-roro-ai-na of Raʻiātea', 'th-te-iho-nevaneva', 'th-rere-ao'],
+    [264, 'th-rere-ao', 'th-tetua-na-hia', 'Teriʻi-te-miro', 'Rere-ao (daughter of Rere-ao)'],
+    [264, 'th-te-iho-aroaro', 'Tetua-nui of Porapora', 'Tehea-tua', 'Puni (son of Te-iho-tu-mata-aroaro)'],
+    [264, 'th-te-iho-aroaro', 'Toʻi-tua', 'Haʻapoua'],
+    [264, 'Teriʻi-te-miro', 'Te-roro Vai-hau-mau-rua', 'Ma-te-ha (son of Teriʻi-te-miro)'],
+    [264, 'Teriʻi-te-miro', 'Tu-po-a-ua of Porapora', 'Tavai-ariʻi-te-manu-te-uia', 'Horoi (son of Teriʻi-te-miro)'],
+    [264, 'Teriʻi-te-miro', 'Te-tope', 'Uru-a-tu'],
+    [264, 'Uru-a-tu', 'Tara-taero'],
+    [264, 'Uru-a-tu', 'Teriʻi-iti', 'Rere-ao (daughter of Uru-a-tu)', 'Teriʻi-maeva-rua', 'Pere-ra', 'Tu-tahe', 'Mati-ro', 'Puruhi', 'Te-roro']
+  ];
+
+  var branchIds = new Map();
+  function familyPerson(name) {
+    if (name.startsWith('th-')) return name;
+    if (!branchIds.has(name)) {
+      var id = 'th-henry-' + (branchIds.size + 1);
+      branchIds.set(name, id);
+      nodes.push(P(id, name, 'society'));
+    }
+    return branchIds.get(name);
+  }
+  function addHenryEdge(from, to, type, page) {
+    if (edges.some(function (edge) {
+      return edge.from === from && edge.to === to && edge.type === type && edge.layer === H;
+    })) return;
+    edges.push(E(from, to, type, H, 'p. ' + page + ', Platt genealogy'));
+  }
+  households.forEach(function (household) {
+    var page = household[0];
+    var parent = familyPerson(household[1]);
+    var spouse = household[2] && familyPerson(household[2]);
+    if (spouse) addHenryEdge(parent, spouse, 'marriage', page);
+    household.slice(3).forEach(function (name) {
+      var child = familyPerson(name);
+      addHenryEdge(parent, child, 'parent', page);
+      if (spouse) addHenryEdge(spouse, child, 'parent', page);
+    });
+  });
+
+  // Mitchell's numbered list tracks rulers. Henry's numbered entries track families.
+  var rulers = [
+    'th-te-fatu', 'th-maro-te-tini', 'th-puni', 'th-tu', 'th-mehao', 'th-te-varua',
+    'th-te-rupe', 'th-te-upoo-huri-tua', 'th-oro', 'Tukoa (Mitchell’s ruler list)',
+    'th-pua-rai', 'th-te-iva', 'th-terii-taumi-hau', 'th-te-iho-nevaneva',
+    'th-rere-ao', 'th-te-iho-aroaro'
+  ].map(familyPerson);
+  rulers.slice(1, 14).forEach(function (id, index) {
+    edges.push(E(rulers[index], id, 'succession', M, 'p. 14, Porapora ruler list #' + (index + 1) + '–' + (index + 2), {
+      note: 'Consecutive in Mitchell’s ruler list. Henry records the genealogy using separate family numbering.'
+    }));
+  });
+
+  var hewahewa = [
+  {
+    "number": 2,
+    "name": "Huanuikalalailai (Huatere)",
+    "id": "hi-huanuikalalailai"
+  },
+  {
+    "number": 3,
+    "name": "Kuheailani",
+    "id": "hi-kuheailani"
+  },
+  {
+    "number": 4,
+    "name": "Haka Lanileo",
+    "id": "hewahewa-4"
+  },
+  {
+    "number": 5,
+    "name": "Kana",
+    "id": "hewahewa-5"
+  },
+  {
+    "number": 6,
+    "name": "Kanapooilo",
+    "id": "hewahewa-6"
+  },
+  {
+    "number": 7,
+    "name": "Kaauia",
+    "id": "hewahewa-7"
+  },
+  {
+    "number": 8,
+    "name": "Kuhaimoana",
+    "id": "hewahewa-8"
+  },
+  {
+    "number": 9,
+    "name": "Kukahahaula",
+    "id": "hewahewa-9"
+  },
+  {
+    "number": 10,
+    "name": "Lanakukohahauula",
+    "id": "hewahewa-10"
+  },
+  {
+    "number": 11,
+    "name": "Lulanalomakukahahauula",
+    "id": "hewahewa-11"
+  },
+  {
+    "number": 12,
+    "name": "Pae a molemole",
+    "id": "hewahewa-12"
+  },
+  {
+    "number": 13,
+    "name": "Ula a molemole",
+    "id": "hewahewa-13"
+  },
+  {
+    "number": 14,
+    "name": "Kaialii a molemole",
+    "id": "hewahewa-14"
+  },
+  {
+    "number": 15,
+    "name": "Ulupo a Pae",
+    "id": "hewahewa-15"
+  },
+  {
+    "number": 16,
+    "name": "Haea Pae",
+    "id": "hewahewa-16"
+  },
+  {
+    "number": 17,
+    "name": "Pae a Hae",
+    "id": "hewahewa-17"
+  },
+  {
+    "number": 18,
+    "name": "Liloa",
+    "id": "hi-liloa"
+  },
+  {
+    "number": 19,
+    "name": "Umi a Liloa",
+    "id": "hi-umi"
+  },
+  {
+    "number": 20,
+    "name": "Keawenui a Umi",
+    "id": "hi-keawenui"
+  },
+  {
+    "number": 21,
+    "name": "Umi O Kalani",
+    "id": "hewahewa-21"
+  },
+  {
+    "number": 22,
+    "name": "Hoolaaikaiwi",
+    "id": "hewahewa-22"
+  },
+  {
+    "number": 23,
+    "name": "Hiku Kanaloa Uoo",
+    "id": "hewahewa-23"
+  },
+  {
+    "number": 24,
+    "name": "Mahi O palea",
+    "id": "hewahewa-24"
+  },
+  {
+    "number": 25,
+    "name": "Mahi O loli",
+    "id": "hewahewa-25"
+  },
+  {
+    "number": 26,
+    "name": "Kaohuku (W) Holoae",
+    "id": "hewahewa-26"
+  },
+  {
+    "number": 27,
+    "name": "Pailili",
+    "id": "hewahewa-27"
+  },
+  {
+    "number": 28,
+    "name": "Puou",
+    "id": "hewahewa-28"
+  },
+  {
+    "number": 29,
+    "name": "Kapele",
+    "id": "hewahewa-29"
+  },
+  {
+    "number": 30,
+    "name": "Hewahewa",
+    "id": "hi-hewahewa"
+  }
+];
+  hewahewa.forEach(function (entry, index) {
+    var existing = nodes.find(function (node) { return node.id === entry.id; });
+    if (!existing) nodes.push(P(entry.id, entry.name, 'hawaii'));
+    if (index) {
+      var prior = hewahewa[index - 1];
+      edges.push(E(prior.id, entry.id, 'recorded-sequence', M, 'p. 14, Ko Umi O Kalani Puka Ana #'+prior.number+'–'+entry.number, {
+        note: 'Consecutive entries in Mitchell’s published descent line. The newspaper omits spouses and children.'
+      }));
+    }
+  });
+
   window.LKP_POLYNESIA_GRAPH = {
+    hewahewa: hewahewa,
     nodes: nodes,
     edges: edges,
     edgeTypes: {
+      'recorded-sequence':   { label: 'Consecutive published genealogy entries', dash: '' },
       'parent':              { label: 'Parent → child (stated)',          dash: '' },
       'descent':             { label: 'Descent; generations omitted',     dash: '2 4' },
       'marriage':            { label: 'Marriage',                         dash: '' },

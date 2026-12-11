@@ -17,24 +17,51 @@
 
 <callout type="gold">How to read this lesson: every major claim is tied to an evidence card. <strong>Author</strong> layers are the words of knowledge holders such as Malo. <strong>Editor</strong> layers are translators, annotators and modern researchers. Sources marked “not yet consulted” support nothing here. Disagreements are left visible on purpose.</callout>
 
-<h3>Part I — Hawaiʻi Before Pāʻao</h3>
+<h3>Where did Pāʻao and Pilikaʻaiea originate?</h3>
+<p>The most comprehensive explanation in the records examined places Pāʻao in Porapora (Bora Bora) and Pilikaʻaiea in the chiefly network of Huahine. Rudolph Leikaimana Mitchell’s case begins with Hawaiian accounts of a priest and a chief from Kahiki. It gains specificity from the genealogy of a recorded Porapora household whose marriages connect both islands. That combination gives the Society Islands interpretation greater explanatory reach than the Samoan reading of the place names.</p>
+<h3>Rudolph Leikaimana Mitchell’s research</h3>
+<p>Mitchell described eleven years of work in <em>Ka Wai Ola O OHA</em> (January 1988, printed p. 14). His 1978 Hewahewa manuscript, <em>From God to God</em>, grew out of archival and genealogical research. He set aside discoveries about Pāʻao for a separate project begun in 1986 and completed in July 1987. The published article traces chiefly marriages, compares name traditions across islands, and tests the resulting reconstruction against regalia and temple-foundation customs. The archival record identifies the earlier manuscript, and the newspaper summarizes the later study. The full manuscripts remain outside the evidence examined here.</p>
+<div data-lkp-widget="paao-explorer"></div>
+<p>Follow the Platt genealogy in Henry, pp. 262–264, from Te-fatu and Te-ʻura through the Porapora chiefly house. Te-roro-ai-na of Raʻiātea joins that line in the household of Teriʻi-taumi-hau. Their children include Pāʻao’s proposed father and Rereao. Henry records the household relationships. Mitchell reads the succession separately, with Rereao taking power after her brother and subsequently giving way to her nephew, Pāʻao’s elder brother. Mitchell places the departure during her rule. The succession gives that proposal a political setting, while the records examined leave the motive unresolved.</p>
+<h3>Hawaiʻi Before Pāʻao</h3>
 <p>Hawaiian genealogy reaches back through <strong>Wākea</strong> and <strong>Papa</strong>, their daughter <strong>Hoʻohōkūkalani</strong>, and the lines that follow. Malo is cautious about this deep past. He notes that the genealogies do not say who first came to Hawaiʻi, or when, or in what canoes (ch. IV §3).</p>
 <p>Several institutions are traced by Malo to the Wākea era, not to Pāʻao. Tradition credits Wākea with the four monthly kapu periods and with kapu on certain foods for women (ch. LIX §18). Malo also says plainly that the author of the eating kapu “has not been stated”, that it was “no doubt a very ancient practice”, and that it may have come after Wākea (ch. XI §7). So the sources read here do not support a picture of an egalitarian, kapu-free Hawaiʻi that Pāʻao overturned. They also do not support treating every later institution as ancient and unchanged.</p>
 <p>Archaeology gives the frame. Model-based estimates for the first settlement of Hawaiʻi range from about AD 940–1130 (Athens et al. 2014) to about AD 1190–1290 (Wilmshurst et al. 2011). The centuries after settlement saw population growth and new political forms. Kirch’s work on that period has not yet been consulted for this release.</p>
 
 <div data-lkp-widget="timeline"></div>
 
-<h3>Part II — Pāʻao, His Origins and the Voyages From Kahiki</h3>
+<h3>Reexamining the Samoan-Origin Theory</h3>
+<p>Read the Hawaiian testimony separately from the geographical identifications printed around it. In chapter IV, Malo recounts a voyage from Kahiki and the recruitment of Pili. Emerson supplies the English translation and editorial notes. Fornander’s volume II, pp. 33–35, reports variants attributed to Malo and Kamakau and interprets the names through a western Polynesian geography. A reported name in a moʻolelo and an editor’s decision about its modern location carry different kinds of evidence.</p>
+<table><thead><tr><th>Historical name</th><th>Society Islands reading</th><th>What it establishes</th></tr></thead><tbody>
+<tr><td>Wawau / Vavau</td><td>Porapora (Bora Bora)</td><td>Henry, p. 102, records Vavau as Porapora’s old name. Similar forms occur elsewhere in Polynesia.</td></tr>
+<tr><td>ʻUpolu / ʻUporu</td><td>Tahaʻa</td><td>Henry, p. 98, records Uporu. This is a viable eastern reading alongside ʻUpolu in Sāmoa.</td></tr>
+<tr><td>Havaiʻi</td><td>Raʻiātea</td><td>Henry, p. 95, records the old name. Its resemblance to Savaiʻi has limited value for identifying a person’s homeland.</td></tr>
+<tr><td>Kahiki</td><td>Tahiti or a wider ancestral region, depending on context</td><td>The Hawaiian term needs the surrounding voyage account to narrow its meaning.</td></tr>
+<tr><td>Porapora / Polapola</td><td>Bora Bora</td><td>These forms lead to the island where the Platt genealogy places Paao’s family.</td></tr>
+</tbody></table>
+<p>George Turner records an ʻUpolu tradition of Pili whose travels and descendants explain Samoan political geography. Samoan accounts of Pili and his heirs merit comparison in their own right. The examples examined here supply a namesake and an important chiefly tradition. They supply no equivalent of the Porapora household with Paao, his elder brother, Rereao, her Huahine husbands and their children. A systematic comparison with additional Samoan gafa, including Krämer’s pedigrees and living family traditions, remains open.</p>
+<p>In Turner’s chapter XXI, the Samoan Pili is the child of Tangaloa and Sinaleana. He travels through Manuʻa, Tutuila and Savaiʻi, marries the daughter of a chief of Aʻana and assigns land and responsibilities to Tua, Ana, Tuamasanga and Tolufale. This is a coherent family and migration account with its own geography. Its recorded parents, marriage and children differ from both Henry’s Piri-raʻau household and the Hawaiian voyage account. Chapter XX also preserves a Samoan tradition about a woman named Vavau. That detail illustrates how widely related names could circulate.</p>
 <p>Malo’s account (ch. IV §8–12) is brief. Pāʻao and <strong>Makua-kaumana</strong> voyaged “observing the stars as a compass”. Pāʻao stayed in Kohala and Makua-kaumana returned. When “the kings of Hawaii became degraded and corrupted (hewa)”, Pāʻao sailed to Tahiti “to fetch a king”. Chun’s translation of the same sentence reads “begun to live wrongly (i hewa ai)” and adds an editorial bracket: “[so to restore the blood lines]”.</p>
 <p>Fornander (1880, vol. II pp. 33–35) reports two versions. In Malo’s, Pāʻao came from <em>Wawau</em> after quarrelling with his brother <strong>Lonopele</strong>. In Kamakau’s, he came from <em>ʻUpolu</em>, held lands at Wawau, and sailed with Pili, Pili’s wife Hinaauaku, his sister Nāmauʻuo-malaia and thirty-five others. Kawaharada, citing Kamakau, adds that the brothers each killed the other’s son. Fornander credits Pāʻao with first building <strong>Wahaʻula</strong> in Puna and then <strong>Moʻokini</strong> in Kohala.</p>
 
 <div data-lkp-widget="evidence" data-claim="paao-homeland"></div>
+<div data-lkp-widget="map" data-focus="porapora"></div>
 
 <p><strong>Mitchell’s proposal.</strong> Rudolph Leikaimana Mitchell (Ka Wai Ola, January 1988) argued that Pāʻao was born on Porapora, whose ancient name was Vavau. He identified Pāʻao with the <em>Paao</em> of Henry’s Porapora genealogy, and Lonopele with Paao’s elder brother Te-iho-tu-mata-aroaro. Henry’s genealogy does contain that Paao and that brother. Henry does not link either of them to Hawaiʻi, and Mitchell admits that “why this name Lono Pele was given… is not known.” Mitchell’s spelling “Faʻao” does not appear in Henry.</p>
 
 <div data-lkp-widget="genealogy" data-focus="th-paao" data-layers="henry-1928,mitchell-1988,malo-emerson-1903,fornander-1880"></div>
 
-<h3>Part III — Pilikaʻaiea and Chiefly Authority</h3>
+<h3>Two Islands, One Interconnected Genealogical History</h3>
+<p>The Porapora record places Paao and Te-iho-tu-mata-aroaro in one sibling pair, and Piri-raʻau and Hua-tere in another. Rereao connects them through her birth family and her marriages. Mitchell proposes that the Hawaiian voyage preserves members of this same network. The strongest part of the argument is that the proposed priest, ruling chief and travelling relatives already belong to a single connected family before any Hawaiian identifications are applied. Each proposed identity still needs its own test.</p>
+<table><thead><tr><th>Society Islands record</th><th>Mitchell’s Hawaiian correspondence</th><th>What to compare</th></tr></thead><tbody>
+<tr><td>Paao, younger son of Te-iho-tu-mata-nevaneva and Te-puʻe-tua</td><td>Pāʻao, voyager and kahuna</td><td>Henry’s genealogy and Vavau geography fit the Wawau strand reported by Fornander. Mitchell’s Faʻao spelling needs independent attestation.</td></tr>
+<tr><td>Te-iho-tu-mata-aroaro, Paao’s elder brother</td><td>Lonopele, Pāʻao’s brother</td><td>The sibling relationship fits. The different names and the traditional quarrel remain unexplained by Henry.</td></tr>
+<tr><td>Piri-raʻau, brother of Hua-tere and Rereao’s third husband</td><td>Pilikaʻaiea, recruited from Kahiki</td><td>Piri/Pili and the Huahine alliance are suggestive. Mitchell’s reading of Kaʻaiea as girdle and sovereignty is his interpretation.</td></tr>
+<tr><td>Hua-tere, Rereao’s second husband</td><td>Huanuikalalailai</td><td>Mitchell links the father in Henry to the first named person in his printed Hewahewa line.</td></tr>
+<tr><td>Tere-roa, child of Hua-tere and Rereao</td><td>Kuheailani</td><td>Kuheailani follows Huanuikalalailai in the published Hawaiian sequence. The identity depends on the proposed correspondence between the two families.</td></tr>
+<tr><td>Te-na-niʻa, child of Hua-tere and Rereao</td><td>Paumakua of Maui</td><td>Henry records the Society Islands sibling pair. An independently sourced Hawaiian sibling relationship would strengthen Mitchell’s proposal.</td></tr>
+</tbody></table>
+<h3>Pilikaʻaiea and Chiefly Authority</h3>
 <p>Malo says Pili “became one in Hawaii’s line of kings”. His canoe, <em>Ka-nalo-a-mu-ia</em>, was escorted by schools of ʻōpelu and aku, which were therefore kapu (ch. IV §11–12). The traditions disagree about who Pili replaced. Emerson’s note and Fornander make him the successor of the deposed <strong>Kapawa</strong>. Malo’s own text places Pāʻao’s arrival under <strong>Lonokawai</strong>, “the sixteenth in that line… succeeding Kapawa”.</p>
 <p>Mitchell proposes that Pili is <strong>Piri-raʻau</strong> of Huahine, the third husband of Rere-ao of Porapora in Henry’s genealogy. He reads the change to “Pili Kaʻaiea” as kaʻai (sash, girdle) + ʻea (sovereignty). He also proposes that Piri-raʻau’s brother Hua-tere and Hua-tere’s sons Tere-roa and Te-na-niʻa came too, and are remembered in Hawaiʻi as Huanuikalalailai, Kuheailani and Paumakua. All of these identifications are Mitchell’s research conclusions. No independent source read for this release confirms them.</p>
 
@@ -66,6 +93,8 @@
 <p><strong>Authority of aliʻi wahine.</strong> Kapu did not make high-ranking women powerless. Rank came through genealogy, so the restrictions of the eating kapu operated alongside women’s inherited rank. Malo records attendants called <em>ʻai noa</em>, who were permitted to eat with female chiefs (ch. XI §18), and deities worshipped by female chiefs (ch. XXIII §17). In 1819 the aliʻi wahine <strong>Kaʻahumanu</strong> joined Liholiho and Hewahewa in ending the kapu (Fornander vol. II p. 38). The role of <strong>Keōpūolani</strong>, Liholiho’s mother, is widely recounted but not yet verified in a source read for this release. Kameʻeleihiwa’s analysis of gender, rank and the ʻAi Noa (1992) is listed for future study.</p>
 
 <h3>Part VI — Hawaiʻi and the Society Islands Compared</h3>
+<p>Mitchell compares the red feather maro ʻura of Raʻiātea and the yellow maro tea of Porapora with Hawaiian chiefly feather regalia. In his reconstruction, the Society Islands garments marked investiture and carried associations with descent, islands, ceremonial grounds and ancestral gods. Hawaiian use of red and yellow makes the comparison worth pursuing. To test a specific transfer, compare who could confer and wear the regalia, which genealogies legitimized it, and what objects or rites accompanied installation.</p>
+<p>Turner’s Samoan account associates authority with its own material signs, including an orator’s staff and fly whisk, and elsewhere a fine mat linked to the Lavasii title. These parallels place regalia, kinship and politics in a wider Polynesian setting. Mitchell’s more specific comparison concerns the particular pairing of feather insignia and temple-foundation traditions. The available comparison leaves the breadth of Samoan precedents open.</p>
 <table>
 <thead><tr><th>Hawaiʻi</th><th>Society Islands</th><th>What the comparison can and cannot show</th></tr></thead>
 <tbody>
@@ -81,13 +110,28 @@
 
 <h3>Part VII — Generations of Transformation</h3>
 <p>The traditions do not describe one sudden change. Malo shows a priest called Paao still active as kings rise and fall: advising against the usurper Kamaiole, installing Kalapana, and counselling Laʻakapu (chs. LXII–LXV). Fornander speaks of “the head of the Paao family”. Later chiefs, Līloa and ʻUmi among them, built larger polities, and the process ended in Kamehameha I’s unification. Priests and rulers remained bound together throughout: the priest consecrated, the chief built and provided.</p>
+<p>The installation of a chief from Kahiki and the priest’s later role in restoring Kalapana illustrate two ways religious authority could shape rule. A ruler’s genealogy supplied sacred rank, while ritual gave public force to that rank. In practice, constructing and maintaining heiau required labor and resources. Warfare and succession disputes increased the stakes of deciding who could call on those obligations. The surviving episodes support a long process of political consolidation. They leave the timing of individual changes in labor, warfare and ritual practice open.</p>
 <div data-lkp-widget="evidence" data-claim="paao-one-or-many"></div>
 
 <h3>Part VIII — Hewahewa and the ʻAi Noa of 1819</h3>
-<p><strong>Hewahewa</strong> was the last kahuna nui. Fornander writes that the priesthood “in the family of Paao” continued until Hewahewa “joined Liholiho… and Kaahumanu in abrogating the tabus”. Mitchell traced Hewahewa’s genealogy over 30 generations, but through chiefly names rather than a line of priests. His manuscript <em>From God to God</em> is reported in the archival catalogue to argue that the old religion fell for political, not spiritual, reasons.</p>
+<p><strong>Hewahewa</strong> was the last kahuna nui. Fornander relates continuity of priestly office through Pāʻao’s family and records Hewahewa’s role alongside Liholiho and Kaʻahumanu in ending the kapu. Mitchell’s <em>Ko Umi O Kalani Puka Ana</em> traces genealogical descent through chiefly families, including Līloa, ʻUmi-a-Līloa and Keawenui-a-ʻUmi. A genealogy traces kinship. A succession history tracks who held office. The explorer identifies those relationships separately.</p>
+<p>The newspaper prints 29 named entries, numbered 2–30. Its prose calls Huanuikalalailai number 1, while the table begins with him at number 2. Mitchell reports that entries 23–29 overlap with the Maui <em>Ko Piimauilani Puka Ana</em> branch, linking family lines of Kohala and Maui. The article leaves out the Maui sequence, spouses and collateral children. The manuscript would allow that overlap to be tested entry by entry.</p>
+<p>Mitchell counts backward from Hewahewa’s death in 1837. At 30 years per interval, 29 intervals yield 967 and 30 intervals yield 937. His article gives about 936 for Pāʻao. Counting between the printed entries 2 and 30 gives 28 intervals and yields 997. For 30 intervals, assumptions of 25 and 20 years give 1087 and 1237 respectively. These are arithmetic scenarios anchored to a death date. Archaeological settlement ranges date a different event and help test whether a proposed migration date is plausible.</p>
 <div data-lkp-widget="evidence" data-claim="ai-noa-date"></div>
 <p>The ʻAi Noa ended the state kapu system and its luakini. It did not end Hawaiian spirituality, genealogy, chant, hula, healing or ancestral relationship with land and ocean. Those continued in families and were openly revitalized in later generations. Malo, Kamakau, ʻĪʻī and the many writers in the Hawaiian-language newspapers set down what they knew <em>after</em> 1819, and that knowledge is why this lesson can exist.</p>
 
+<h3>Historical conclusion</h3>
+<table><caption>Comparative evidence assessment</caption><thead><tr><th>Evidence</th><th>Society Islands</th><th>Sāmoa</th></tr></thead><tbody>
+<tr><td>Documented place names</td><td>Henry records Vavau, Uporu and Havaiʻi within the Society Islands.</td><td>ʻUpolu and Savaiʻi are real western referents. Name recurrence leaves the voyage place open.</td></tr>
+<tr><td>Recorded genealogy</td><td>Platt’s Porapora line and Mitchell’s published Kohala sequence can be examined directly.</td><td>Turner records Pili traditions. The broader published and living gafa have yet to be compared systematically.</td></tr>
+<tr><td>Family relationships</td><td>Henry records sibling pairs, Rereao’s marriages and the children linking Porapora to Huahine.</td><td>The accounts examined associate Pili with Samoan political descent. The same network of people has yet to be located there.</td></tr>
+<tr><td>Historical testimony</td><td>Malo’s Kahiki account and Fornander’s reported Wawau variant are compatible with an eastern reading.</td><td>Fornander’s ʻUpolu identification depends on his reading of the names preserved in Hawaiian accounts.</td></tr>
+<tr><td>Proposed identities</td><td>Mitchell offers six linked correspondences. The Hawaiian forms and relationships require individual corroboration.</td><td>The Samoan Pili tradition establishes a namesake with a chiefly role. A direct identification with Pilikaʻaiea remains open.</td></tr>
+<tr><td>Comparative institutions</td><td>Investiture, feather regalia and marae foundation traditions offer specific points of comparison.</td><td>Chiefly rank and ritual authority also structure Samoan traditions. A like-for-like study of investiture and temple traditions remains open.</td></tr>
+<tr><td>Material and archaeological evidence</td><td>Moʻokini stones are reported. Their origin and ritual use remain unresolved.</td><td>No securely provenanced object tying either voyager to Sāmoa was identified in the material examined.</td></tr>
+<tr><td>Chronology</td><td>Mitchell’s date depends on how genealogical entries and intervals are counted. Settlement estimates constrain a date.</td><td>The sources examined supply no independently dated Samoan departure for either voyager.</td></tr>
+</tbody></table>
+<p>The Society Islands interpretation explains more of the surviving record examined here. Porapora and Tahaʻa account for names that previously pointed historians west. Porapora and Huahine also supply a documented family network, giving Mitchell a way to explain why a priest, an invited chief and their associates might have travelled together. The Raʻiātea connections, chiefly investiture and marae traditions add political and religious context. The Hawaiian accounts preserve the voyage and installation of Pili, while the precise links between individual names remain Mitchell’s reconstruction. The next decisive evidence would be an independently transmitted account that identifies the same family relationships on both sides of the voyage.</p>
 <reflect>
 How did genealogy, religion and governance reinforce each other in the traditions of Pāʻao and Pili?
 Which change attributed to Pāʻao has the strongest evidence, and which the weakest? Why?
@@ -109,18 +153,19 @@ What does it mean that two aliʻi wahine helped end the ʻai kapu?
     lesson: {
       id: 'pol-paao-pili',
       num: 'PL·01',
-      title: 'Pāʻao and Pilikaʻaiea — Genealogy, Religious Authority, and the Transformation of Hawaiʻi',
+      title: 'Pāʻao and Pilikaʻaiea — From the Royal Houses of the Society Islands to the Transformation of Hawaiʻi',
       readTime: '45 min',
       mana: 30,
       evidenceClaims: ['ai-kapu-origin', 'paao-arrival-date', 'paao-homeland', 'pili-piri-raau', 'lonopele', 'huatere-line', 'luakini-sacrifice', 'puloulou', 'paao-one-or-many', 'paao-to-hewahewa', 'pili-descent', 'ai-noa-date'],
       get content() { return PARTS.join('\n'); },
       sources: [
+        { label: 'George Turner, Samoa, A Hundred Years Ago and Long Before (1884), “Pili” tradition', url: 'https://www.gutenberg.org/ebooks/14224', sourceType: 'recorded tradition', sourceConfidence: 'passage consulted' },
         { label: 'Davida Malo, Hawaiian Antiquities, trans. N. B. Emerson (1903), chs. IV, XI, XXXVII, LIX, LXII–LXV', url: 'https://archive.org/details/hawaiianantiquit00malorich', sourceType: 'primary text', sourceConfidence: 'passage verified' },
         { label: 'Davida Malo, Ka Moʻolelo Hawaiʻi, trans. M. N. Chun (2006), excerpt chs. 1–5', url: 'https://www.soest.hawaii.edu/earthsciences_archive/FACULTY/ROWLAND/GG104/Readings/Malo_Chun_2006.pdf', sourceType: 'primary text', sourceConfidence: 'passage verified' },
         { label: 'R. L. Mitchell, “Historian Completes Paper on Kahuna Nui Paʻao,” Ka Wai Ola O OHA 5(1), Jan. 1988, p. 14', url: 'https://kawaiola.news/wp-content/uploads/2017/10/KA_WAI_OLA_198801.pdf#page=15', sourceType: 'research', sourceConfidence: 'passage verified' },
         { label: 'R. L. Mitchell, From God to God (manuscript, 1978): Charlot Papers, UH Mānoa, Box 36 Folder 13 (restricted)', url: 'https://archivesspace.library.manoa.hawaii.edu/repositories/4/top_containers/9308?page=1', sourceType: 'archive', sourceConfidence: 'record consulted' },
         { label: 'Abraham Fornander, An Account of the Polynesian Race, vol. II (1880), pp. 33–40, 62–63', url: 'https://archive.org/details/accountofpolynes02fornuoft', sourceType: 'research', sourceConfidence: 'passage verified' },
-        { label: 'Teuira Henry, Ancient Tahiti (1928), pp. 95–122, 263–264', url: 'https://archive.org/details/30081001140304', sourceType: 'recorded genealogy', sourceConfidence: 'passage verified' },
+        { label: 'Teuira Henry, Ancient Tahiti (1928), pp. 95, 98, 102 and 262–264', url: 'https://archive.org/details/30081001140304', sourceType: 'recorded genealogy', sourceConfidence: 'passage verified' },
         { label: 'Wilmshurst et al., PNAS 108(5) (2011); Athens, Rieth & Dye, American Antiquity 79(1) (2014)', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267', sourceType: 'archaeological', sourceConfidence: 'abstract consulted' }
       ],
       connections: [

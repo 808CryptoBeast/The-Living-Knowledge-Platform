@@ -62,7 +62,7 @@
       urls: [{ label: 'Ka Wai Ola, Jan. 1988 (article on PDF p. 15)', href: 'https://kawaiola.news/wp-content/uploads/2017/10/KA_WAI_OLA_198801.pdf#page=15' }],
       access: 'Freely available newspaper archive.',
       review: 'verified',
-      note: 'The link often circulated as “#page=14” opens printed page 13; the article is on PDF page 15. The article summarizes a fuller 1986–87 research paper that was not located. Mitchell’s Porapora numbering (1–15) is a list of rulers, not generations.'
+      note: 'The article is on printed page 14, PDF page 15. It summarizes the 1986–87 research paper. Mitchell numbers the Porapora rulers separately from the Hewahewa line. The prose names the elder brother as ruler #16.'
     },
     'mitchell-from-god-to-god': {
       author: 'Rudolph (Rudy) Leikaimana Mitchell',
@@ -74,6 +74,17 @@
       access: 'Box marked Restricted / Staff Only in the catalogue.',
       review: 'record-only',
       note: 'Per the catalogue scope note, the manuscript focuses on Hewahewa and argues that Hawaiian religion was lost for political rather than spiritual reasons. Its contents have not been read for this platform.'
+    },
+    'turner-1884': {
+      author: 'George Turner',
+      title: 'Samoa, A Hundred Years Ago and Long Before',
+      date: '1884',
+      edition: 'Chapters XX–XXI',
+      kind: 'oral-tradition',
+      urls: [{ label: 'Project Gutenberg edition', href: 'https://www.gutenberg.org/files/14224/14224-h/14224-h.htm' }],
+      access: 'Public domain.',
+      review: 'verified',
+      note: 'Turner records a Samoan tradition of Pili’s descent from Tangaloa and Sinaleana and his children’s role in the political geography of ʻUpolu.'
     },
     'fornander-1880': {
       author: 'Abraham Fornander',
@@ -95,7 +106,7 @@
       urls: [{ label: 'Internet Archive', href: 'https://archive.org/details/30081001140304' }],
       access: 'Public domain in the U.S.',
       review: 'verified',
-      note: 'The Porapora genealogy (pp. 263–264) is credited to Mrs. Charlotte Platt (n. 21). Henry records the Paao lineage but makes none of the Hawaiian identifications Mitchell proposes.'
+      note: 'The Porapora genealogy (pp. 262–264) is credited to Mrs. Charlotte Platt (n. 21). Pages 95, 98 and 102 document the historical names Havaiʻi, Uporu and Vavau.'
     },
     'kawaharada-1999': {
       author: 'Dennis Kawaharada',

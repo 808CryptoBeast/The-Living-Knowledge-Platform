@@ -64,7 +64,7 @@
       readings: [{ range: null, basis: 'Genealogical era; not datable by these sources', src: 'malo-emerson-1903' }], claim: 'ai-kapu-origin' },
     { id: 't-paao', label: 'Pāʻao arrives; Pili installed', era: 'paao',
       readings: [
-        { range: [936, 936], basis: 'Mitchell: 30 generations × 30 years back from 1837', src: 'mitchell-1988' },
+        { range: [936, 936], basis: 'Mitchell’s published estimate; 1837 − 30 × 30 gives 937', src: 'mitchell-1988' },
         { range: null, basis: 'Fornander: 21–27 generations before c. 1880, no fixed year length', src: 'fornander-1880' },
         { range: null, basis: 'Kawaharada: last voyagers perhaps 14th century', src: 'kawaharada-1999' }
       ], claim: 'paao-arrival-date' },

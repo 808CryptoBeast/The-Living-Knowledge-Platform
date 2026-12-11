@@ -155,6 +155,163 @@
     });
   }
 
+  function renderPaaoExplorer(el) {
+    var graph = window.LKP_POLYNESIA_GRAPH;
+    if (!graph) return;
+    var people = new Map(graph.nodes.map(function (person) { return [person.id, person]; }));
+    var views = [
+      { title: 'Ancestral Origins', focus: 'th-paao', include: function (e) { return e.from.startsWith('th-') && e.to.startsWith('th-'); } },
+      { title: 'Cross-Ocean Connections', focus: 'hi-paao', include: function (e) { return e.type === 'proposed-identity'; } },
+      { title: 'Chiefly Lineages', focus: 'hi-pili', include: function (e) { return e.layer !== 'mitchell-1988' && e.from.startsWith('hi-') && e.to.startsWith('hi-'); } },
+      { title: 'Hewahewa Genealogy', focus: 'hi-hewahewa', include: function (e) { return e.type === 'recorded-sequence' || e.type === 'priestly-succession'; } }
+    ];
+    var printed = new Map(graph.hewahewa.map(function (entry) { return [entry.id, entry]; }));
+    var sourceRegistry = sources();
+    var active = 0;
+    var selected = views[0].focus;
+    el.innerHTML = '<section class="lkp-paao"><h4>Genealogy Explorer</h4>' +
+      '<nav aria-label="Genealogy views">' + views.map(function (view, i) {
+        return '<button type="button" data-view="' + i + '">' + esc(view.title) + '</button>';
+      }).join('') + '</nav>' +
+      '<div class="lkp-paao__controls"><label>Search people <input type="search" data-person-search></label>' +
+      '<label>Source layer <select data-layer></select></label>' +
+      '<label>Text zoom <input type="range" min="90" max="150" step="10" value="100" data-zoom></label>' +
+      '<button type="button" data-fullscreen>Fullscreen</button></div>' +
+      '<div class="lkp-paao__workspace"><div class="lkp-paao__people" data-people></div>' +
+      '<div class="lkp-paao__profile" data-profile></div></div>' +
+      '<details class="lkp-paao__source"><summary>View original source</summary>' +
+      '<label>Document <select data-document><option value="mitchell-1988">Mitchell, January 1988</option>' +
+      '<option value="henry-1928">Henry, Ancient Tahiti</option><option value="malo-emerson-1903">Malo, Hawaiian Antiquities</option>' +
+      '<option value="fornander-1880">Fornander, volume II</option></select></label>' +
+      '<a data-source-link target="_blank" rel="noopener noreferrer">Open source in a new tab</a>' +
+      '<div data-preview></div></details></section>';
+
+    var panel = el.firstElementChild;
+    var search = panel.querySelector('[data-person-search]');
+    var layer = panel.querySelector('[data-layer]');
+    var list = panel.querySelector('[data-people]');
+    var profile = panel.querySelector('[data-profile]');
+    var workspace = panel.querySelector('.lkp-paao__workspace');
+    var disclosure = panel.querySelector('details');
+    var documentPicker = panel.querySelector('[data-document]');
+    var fullscreen = panel.querySelector('[data-fullscreen]');
+    fullscreen.hidden = !document.fullscreenEnabled;
+
+    function personButton(id, highlight) {
+      var entry = active === 3 && printed.get(id);
+      var name = entry ? entry.number + '. ' + entry.name : people.get(id).name;
+      return '<button type="button" data-person="' + esc(id) + '" aria-pressed="' + (id === selected) +
+        '"' + (highlight ? ' class="is-related"' : '') + '>' + esc(name) + '</button>';
+    }
+
+    function viewEdges() {
+      return graph.edges.filter(views[active].include);
+    }
+
+    function draw(restoreFocus) {
+      var edges = viewEdges().filter(function (e) { return !layer.value || layer.value === e.layer; });
+      var ids = Array.from(new Set(edges.flatMap(function (e) { return [e.from, e.to]; })));
+      if (active === 3) ids.sort(function (a, b) { return (printed.get(a)?.number || 0) - (printed.get(b)?.number || 0); });
+      if (!ids.includes(selected)) selected = ids[0];
+      var localEdges = graph.edges.filter(function (edge) {
+        return (!layer.value || layer.value === edge.layer) && (edge.from === selected || edge.to === selected) &&
+          (views[active].include(edge) || (active === 1 && edge.type !== 'recorded-sequence'));
+      });
+      var related = new Set(localEdges.flatMap(function (edge) { return [edge.from, edge.to]; }));
+      var query = search.value.trim().toLocaleLowerCase();
+      list.innerHTML = ids.filter(function (id) {
+        var name = people.get(id).name + ' ' + (printed.get(id)?.name || '');
+        return name.toLocaleLowerCase().includes(query);
+      }).map(function (id) { return personButton(id, related.has(id)); }).join('') || '<p>No people match this search.</p>';
+      var person = people.get(selected);
+      if (!person) { profile.innerHTML = ''; return; }
+      var original = printed.get(selected);
+      profile.innerHTML = '<h5>' + esc(person.name) + '</h5>' +
+        (original ? '<p>Published entry ' + original.number + ' · ' + esc(original.name) + '</p>' : '') +
+        (person.note ? '<p>' + esc(person.note) + '</p>' : '') +
+        '<details open><summary>Recorded relationships and evidence</summary><ul>' + localEdges.map(function (edge) {
+          var other = edge.from === selected ? edge.to : edge.from;
+          var text = graph.edgeTypes[edge.type].label + ' · ' + people.get(edge.from).name + ' → ' + people.get(edge.to).name;
+          return '<li><strong>' + esc(text) + '</strong><br><small>' +
+            esc(sourceRegistry[edge.layer].author + ', ' + edge.loc) + '</small>' +
+            (edge.note ? '<p>' + esc(edge.note) + '</p>' : '') +
+            (edge.conflictNote ? '<p>' + esc(edge.conflictNote) + '</p>' : '') +
+            (ids.includes(other) ? personButton(other, true) : '') + '</li>';
+        }).join('') + '</ul></details>';
+      var claims = new Set((person.claims || []).concat(localEdges.map(function (edge) { return edge.claim; }).filter(Boolean)));
+      claims.forEach(function (id) {
+        var details = document.createElement('details');
+        var summary = document.createElement('summary');
+        summary.textContent = K._util.claimById(id)?.question || id;
+        var record = document.createElement('div');
+        record.dataset.claim = id;
+        K._util.renderEvidence(record);
+        details.append(summary, record);
+        profile.append(details);
+      });
+      if (restoreFocus) {
+        var current = list.querySelector('[aria-pressed="true"]');
+        if (current) current.focus();
+        else search.focus();
+      }
+    }
+
+    function chooseView(index) {
+      active = index;
+      selected = views[active].focus;
+      search.value = '';
+      panel.querySelectorAll('[data-view]').forEach(function (button) {
+        button.setAttribute('aria-pressed', Number(button.dataset.view) === active);
+      });
+      layer.innerHTML = '<option value="">All sources</option>' +
+        Array.from(new Set(viewEdges().map(function (edge) { return edge.layer; }))).map(function (id) {
+          return '<option value="' + esc(id) + '">' + esc(sourceRegistry[id].author.split(' (')[0].split(';')[0]) + '</option>';
+        }).join('');
+      draw();
+    }
+
+    function showSource() {
+      var url = sourceRegistry[documentPicker.value].urls[0].href;
+      panel.querySelector('[data-source-link]').href = url;
+      var preview = panel.querySelector('[data-preview]');
+      preview.replaceChildren();
+      if (disclosure.open && documentPicker.value === 'mitchell-1988') {
+        var frame = document.createElement('iframe');
+        frame.title = 'Mitchell article, printed page 14';
+        frame.src = url;
+        preview.append(frame);
+      }
+    }
+
+    panel.addEventListener('click', function (event) {
+      var button = event.target.closest('button');
+      if (!button) return;
+      event.stopPropagation();
+      if (button.hasAttribute('data-view')) chooseView(Number(button.dataset.view));
+      if (button.hasAttribute('data-person')) { selected = button.dataset.person; draw(true); }
+    });
+    panel.addEventListener('keydown', function (event) {
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') event.stopPropagation();
+    });
+    search.addEventListener('input', function () { draw(); });
+    layer.addEventListener('change', function () { draw(); });
+    panel.querySelector('[data-zoom]').addEventListener('input', function (event) {
+      workspace.style.fontSize = event.target.value + '%';
+    });
+    fullscreen.addEventListener('click', function () {
+      var transition = document.fullscreenElement === panel ? document.exitFullscreen() : panel.requestFullscreen();
+      transition.catch(function () { fullscreen.hidden = true; });
+    });
+    panel.addEventListener('fullscreenchange', function () {
+      fullscreen.textContent = document.fullscreenElement === panel ? 'Exit fullscreen' : 'Fullscreen';
+    });
+    disclosure.addEventListener('toggle', showSource);
+    documentPicker.addEventListener('change', showSource);
+    chooseView(0);
+    showSource();
+  }
+
+  K._renderers['paao-explorer'] = renderPaaoExplorer;
   K._renderers.genealogy = renderGenealogy;
   K._renderers.map = renderMap;
 })();
