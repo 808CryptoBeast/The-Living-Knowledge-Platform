@@ -1059,6 +1059,26 @@ body.cv-roadmap-open {
   margin-top: 12px;
 }
 
+/* Threads afterword: collapsed by default so it never interrupts the reading */
+.cv-threads-afterword > summary {
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-serif, Georgia, serif);
+  font-style: italic;
+  font-weight: 500;
+  color: rgba(255,238,193,0.86);
+}
+.cv-threads-afterword > summary::-webkit-details-marker { display: none; }
+.cv-threads-afterword > summary::before {
+  content: '✦';
+  margin-right: 0.6em;
+  opacity: 0.7;
+}
+.cv-threads-afterword[open] > summary { margin-bottom: 12px; }
+.cv-threads-afterword .kumu-kemet-afterword__grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
 .kumu-kemet-afterword__details ul {
   margin-bottom: 0;
 }

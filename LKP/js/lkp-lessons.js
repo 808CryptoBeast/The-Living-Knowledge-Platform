@@ -791,35 +791,15 @@
 
   function buildKemetDeepScaffold(lesson) {
     const creationDeepStudy = buildKemetCreationDeepStudy(lesson);
-    const meta = KEMET_DEEP_FRAMEWORK[lesson.id] || {
-      movement: 'Interpreting Through Kemetic Relational Logic',
-      crisis: 'Flattening this lesson into trivia obscures its civilizational intelligence and practical implications.',
-      intelligence: 'contextual discernment',
-      continuity: 'This lesson should be read as part of a coherent Kemetic architecture linking cosmology, ethics, knowledge, and governance.',
-      pathways: [
-        'Identify one practical domain where this lesson offers clearer orientation than default modern assumptions.',
-        'Apply the lesson intelligence in one concrete decision and document consequence.',
-        'Track what changes when relation and responsibility are centered.'
-      ]
-    };
-
-    const pathways = (meta.pathways || [])
-      .map(item => `<li>${item}</li>`)
-      .join('');
-
-    return `
-      ${creationDeepStudy}
-
-      <section class="kumu-section kumu-section--compact kumu-kemet-afterword kumu-reveal is-visible">
-        <h4>Knowledge Integration</h4>
-        <div class="kumu-kemet-afterword__grid">
-          <p><span class="kumu-wa-source-tag">Movement</span> ${meta.movement}</p>
-          <p><span class="kumu-wa-source-tag">Practice</span> ${meta.intelligence}</p>
-          <p><span class="kumu-wa-source-tag">Continuity</span> ${meta.continuity}</p>
-        </div>
-        ${pathways ? `<details class="kumu-kemet-afterword__details"><summary>Deepen Practice</summary><ul>${pathways}</ul></details>` : ''}
-      </section>
-    `;
+    // Only writings with their own framework entry get an afterword. There is
+    // no generic fallback: a writing is not forced into a shared template.
+    const meta = KEMET_DEEP_FRAMEWORK[lesson.id];
+    return creationDeepStudy + renderThreadsAfterword(meta && {
+      movement: meta.movement,
+      ground: meta.crisis,
+      groundLabel: 'What is at stake',
+      continuity: meta.continuity
+    });
   }
 
   const MAORI_DEEP_FRAMEWORK = {
@@ -967,19 +947,12 @@
 
   function buildDreamtimeDeepScaffold(lesson) {
     const meta = DREAMTIME_DEEP_FRAMEWORK[lesson.id];
-    if (!meta) return '';
-
-    return `
-      <section class="kumu-section kumu-section--compact kumu-kemet-afterword kumu-reveal is-visible">
-        <h4>Dreamtime Knowledge Integration</h4>
-        <div class="kumu-kemet-afterword__grid">
-          <p><span class="kumu-wa-source-tag">Movement</span> ${meta.movement}</p>
-          <p><span class="kumu-wa-source-tag">Protocol Ground</span> ${meta.source}</p>
-          <p><span class="kumu-wa-source-tag">Practice</span> ${meta.practice}</p>
-        </div>
-        <p class="kumu-wa-provenance">${meta.continuity}</p>
-      </section>
-    `;
+    return renderThreadsAfterword(meta && {
+      movement: meta.movement,
+      ground: meta.source,
+      groundLabel: 'Protocol',
+      continuity: meta.continuity
+    });
   }
 
   function buildCreationArcView(lesson) {
@@ -1044,18 +1017,27 @@
 
   function buildMaoriDeepScaffold(lesson) {
     const meta = MAORI_DEEP_FRAMEWORK[lesson.id];
-    if (!meta) return '';
+    return renderThreadsAfterword(meta && {
+      movement: meta.movement,
+      ground: meta.source,
+      groundLabel: 'Source ground',
+      continuity: meta.continuity
+    });
+  }
 
+  // A quiet, collapsed afterword: where this writing sits and where it leads.
+  // It describes relationships; it does not instruct the reader.
+  function renderThreadsAfterword(t) {
+    if (!t) return '';
     return `
-      <section class="kumu-section kumu-section--compact kumu-kemet-afterword kumu-reveal is-visible">
-        <h4>Māori Knowledge Integration</h4>
+      <details class="kumu-section kumu-section--compact kumu-kemet-afterword cv-threads-afterword">
+        <summary>Threads from this writing</summary>
         <div class="kumu-kemet-afterword__grid">
-          <p><span class="kumu-wa-source-tag">Movement</span> ${meta.movement}</p>
-          <p><span class="kumu-wa-source-tag">Source Ground</span> ${meta.source}</p>
-          <p><span class="kumu-wa-source-tag">Practice</span> ${meta.practice}</p>
+          ${t.movement ? `<p><span class="kumu-wa-source-tag">Movement</span> ${t.movement}</p>` : ''}
+          ${t.ground ? `<p><span class="kumu-wa-source-tag">${t.groundLabel}</span> ${t.ground}</p>` : ''}
         </div>
-        <p class="kumu-wa-provenance">${meta.continuity}</p>
-      </section>
+        ${t.continuity ? `<p class="kumu-wa-provenance">${t.continuity}</p>` : ''}
+      </details>
     `;
   }
 
@@ -2328,22 +2310,9 @@
       if (items.length) return items;
     }
 
-    const base = [
-      `Understand the historical and living context of ${lesson.title} within ${lesson.cultureName || 'this tradition'}.`,
-      'Identify the core concepts, vocabulary, and practices this knowledge system preserves.',
-      'Reflect on how this teaching connects to living communities today.'
-    ];
-
-    if (lesson.cultureId === 'kanaka') {
-      base[1] = 'Recognize key Hawaiian terms and their connections to land, ocean, and sky.';
-    } else if (lesson.cultureId === 'kemet') {
-      base[1] = 'Explore the philosophical, scientific, and ethical dimensions of Kemetic knowledge.';
-    } else if (lesson.cultureId === 'bridge') {
-      base[1] = 'Draw connections between parallel concepts across Hawaiian and Kemetic traditions.';
-      base[2] = 'Consider what cross-cultural dialogue reveals about universal human knowledge systems.';
-    }
-
-    return base;
+    // No generated objectives: a writing carries questions only if its author
+    // gave it some.
+    return [];
   }
 
   function renderLessonHeader(lesson) {
@@ -2674,13 +2643,13 @@
       <details class="cv-reflection" data-reflection-lesson="${escapeHTML(lesson.id)}">
         <summary class="cv-reflection__toggle">
           <i class="fas fa-pen-nib"></i>
-          ${escapeHTML(title || 'Reflection Prompts')}
-          <span class="cv-reflection__hint">click to open</span>
+          ${escapeHTML(title || 'Questions to sit with')}
+          <span class="cv-reflection__hint">optional</span>
         </summary>
 
         <div class="cv-reflection__body">
           <p class="cv-reflection__intro">
-            These prompts are for your own thinking — saved locally on this device and synced when signed in.
+            Nothing here is required. If a question stays with you, you can write your thoughts down. They are private to you: saved on this device, and synced only when you are signed in.
           </p>
 
           <div class="cv-reflection-list">
@@ -2691,7 +2660,7 @@
                   id="reflection-${escapeHTML(lesson.id)}-${index}"
                   name="reflection-${escapeHTML(lesson.id)}-${index}"
                   data-reflection-index="${index}"
-                  placeholder="Write your reflection…"
+                  placeholder="Your thoughts, if you want to keep them…"
                   rows="3"
                 >${escapeHTML(existing[index] || '')}</textarea>
               </label>
@@ -3403,8 +3372,11 @@
         }
       }
 
-      if (state.mode === 'scholar' && !body.querySelector('.cv-reflection')) {
-        body.insertAdjacentHTML('beforeend', renderReflectionAccordion(DEFAULT_REFLECTIONS, lesson, 'Reflection Prompts'));
+      // Writings that carry their own <reflect> prompts show them. The old
+      // generic prompts appear only where a reader already wrote under them,
+      // so no saved thought is hidden.
+      if (state.mode === 'scholar' && !body.querySelector('.cv-reflection') && hasReflection(lesson.id)) {
+        body.insertAdjacentHTML('beforeend', renderReflectionAccordion(DEFAULT_REFLECTIONS, lesson, 'Your earlier thoughts'));
       }
 
       if (lesson.id === 'km-kumulipo' || lesson.id.startsWith('km-wa-')) {
