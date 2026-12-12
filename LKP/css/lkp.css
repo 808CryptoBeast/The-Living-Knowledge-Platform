@@ -439,6 +439,33 @@ button { font: inherit; cursor: pointer; border: none; }
   margin: 0 auto;
 }
 
+/* ─── WELCOME — about this space ─────────────────────────────────────────── */
+.lkp-welcome__body {
+  max-width: 680px;
+  margin: 0 auto;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.85;
+  color: var(--muted);
+}
+.lkp-welcome__body p { margin: 0 0 1.15em; }
+.lkp-welcome__lead { font-size: 1.12em; color: var(--text, #f3ecd8); }
+.lkp-welcome__pause,
+.lkp-welcome__close {
+  text-align: center;
+  font-style: italic;
+  color: var(--gold);
+}
+.lkp-welcome__pause { margin: 1.8em 0 !important; }
+.lkp-welcome__close {
+  margin-top: 2em !important;
+  padding-top: 1.4em;
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+}
+@media (max-width: 600px) {
+  .lkp-welcome__body { font-size: 16px; line-height: 1.78; }
+}
+
 /* ─── CULTURE CARDS ──────────────────────────────────────────────────────── */
 .lkp-culture-grid {
   display: grid;
