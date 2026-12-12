@@ -40,6 +40,11 @@
   ══════════════════════════════════════════════════════════════════════ */
 
   const LESSON_IMAGE_REGISTRY = {
+    'pol-paao-pili': {
+      url: 'assets/images/paao-pili.png',
+      pos: '25% 22%',
+      credit: 'Illustration of Pāʻao and Pilikaʻaiea'
+    },
     /* Kānaka Maoli */
     'km-kumulipo': {
       url: 'assets/images/km-kumulipo.png',
