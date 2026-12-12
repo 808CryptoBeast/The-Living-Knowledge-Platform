@@ -1060,7 +1060,7 @@
   }
 
   const DEFAULT_REFLECTIONS = [
-    'What is the deepest idea this lesson preserves — and for whom?',
+    'What is the deepest idea this writing preserves — and for whom?',
     'How does this knowledge connect land, sea, sky, family, or community?',
     'What responsibility comes with knowing this?'
   ];
@@ -1143,11 +1143,11 @@
     if (btn) {
       const bookmarked = bookmarks.includes(lessonId);
       btn.classList.toggle('is-bookmarked', bookmarked);
-      btn.title = bookmarked ? 'Remove bookmark' : 'Bookmark this lesson';
+      btn.title = bookmarked ? 'Remove bookmark' : 'Bookmark this writing';
       btn.setAttribute('aria-pressed', bookmarked ? 'true' : 'false');
     }
     renderSidebarBookmarks();
-    showToast(bookmarks.includes(lessonId) ? 'Lesson bookmarked.' : 'Bookmark removed.');
+    showToast(bookmarks.includes(lessonId) ? 'Writing bookmarked.' : 'Bookmark removed.');
   }
 
   function renderSidebarBookmarks() {
@@ -1233,7 +1233,7 @@
           <textarea
             class="cv-lesson-notes__textarea"
             id="lessonNotesTextarea"
-            placeholder="Write your personal notes about this lesson…"
+            placeholder="Write your own thoughts about this writing…"
             rows="5"
           >${escapeHTML(existing)}</textarea>
           <div class="cv-lesson-notes__footer">
@@ -1912,9 +1912,9 @@
 
   function canCompleteLesson(lesson) {
     if (!lesson?.id) return false;
-    if (isCompleted(lesson.id)) return true;
-    return getLessonReadProgress(lesson.id) >= COMPLETION_REQUIRED_PROGRESS
-      && hasReflection(lesson.id);
+    // No reading threshold or required reflection: there is no required
+    // pathway. A reader can mark any writing as read whenever they choose.
+    return true;
   }
 
   function updateLessonReadProgress(options = {}) {
@@ -1979,7 +1979,7 @@
     tools.innerHTML = `
       <label class="lkp-tree-search">
         <i class="fas fa-search"></i>
-        <input id="lessonTreeSearch" name="lessonTreeSearch" type="search" placeholder="Search lessons…" autocomplete="off"/>
+        <input id="lessonTreeSearch" name="lessonTreeSearch" type="search" placeholder="Search writings…" autocomplete="off"/>
       </label>
     `;
 
@@ -2159,8 +2159,8 @@
         state.openCultures.has(culture.id)
       );
       const progressLabel = progress.total
-        ? `${progress.done} of ${progress.total} lessons complete`
-        : 'Lessons coming soon';
+        ? `${progress.done} of ${progress.total} read`
+        : 'Writings coming soon';
       const statusLabel = allComplete ? 'Complete' : `${progress.percent}%`;
 
       const progressBar = `
@@ -2214,7 +2214,7 @@
                 <div class="cv-tree-module">
                   <div class="cv-tree-module__title">Coming Soon</div>
                   <button class="cv-tree-lesson" type="button" disabled>
-                    <strong>${escapeHTML(query ? 'No matching lessons.' : culture.tagline || 'Lessons being prepared.')}</strong>
+                    <strong>${escapeHTML(query ? 'No matching writings.' : culture.tagline || 'Writings being prepared.')}</strong>
                   </button>
                 </div>
               </div>
@@ -2376,7 +2376,7 @@
         <details class="cv-objectives">
           <summary class="cv-objectives__toggle">
             <i class="fas fa-compass"></i>
-            Learning Objectives
+            Questions to Carry
             <i class="fas fa-chevron-down cv-objectives__arrow"></i>
           </summary>
           <ul class="cv-objectives__list">
@@ -2389,7 +2389,7 @@
 
       <div class="cv-action-strip" id="lessonActionStrip" role="toolbar">
         <button class="cv-btn-complete ${done ? 'is-complete' : ''}" type="button" data-complete-active-lesson>
-          ${done ? '<i class="fas fa-check-circle"></i> Complete' : `<i class="fas fa-star"></i> Mark Complete · +${mana} Mana`}
+          ${done ? '<i class="fas fa-check-circle"></i> Read' : '<i class="fas fa-feather"></i> Mark as read'}
         </button>
 
         <div class="cv-mode-toggle" role="group">
@@ -2415,13 +2415,13 @@
           class="cv-btn-icon cv-btn-bookmark${isBookmarked(lesson.id) ? ' is-bookmarked' : ''}"
           type="button"
           data-bookmark-lesson="${escapeHTML(lesson.id)}"
-          title="${isBookmarked(lesson.id) ? 'Remove bookmark' : 'Bookmark this lesson'}"
+          title="${isBookmarked(lesson.id) ? 'Remove bookmark' : 'Bookmark this writing'}"
           aria-pressed="${isBookmarked(lesson.id) ? 'true' : 'false'}"
         >
           <i class="fas fa-bookmark"></i>
         </button>
 
-        <button class="cv-btn-icon cv-btn-share" type="button" data-share-lesson="${escapeHTML(lesson.id)}" title="Share this lesson">
+        <button class="cv-btn-icon cv-btn-share" type="button" data-share-lesson="${escapeHTML(lesson.id)}" title="Share this writing">
           <i class="fas fa-share-nodes"></i>
         </button>
       </div>
@@ -3302,15 +3302,15 @@
         type="button"
         data-nav-lesson="${previous ? escapeHTML(previous.id) : ''}"
         ${previous ? '' : 'disabled'}
-        aria-label="Go to previous lesson"
+        aria-label="Go to previous writing"
       >
         <i class="fas fa-chevron-left"></i>
       </button>
 
       <div class="cv-mobile-scrubber__center">
-        <small>Lesson ${index + 1} of ${totalCount} &nbsp;·&nbsp; <i class="fas fa-star" style="color:#f0c96a;font-size:0.7em"></i> ${mana} Mana</small>
+        <small>Writing ${index + 1} of ${totalCount}</small>
         <strong>${escapeHTML(current?.title || '')}</strong>
-        <div class="cv-mobile-scrubber__bar" aria-hidden="true" title="${pct}% complete">
+        <div class="cv-mobile-scrubber__bar" aria-hidden="true" title="${pct}% read">
           <span style="width:${pct}%"></span>
         </div>
       </div>
@@ -3320,7 +3320,7 @@
         type="button"
         data-nav-lesson="${next ? escapeHTML(next.id) : ''}"
         ${next ? '' : 'disabled'}
-        aria-label="Go to next lesson"
+        aria-label="Go to next writing"
       >
         <i class="fas fa-chevron-right"></i>
       </button>
@@ -3581,37 +3581,20 @@
     if (!btn || !lesson) return;
 
     const done = isCompleted(lesson.id);
-    const progress = getLessonReadProgress(lesson.id);
-    const readDone = progress >= COMPLETION_REQUIRED_PROGRESS;
-    const reflected = hasReflection(lesson.id);
-    const locked = !done && (!readDone || !reflected);
 
     btn.classList.toggle('is-complete', done);
-    btn.classList.toggle('is-locked', locked);
-    btn.setAttribute('aria-disabled', locked ? 'true' : 'false');
-    btn.dataset.completionLocked = locked ? 'true' : 'false';
+    btn.classList.remove('is-locked');
+    btn.setAttribute('aria-disabled', 'false');
+    btn.dataset.completionLocked = 'false';
 
     if (done) {
-      btn.title = 'Lesson complete';
-      btn.innerHTML = '<i class="fas fa-check-circle"></i> Complete';
+      btn.title = 'You have marked this writing as read';
+      btn.innerHTML = '<i class="fas fa-check-circle"></i> Read';
       return;
     }
 
-    if (!readDone) {
-      const remaining = Math.max(0, COMPLETION_REQUIRED_PROGRESS - progress);
-      btn.title = `Read ${remaining}% more to unlock completion.`;
-      btn.innerHTML = `<i class="fas fa-lock"></i> Read ${remaining}% more`;
-      return;
-    }
-
-    if (!reflected) {
-      btn.title = 'Answer a reflection prompt to complete this lesson.';
-      btn.innerHTML = '<i class="fas fa-pen"></i> Answer a reflection to complete';
-      return;
-    }
-
-    btn.title = 'Mark this lesson complete';
-    btn.innerHTML = `<i class="fas fa-star"></i> Mark Complete · +${lesson.mana || DEFAULT_MANA} Mana`;
+    btn.title = 'Mark this writing as read';
+    btn.innerHTML = '<i class="fas fa-feather"></i> Mark as read';
   }
 
   function renderWelcome() {
@@ -3638,7 +3621,7 @@
         btn.innerHTML = `<i class="fas fa-compass"></i> Continue: ${escapeHTML(lastLesson.title)}`;
         btn.setAttribute('title', `Continue: ${escapeHTML(lastLesson.title)}`);
       } else {
-        btn.innerHTML = '<i class="fas fa-compass"></i> Start First Journey';
+        btn.innerHTML = '<i class="fas fa-compass"></i> Start Exploring';
         btn.removeAttribute('title');
       }
     });
@@ -3648,10 +3631,10 @@
     if (homeH1 && homeP) {
       if (lastLesson) {
         homeH1.textContent = 'Welcome back.';
-        homeP.textContent = 'Pick up where you left off, explore a new culture, or browse today\'s featured lesson below.';
+        homeP.textContent = 'Return to where you left off, wander into another tradition, or follow today\'s featured writing below.';
       } else {
-        homeH1.textContent = 'Choose your path.';
-        homeP.textContent = 'Open the culture map to find your first journey, or tap the list icon on mobile to browse all lessons.';
+        homeH1.textContent = 'Follow what draws you.';
+        homeP.textContent = 'There is no required beginning. Open the culture map, or tap the list icon on mobile to browse every writing.';
       }
     }
 
@@ -3677,13 +3660,8 @@
 
     const streakBadge = document.getElementById('lessonStreakBadge');
     if (streakBadge) {
-      const n = getStreak();
-      if (n > 0) {
-        streakBadge.hidden = false;
-        streakBadge.innerHTML = `<span class="cv-streak-badge"><i class="fas fa-fire" aria-hidden="true"></i> ${n} day${n === 1 ? '' : 's'} in a row</span>`;
-      } else {
-        streakBadge.hidden = true;
-      }
+      // Reading streaks are not shown: this is a place to return to freely.
+      streakBadge.hidden = true;
     }
   }
 
@@ -3754,28 +3732,17 @@
     if (!lesson) return;
 
     if (isCompleted(lesson.id)) {
-      showToast('Already complete — Nānā i ke kumu.');
+      showToast('Already marked as read.');
       return;
     }
 
     const readProgress = getLessonReadProgress(lesson.id);
 
-    if (!canCompleteLesson(lesson)) {
-      updateCompleteButton(lesson);
-      if (readProgress < COMPLETION_REQUIRED_PROGRESS) {
-        const remaining = Math.max(0, COMPLETION_REQUIRED_PROGRESS - readProgress);
-        showToast(`Keep reading — ${remaining}% more to go.`);
-      } else {
-        showToast('Write a reflection first — nānā i ke kumu.');
-      }
-      return;
-    }
-
     if (window.LKPProfileSync && window.LKPProfileSync.state.user) {
       const result = await window.LKPProfileSync.completeLesson(lesson, {
         source: 'lesson-page',
         readProgress,
-        requiredProgress: COMPLETION_REQUIRED_PROGRESS
+        requiredProgress: 0
       });
 
       if (result.completed) {
@@ -3811,7 +3778,7 @@
           mana,
           lesson,
           readProgress,
-          requiredProgress: COMPLETION_REQUIRED_PROGRESS
+          requiredProgress: 0
         });
       } catch {}
     } else {
@@ -3829,8 +3796,6 @@
         manaAdded: mana
       }
     }));
-
-    checkCertificateEligibility(lesson);
   }
 
   function showToast(message) {
@@ -3854,21 +3819,9 @@
   }
 
   function triggerCeremony(lesson, mana) {
-    showToast(`Lesson complete · +${mana} Mana earned`);
-
-    const burst = document.createElement('div');
-    burst.className = 'cv-completion-burst';
-    burst.style.setProperty('--burst-color', getCultureColor(lesson.cultureTheme, lesson.cultureId));
-    burst.innerHTML = `
-      <div class="cv-completion-burst__core">+${mana}</div>
-      ${Array.from({ length: 18 }, (_, index) => `<span style="--i:${index}"></span>`).join('')}
-    `;
-
-    document.body.appendChild(burst);
-
-    setTimeout(() => {
-      burst.remove();
-    }, 1700);
+    // A quiet acknowledgement. Mana is still recorded and shown on the profile,
+    // but it is not announced while someone is reading.
+    showToast('Marked as read.');
   }
 
   function showCertificate({ type, title, cultureName, emoji, completedCount }) {
@@ -4259,7 +4212,7 @@
         if (first) {
           renderLesson(first.id);
         } else {
-          showToast('This culture has no lessons yet.');
+          showToast('No writings have been shared for this culture yet.');
         }
 
         return;

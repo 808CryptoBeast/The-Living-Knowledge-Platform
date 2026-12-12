@@ -1086,7 +1086,8 @@
       };
     }
 
-    const requiredProgress = Number(options.requiredProgress || REQUIRED_LESSON_PROGRESS);
+    // The reading page passes 0: readers may mark a writing as read at any time.
+    const requiredProgress = Number(options.requiredProgress ?? REQUIRED_LESSON_PROGRESS);
     const readProgress = Number(options.readProgress || 0);
 
     if (readProgress < requiredProgress) {
