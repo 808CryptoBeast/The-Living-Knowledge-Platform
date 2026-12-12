@@ -16,7 +16,7 @@
   var places = [
     { id: 'porapora', name: 'Porapora (Bora Bora)', ancient: 'Vavau', lat: -16.50, lon: -151.74, group: 'society', src: 'henry-1928 p. 102' },
     { id: 'huahine', name: 'Huahine', lat: -16.73, lon: -151.00, group: 'society' },
-    { id: 'raiatea', name: 'Raʻiatea', ancient: 'Havaiʻi', lat: -16.83, lon: -151.43, group: 'society', src: 'henry-1928 p. 95' },
+    { id: 'raiatea', name: 'Raʻiātea', ancient: 'Havaiʻi', lat: -16.83, lon: -151.43, group: 'society', src: 'henry-1928 p. 95' },
     { id: 'taputapuatea', name: 'Taputapuātea marae, ʻŌpoa', lat: -16.84, lon: -151.36, group: 'society', sacred: true, src: 'henry-1928 pp. 119–121; unesco-taputapuatea' },
     { id: 'tahaa', name: 'Tahaʻa', ancient: 'ʻUporu', lat: -16.62, lon: -151.50, group: 'society', src: 'henry-1928 p. 98' },
     { id: 'maupiti', name: 'Maupiti (Maurua)', lat: -16.44, lon: -152.25, group: 'society' },

@@ -120,6 +120,10 @@
     E('th-te-na-nia', 'hi-paumakua', 'proposed-identity', M, 'p. 14', { claim: 'huatere-line' }),
 
     /* Hawaiian accounts */
+    E('hi-huanuikalalailai', 'hi-paumakua', 'parent', F, 'vol. II, pp. 26–27'),
+    E('hi-huanuikalalailai', 'hi-kuheailani', 'parent', F, 'vol. II, p. 113 n. 1', { note: 'Fornander cites one genealogy for this descent and names Kuheailani as the Maui Paumakua’s brother on p. 26.' }),
+    E('hi-kuheailani', 'hi-paumakua', 'sibling', F, 'vol. II, p. 26', { note: 'Fornander distinguishes the Maui chief from the Oʻahu Paumakua whose voyages are often attributed to him.' }),
+    E('hi-kuheailani', 'hewahewa-4', 'parent', F, 'vol. II, p. 30'),
     E('hi-paao', 'hi-lonopele', 'sibling', F, 'vol. II pp. 33–34'),
     E('hi-paao', 'hi-pili', 'installs-ruler', MA, 'ch. IV §10'),
     E('hi-kapawa', 'hi-pili', 'succession', F, 'vol. II p. 39 (Pili “the successor of Kapawa”)', { conflictNote: 'Malo ch. IV §9 instead places Pāʻao’s arrival under Lonokawai, 16th after Kapawa.' }),

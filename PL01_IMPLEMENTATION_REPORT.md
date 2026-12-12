@@ -13,6 +13,8 @@ PL·01 now opens with the homeland question and follows Rudolph Leikaimana Mitch
 
 ## Genealogy and chronology
 
+Fornander’s volume II, pp. 24–30 and p. 113 n. 1, supplies Hawaiian family relationships published before Mitchell. He identifies Maui Paumakua as Huanuikalalailai’s son and Kuheailani’s brother, and names Hakalanileo as Kuheailani’s son. The explorer distinguishes this record from the proposed Huahine identifications and from the voyage traditions of the Oʻahu Paumakua. [Fornander, vol. II](https://archive.org/stream/accountofpolynes02fornuoft/accountofpolynes02fornuoft_djvu.txt)
+
 The explorer provides four views for the Porapora households, six cross-ocean correspondences, Hawaiian chiefly lineages, and Hewahewa’s ancestry. It adds collateral relatives, grandparents, and spouses from Raʻiātea, Tahaʻa, Maupiti, Huahine, and Moʻorea. Each relationship links back to its source and page. Users can search, select connected profiles, filter by source, change text size, enter fullscreen where supported, and open the source document.
 
 The Hewahewa view includes all 29 named entries printed under *Ko Umi O Kalani Puka Ana*, numbered 2–30. The article calls Huanuikalalailai number 1 in its prose. The table starts him at number 2. The consecutive entries represent 28 intervals between the named endpoints. Using Mitchell’s 1837 anchor and 30 years per interval, 29 intervals give 967, and 30 give 937. Mitchell printed approximately 936 for Pāʻao. The lesson preserves his estimate and lets learners compare it with the arithmetic and published archaeological settlement ranges.

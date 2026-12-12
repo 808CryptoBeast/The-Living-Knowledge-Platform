@@ -8,7 +8,7 @@
      • Everything else              — Network with cache fallback
 ═══════════════════════════════════════════════════════════════════════════ */
 
-const CACHE_VERSION = 'lkp-v11';
+const CACHE_VERSION = 'lkp-v14';
 const SHELL_CACHE   = CACHE_VERSION + '-shell';
 const DATA_CACHE    = CACHE_VERSION + '-data';
 const IMAGE_CACHE   = CACHE_VERSION + '-images';
@@ -81,6 +81,7 @@ const DATA_URLS = [
   '/LKP/js/knowledge/lkp-evidence-claims-2.js',
   '/LKP/js/knowledge/lkp-polynesia-graph.js',
   '/LKP/js/knowledge/lkp-polynesia-atlas.js',
+  '/LKP/js/knowledge/lkp-pacific-land.js',
   /* Assembler + supplemental data */
   '/LKP/js/lkp-data.js',
   '/LKP/js/lkp-data-rich-additions.js',

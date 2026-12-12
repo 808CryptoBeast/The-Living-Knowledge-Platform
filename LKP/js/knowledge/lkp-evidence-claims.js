@@ -118,10 +118,12 @@
       id: 'huatere-line',
       question: 'Are Huanuikalalailai, Kuheailani and Paumakua the Huahine chiefs Hua-tere, Tere-roa and Te-na-niʻa?',
       status: 'proposed-identification',
-      summary: 'Henry records Hua-tere of Huahine and his sons Tere-roa and Te-na-niʻa. Mitchell proposes they voyaged with Pāʻao and are remembered in Hawaiʻi as Huanuikalalailai, Kuheailani and Paumakua. The identification is Mitchell’s alone.',
+      summary: 'Henry records Hua-tere and his sons Tere-roa and Te-na-niʻa. Fornander records the parallel Hawaiian family of Huanuikalalailai, Kuheailani and Maui Paumakua. Mitchell proposes that the two families are the same and crossed with Pāʻao.',
       evidence: [
         { source: 'henry-1928', locator: 'p. 264', type: 'recorded-genealogy', stance: 'context', layer: 'author',
           says: 'Rere-ao and Hua-tere of Huahine had “3. Tere-roa (Long-voyage) t.” and “4. Te-na-niʻa (The-going-above), t.”' },
+        { source: 'fornander-1880', locator: 'vol. II, pp. 24–30 and p. 113 n. 1', type: 'recorded-genealogy', stance: 'supports', layer: 'editor',
+          says: 'Fornander identifies Maui Paumakua as the son of Huanuikalalailai and the brother of Kuheailani. A separate note places Kuheailani in the same descent line. Fornander distinguishes the Maui chief from the Oʻahu voyager. The matching family structure supports comparing the two genealogies. The voyage with Pāʻao remains Mitchell’s proposal.' },
         { source: 'mitchell-1988', locator: 'p. 14', type: 'proposed-identification', stance: 'supports', layer: 'editor',
           says: '“Huatere’s Hawaiian given name is Huanuikalalailai… Hua’s two sons were Tereroa and Tenania, their Hawaiian given names are Kuheailani and Paumakua.”' },
         { source: 'mitchell-1988', locator: 'p. 14', type: 'unresolved', stance: 'context', layer: 'editor',

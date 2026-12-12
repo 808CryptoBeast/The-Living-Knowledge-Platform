@@ -105,7 +105,7 @@
       urls: [{ label: 'Internet Archive', href: 'https://archive.org/details/accountofpolynes02fornuoft' }],
       access: 'Public domain.',
       review: 'verified',
-      note: 'Pages 33–40 and 62–63 were consulted. Fornander’s Samoan-origin argument rests largely on place-name similarity, which Mitchell later disputed.'
+      note: 'Pages 24–30 and p. 113 n. 1 record Maui Paumakua and Kuheailani’s genealogy. Pages 33–40 and 62–63 inform the Pāʻao and Pili account.'
     },
     'henry-1928': {
       author: 'Teuira Henry (compiler; from the papers of Rev. J. M. Orsmond and others)',
