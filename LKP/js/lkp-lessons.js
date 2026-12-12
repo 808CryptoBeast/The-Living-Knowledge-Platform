@@ -3061,7 +3061,7 @@
       const cultureName = targetCulture?.name || targetLesson?.cultureName || 'Connected Culture';
       const cultureEmoji = targetCulture?.emoji || targetLesson?.cultureEmoji || '✦';
       const cultureTheme = targetCulture?.theme || targetLesson?.cultureTheme || 'default';
-      const color = getCultureColor(cultureTheme);
+      const color = getCultureColor(cultureTheme, targetCulture?.id || targetLesson?.cultureId);
 
       const title = connection.label || targetLesson?.title || cultureName;
       const note = connection.note || (targetLesson
