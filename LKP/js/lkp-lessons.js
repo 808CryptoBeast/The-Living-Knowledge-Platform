@@ -1259,7 +1259,7 @@
           <span class="cv-featured-lesson__emoji">${escapeHTML(lesson.cultureEmoji)}</span>
           <div class="cv-featured-lesson__info">
             <strong>${escapeHTML(lesson.title)}</strong>
-            <small>${escapeHTML(lesson.cultureName)} · ${escapeHTML(lesson.readTime || 'Lesson')}</small>
+            <small>${escapeHTML(lesson.cultureName)} · ${escapeHTML(lesson.readTime || 'Writing')}</small>
           </div>
           ${done
             ? '<span class="cv-featured-lesson__done"><i class="fas fa-check-circle"></i></span>'
@@ -1267,6 +1267,35 @@
         </button>
       </div>
     `;
+    renderThreadIndex();
+  }
+
+  // Threads on the Explore home: begin from an idea rather than a tradition.
+  function renderThreadIndex() {
+    const holder = document.getElementById('lessonThreadIndex');
+    const T = window.LKP_THREADS;
+    if (!holder || !T || !state.lessons.length) return;
+    const byLessonId = new Map(state.lessons.map(item => [item.id, item]));
+    const cards = T.THREADS.map(thread => {
+      const stops = thread.stops.map(stop => byLessonId.get(stop.lessonId)).filter(Boolean);
+      if (!stops.length) return '';
+      const start = byLessonId.get((thread.stops.find(stop => stop.kind === 'anchor') || {}).lessonId) || stops[0];
+      const emojis = [...new Set(stops.map(item => item.cultureEmoji || '✦'))].join(' ');
+      return `
+        <button class="cv-thread-card" type="button" data-lesson-id="${escapeHTML(start.id)}">
+          <span class="cv-thread-card__title">${escapeHTML(thread.title)}</span>
+          <span class="cv-thread-card__question">${escapeHTML(thread.question)}</span>
+          <span class="cv-thread-card__meta"><span aria-hidden="true">${escapeHTML(emojis)}</span> ${stops.length} writings · begins with ${escapeHTML(start.title)}</span>
+        </button>
+      `;
+    }).join('');
+    holder.hidden = !cards;
+    holder.innerHTML = cards ? `
+      <div class="cv-thread-index">
+        <div class="cv-featured-lesson__label"><i class="fas fa-route" aria-hidden="true"></i> Follow an idea across traditions</div>
+        <div class="cv-thread-index__grid">${cards}</div>
+      </div>
+    ` : '';
   }
 
   /* ── Reflection export ───────────────────────────────────────────── */
@@ -1728,6 +1757,7 @@
         label: item.label || item.title || '',
         note: item.note || item.desc || '',
         axis: item.axis || item.theme || '',
+        kind: item.kind || item.relation || '',
         url: item.url || item.href || ''
       };
     }).filter(item => item.cultureId || item.lessonId || item.url);
@@ -3007,9 +3037,10 @@
     if (!holder) return;
 
     const connections = Array.isArray(lesson.connections) ? lesson.connections : [];
+    const threadsHTML = renderThreadsHTML(lesson);
 
     if (!connections.length) {
-      holder.innerHTML = '';
+      holder.innerHTML = threadsHTML;
       return;
     }
 
@@ -3036,7 +3067,8 @@
       const note = connection.note || (targetLesson
         ? `${targetLesson.cultureName} · ${targetLesson.moduleTitle}`
         : 'Open this culture thread');
-      const axis = connection.axis || '';
+      const relation = connection.kind && window.LKP_THREADS ? window.LKP_THREADS.RELATIONS[connection.kind] : null;
+      const axis = relation ? relation.label : (connection.axis || '');
 
       if (connection.url) {
         return `
@@ -3100,19 +3132,75 @@
     }).filter(Boolean);
 
     if (!cards.length) {
-      holder.innerHTML = '';
+      holder.innerHTML = threadsHTML;
       return;
     }
 
-    holder.innerHTML = `
+    holder.innerHTML = threadsHTML + `
       <section class="cv-connections">
         <div class="cv-divider-heading">
-          <span>Culture Connections</span>
+          <span>Related Writings</span>
         </div>
 
         <div class="cv-connections-grid">
           ${cards.join('')}
         </div>
+      </section>
+    `;
+  }
+
+  // Threads: one idea followed across traditions. Each stop says how it
+  // relates to where the thread begins, so kinship is never confused with
+  // coincidence. The Bridge appears wherever a thread passes.
+  function renderThreadsHTML(lesson) {
+    const T = window.LKP_THREADS;
+    if (!T || !lesson) return '';
+    const threads = T.forLesson(lesson.id);
+    if (!threads.length) return '';
+    const byLessonId = new Map(state.lessons.map(item => [item.id, item]));
+
+    const threadHTML = thread => {
+      const anchor = byLessonId.get((thread.stops.find(stop => stop.kind === 'anchor') || {}).lessonId);
+      const stops = thread.stops.map(stop => {
+        const target = byLessonId.get(stop.lessonId);
+        if (!target) return '';
+        const relation = T.RELATIONS[stop.kind] || { label: '', desc: '' };
+        const here = target.id === lesson.id;
+        const color = getCultureColor(target.cultureTheme, target.cultureId);
+        const inner = `
+          <span class="cv-thread-stop__dot" aria-hidden="true"></span>
+          <span class="cv-thread-stop__head">
+            <span class="cv-thread-stop__culture">${escapeHTML(target.cultureEmoji || '✦')} ${escapeHTML(target.cultureName || '')}</span>
+            <span class="cv-thread-stop__kind cv-thread-stop__kind--${escapeHTML(stop.kind)}" title="${escapeHTML(relation.desc)}">${escapeHTML(relation.label)}</span>
+          </span>
+          <strong class="cv-thread-stop__title">${escapeHTML(target.title)}</strong>
+          <span class="cv-thread-stop__note">${escapeHTML(stop.note || '')}</span>
+          ${here ? '<span class="cv-thread-stop__here">You are reading this</span>' : ''}
+        `;
+        return here
+          ? `<li class="cv-thread-stop is-here" style="--thread-color:${color}" aria-current="true"><div class="cv-thread-stop__card">${inner}</div></li>`
+          : `<li class="cv-thread-stop" style="--thread-color:${color}"><button type="button" class="cv-thread-stop__btn" data-connection-lesson="${escapeHTML(target.id)}">${inner}</button></li>`;
+      }).join('');
+
+      return `
+        <details class="cv-thread">
+          <summary class="cv-thread__summary">
+            <span class="cv-thread__eyebrow">Follow this idea</span>
+            <span class="cv-thread__title">${escapeHTML(thread.title)}</span>
+            <span class="cv-thread__question">${escapeHTML(thread.question)}</span>
+          </summary>
+          ${anchor ? `<p class="cv-thread__legend">Each step says how it relates to <em>${escapeHTML(anchor.title)}</em>, where this thread begins.</p>` : ''}
+          <ol class="cv-thread__stops">${stops}</ol>
+        </details>
+      `;
+    };
+
+    return `
+      <section class="cv-threads" aria-label="Threads through this writing">
+        <div class="cv-divider-heading">
+          <span>Threads Through This Writing</span>
+        </div>
+        ${threads.map(threadHTML).join('')}
       </section>
     `;
   }
