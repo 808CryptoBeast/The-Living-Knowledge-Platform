@@ -486,7 +486,7 @@
   function buildHomeQuickButtons() {
     const btns=CULTURES.map(c=>{
       const isBridge=c.id==='bridge';const gi=GALAXIES.findIndex(g=>g.id===c.id);const tab=isBridge?'bridge':'galaxies';
-      const count=c.lessonCount;const label=c.status==='live'?`${count} ${count===1?'lesson':'lessons'}`:'Coming soon';
+      const count=c.lessonCount;const label=c.status==='live'?`${count} ${count===1?'writing':'writings'}`:'Coming soon';
       return `<button class="lkp-m-quick-btn lkp-m-quick-btn--dynamic" style="--quick-color:${c.color};--quick-bg:${c.colorDim};--quick-border:${c.colorBorder}" data-tab="${tab}" ${!isBridge&&gi>=0?`data-galaxy="${gi}"`:''}>
         <img src="${c.image}" class="lkp-m-quick-btn__img" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
         <span class="lkp-m-quick-btn__glyph" style="display:none">${c.emoji}</span>
@@ -506,7 +506,7 @@
     return `<a class="lkp-m-continue-card" href="${lessonHref(next.lesson.id)}" style="--continue-color:${next.culture.color};--continue-bg:${next.culture.colorDim};--continue-border:${next.culture.colorBorder}">
       <span class="lkp-m-continue-card__eyebrow">Continue Learning</span>
       <strong>${next.culture.emoji} ${escapeHTML(next.lesson.title||next.lesson.id)}</strong>
-      <small>${escapeHTML(next.culture.name)} · ${escapeHTML(next.mod.title||'Module')} · ${escapeHTML(next.lesson.readTime||'Lesson')}</small>
+      <small>${escapeHTML(next.culture.name)} · ${escapeHTML(next.mod.title||'Collection')} · ${escapeHTML(next.lesson.readTime||'Writing')}</small>
     </a>`;
   }
 
@@ -518,14 +518,14 @@
         <div class="lkp-m-home__brand">
           <div class="lkp-m-home__glyph">◈</div>
           <h1 class="lkp-m-home__title">Living<br><em>Knowledge</em></h1>
-          <p class="lkp-m-home__sub">${liveCount} live ${liveCount===1?'galaxy':'galaxies'}, ${totalCount} total culture orbits. Every lesson is linked to the full lesson page.</p>
+          <p class="lkp-m-home__sub">${liveCount} live ${liveCount===1?'galaxy':'galaxies'}, ${totalCount} total culture orbits. Every star opens a writing.</p>
         </div>
         <div class="lkp-m-home__pills">${buildHomePills()}</div>
         <button class="lkp-m-galaxy-launch" type="button" data-tab="chart">
           <span class="lkp-m-galaxy-launch__orb">✦</span>
           <span>
             <strong>Open the Living Galaxy</strong>
-            <small>Explore culture nebulas, lesson stars, and orbiting moons</small>
+            <small>Explore culture nebulas, writing stars, and orbiting moons</small>
           </span>
           <i class="fas fa-arrow-right" aria-hidden="true"></i>
         </button>
@@ -542,7 +542,7 @@
         </div>
         ${buildContinueLearningCard()}
         <div class="lkp-m-home__quick">${buildHomeQuickButtons()}</div>
-        <a href="${LESSONS_PATH}" class="lkp-m-begin-btn"><span>📖</span> Open Full Lesson Library</a>
+        <a href="${LESSONS_PATH}" class="lkp-m-begin-btn"><span>📖</span> Explore All Writings</a>
       </div>`;
     bindTabButtons(el);
     activateMobileCompassImage(el);
@@ -582,7 +582,7 @@
 
   function buildModuleBlocks(culture) {
     if (!culture.modules?.length) {
-      return `<div class="lkp-m-soon-card"><span>${culture.emoji}</span><strong>Coming Soon</strong><p>${escapeHTML(culture.tagline||culture.intro||'This culture orbit is ready for future lessons.')}</p></div>`;
+      return `<div class="lkp-m-soon-card"><span>${culture.emoji}</span><strong>Coming Soon</strong><p>${escapeHTML(culture.tagline||culture.intro||'Writings for this tradition are still being prepared.')}</p></div>`;
     }
     return culture.modules.map(mod => {
       const lessons = (mod.lessons||[]).map(lesson => buildLessonRow(lesson, culture, mod)).join('');
@@ -596,7 +596,7 @@
             </div>
           </div>
           <div class="lkp-m-module-block__lessons">
-            ${lessons||`<div class="lkp-m-empty-note">Lessons coming soon.</div>`}
+            ${lessons||`<div class="lkp-m-empty-note">Writings coming soon.</div>`}
           </div>
         </section>`;
     }).join('');
@@ -607,9 +607,9 @@
     const el=document.getElementById('lkp-m-galaxies');
     el.innerHTML=`
       <div class="lkp-m-section-head">
-        <span class="lkp-m-eyebrow">Living Lessons</span>
+        <span class="lkp-m-eyebrow">Living Writings</span>
         <h2>Choose a Culture</h2>
-        <p>Every lesson card links directly to the full lesson page.</p>
+        <p>Every card opens the full writing, with its sources and threads.</p>
       </div>
       <div id="lkp-m-galaxy-scroll" class="lkp-m-galaxy-scroll">
         ${GALAXIES.map((c,i)=>buildGalaxyCard(c,i)).join('')}
@@ -638,7 +638,7 @@
         <div class="lkp-m-galaxy-card__intro">${escapeHTML(culture.intro||'')}</div>
         <div class="lkp-m-galaxy-card__stats">
           <span><strong>${culture.moduleCount}</strong> modules</span>
-          <span><strong>${culture.lessonCount}</strong> lessons</span>
+          <span><strong>${culture.lessonCount}</strong> writings</span>
           <span><strong>${escapeHTML(culture.theme)}</strong> theme</span>
         </div>
         <a class="lkp-m-enter-lessons" href="${cultureHref(culture.id)}"
@@ -674,7 +674,7 @@
         style="--galaxy-color:${bridge.color};--galaxy-bg:${bridge.colorDim};--galaxy-border:${bridge.colorBorder};--galaxy-glow:${bridge.glow}">
         <div class="lkp-m-galaxy-card__stats">
           <span><strong>${bridge.moduleCount}</strong> modules</span>
-          <span><strong>${bridge.lessonCount}</strong> lessons</span>
+          <span><strong>${bridge.lessonCount}</strong> writings</span>
         </div>
         <a class="lkp-m-enter-lessons" href="${cultureHref(bridge.id)}"
           style="--enter-color:${bridge.color};--enter-bg:${bridge.colorDim};--enter-border:${bridge.colorBorder}">
@@ -691,7 +691,7 @@
       <div class="lkp-m-section-head lkp-m-section-head--galaxy">
         <span class="lkp-m-eyebrow">Kilo Hōkū — Living Knowledge Galaxy</span>
         <h2>Ka ʻIke Hōkū</h2>
-        <p>Nine living culture nebulae, ecosystem planets, and lesson stars. Tap a culture core to zoom in, then tap any star to open its lesson.</p>
+        <p>Ten living traditions, each a nebula of writings. Tap a culture core to zoom in, then tap any star to read its writing.</p>
         <div class="lkp-m-galaxy-actions">
           <button class="lkp-m-galaxy-action lkp-m-galaxy-action--primary" type="button" data-tab="galaxies">
             <i class="fas fa-layer-group" aria-hidden="true"></i>
@@ -714,11 +714,11 @@
         </div>
         <div id="lkp-m-galaxy-tip" class="lkp-m-galaxy-tip">
           <strong>Hōkū Kumu</strong>
-          <span>Tap a culture galaxy to enter its nebula ecosystem · tap stars or moons to open lessons</span>
+          <span>Tap a culture galaxy to enter its nebula ecosystem · tap stars or moons to open writings</span>
         </div>
       </div>
       <div class="lkp-m-galaxy-legend">
-        ${CULTURES.map((c,i)=>`<button class="lkp-m-galaxy-legend__item" data-focus-culture="${i}" style="--legend-color:${c.color};--legend-bg:${c.colorDim};--legend-border:${c.colorBorder}"><span>${c.emoji}</span><strong>${escapeHTML(c.name)}</strong><small>${c.lessonCount} lessons</small></button>`).join('')}
+        ${CULTURES.map((c,i)=>`<button class="lkp-m-galaxy-legend__item" data-focus-culture="${i}" style="--legend-color:${c.color};--legend-bg:${c.colorDim};--legend-border:${c.colorBorder}"><span>${c.emoji}</span><strong>${escapeHTML(c.name)}</strong><small>${c.lessonCount} writings</small></button>`).join('')}
       </div>`;
 
     document.getElementById('lkp-m-return-core')?.addEventListener('click', returnToHokuKumu);
@@ -1243,7 +1243,7 @@
 
     const hits=raycaster.intersectObjects([...lessonMeshes,...moonMeshMap.keys()],false);
     const tip=document.getElementById('lkp-m-galaxy-tip');
-    if (!hits.length){if(tip)tip.innerHTML=mobileGalaxyState.focusMode==='culture'?`<strong>Culture Galaxy</strong><span>Tap a lesson star or its orbiting moon</span>`:`<strong>Hōkū Kumu</strong><span>Tap a culture galaxy to enter its nebula ecosystem · tap stars or moons to open lessons</span>`;return;}
+    if (!hits.length){if(tip)tip.innerHTML=mobileGalaxyState.focusMode==='culture'?`<strong>Culture Galaxy</strong><span>Tap a writing star or its orbiting moon</span>`:`<strong>Hōkū Kumu</strong><span>Tap a culture galaxy to enter its nebula ecosystem · tap stars or moons to open writings</span>`;return;}
 
     const hitMesh=hits[0].object;const node=nodes.find(n=>n.mesh===hitMesh)||moonMeshMap.get(hitMesh);if(!node)return;
     node.isHovered=true;
@@ -1269,7 +1269,7 @@
     const offset=new THREE.Vector3(0,4.5,12.5);animateCameraTo(world.clone().add(offset),world.clone(),820);
     document.getElementById('lkp-m-return-core')?.classList.add('is-visible');
     const culture=CULTURES[index];const tip=document.getElementById('lkp-m-galaxy-tip');
-    if (tip&&culture) tip.innerHTML=`<strong style="color:${culture.color}">${escapeHTML(culture.name)} — Ka ʻIke Hōkū</strong><span>Tap a lesson star or orbiting moon to open its preview</span>`;
+    if (tip&&culture) tip.innerHTML=`<strong style="color:${culture.color}">${escapeHTML(culture.name)} — Ka ʻIke Hōkū</strong><span>Tap a writing star or orbiting moon to open its preview</span>`;
   }
 
   function returnToHokuKumu(){
@@ -1278,7 +1278,7 @@
     animateCameraTo(new THREE.Vector3(0,14,52),new THREE.Vector3(0,0,0),850);
     document.getElementById('lkp-m-return-core')?.classList.remove('is-visible');
     const tip=document.getElementById('lkp-m-galaxy-tip');
-    if (tip) tip.innerHTML=`<strong>Hōkū Kumu</strong><span>Tap a culture galaxy to enter its nebula ecosystem · tap stars or moons to open lessons</span>`;
+    if (tip) tip.innerHTML=`<strong>Hōkū Kumu</strong><span>Tap a culture galaxy to enter its nebula ecosystem · tap stars or moons to open writings</span>`;
   }
 
   function animateCameraTo(position,target,duration=800){
@@ -1575,7 +1575,7 @@
     el.innerHTML=`
       <div class="lkp-m-section-head"><span class="lkp-m-eyebrow">Ikeverse Ecosystem</span><h2>Culture Registry</h2><p>Generated from your data file. Adding cultures now automatically creates new nebula ecosystems, more orbital lanes, and more planet clusters in the mobile galaxy. Current mobile quality mode: ${MOBILE_GALAXY_QUALITY.toUpperCase()}.</p></div>
       <div class="lkp-m-eco-stats"><div><strong>${CULTURES.length}</strong><span>Cultures</span></div><div><strong>${totalModules}</strong><span>Modules</span></div><div><strong>${totalLessons}</strong><span>Lessons</span></div></div>
-      <div class="lkp-m-eco-list">${CULTURES.map(c=>`<article class="lkp-m-eco-card" style="--eco-color:${c.color};--eco-bg:${c.colorDim};--eco-border:${c.colorBorder}"><div class="lkp-m-eco-card__icon">${c.emoji}</div><div><span class="lkp-m-status ${c.status==='live'?'is-live':'is-soon'}">${c.status==='live'?'Live':'Coming Soon'}</span><h3>${escapeHTML(c.name)}</h3><p>${escapeHTML(c.tagline||'')}</p><small>${c.moduleCount} modules · ${c.lessonCount} lessons · ${c.ecosystemPlanets||0} ecosystem planets · ${c.ecosystemMoons||0} moons · theme: ${escapeHTML(c.theme)}</small></div></article>`).join('')}</div>`;
+      <div class="lkp-m-eco-list">${CULTURES.map(c=>`<article class="lkp-m-eco-card" style="--eco-color:${c.color};--eco-bg:${c.colorDim};--eco-border:${c.colorBorder}"><div class="lkp-m-eco-card__icon">${c.emoji}</div><div><span class="lkp-m-status ${c.status==='live'?'is-live':'is-soon'}">${c.status==='live'?'Live':'Coming Soon'}</span><h3>${escapeHTML(c.name)}</h3><p>${escapeHTML(c.tagline||'')}</p><small>${c.moduleCount} collections · ${c.lessonCount} writings · ${c.ecosystemPlanets||0} ecosystem planets · ${c.ecosystemMoons||0} moons · theme: ${escapeHTML(c.theme)}</small></div></article>`).join('')}</div>`;
   }
 
   /* ── Profile panel ────────────────────────────────────────────────────── */
@@ -1592,7 +1592,7 @@
     const role=cachedProfile?.role||'user';const isAdmin=role==='admin'||role==='owner';
     el.innerHTML=`
       <div class="lkp-m-section-head"><span class="lkp-m-eyebrow">Profile</span><h2>Your Wayfinder Profile</h2><p>Your learning progress and ecosystem identity across the Living Knowledge Platform.</p></div>
-      <div class="lkp-m-profile-card ${isAdmin?'is-admin':''}"><div class="lkp-m-profile-card__avatar">${isAdmin?'👑':'👤'}</div><div><span class="lkp-m-status ${isAdmin?'is-live':'is-soon'}">${isAdmin?'Admin Access':'User Profile'}</span><h3>${escapeHTML(displayName)}</h3><p>${isAdmin?'You have expanded control tools for managing lessons and ecosystem content.':'Sign in to sync progress across devices and unlock your full profile.'}</p></div></div>
+      <div class="lkp-m-profile-card ${isAdmin?'is-admin':''}"><div class="lkp-m-profile-card__avatar">${isAdmin?'👑':'👤'}</div><div><span class="lkp-m-status ${isAdmin?'is-live':'is-soon'}">${isAdmin?'Admin Access':'User Profile'}</span><h3>${escapeHTML(displayName)}</h3><p>${isAdmin?'You have expanded control tools for managing lessons and ecosystem content.':'Sign in to carry your reading and private notes across devices.'}</p></div></div>
       <div class="lkp-m-profile-stats"><div><strong>${completed.length}</strong><span>Completed</span></div><div><strong>${mana}</strong><span>Mana</span></div><div><strong>${pct}%</strong><span>Progress</span></div></div>
       <div class="lkp-m-profile-progress"><span style="width:${pct}%"></span></div>
       <div class="lkp-m-profile-actions">
@@ -1633,7 +1633,7 @@
       <div class="lkp-m-sheet__actions">
         ${isSoon
           ? `<button class="lkp-m-sheet__cta is-disabled" type="button">Coming Soon</button>`
-          : `<a class="lkp-m-sheet__cta" href="${lessonHref(concept.lessonId)}" style="--cta-color:${culture.color};--cta-bg:${culture.colorDim};--cta-border:${culture.colorBorder}">Open Full Lesson →</a>`}
+          : `<a class="lkp-m-sheet__cta" href="${lessonHref(concept.lessonId)}" style="--cta-color:${culture.color};--cta-bg:${culture.colorDim};--cta-border:${culture.colorBorder}">Read the Writing →</a>`}
       </div>`;
     sheet.querySelector('.lkp-m-sheet__close').addEventListener('click',closeSheet);
     sheet.classList.add('is-open');bg.classList.add('is-open');sheet.setAttribute('aria-hidden','false');
@@ -1648,7 +1648,7 @@
   /* ── Bottom nav ───────────────────────────────────────────────────────── */
   const NAV_TABS=[
     {id:'home',     icon:'fa-house',         label:'Home',      type:'tab'},
-    {id:'galaxies', icon:'fa-circle-nodes',  label:'Lessons',   type:'tab'},
+    {id:'galaxies', icon:'fa-circle-nodes',  label:'Writings',  type:'tab'},
     {id:'chart',    icon:'fa-star',           label:'Kilo Hōkū', type:'tab'},
     {id:'ecosystem',icon:'fa-database',       label:'Data',      type:'tab'},
     {id:'profile',  icon:'fa-user-astronaut', label:'Profile',   type:'link', href:PROFILE_PATH}

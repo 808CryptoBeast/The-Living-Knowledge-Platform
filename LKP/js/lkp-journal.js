@@ -84,9 +84,9 @@
     if (stats) {
       stats.hidden = false;
       stats.innerHTML = `
-        <span><i class="fas fa-feather-pointed"></i> ${totalReflections} reflection${totalReflections === 1 ? '' : 's'}</span>
-        <span><i class="fas fa-book-open"></i> ${lessonIds.length} lesson${lessonIds.length === 1 ? '' : 's'}</span>
-        <span><i class="fas fa-check-circle"></i> ${completed.length} completed</span>
+        <span><i class="fas fa-feather-pointed"></i> ${totalReflections} thought${totalReflections === 1 ? '' : 's'}</span>
+        <span><i class="fas fa-book-open"></i> ${lessonIds.length} writing${lessonIds.length === 1 ? '' : 's'}</span>
+        <span><i class="fas fa-check-circle"></i> ${completed.length} read</span>
       `;
     }
 

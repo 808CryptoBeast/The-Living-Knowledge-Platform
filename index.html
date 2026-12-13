@@ -181,7 +181,7 @@
             return window.LKP_LOAD_SCRIPT('LKP/js/lkp-galaxy-builder.js?v=cultures-3');
           })
           .then(function () {
-            return window.LKP_LOAD_SCRIPT('LKP/js/lkp-mobile.js?v=mobile-colors-4');
+            return window.LKP_LOAD_SCRIPT('LKP/js/lkp-mobile.js?v=mobile-writings-5');
           })
           .catch(function (err) {
             console.error('[LKP] Mobile experience failed to load:', err);
@@ -256,7 +256,7 @@
     <h2 class="lkp-culture-panel__title"   id="lkp-panel-title">—</h2>
     <p  class="lkp-culture-panel__tagline" id="lkp-panel-tagline"></p>
     <div class="lkp-culture-panel__meta">
-      <span id="lkp-panel-lessons">— Lessons</span>
+      <span id="lkp-panel-lessons">— Writings</span>
       <span id="lkp-panel-status" class="lkp-culture-panel__badge">Live</span>
     </div>
     <p class="lkp-culture-panel__intro" id="lkp-panel-intro"></p>
@@ -327,7 +327,7 @@
           <a class="lkp-nav__link" href="#navigate">Navigate</a>
         </li>
         <li>
-          <a class="lkp-nav__link" href="LKP/lessons.html">Cultural Journeys</a>
+          <a class="lkp-nav__link" href="LKP/lessons.html">Explore</a>
         </li>
         <li>
           <a class="lkp-nav__link" href="#ecosystem">Ecosystem</a>
@@ -925,7 +925,7 @@
             </div>
             <div class="lkp-eco-card__body">
               <div class="lkp-eco-card__name" style="color:var(--gold)">The Living Knowledge Platform</div>
-              <div class="lkp-eco-card__desc">Culture registry, lesson galaxy, profile rewards, and living knowledge paths.</div>
+              <div class="lkp-eco-card__desc">Writings, sources, threads between traditions, and the knowledge galaxy.</div>
               <div class="lkp-eco-card__arrow">You are here →</div>
             </div>
           </a>
@@ -1047,7 +1047,7 @@
         <div class="lkp-footer__col">
           <h4>Learn</h4>
           <ul>
-            <li><a href="LKP/lessons.html">📖 Cultural Journeys</a></li>
+            <li><a href="LKP/lessons.html">📖 Explore the Writings</a></li>
             <li><a href="LKP/lessons.html#bridge-darkness">🌐 The Bridge</a></li>
             <li><a href="profile.html">👤 Profile</a></li>
             <li><a href="profile.html#rewards">◈ Mana Rewards</a></li>
@@ -1230,7 +1230,7 @@
           return '<div class="lkp-culture-card lkp-culture-card--dynamic lkp-reveal is-visible" id="' + lkpEscape(culture.id) + '" style="--culture-color:' + color + '">' +
             '<div class="lkp-culture-card__accent"></div>' +
             '<div class="lkp-culture-card__glyph"><span>' + lkpEscape(culture.emoji || "✦") + '</span></div>' +
-            '<div class="lkp-culture-card__badge">Module ' + (index + 1) + ' · ' + count + ' Lessons · Nebula Live</div>' +
+            '<div class="lkp-culture-card__badge">' + count + (count === 1 ? ' Writing' : ' Writings') + ' · In the Galaxy</div>' +
             '<h2 class="lkp-culture-card__title">' + lkpEscape(culture.name) + '</h2>' +
             '<p class="lkp-culture-card__tagline">' + lkpEscape(culture.tagline || "Living knowledge tradition") + '</p>' +
             '<p class="lkp-culture-card__intro">' + lkpEscape(culture.intro || "").slice(0, 460) + (culture.intro && culture.intro.length > 460 ? "..." : "") + '</p>' +
@@ -1250,7 +1250,7 @@
       var sectionDesc = document.querySelector("#cultures .lkp-section-desc");
       if (sectionTitle) sectionTitle.innerHTML = "Many Traditions.<br><em>One Living Sky.</em>";
       if (sectionDesc) {
-        sectionDesc.textContent = "Each culture now has its own nebula in the knowledge galaxy, with lessons clustered as stars around its living cosmology, ethics, ecology, and ancestral science.";
+        sectionDesc.textContent = "Each tradition has its own nebula in the knowledge galaxy. Its writings gather as stars, and threads reach out to where other traditions meet the same questions.";
       }
 
       var soonHeader = document.querySelector("#cultures .lkp-section-header[style]");
@@ -1392,7 +1392,7 @@
       panelEye.textContent   = 'Culture';
       panelTitle.textContent = culture.name || '—';
       panelTag.textContent   = culture.tagline || '';
-      panelLess.textContent  = lkpLessonTotal(culture) + ' Lessons';
+      panelLess.textContent  = lkpLessonTotal(culture) + ' Writings';
       panelBadge.textContent = culture.status === 'soon' ? 'Coming Soon' : 'Live';
       panelBadge.style.color = culture.status === 'soon' ? '#f0c96a' : '#2ecc87';
       panelIntro.textContent = (culture.intro || '').slice(0, 340) + ((culture.intro || '').length > 340 ? '…' : '');
