@@ -1,7 +1,7 @@
 /* Tahiti — Module 2: Ariʻi, Marae, Tapu & Mana */
 (function () {
   var T = window._LKP_TAHITI; if (!T) return;
-  var UNESCO = { label: 'UNESCO World Heritage: Taputapuātea (2017)', url: 'https://whc.unesco.org/en/list/1529', sourceType: 'reference', sourceConfidence: 'record consulted' };
+  var UNESCO = { ref: 'unesco-taputapuatea', label: 'UNESCO World Heritage: Taputapuātea (2017)', url: 'https://whc.unesco.org/en/list/1529', sourceType: 'reference', sourceConfidence: 'record consulted' };
   T.mod('tahiti-authority').lessons.push(
     {
       id: 'th-arii', num: 'TH·03', readTime: '15 min',

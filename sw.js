@@ -8,7 +8,7 @@
      • Everything else              — Network with cache fallback
 ═══════════════════════════════════════════════════════════════════════════ */
 
-const CACHE_VERSION = 'lkp-v17';
+const CACHE_VERSION = 'lkp-v18';
 const SHELL_CACHE   = CACHE_VERSION + '-shell';
 const DATA_CACHE    = CACHE_VERSION + '-data';
 const IMAGE_CACHE   = CACHE_VERSION + '-images';
@@ -77,6 +77,7 @@ const DATA_URLS = [
   '/LKP/js/cultures/tahiti/lkp-tahiti-hawaii.js',
   '/LKP/js/shared/lkp-lesson-paao-pili.js',
   '/LKP/js/knowledge/lkp-sources.js',
+  '/LKP/js/knowledge/lkp-source-weave.js',
   '/LKP/js/knowledge/lkp-evidence-claims.js',
   '/LKP/js/knowledge/lkp-evidence-claims-2.js',
   '/LKP/js/knowledge/lkp-polynesia-graph.js',

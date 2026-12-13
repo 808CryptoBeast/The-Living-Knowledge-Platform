@@ -162,6 +162,7 @@
     },
     'unesco-taputapuatea': {
       author: 'UNESCO World Heritage Committee',
+      short: 'UNESCO 2017',
       title: 'Taputapuātea (France), inscribed as a cultural landscape',
       date: '2017',
       kind: 'scholarly-interpretation',

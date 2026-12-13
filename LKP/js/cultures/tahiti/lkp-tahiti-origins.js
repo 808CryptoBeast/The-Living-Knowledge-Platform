@@ -46,7 +46,7 @@ How would you separate the chant from the translator’s and editor’s voices?
     {
       id: 'th-papa-tupuna', num: 'TH·02', readTime: '18 min',
       title: 'Papa Tupuna — Genealogy, Marae and the House of Marô-te-tini',
-      sources: [T.HENRY, { label: 'R. L. Mitchell, “Historian Completes Paper on Kahuna Nui Paʻao,” Ka Wai Ola O OHA (Jan. 1988), p. 14', url: 'https://kawaiola.news/wp-content/uploads/2017/10/KA_WAI_OLA_198801.pdf#page=15', sourceType: 'research', sourceConfidence: 'passage verified' }],
+      sources: [T.HENRY, { ref: 'mitchell-1988', label: 'R. L. Mitchell, “Historian Completes Paper on Kahuna Nui Paʻao,” Ka Wai Ola O OHA (Jan. 1988), p. 14', url: 'https://kawaiola.news/wp-content/uploads/2017/10/KA_WAI_OLA_198801.pdf#page=15', sourceType: 'research', sourceConfidence: 'passage verified' }],
       connections: [
         { cultureId: 'maori', lessonId: 'mi-whakapapa', axis: 'Genealogy', label: 'Whakapapa as knowledge system' },
         { cultureId: 'kanaka', lessonId: 'pol-paao-pili', axis: 'Genealogy', label: 'Pāʻao & Pilikaʻaiea' }

@@ -1657,61 +1657,30 @@
   function normalizeSources(raw) {
     if (!Array.isArray(raw)) return [];
 
-    function inferSourceMeta(source) {
-      const hint = `${source.label || ''} ${source.note || ''} ${source.url || ''}`.toLowerCase();
-      const explicitType = String(source.sourceType || source.type || '').trim().toLowerCase();
-      const explicitConfidence = String(source.sourceConfidence || source.confidence || '').trim().toLowerCase();
-
-      let sourceType = explicitType;
-      if (!sourceType) {
-        if (/oral|chant|moolelo|mo'olelo|genealogy|kupuna/.test(hint)) sourceType = 'oral tradition';
-        else if (/papyrus|manuscript|inscription|tablet|archive/.test(hint)) sourceType = 'primary text';
-        else if (/journal|press|doi|edu\b|research|article|study/.test(hint)) sourceType = 'research';
-        else if (/museum|artifact|archaeolog|excavat/.test(hint)) sourceType = 'archaeological';
-        else sourceType = 'reference';
-      }
-
-      let sourceConfidence = explicitConfidence;
-      if (!sourceConfidence) {
-        if (/primary|archive|inscription|papyrus|peer review|doi|journal/.test(hint)) sourceConfidence = 'high confidence';
-        else if (/oral|tradition|community|interpret/.test(hint)) sourceConfidence = 'context-based';
-        else sourceConfidence = 'moderate confidence';
-      }
-
-      return { sourceType, sourceConfidence };
-    }
-
+    // Type and review level are shown only when they were stated by the
+    // writing or the source registry. Nothing is guessed from keywords.
     return raw.map(source => {
       if (typeof source === 'string') {
-        return {
-          label: source,
-          url: '',
-          note: '',
-          sourceType: 'reference',
-          sourceConfidence: 'moderate confidence'
-        };
+        return { label: source, url: '', note: '', ref: '', at: '', layer: '', sourceType: '', sourceConfidence: '' };
       }
-
-      const normalized = {
-        label: source.label || source.title || source.name || '',
-        url: source.url || source.href || '',
-        note: source.note || source.desc || ''
-      };
-
-      const meta = inferSourceMeta({
-        ...normalized,
-        type: source.type,
-        sourceType: source.sourceType,
-        confidence: source.confidence,
-        sourceConfidence: source.sourceConfidence
-      });
-
-      return {
-        ...normalized,
-        sourceType: meta.sourceType,
-        sourceConfidence: meta.sourceConfidence
-      };
+      return sourceFromEntry(source);
     }).filter(source => source.label);
+  }
+
+  function sourceFromEntry(source) {
+    const reg = source.ref && window.LKP_SOURCES ? window.LKP_SOURCES[source.ref] : null;
+    const regLabel = reg ? `${reg.author}, ${reg.title}${source.at ? `, ${source.at}` : ''}` : '';
+    const regUrl = reg && Array.isArray(reg.urls) && reg.urls[0] ? reg.urls[0].href : '';
+    return {
+      label: source.label || source.title || source.name || regLabel,
+      url: source.url || source.href || regUrl,
+      note: source.note || source.desc || '',
+      ref: source.ref || '',
+      at: source.at || '',
+      layer: source.layer || '',
+      sourceType: String(source.sourceType || source.type || '').trim(),
+      sourceConfidence: String(source.sourceConfidence || source.confidence || '').trim()
+    };
   }
 
   function getLessonConceptChips(lesson) {
@@ -2402,6 +2371,9 @@
 
     html = html.replace(/<objectives>[\s\S]*?<\/objectives>/gi, '');
 
+    // Sources woven into the reading: <src ref at> doorways and <voice of> layers.
+    if (window.LKPSourceWeave) html = window.LKPSourceWeave.transform(html);
+
     html = html.replace(
       /<chant(?:\s+lang="([^"]*)")?(?:\s+title="([^"]*)")?>([\s\S]*?)<\/chant>/gi,
       (_match, lang, title, inner) => {
@@ -2850,36 +2822,63 @@
     const holder = document.getElementById('lessonSources');
     if (!holder) return;
 
-    const sources = lesson.sources || [];
+    const weave = window.LKPSourceWeave;
+    const sources = (lesson.sources || []).slice();
+
+    // Sources cited inline but missing from the list are added from the registry.
+    if (weave) {
+      const listed = new Set(sources.map(source => source.ref).filter(Boolean));
+      weave.refsIn(lesson.content).forEach(ref => {
+        if (!listed.has(ref) && weave.get(ref)) sources.push(sourceFromEntry({ ref }));
+      });
+    }
 
     if (!sources.length) {
       holder.innerHTML = '';
       return;
     }
 
+    const layers = weave ? weave.LAYERS : { other: { label: 'Sources', note: '' } };
+    const order = weave ? weave.LAYER_ORDER : ['other'];
+    const groups = {};
+    sources.forEach(source => {
+      const key = weave ? weave.layerOf(source) : 'other';
+      (groups[key] = groups[key] || []).push(source);
+    });
+
+    const item = source => {
+      const panel = weave && source.ref ? weave.panelHTML(source.ref, source.at) : '';
+      return `
+        <details class="cv-source-item">
+          <summary>
+            <span class="cv-source-item__label">${escapeHTML(source.label)}</span>
+            ${source.sourceConfidence ? `<span class="cv-source-badge cv-source-badge--confidence">${escapeHTML(source.sourceConfidence)}</span>` : ''}
+          </summary>
+          <div class="cv-source-item__body">
+            ${panel || `
+              ${source.sourceType ? `<p class="lkp-src-panel__meta">${escapeHTML(source.sourceType)}</p>` : ''}
+              ${source.note ? `<p class="lkp-src-panel__note">${escapeHTML(source.note)}</p>` : ''}
+              ${source.url ? `<div class="lkp-src-panel__links"><a href="${escapeHTML(source.url)}" target="_blank" rel="noopener">Open source ↗</a></div>` : '<p class="lkp-src-panel__meta">No link available.</p>'}
+            `}
+            ${panel && source.note ? `<p class="lkp-src-panel__note">${escapeHTML(source.note)}</p>` : ''}
+          </div>
+        </details>
+      `;
+    };
+
     holder.innerHTML = `
       <section class="cv-sources">
         <div class="cv-divider-heading">
-          <span>Sources & Further Study</span>
+          <span>The Sources Behind This Writing</span>
         </div>
-
-        <div class="cv-source-list">
-          ${sources.map(source => `
-            <a
-              class="cv-source-card"
-              href="${escapeHTML(source.url || '#')}"
-              ${source.url ? 'target="_blank" rel="noopener"' : ''}
-            >
-              <strong>${escapeHTML(source.label)}</strong>
-              <div class="cv-source-badges">
-                ${source.sourceType ? `<span class="cv-source-badge cv-source-badge--type">${escapeHTML(source.sourceType)}</span>` : ''}
-                ${source.sourceConfidence ? `<span class="cv-source-badge cv-source-badge--confidence">${escapeHTML(source.sourceConfidence)}</span>` : ''}
-              </div>
-              ${source.note ? `<span>${escapeHTML(source.note)}</span>` : ''}
-              <small>${source.url ? 'Open →' : 'Reference'}</small>
-            </a>
-          `).join('')}
-        </div>
+        <p class="cv-sources__intro">Open any source to see what it is, how closely it was read for this writing, and where to find it.</p>
+        ${order.filter(key => groups[key]).map(key => `
+          <div class="cv-source-group">
+            <h4 class="cv-source-group__title">${escapeHTML(layers[key].label)}</h4>
+            ${layers[key].note ? `<p class="cv-source-group__note">${escapeHTML(layers[key].note)}</p>` : ''}
+            ${groups[key].map(item).join('')}
+          </div>
+        `).join('')}
       </section>
     `;
   }
@@ -2893,12 +2892,13 @@
     const conceptChips = getLessonConceptChips(lesson);
     const sources = Array.isArray(lesson.sources) ? lesson.sources : [];
     const connections = Array.isArray(lesson.connections) ? lesson.connections : [];
-    const highConfidence = sources.filter(source => /high/i.test(source.sourceConfidence || '')).length;
+    const weave = window.LKPSourceWeave;
+    const originalRecords = weave ? sources.filter(source => weave.layerOf(source) === 'record').length : 0;
 
     holder.innerHTML = `
       <section class="cv-lesson-visuals">
         <div class="cv-divider-heading">
-          <span>Lesson Snapshot</span>
+          <span>At a Glance</span>
         </div>
 
         <div class="cv-lesson-stats">
@@ -2911,8 +2911,8 @@
             <strong>${sources.length}</strong>
           </article>
           <article class="cv-lesson-stat">
-            <small>High Confidence</small>
-            <strong>${highConfidence}</strong>
+            <small>Original Records</small>
+            <strong>${originalRecords}</strong>
           </article>
           <article class="cv-lesson-stat">
             <small>Connections</small>
@@ -2921,7 +2921,7 @@
         </div>
 
         ${conceptChips.length ? `
-          <div class="cv-lesson-concepts" role="list" aria-label="Key lesson concepts">
+          <div class="cv-lesson-concepts" role="list" aria-label="Key concepts in this writing">
             ${conceptChips.map(item => `<span class="cv-lesson-concept" role="listitem">${escapeHTML(item)}</span>`).join('')}
           </div>
         ` : ''}

@@ -7,7 +7,7 @@
     {
       id: 'th-havaii-hawaii', num: 'TH·09', readTime: '15 min',
       title: 'Havaiʻi and Hawaiʻi — Names, Kahiki and Ancestral Connection',
-      sources: [T.HENRY, { label: 'Davida Malo, Hawaiian Antiquities, trans. N. B. Emerson (1903), ch. IV', url: 'https://archive.org/details/hawaiianantiquit00malorich', sourceType: 'primary text', sourceConfidence: 'passage verified' }],
+      sources: [T.HENRY, { ref: 'malo-emerson-1903', at: 'ch. IV', label: 'Davida Malo, Hawaiian Antiquities, trans. N. B. Emerson (1903), ch. IV', url: 'https://archive.org/details/hawaiianantiquit00malorich', sourceType: 'primary text', sourceConfidence: 'passage verified' }],
       connections: [{ cultureId: 'kanaka', lessonId: 'pol-paao-pili', axis: 'Genealogy', label: 'Pāʻao & Pilikaʻaiea' }, { cultureId: 'maori', lessonId: 'mi-whakapapa', axis: 'Genealogy', label: 'Whakapapa' }],
       kidVersion: {
         summary: 'The island of Raʻiatea was once called Havaiʻi, a name very close to Hawaiʻi. Old Hawaiian chants talk about a faraway homeland called Kahiki. Families on both sides remember voyages between them.',

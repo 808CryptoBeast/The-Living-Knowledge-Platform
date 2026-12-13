@@ -5,7 +5,7 @@
     {
       id: 'th-voyaging', num: 'TH·06', readTime: '14 min',
       title: 'Vaʻa and the Star Path — Navigation from the Leeward Islands',
-      sources: [T.HENRY, { label: 'D. Kawaharada, The Discovery and Settlement of Polynesia (1999; 2011 update)', url: 'https://archive.hokulea.com/ike/moolelo/discovery_and_settlement.html', sourceType: 'research', sourceConfidence: 'passage verified' }],
+      sources: [T.HENRY, { ref: 'kawaharada-1999', label: 'D. Kawaharada, The Discovery and Settlement of Polynesia (1999; 2011 update)', url: 'https://archive.hokulea.com/ike/moolelo/discovery_and_settlement.html', sourceType: 'research', sourceConfidence: 'passage verified' }],
       connections: [
         { cultureId: 'kanaka', lessonId: 'km-starcompass', axis: 'Navigation', label: 'Hawaiian star compass' },
         { cultureId: 'kanaka', lessonId: 'km-hokuleaa', axis: 'Navigation', label: 'Hōkūleʻa' }

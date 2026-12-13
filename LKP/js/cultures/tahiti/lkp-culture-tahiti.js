@@ -26,6 +26,6 @@
 (function addTahitiLessons() {
   var culture = window._LKP_CULTURES.find(function (c) { return c.id === 'tahiti'; });
   function mod(id) { return culture.modules.find(function (m) { return m.id === id; }); }
-  var HENRY = { label: 'Teuira Henry, Ancient Tahiti (Bishop Museum Bulletin 48, 1928)', url: 'https://archive.org/details/30081001140304', sourceType: 'recorded genealogy', sourceConfidence: 'passage verified' };
+  var HENRY = { ref: 'henry-1928', label: 'Teuira Henry, Ancient Tahiti (Bishop Museum Bulletin 48, 1928)', url: 'https://archive.org/details/30081001140304', sourceType: 'recorded genealogy', sourceConfidence: 'passage verified' };
   window._LKP_TAHITI = { mod: mod, HENRY: HENRY };
 })();
