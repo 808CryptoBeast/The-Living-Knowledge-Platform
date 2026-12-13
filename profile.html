@@ -30,7 +30,7 @@
 
   <link rel="stylesheet" href="LKP/css/lkp-brand.css" />
   <link rel="stylesheet" href="LKP/css/lkp-cursor.css?v=cursor-2" />
-  <link rel="stylesheet" href="LKP/css/profile.css?v=user-profile-4" />
+  <link rel="stylesheet" href="LKP/css/profile.css?v=user-profile-5" />
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
@@ -77,7 +77,7 @@
   <!-- Sign out helper and main profile renderer -->
   <script defer src="LKP/js/lkp-signout.js?v=signout-2"></script>
   <script defer src="LKP/js/lkp-cursor.js?v=cursor-2"></script>
-  <script defer src="LKP/js/profile.js?v=galaxy-cluster-2"></script>
+  <script defer src="LKP/js/profile.js?v=galaxy-explore-3"></script>
 </head>
 
 <body class="profile-page profile-theme-dark profile-is-guest" data-time-phase="night" data-bg-variant="0">
@@ -114,7 +114,7 @@
 
     <nav class="profile-topbar__links" aria-label="Profile navigation">
       <a href="index.html"><i class="fas fa-house"></i> Home</a>
-      <a href="LKP/lessons.html"><i class="fas fa-book-open"></i> Lessons</a>
+      <a href="LKP/lessons.html"><i class="fas fa-book-open"></i> Explore</a>
       <a href="LKP/journal.html"><i class="fas fa-feather"></i> Journal</a>
       <a id="profileAdminNavLink" class="is-hidden" href="LKP/admin.html"><i class="fas fa-user-shield"></i> Admin</a>
 
@@ -257,7 +257,7 @@
         <h3><i class="fas fa-sliders"></i> Interface</h3>
         <div class="profile-settings-list">
           <button type="button" data-settings-action="theme"><span>Theme</span><small>Toggle light or dark mode</small></button>
-          <button type="button" data-settings-action="sync"><span>Sync Passport</span><small>Refresh lessons, Mana, and profile data</small></button>
+          <button type="button" data-settings-action="sync"><span>Sync Passport</span><small>Refresh your reading, saved writings, and profile data</small></button>
           <button type="button" data-settings-action="galaxy"><span>Galaxy View</span><small>Jump to your personal galaxy</small></button>
         </div>
       </section>
@@ -268,7 +268,7 @@
         <div class="profile-settings-list">
           <a href="presentation.html"><span>Open Pitch Deck</span><small>Launch the immersive project presentation for demos and partner conversations.</small></a>
           <a href="LKP/admin.html"><span>Open Admin Dashboard</span><small>Manage lessons, cultures, modules, sources, and galaxy settings.</small></a>
-          <a href="LKP/lessons.html"><span>Review Public Lessons</span><small>Check the learner-facing Cultural Journeys experience.</small></a>
+          <a href="LKP/lessons.html"><span>Review the Reading Space</span><small>Check the public Explore page as readers see it.</small></a>
           <button type="button" data-settings-action="export-nft-metadata"><span>Export NFT Metadata Drafts</span><small>Download metadata v2 JSON for badge, lesson, certificate, and evolution records.</small></button>
           <button type="button" data-settings-action="export-xrpl-claims"><span>Export XRPL-Ready Claims</span><small>Download future-mintable records for module, culture, certificate, and evolution credentials.</small></button>
           <button type="button" data-settings-action="stage-xrpl-wallet"><span>Stage XRPL Wallet</span><small>Record a future XRPL destination address without connecting a wallet yet.</small></button>
@@ -291,7 +291,7 @@
           <button type="button" data-settings-action="clear-local-cache"><span>Clear Local Cache</span><small>Remove this device's cached passport data.</small></button>
         </div>
         <div class="profile-settings-pill-row">
-          <span>Learning records</span>
+          <span>Reading records</span>
           <span>Badge proofs</span>
           <span>Wallet safety</span>
           <span>Data export</span>
@@ -356,7 +356,7 @@
     <!-- Guest CTA banner — shown via CSS when body.profile-is-guest -->
     <div class="profile-guest-cta" role="status" aria-live="polite">
       <i class="fas fa-user-astronaut" aria-hidden="true"></i>
-      <span>Sign in to track your progress and carry your Passport across devices.</span>
+      <span>Sign in to carry your reading, notes, and galaxy across devices.</span>
       <a href="#authPanel" class="profile-guest-cta__btn">Sign In</a>
     </div>
 
@@ -367,7 +367,7 @@
           <span class="profile-card-icon">◈</span>
           <div>
             <h2>Sign In or Create a Profile</h2>
-            <p>Sign in to carry your progress across devices — or create a free Passport to get started.</p>
+            <p>Sign in to carry your reading and private notes across devices, or create a free Passport.</p>
           </div>
         </div>
 
@@ -472,25 +472,24 @@
 
             <div class="profile-stat-grid">
               <div>
+                <strong id="statOpened">0</strong>
+                <span>Opened</span>
+              </div>
+              <div>
                 <strong id="statCompleted">0</strong>
-                <span>Completed</span>
+                <span>Read</span>
               </div>
               <div>
-                <strong id="statMana">0</strong>
-                <span>Mana</span>
+                <strong id="statSaved">0</strong>
+                <span>Saved</span>
               </div>
               <div>
-                <strong id="statLessons">0</strong>
-                <span>Lessons</span>
+                <strong id="statThoughts">0</strong>
+                <span>Thoughts</span>
               </div>
-              <div>
-                <strong id="statProgressMirror">0%</strong>
-                <span>Progress</span>
-              </div>
-              <div id="statStreakWrap" class="profile-streak-stat">
-                <strong id="statStreak">0</strong>
-                <span><i class="fas fa-fire" aria-hidden="true"></i> Day Streak</span>
-              </div>
+              <!-- Kept for scripts that still write to them; not shown. -->
+              <div hidden><strong id="statMana">0</strong><strong id="statLessons">0</strong><strong id="statProgressMirror">0</strong></div>
+              <div id="statStreakWrap" class="profile-streak-stat" hidden><strong id="statStreak">0</strong></div>
             </div>
           </article>
 
@@ -498,17 +497,17 @@
             <div class="profile-galaxy-panel__inner">
               <div class="profile-galaxy-panel__overlay">
                 <span class="profile-eyebrow">The User's Galaxy</span>
-                <h2>A Living Map of Cultural Learning</h2>
+                <h2>A Map of Your Explorations</h2>
                 <p>
-                  Culture planets appear as you begin lessons. Deep learning clears nebulae,
-                  adds moons, rings, stars, and living orbits.
+                  A tradition's planet appears when you open one of its writings. What you read,
+                  save, and think about clears its nebula and adds moons, rings, and stars.
                 </p>
               </div>
 
               <div class="profile-galaxy-chipbar" aria-label="Knowledge galaxy controls">
                 <button id="profileGalaxyResetBtn" type="button">Reset View</button>
                 <button id="profileGalaxyCenterBtn" type="button">Center Galaxy</button>
-                <button id="profileGalaxyOpenFocusedBtn" type="button">Continue Path</button>
+                <button id="profileGalaxyOpenFocusedBtn" type="button">Open Selected</button>
               </div>
 
               <div id="profileGalaxyLoader" class="profile-galaxy-loader" aria-hidden="true">
@@ -523,12 +522,12 @@
                 <button id="profileGalaxyCloseBtn" class="profile-galaxy-selection__close" type="button" aria-label="Close realm preview">×</button>
                 <span id="profileGalaxySelectionKicker" class="profile-galaxy-selection__eyebrow">Focused Culture</span>
                 <h3 id="profileGalaxySelectionTitle">Culture Planet</h3>
-                <p id="profileGalaxySelectionDesc">Select a culture planet to see your progress.</p>
+                <p id="profileGalaxySelectionDesc">Select a planet to see what you have explored there.</p>
                 <div class="profile-galaxy-selection__meta" id="profileGalaxySelectionMeta">
-                  Culture progress will appear here as your galaxy grows.
+                  What you read and save in each tradition shapes its planet.
                 </div>
                 <div class="profile-galaxy-selection__actions">
-                  <a id="profileGalaxySelectionOpen" href="#">Continue Learning</a>
+                  <a id="profileGalaxySelectionOpen" href="#">Open</a>
                   <button id="profileGalaxySelectionCenter" type="button">Center This Planet</button>
                 </div>
               </div>
@@ -536,27 +535,27 @@
           </aside>
         </section>
 
-        <section class="profile-continuation-grid" aria-label="Profile learning continuation">
+        <section class="profile-continuation-grid" aria-label="Where you left off">
           <article class="profile-card profile-continue-card" id="continuePath">
             <div class="profile-card-head">
               <span class="profile-card-icon"><i class="fas fa-location-arrow"></i></span>
               <div>
-                <h2>Continue Journey</h2>
-                <p id="continueKicker">Finding your next learning point...</p>
+                <h2>Where You Left Off</h2>
+                <p id="continueKicker">Finding your place...</p>
               </div>
             </div>
 
             <div class="profile-continue-card__body">
-              <strong id="continueTitle">Loading next lesson...</strong>
-              <span id="continueMeta">Your path will appear here once lesson data is ready.</span>
-              <div class="profile-continue-progress" aria-hidden="true">
+              <strong id="continueTitle">Loading...</strong>
+              <span id="continueMeta">Your place appears here once the writings load.</span>
+              <div class="profile-continue-progress" aria-hidden="true" hidden>
                 <span id="continueProgress"></span>
               </div>
-              <small id="continueBadgeHint">Complete lessons from inside Cultural Journeys to evolve your galaxy.</small>
+              <small id="continueBadgeHint">There is no required order. Follow whatever draws you.</small>
             </div>
 
             <a id="continueAction" class="profile-main-btn" href="LKP/lessons.html">
-              Open Cultural Journeys
+              Open Explore
             </a>
           </article>
 
@@ -565,12 +564,12 @@
               <span class="profile-card-icon"><i class="fas fa-satellite"></i></span>
               <div>
                 <h2>Galaxy Evolution Log</h2>
-                <p>Track how culture planets change as your learning deepens.</p>
+                <p>How your galaxy has grown as you explore.</p>
               </div>
             </div>
 
             <div id="evolutionLogList" class="profile-evolution-log">
-              <div class="profile-note">Start a lesson to awaken your first culture planet.</div>
+              <div class="profile-note">Open any writing and its tradition's planet will appear here.</div>
             </div>
           </article>
         </section>
@@ -580,10 +579,13 @@
             <div class="profile-card-head">
               <span class="profile-card-icon">◈</span>
               <div>
-                <h2>Mana Rewards</h2>
-                <p>Internal learning rewards now. XRPL-ready proof records later.</p>
+                <h2>Mana &amp; Records</h2>
+                <p>Optional. A quiet record of your time here, never a score to raise.</p>
               </div>
             </div>
+
+            <details class="profile-rewards-details">
+              <summary>Show Mana, badges, and records</summary>
 
             <div class="rewards-rank-panel">
               <div class="rewards-rank-orb">
@@ -616,24 +618,24 @@
                 <strong id="rewardXP">0</strong>
                 <span>XP</span>
               </div>
-              <div>
+              <div hidden>
                 <strong id="rewardStreak">0</strong>
                 <span>Streak</span>
               </div>
             </div>
 
-            <button id="rewardCheckInBtn" class="profile-main-btn profile-main-btn--ghost" type="button">
+            <button id="rewardCheckInBtn" class="profile-main-btn profile-main-btn--ghost" type="button" hidden>
               Daily Learning Check-In
             </button>
 
             <div class="rewards-mini-grid">
               <div>
                 <strong id="rewardModules">0</strong>
-                <span>Modules Complete</span>
+                <span>Collections Read</span>
               </div>
               <div>
                 <strong id="rewardCultures">0</strong>
-                <span>Culture Paths</span>
+                <span>Traditions Read</span>
               </div>
               <div>
                 <strong id="rewardClaims">0</strong>
@@ -642,30 +644,31 @@
             </div>
 
             <div class="rewards-section-title">Badges</div>
-            <div id="nextBadgeCard" class="rewards-next-badge">
+            <div id="nextBadgeCard" class="rewards-next-badge" hidden>
               <div class="profile-note">Your next badge will appear once rewards finish loading.</div>
             </div>
             <div id="rewardBadges" class="rewards-badge-grid">
-              <div class="profile-note">Complete your first lesson to earn your first badge.</div>
+              <div class="profile-note">Badges appear here as you explore. None are required.</div>
             </div>
 
             <div class="rewards-section-title">Certificates</div>
             <div id="rewardCertificates" class="rewards-certificate-list">
-              <div class="profile-note">Complete a full module to generate your first certificate record.</div>
+              <div class="profile-note">Records of collections you have read appear here.</div>
             </div>
+            </details>
           </section>
 
           <section class="profile-card profile-reflections-card" id="reflections">
             <div class="profile-card-head">
               <span class="profile-card-icon"><i class="fas fa-feather"></i></span>
               <div>
-                <h2>My Reflections</h2>
-                <p>Recent lesson reflections stay close to your passport as proof of lived study.</p>
+                <h2>My Thoughts</h2>
+                <p>Private thoughts you wrote while reading. Only you can see them.</p>
               </div>
             </div>
 
             <div id="reflectionPreviewList" class="profile-reflection-list">
-              <div class="profile-note">Write reflections inside lessons and your latest entries will appear here.</div>
+              <div class="profile-note">When a question stays with you while reading, anything you write appears here.</div>
             </div>
           </section>
 
@@ -674,7 +677,7 @@
               <span class="profile-card-icon">⬡</span>
               <div>
                 <h2>Connected Knowledge Realms</h2>
-                <p>Move between the main learning platform and connected ecosystem sections.</p>
+                <p>Move between the main platform and its connected realms.</p>
               </div>
             </div>
 
@@ -775,8 +778,8 @@
 
               <a href="LKP/lessons.html" class="profile-admin-card">
                 <i class="fas fa-book-open"></i>
-                <strong>Cultural Journeys</strong>
-                <span>Jump into the public lesson flow to show cultures, source study, and progress.</span>
+                <strong>Explore</strong>
+                <span>Open the public reading space: writings, sources, and connections.</span>
               </a>
             </div>
           </section>
@@ -786,25 +789,25 @@
           <div class="profile-card-head">
             <span class="profile-card-icon">🌌</span>
             <div>
-              <h2 id="pathTitle">Learning Path</h2>
-              <p id="pathIntro">Filter lessons and continue learning. Completion happens inside each lesson after study.</p>
+              <h2 id="pathTitle">All Writings</h2>
+              <p id="pathIntro">Search everything shared here and return to anything you have opened.</p>
             </div>
           </div>
 
           <div class="profile-filter-row">
-            <input id="lessonSearch" name="lessonSearch" type="search" placeholder="Search lessons..." />
+            <input id="lessonSearch" name="lessonSearch" type="search" placeholder="Search writings..." />
             <select id="lessonCultureFilter" name="lessonCultureFilter">
               <option value="all">All Cultures</option>
             </select>
             <select id="lessonStatusFilter" name="lessonStatusFilter">
-              <option value="all">All Status</option>
-              <option value="completed">Completed</option>
-              <option value="open">Open</option>
+              <option value="all">Everything</option>
+              <option value="completed">Read</option>
+              <option value="open">Not yet read</option>
             </select>
           </div>
 
           <div id="lessonPathList" class="profile-lesson-path">
-            <div class="profile-note">Loading lesson path...</div>
+            <div class="profile-note">Loading writings...</div>
           </div>
         </section>
 

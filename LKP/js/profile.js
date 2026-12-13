@@ -1202,7 +1202,7 @@
           color: (CULTURE_PLANET_COLORS[lesson.cultureId] || {}).color || lesson.cultureColor || themeColor(lesson.cultureTheme),
           secondaryColor: (CULTURE_PLANET_COLORS[lesson.cultureId] || {}).secondaryColor || '#f0c96a',
           paletteName: 'Young culture planet',
-          desc: 'A culture path waiting to be awakened by learning.',
+          desc: 'A tradition waiting to be explored.',
           href: buildLessonUrl(lesson),
           lessons: [],
           startedLessons: [],
@@ -1264,8 +1264,8 @@
           hasCompanion: level >= 5,
           nebulaOpacity: level === 1 ? 0.32 : Math.max(0.06, 0.28 - level * 0.05),
           atmosphere: 0.18 + level * 0.07,
-          paletteName: `${completedCount}/${total} lessons complete`,
-          desc: `${startedCount || completedCount ? 'Learning has begun.' : 'Not started yet.'} ${completedCount}/${total} lessons complete.`,
+          paletteName: `${completedCount} of ${total} writings read`,
+          desc: `${startedCount || completedCount ? 'You have begun exploring here.' : 'Not yet explored.'} ${completedCount} of ${total} writings read.`,
           href: buildLessonUrl(item.nextLesson || item.lessons[0])
         };
       })
@@ -2083,7 +2083,7 @@
     const lesson = state.lessons.find(item => item.id === lessonId);
     const target = lesson?.lessonUrl || (lesson ? buildLessonUrl(lesson) : 'LKP/lessons.html');
 
-    showToast('Open the lesson and progress through the content to earn completion.');
+    showToast('Opening the writing. You can mark it as read whenever you choose.');
     window.location.href = target;
     return;
 
@@ -2254,8 +2254,26 @@
 
     setText('#statCompleted', completed.length);
     setText('#statMana', state.mana);
+
+    // Exploration, not performance: what has been opened, saved and thought about.
+    const openedIds = getStartedLessons();
+    const knownIds = new Set((state.lessons || []).map(item => item.id));
+    const savedIds = readJSON('lkp_bookmarks_v1', []);
+    const thoughtMap = readJSON(REFLECTIONS_KEY, {});
+    const thoughtCount = Object.values(thoughtMap || {}).filter(entry =>
+      entry && Object.values(entry).some(value => String(value || '').trim())
+    ).length;
+    const realmsOpened = new Set(
+      (state.lessons || []).filter(item => openedIds.includes(item.id)).map(item => item.cultureId)
+    );
+    const realmTotal = new Set((state.lessons || []).map(item => item.cultureId)).size;
+    setText('#statOpened', openedIds.filter(id => knownIds.has(id)).length);
+    setText('#statSaved', Array.isArray(savedIds) ? savedIds.length : 0);
+    setText('#statThoughts', thoughtCount);
     setText('#statLessons', totalLessons);
-    setText('#statProgress', `${progress}%`);
+    // The ring shows how many traditions have been visited, not a completion percentage.
+    setText('#statProgress', realmTotal ? `${realmsOpened.size}/${realmTotal}` : '0');
+    const ringShare = realmTotal ? Math.round((realmsOpened.size / realmTotal) * 100) : 0;
     setText('#statProgressMirror', `${progress}%`);
 
     try {
@@ -2274,12 +2292,12 @@
       setText('#statStreak', 0);
     }
 
-    setText('#pathTitle', state.user ? 'Learning Path' : 'Cultures & Lessons');
+    setText('#pathTitle', 'All Writings');
     setText(
       '#pathIntro',
       state.user
-        ? 'Filter lessons and continue learning. Completion happens inside each lesson after study.'
-        : 'Browse the living lesson map as a guest. Open a culture path when you are ready to begin.'
+        ? 'Search everything shared here and return to anything you have opened.'
+        : 'Browse everything shared here as a guest. Open whatever draws you.'
     );
 
     const ring = $('#passportRingProgress');
@@ -2287,7 +2305,7 @@
     if (ring) {
       const circumference = 314;
       ring.style.strokeDashoffset = String(
-        circumference - (circumference * progress) / 100
+        circumference - (circumference * ringShare) / 100
       );
     }
 
@@ -2393,7 +2411,7 @@
               ${escapeHTML(badge.name)}
             </span>
           `).join('')
-        : `<div class="profile-note">Complete your first lesson to earn your first badge.</div>`
+        : `<div class="profile-note">Badges appear here as you explore. None are required.</div>`
     );
 
     const certificates = summary.certificates || [];
@@ -2407,7 +2425,7 @@
               <span>${escapeHTML(cert.subtitle || cert.type || 'Certificate')} \u00b7 XRPL-ready future record</span>
             </div>
           `).join('')
-        : `<div class="profile-note">Complete a full module to generate your first certificate record.</div>`
+        : `<div class="profile-note">Records of collections you have read appear here.</div>`
     );
   }
 
@@ -2449,7 +2467,7 @@
     if (lastLesson && !completedSet.has(lastLesson.id)) {
       return {
         lesson: lastLesson,
-        reason: 'Resume where you left off'
+        reason: 'Where you left off'
       };
     }
 
@@ -2457,7 +2475,7 @@
     if (startedOpen) {
       return {
         lesson: startedOpen,
-        reason: 'Continue an active path'
+        reason: 'Opened, not yet finished'
       };
     }
 
@@ -2465,13 +2483,13 @@
     if (nextOpen) {
       return {
         lesson: nextOpen,
-        reason: completedSet.size ? 'Next open lesson' : 'Start your first lesson'
+        reason: completedSet.size ? 'Something you have not read yet' : 'A place to begin, if you like'
       };
     }
 
     return {
       lesson: lessons[0],
-      reason: 'All current lessons complete',
+      reason: 'You have read everything shared so far',
       completedAll: true
     };
   }
@@ -2485,13 +2503,13 @@
     const progress = total ? Math.round((completed / total) * 100) : 0;
 
     if (!result?.lesson) {
-      setText('#continueKicker', 'Cultural Journeys are loading');
-      setText('#continueTitle', 'Open the lesson library');
-      setText('#continueMeta', 'Your next lesson appears here after the lesson data finishes loading.');
-      setText('#continueBadgeHint', 'Profile progress, badges, and galaxy evolution will activate after study begins.');
+      setText('#continueKicker', 'The writings are loading');
+      setText('#continueTitle', 'Open Explore');
+      setText('#continueMeta', 'Your place appears here once the writings load.');
+      setText('#continueBadgeHint', 'There is no required order. Follow whatever draws you.');
       if (action) {
         action.href = 'LKP/lessons.html';
-        action.textContent = 'Open Cultural Journeys';
+        action.textContent = 'Open Explore';
       }
       if (progressBar) progressBar.style.width = '0%';
       return;
@@ -2501,21 +2519,21 @@
     const lessonUrl = lesson.lessonUrl || buildLessonUrl(lesson);
 
     setText('#continueKicker', result.reason);
-    setText('#continueTitle', result.completedAll ? 'Review completed journeys' : lesson.title);
+    setText('#continueTitle', result.completedAll ? 'Return to anything you have read' : lesson.title);
     setText(
       '#continueMeta',
-      `${lesson.cultureName || 'Culture'} · ${lesson.moduleTitle || 'Module'} · ${lesson.readTime || 'Lesson'}`
+      `${lesson.cultureName || 'Culture'} · ${lesson.moduleTitle || 'Collection'} · ${lesson.readTime || 'Writing'}`
     );
     setText(
       '#continueBadgeHint',
       result.completedAll
-        ? 'New cultures and modules will create the next planet evolution path.'
-        : `${completed}/${total} lessons complete · finish lessons inside Cultural Journeys to earn badges.`
+        ? 'New writings will appear here as they are shared.'
+        : 'There is no required order. Follow whatever draws you.'
     );
 
     if (action) {
       action.href = result.completedAll ? 'LKP/lessons.html' : lessonUrl;
-      action.textContent = result.completedAll ? 'Review Journeys' : 'Continue Lesson';
+      action.textContent = result.completedAll ? 'Open Explore' : 'Continue Reading';
     }
 
     if (progressBar) progressBar.style.width = `${progress}%`;
@@ -2556,7 +2574,7 @@
     if (!items.length) {
       setHTML(
         '#evolutionLogList',
-        `<div class="profile-note">Start a lesson and your first culture planet will appear here.</div>`
+        `<div class="profile-note">Open any writing and its tradition's planet will appear here.</div>`
       );
       return;
     }
@@ -2600,7 +2618,7 @@
           promptIndex,
           text,
           lessonTitle: lesson?.title || lessonId,
-          cultureName: lesson?.cultureName || 'Cultural Journey',
+          cultureName: lesson?.cultureName || 'Writing',
           lessonUrl: lesson?.lessonUrl || (lesson ? buildLessonUrl(lesson) : 'LKP/lessons.html')
         });
       });
@@ -2611,7 +2629,7 @@
     if (!latest.length) {
       setHTML(
         '#reflectionPreviewList',
-        `<div class="profile-note">Write reflections inside lessons and your latest entries will appear here.</div>`
+        `<div class="profile-note">When a question stays with you while reading, anything you write appears here.</div>`
       );
       return;
     }
@@ -2797,14 +2815,14 @@
 
           <a class="lesson-row__body" href="${escapeHTML(lesson.lessonUrl || buildLessonUrl(lesson))}">
             <strong>${completed ? '\u2705 ' : ''}${escapeHTML(lesson.title)}</strong>
-            <small>${escapeHTML(lesson.cultureName)} \u00b7 ${escapeHTML(lesson.moduleTitle)} \u00b7 ${escapeHTML(lesson.readTime || 'Lesson')}</small>
+            <small>${escapeHTML(lesson.cultureName)} \u00b7 ${escapeHTML(lesson.moduleTitle)} \u00b7 ${escapeHTML(lesson.readTime || 'Writing')}</small>
           </a>
 
           <span
             class="lesson-row__status ${completed ? 'is-done' : ''}"
-            title="${completed ? 'Completed through the lesson experience.' : 'Open the lesson to complete it.'}"
+            title="${completed ? 'You marked this as read.' : 'Not yet read.'}"
           >
-            ${completed ? 'Completed' : 'In Lesson'}
+            ${completed ? 'Read' : 'Open'}
           </span>
 
           <a class="lesson-row__open" href="${escapeHTML(lesson.lessonUrl || buildLessonUrl(lesson))}">\u2192</a>
@@ -3958,7 +3976,7 @@
       const progress = Number(node.item.progress || 0);
 
       const progressLine = node.item.totalLessons
-        ? `<small>${progress}% complete · ${node.item.completedCount}/${node.item.totalLessons} lessons</small>`
+        ? `<small>${node.item.completedCount} of ${node.item.totalLessons} writings read</small>`
         : node.item.readPct > 0 && node.item.readPct < 100
           ? `<small>${node.item.readPct}% read</small>`
           : '';
@@ -4028,7 +4046,7 @@
     const node = state.three.activeNode || state.three.hoveredNode;
 
     if (!node?.item?.href) {
-      showToast('Double-click a star to open its lesson.');
+      showToast('Double-click a star to open its writing.');
       return;
     }
 
@@ -4054,11 +4072,11 @@
       setText('#profileGalaxySelectionKicker', 'The User\'s Galaxy');
       setText('#profileGalaxySelectionTitle', node.item.name);
       setText('#profileGalaxySelectionDesc', node.item.desc);
-      setHTML('#profileGalaxySelectionMeta', '<strong>No culture planets yet</strong><span>Start any lesson and its culture planet will appear here.</span>');
+      setHTML('#profileGalaxySelectionMeta', '<strong>No planets yet</strong><span>Open any writing and its tradition\'s planet will appear here.</span>');
       const openLink = $('#profileGalaxySelectionOpen');
       if (openLink) {
         openLink.href = node.item.href || 'LKP/lessons.html';
-        openLink.textContent = 'Start a Lesson';
+        openLink.textContent = 'Open Explore';
       }
       panel.style.borderColor = hexToRgba(node.item.color, 0.42);
       panel.classList.add('is-visible');
@@ -4068,16 +4086,16 @@
 
     /* ── Lesson star node ── */
     if (node.isLessonStar) {
-      const statusRaw = node.item.desc || '';
-      const isDone    = statusRaw.includes('Complete');
-      const isOn      = statusRaw.includes('In Progress');
+      const status = node.item.status || '';
+      const isDone = status === 'read';
+      const isOn   = status === 'opened';
       const statusBadge = isDone
-        ? '<span style="color:#2ecc87">✓ Complete</span>'
+        ? '<span style="color:#2ecc87">✓ Read</span>'
         : isOn
-          ? '<span style="color:#f0c96a">⟳ In Progress</span>'
-          : '<span style="opacity:0.45">○ Not Started</span>';
+          ? '<span style="color:#f0c96a">◐ Opened</span>'
+          : '<span style="opacity:0.55">○ Not yet opened</span>';
 
-      setText('#profileGalaxySelectionKicker', 'Lesson Star');
+      setText('#profileGalaxySelectionKicker', 'Writing');
       setText('#profileGalaxySelectionTitle', node.item.name);
       setText('#profileGalaxySelectionDesc', node.item.desc.replace(/ — .*$/, ''));
       setHTML('#profileGalaxySelectionMeta', `<strong>${statusBadge}</strong>`);
@@ -4087,7 +4105,7 @@
         openLink.href = node.item.href || '#';
         openLink.removeAttribute('target');
         openLink.removeAttribute('rel');
-        openLink.textContent = isDone ? 'Review Lesson' : isOn ? 'Continue Lesson' : 'Begin Lesson';
+        openLink.textContent = isDone ? 'Read Again' : isOn ? 'Continue Reading' : 'Open Writing';
       }
 
       panel.style.borderColor = hexToRgba(node.item.color, 0.42);
@@ -4508,7 +4526,7 @@
             scene.add(glow);
           }
 
-          const statusLabel = isDone ? '✓ Complete' : isOn ? `⟳ ${readPct}% read` : '○ Not Started';
+          const statusLabel = isDone ? '✓ Read' : isOn ? '◐ Opened' : '○ Not yet opened';
 
           state.three.nodes.push({
             mesh: starMesh, glow, orbitLine,
@@ -4522,6 +4540,7 @@
               desc: `${culture.name} · ${module.title || ''} — ${statusLabel}`,
               href: starMesh.userData.href,
               color: isDone ? primaryColor : isOn ? primaryColor : '#4a4a6a',
+              status: isDone ? 'read' : isOn ? 'opened' : 'unopened',
               readPct
             }
           });

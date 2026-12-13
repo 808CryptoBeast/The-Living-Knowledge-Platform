@@ -2069,14 +2069,14 @@
         <section class="cv-roadmap-panel cv-roadmap-panel--future">
           <div>
             <span class="cv-roadmap-kicker">Future roadmap</span>
-            <h3>Learn-to-earn, anchored in care.</h3>
-            <p>The next reward layer is planned around XRPL: fast, low-friction proof of learning that can support badges, credentials, stewardship quests, and portable learner identity without turning culture into speculation.</p>
+            <h3>Personal records, anchored in care.</h3>
+            <p>A future layer is planned around XRPL: optional, portable records of what a person has explored, with consent and without turning culture into speculation or tokenizing knowledge that is not ours to sell.</p>
           </div>
           <div class="cv-roadmap-future-grid" aria-label="Future platform roadmap">
             <article>
               <i class="fas fa-award"></i>
-              <h4>Mana and credentials</h4>
-              <p>Lessons, reflections, reviews, and community challenges can become visible achievements tied to progress and conduct.</p>
+              <h4>Mana and records</h4>
+              <p>A quiet record of time spent with the writings and sources, kept on your profile. Never required, never a ranking.</p>
             </article>
             <article>
               <i class="fas fa-link"></i>
