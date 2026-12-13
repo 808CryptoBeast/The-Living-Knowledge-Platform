@@ -8,11 +8,11 @@
     content="width=device-width, initial-scale=1.0, viewport-fit=cover"
   />
 
-  <title>LKP Admin Deck | Lesson & Galaxy Manager</title>
+  <title>LKP Admin Deck | Writing & Galaxy Manager</title>
 
   <meta
     name="description"
-    content="The Living Knowledge Platform Admin Deck for managing cultures, modules, lessons, sources, and galaxy settings."
+    content="The Living Knowledge Platform Admin Deck for managing cultures, collections, writings, sources, threads, and galaxy settings."
   />
 
   <meta name="robots" content="noindex, nofollow" />
@@ -74,7 +74,7 @@
   <script defer src="LKP/js/lkp-admin.js?v=admin-signout-1"></script>
 
   <!-- Lesson management workbench (boots after lkp:admin-authed) -->
-  <script defer src="LKP/js/lkp-admin-workbench.js?v=workbench-2"></script>
+  <script defer src="LKP/js/lkp-admin-workbench.js?v=workbench-3"></script>
 </head>
 
 <body class="lkp-admin-page">
@@ -111,7 +111,7 @@
       </a>
       <a href="LKP/lessons.html">
         <i class="fas fa-book-open"></i>
-        Lessons
+        Explore
       </a>
       <a href="profile.html">
         <i class="fas fa-user-astronaut"></i>
@@ -130,9 +130,9 @@
     <section class="admin-hero">
       <div>
         <span class="admin-eyebrow">Ka Paepae 'Ike Ola</span>
-        <h1>Lesson & Galaxy Manager</h1>
+        <h1>Writing & Galaxy Manager</h1>
         <p>
-          Manage cultures as galaxies, modules as orbit rings, lessons as stars,
+          Manage cultures as galaxies, collections (modules) as orbit rings, writings as stars,
           and sources as living references across devices through Supabase.
         </p>
       </div>
@@ -234,12 +234,12 @@
 
         <article class="admin-stat-card">
           <strong id="statLessons">0</strong>
-          <span>Lessons / Stars</span>
+          <span>Writings / Stars</span>
         </article>
 
         <article class="admin-stat-card">
           <strong id="statLiveLessons">0</strong>
-          <span>Live Lessons</span>
+          <span>Live Writings</span>
         </article>
       </section>
 
@@ -259,7 +259,7 @@
         </button>
         <button class="admin-tab" type="button" data-admin-tab="lessons">
           <i class="fas fa-star"></i>
-          Lessons / Stars
+          Writings / Stars
         </button>
         <button class="admin-tab" type="button" data-admin-tab="sources">
           <i class="fas fa-link"></i>
@@ -299,7 +299,7 @@
             <ol class="admin-flow-list">
               <li>Create or edit a culture galaxy.</li>
               <li>Add modules as orbit rings.</li>
-              <li>Add lessons as stars.</li>
+              <li>Add writings as stars.</li>
               <li>Add sources and references.</li>
               <li>Review preview, then set status to live.</li>
             </ol>
@@ -537,15 +537,15 @@
             <div class="admin-card-head">
               <span class="admin-card-icon">⭐</span>
               <div>
-                <h2>Lesson / Star List</h2>
-                <p>Lessons become stars inside module orbit rings.</p>
+                <h2>Writing / Star List</h2>
+                <p>Writings become stars inside the orbit ring of their collection (module).</p>
               </div>
             </div>
 
             <div class="admin-list-toolbar admin-list-toolbar--stack">
               <select id="lessonCultureFilter"></select>
               <select id="lessonModuleFilter"></select>
-              <input id="lessonSearch" type="search" placeholder="Search lessons..." />
+              <input id="lessonSearch" type="search" placeholder="Search writings..." />
               <button id="newLessonBtn" class="admin-small-btn" type="button">New</button>
             </div>
 
@@ -556,7 +556,7 @@
             <div class="admin-card-head">
               <span class="admin-card-icon">✍</span>
               <div>
-                <h2>Lesson Editor</h2>
+                <h2>Writing Editor</h2>
                 <p>Write content, rewards, publish status, and preview.</p>
               </div>
             </div>
@@ -565,7 +565,7 @@
               <div class="admin-form-grid">
                 <label>
                   ID
-                  <input id="lessonId" type="text" placeholder="dogon-lesson-1" />
+                  <input id="lessonId" type="text" placeholder="dg-writing-id" />
                 </label>
 
                 <label>
@@ -580,7 +580,7 @@
 
                 <label>
                   Title
-                  <input id="lessonTitle" type="text" placeholder="Lesson title" />
+                  <input id="lessonTitle" type="text" placeholder="Writing title" />
                 </label>
 
                 <label>
@@ -625,7 +625,7 @@
 
               <label>
                 Prerequisites
-                <input id="lessonPrerequisites" type="text" placeholder="lesson-id-1, lesson-id-2" />
+                <input id="lessonPrerequisites" type="text" placeholder="writing-id-1, writing-id-2 (optional, never required to read)" />
               </label>
 
               <label>
@@ -640,7 +640,7 @@
 
               <label>
                 Content HTML
-                <textarea id="lessonContent" rows="16" placeholder="<p>Lesson content...</p>"></textarea>
+                <textarea id="lessonContent" rows="16" placeholder="<p>Writing content... Use <src ref=&quot;source-id&quot; at=&quot;p. 1&quot;>…</src> to cite a registered source.</p>"></textarea>
               </label>
 
               <div class="admin-actions">
@@ -669,7 +669,7 @@
               <span class="admin-card-icon">🔗</span>
               <div>
                 <h2>Sources</h2>
-                <p>Attach citations and references to lessons.</p>
+                <p>Attach citations and references to writings.</p>
               </div>
             </div>
 
@@ -686,7 +686,7 @@
               <span class="admin-card-icon">✍</span>
               <div>
                 <h2>Source Editor</h2>
-                <p>Add source metadata for lesson verification.</p>
+                <p>Add source metadata so readers can see how each source was used.</p>
               </div>
             </div>
 
@@ -753,7 +753,7 @@
               <span class="admin-card-icon">✨</span>
               <div>
                 <h2>Galaxy Settings List</h2>
-                <p>Visual tuning for cultures, modules, lessons, and platform core.</p>
+                <p>Visual tuning for cultures, collections, writings, and platform core.</p>
               </div>
             </div>
 
@@ -763,7 +763,7 @@
                 <option value="platform">Platform</option>
                 <option value="culture">Culture</option>
                 <option value="module">Module</option>
-                <option value="lesson">Lesson</option>
+                <option value="lesson">Writing</option>
               </select>
               <button id="newGalaxyBtn" class="admin-small-btn" type="button">New</button>
             </div>
@@ -788,7 +788,7 @@
                     <option value="platform">Platform</option>
                     <option value="culture">Culture</option>
                     <option value="module">Module</option>
-                    <option value="lesson">Lesson</option>
+                    <option value="lesson">Writing</option>
                   </select>
                 </label>
 

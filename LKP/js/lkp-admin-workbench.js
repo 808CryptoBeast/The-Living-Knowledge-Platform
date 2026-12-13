@@ -108,8 +108,8 @@
       overviewEl.innerHTML =
         '<div class="admin-overview-item"><span>Cultures</span><strong>' + cultures.length + '</strong></div>' +
         '<div class="admin-overview-item"><span>Modules</span><strong>' + totalModules + '</strong></div>' +
-        '<div class="admin-overview-item"><span>Total Lessons</span><strong>' + totalLessons + '</strong></div>' +
-        '<div class="admin-overview-item"><span>Live Lessons</span><strong>' + liveLessons + '</strong></div>' +
+        '<div class="admin-overview-item"><span>Total Writings</span><strong>' + totalLessons + '</strong></div>' +
+        '<div class="admin-overview-item"><span>Live Writings</span><strong>' + liveLessons + '</strong></div>' +
         '<div class="admin-overview-item"><span>Local Overrides</span><strong>' + patchCount + '</strong></div>';
     }
   }
@@ -222,7 +222,7 @@
     });
 
     if (!rows.length) {
-      el.innerHTML = '<p class="admin-wb-empty">No lessons found.</p>';
+      el.innerHTML = '<p class="admin-wb-empty">No writings found.</p>';
       return;
     }
 
@@ -324,7 +324,7 @@
     }
 
     var id = getVal('lessonId').trim();
-    if (!id) { toast('Lesson ID is required', 'error'); return; }
+    if (!id) { toast('Writing ID is required', 'error'); return; }
 
     var moduleEl = document.getElementById('lessonModule');
     var moduleId = moduleEl ? moduleEl.value : '';
@@ -376,7 +376,7 @@
 
     window.LKPLessonOverrides.upsertLessonPatch(patch);
     window.LKPLessonOverrides.applyAndExpose();
-    toast('Lesson saved as local override', 'success');
+    toast('Writing saved as local override', 'success');
     refresh();
   }
 
@@ -386,13 +386,13 @@
     if (!window.LKPLessonOverrides) { toast('Override engine not loaded', 'error'); return; }
 
     var id = getVal('lessonId').trim();
-    if (!id) { toast('No lesson selected', 'error'); return; }
+    if (!id) { toast('No writing selected', 'error'); return; }
 
     var cultureId = state.lessonCultureId;
     var moduleId = state.lessonModuleId;
     if (!cultureId || !moduleId) { toast('Cannot determine culture/module for deletion', 'error'); return; }
 
-    if (!confirm('Mark "' + id + '" as deleted? This will hide it from the lesson viewer.')) return;
+    if (!confirm('Mark "' + id + '" as deleted? This will hide it from the reading page.')) return;
 
     var patchSet = window.LKPLessonOverrides.readLocalOverrides();
     var existing = patchSet.lessons.find(function (p) { return p.id === id; });
@@ -401,7 +401,7 @@
       Object.assign({}, existing || {}, { id: id, cultureId: cultureId, moduleId: moduleId, status: 'deleted' })
     );
     window.LKPLessonOverrides.applyAndExpose();
-    toast('Lesson marked as deleted', 'success');
+    toast('Writing marked as deleted', 'success');
     clearForm();
     refresh();
   }
@@ -413,7 +413,7 @@
     var contentEl = document.getElementById('adminModalContent');
     if (!overlay || !contentEl) return;
 
-    var title = getVal('lessonTitle') || 'Lesson Preview';
+    var title = getVal('lessonTitle') || 'Writing Preview';
     var lead = getVal('lessonLead');
     var content = getVal('lessonContent');
     var readTime = getVal('lessonReadTime');
@@ -466,7 +466,7 @@
     var normalized = window.LKPLessonOverrides.normalizePatchSet(parsed);
     window.LKPLessonOverrides.writeLocalOverrides(normalized);
     window.LKPLessonOverrides.applyAndExpose();
-    toast('Imported ' + normalized.lessons.length + ' lesson patch' + (normalized.lessons.length === 1 ? '' : 'es'), 'success');
+    toast('Imported ' + normalized.lessons.length + ' writing patch' + (normalized.lessons.length === 1 ? '' : 'es'), 'success');
     refresh();
   }
 
@@ -507,7 +507,7 @@
 
   function handleClearOverrides() {
     if (!window.LKPLessonOverrides) return;
-    if (!confirm('Clear ALL local lesson overrides? This cannot be undone.')) return;
+    if (!confirm('Clear ALL local writing overrides? This cannot be undone.')) return;
     window.LKPLessonOverrides.writeLocalOverrides({
       version: 1,
       updatedAt: new Date().toISOString(),
