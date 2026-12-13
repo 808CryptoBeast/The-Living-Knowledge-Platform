@@ -2627,18 +2627,23 @@
       `
     );
 
+    // Several <reflect> blocks in one writing share one store, so each block
+    // continues the numbering of the one before it instead of restarting at 0.
+    let reflectOffset = 0;
     html = html.replace(
       /<reflect(?:\s+title="([^"]+)")?>([\s\S]*?)<\/reflect>/gi,
       (_match, title, inner) => {
         const prompts = inner.split('\n').map(item => item.trim()).filter(Boolean);
-        return renderReflectionAccordion(prompts, lesson, title);
+        const block = renderReflectionAccordion(prompts, lesson, title, reflectOffset);
+        reflectOffset += prompts.length;
+        return block;
       }
     );
 
     return html;
   }
 
-  function renderReflectionAccordion(prompts, lesson, title) {
+  function renderReflectionAccordion(prompts, lesson, title, startIndex = 0) {
     const existing = state.reflections[lesson.id] || {};
 
     return `
@@ -2655,7 +2660,7 @@
           </p>
 
           <div class="cv-reflection-list">
-            ${prompts.map((prompt, index) => `
+            ${prompts.map((prompt, i) => { const index = startIndex + i; return `
               <label class="cv-reflection-card">
                 <span class="cv-reflection-card__prompt">${escapeHTML(prompt)}</span>
                 <textarea
@@ -2666,10 +2671,10 @@
                   rows="3"
                 >${escapeHTML(existing[index] || '')}</textarea>
               </label>
-            `).join('')}
+            `; }).join('')}
           </div>
 
-          <div class="cv-reflection-status" id="reflectionStatus">
+          <div class="cv-reflection-status" data-reflection-status>
             <i class="fas fa-lock"></i>
             Saved on this device only
           </div>
@@ -2756,7 +2761,7 @@
               `).join('')}
             </div>
 
-            <div class="cv-reflection-status" id="reflectionStatus">
+            <div class="cv-reflection-status" data-reflection-status>
               <i class="fas fa-lock"></i>
               Saved on this device only
             </div>
@@ -2827,7 +2832,7 @@
           );
         }
 
-        const status = document.getElementById('reflectionStatus');
+        const status = textarea.closest('.cv-reflection')?.querySelector('[data-reflection-status]');
 
         if (status) {
           if (window.LKPProfileSync && window.LKPProfileSync.state.user) {
@@ -4119,10 +4124,6 @@
           if (notesHint) {
             notesHint.textContent = detailsEl.open ? 'click to collapse' : 'click to open';
           }
-          const reflectHint = anySummary.querySelector('.cv-reflection__hint');
-          if (reflectHint) {
-            reflectHint.textContent = detailsEl.open ? 'click to collapse' : 'click to open';
-          }
           const arrow = anySummary.querySelector('.cv-objectives__arrow, .cv-lesson-notes__arrow');
           if (arrow) arrow.style.transform = detailsEl.open ? 'rotate(180deg)' : '';
 
@@ -4283,9 +4284,12 @@
         return;
       }
 
-      const modeBtn = event.target.closest('[data-lesson-mode]');
+      // <body> also carries data-lesson-mode, so match only the toggle buttons.
+      // Matching any ancestor made every plain click re-render the writing,
+      // which closed open boxes (e.g. clicking into a reflection textarea).
+      const modeBtn = event.target.closest('button[data-lesson-mode]');
       if (modeBtn) {
-        setLessonMode(modeBtn.dataset.lessonMode);
+        if (modeBtn.dataset.lessonMode !== state.mode) setLessonMode(modeBtn.dataset.lessonMode);
         return;
       }
 
