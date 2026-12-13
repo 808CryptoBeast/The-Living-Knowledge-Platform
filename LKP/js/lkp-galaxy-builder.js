@@ -313,9 +313,37 @@
   }
 
   /**
+   * Thread lines: consecutive stops of each thread in LKP_THREADS, carrying
+   * the relationship kind (ancestry, historical, parallel, interpretation,
+   * meeting) so the galaxy can draw and explain what each line means.
+   * Returns [{ aId, bId, kind, threadId, threadTitle }].
+   */
+  function buildThreadConnections() {
+    const T = window.LKP_THREADS;
+    if (!T || !Array.isArray(T.THREADS)) return [];
+    const lines = [];
+    const seen = new Set();
+    for (const thread of T.THREADS) {
+      const stops = Array.isArray(thread.stops) ? thread.stops : [];
+      for (let i = 1; i < stops.length; i++) {
+        const a = stops[i - 1].lessonId;
+        const b = stops[i].lessonId;
+        const key = [a, b].sort().join('|') + '|' + thread.id;
+        if (!a || !b || a === b || seen.has(key)) continue;
+        seen.add(key);
+        // The line takes the kind of the stop it leads to; the anchor has none.
+        const kind = stops[i].kind === 'anchor' ? stops[i - 1].kind : stops[i].kind;
+        lines.push({ aId: a, bId: b, kind, threadId: thread.id, threadTitle: thread.title });
+      }
+    }
+    return lines;
+  }
+
+  /**
    * Expose to global scope
    */
   window.LKP_GALAXY_BUILDER = {
+    buildThreadConnections,
     hashSeed,
     seededUnit,
     ecosystemPlanetCount,

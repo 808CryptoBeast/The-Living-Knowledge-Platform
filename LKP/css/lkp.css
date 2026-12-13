@@ -957,6 +957,13 @@ body.lkp-mobile-viewer-open { overflow: hidden; }
   background: rgba(143,160,255,0.12);
 }
 
+/* Relationship key: matches THREAD_KIND_COLORS in lkp-three.js */
+.lkp-navmap-territory--ancestry       { border-color: rgba(46,204,135,0.42);  color: #bff3da; background: rgba(46,204,135,0.12); }
+.lkp-navmap-territory--historical     { border-color: rgba(255,217,168,0.45); color: #ffe6c4; background: rgba(255,217,168,0.12); }
+.lkp-navmap-territory--parallel       { border-color: rgba(156,200,255,0.45); color: #cfe3ff; background: rgba(156,200,255,0.12); }
+.lkp-navmap-territory--interpretation { border-color: rgba(199,184,255,0.45); color: #e2d9ff; background: rgba(199,184,255,0.12); }
+.lkp-navmap-territory--meeting        { border-color: rgba(240,201,106,0.45); color: #ffeab0; background: rgba(240,201,106,0.13); }
+
 .lkp-navmap-legend {
   list-style: none;
   display: grid;
@@ -1029,6 +1036,14 @@ body.lkp-mobile-viewer-open { overflow: hidden; }
   color: var(--cyan);
   opacity: 0.70;
   font-style: italic;
+}
+
+.lkp-tip__threads {
+  margin: 2px 0 5px;
+  font-size: 10.5px;
+  line-height: 1.4;
+  color: #ffd9a8;
+  opacity: 0.85;
 }
 
 /* ─── FOOTER ─────────────────────────────────────────────────────────────── */

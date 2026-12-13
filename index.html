@@ -178,7 +178,7 @@
       if (isMobile) {
         window.LKP_LOAD_SHARED_DATA()
           .then(function () {
-            return window.LKP_LOAD_SCRIPT('LKP/js/lkp-galaxy-builder.js?v=cultures-2');
+            return window.LKP_LOAD_SCRIPT('LKP/js/lkp-galaxy-builder.js?v=cultures-3');
           })
           .then(function () {
             return window.LKP_LOAD_SCRIPT('LKP/js/lkp-mobile.js?v=mobile-colors-4');
@@ -209,13 +209,17 @@
         })
         .then(function () {
           // Load galaxy builder after enrichments are applied
-          return window.LKP_LOAD_SCRIPT('LKP/js/lkp-galaxy-builder.js?v=cultures-2');
+          return window.LKP_LOAD_SCRIPT('LKP/js/lkp-galaxy-builder.js?v=cultures-3');
+        })
+        .then(function () {
+          // Threads give the galaxy's lines their meaning
+          return window.LKP_LOAD_SCRIPT('LKP/js/knowledge/lkp-threads.js?v=threads-1');
         })
         .then(function () {
           // Load Three.js app
           var s = document.createElement('script');
           s.type = 'module';
-          s.src = 'LKP/js/lkp-three.js?v=cultures-2';
+          s.src = 'LKP/js/lkp-three.js?v=threads-1';
           document.head.appendChild(s);
         })
         .catch(function (err) {
@@ -845,7 +849,7 @@
                 <ul>
                   <li>Drag with one finger to orbit and pan the sky.</li>
                   <li>Pinch in or out to zoom.</li>
-                  <li>Tap any concept crystal to open its lesson.</li>
+                  <li>Tap any crystal to read its writing.</li>
                   <li>Double tap a concept to zoom into it quickly.</li>
                 </ul>
                 <div class="lkp-mobile-viewer-help__actions">
@@ -861,27 +865,29 @@
             <h2 class="lkp-section-title lkp-navmap-title">The Star Navigation Map</h2>
             <p class="lkp-navmap-intro">
               You are standing at the center of a celestial dome, the same observational vantage
-              used in Hawaiian wayfinding. Each knowledge concept appears as a luminous crystal
-              node positioned in the sky by its cultural constellation.
+              used in Hawaiian wayfinding. Each writing appears as a luminous crystal, gathered
+              into the constellation of the tradition it comes from.
             </p>
             <p class="lkp-navmap-intro">
               The 32-house Hawaiian star compass is rendered below the horizon, echoing the
-              navigation framework that guided Hōkūleʻa across open ocean. Cultural territories
-              are color-coded for orientation: emerald for Kānaka Maoli, gold for Kemet, and
-              violet for the Bridge between them.
+              navigation framework that guided Hōkūleʻa across open ocean. Every line between
+              stars is a relationship, and its colour says what kind. Faint lines in a tradition’s
+              own colour join writings gathered in the same collection.
             </p>
 
-            <div class="lkp-navmap-territories" aria-label="Cultural color legend">
-              <span class="lkp-navmap-territory lkp-navmap-territory--kanaka">Emerald · Kānaka Maoli</span>
-              <span class="lkp-navmap-territory lkp-navmap-territory--kemet">Gold · Kemet</span>
-              <span class="lkp-navmap-territory lkp-navmap-territory--bridge">Violet · Bridge</span>
+            <div class="lkp-navmap-territories" aria-label="What the line colours mean">
+              <span class="lkp-navmap-territory lkp-navmap-territory--ancestry">Green · Shared ancestry</span>
+              <span class="lkp-navmap-territory lkp-navmap-territory--historical">Amber · Recorded contact</span>
+              <span class="lkp-navmap-territory lkp-navmap-territory--parallel">Blue · Independent parallel</span>
+              <span class="lkp-navmap-territory lkp-navmap-territory--interpretation">Violet · Modern interpretation</span>
+              <span class="lkp-navmap-territory lkp-navmap-territory--meeting">Gold · Bridge meeting place</span>
             </div>
 
             <ul class="lkp-navmap-legend" aria-label="Map controls">
               <li><span class="lkp-navmap-bullet">◈</span><span>Drag to rotate the sky; the dome turns around your viewpoint.</span></li>
               <li><span class="lkp-navmap-bullet">◈</span><span>Scroll wheel or pinch to zoom in and out.</span></li>
-              <li><span class="lkp-navmap-bullet">◈</span><span>Hover a crystal node to reveal concept and culture.</span></li>
-              <li><span class="lkp-navmap-bullet">◈</span><span>Click a node to open its lesson (tap on mobile).</span></li>
+              <li><span class="lkp-navmap-bullet">◈</span><span>Hover a crystal to see the writing, its tradition, and the threads it belongs to.</span></li>
+              <li><span class="lkp-navmap-bullet">◈</span><span>Click a crystal to read the writing (tap on mobile).</span></li>
               <li><span class="lkp-navmap-bullet">◈</span><span>Double-click a node to zoom into it (double-tap on mobile).</span></li>
               <li><span class="lkp-navmap-bullet">◈</span><span>Double-click empty sky to return to full-map view.</span></li>
             </ul>

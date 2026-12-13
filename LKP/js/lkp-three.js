@@ -898,21 +898,19 @@ function buildIntraCultureConnections(galaxies) {
     const concepts = Array.isArray(g.concepts) ? g.concepts : [];
     if (concepts.length < 2) return;
 
-    // Chain all lessons in a culture so every node has a same-culture path.
-    for (let i = 0; i < concepts.length - 1; i++) {
-      links.push({ aId: concepts[i].id, bId: concepts[i + 1].id, str: 0.72, type: "intra", cultureId: g.id });
-    }
-
-    // Close the loop for a galaxy-like ring feeling when there are enough nodes.
-    if (concepts.length > 2) {
-      links.push({ aId: concepts[concepts.length - 1].id, bId: concepts[0].id, str: 0.64, type: "intra", cultureId: g.id });
-    }
-
-    // Reinforce a culture hub from the major lesson node to nearby lessons.
-    const hub = concepts.find((c) => c.major) || concepts[0];
-    concepts.forEach((c, idx) => {
-      if (c.id === hub.id || idx % 2 !== 0) return;
-      links.push({ aId: hub.id, bId: c.id, str: 0.50, type: "intra", cultureId: g.id });
+    // Every line should mean something. Within a tradition, writings are
+    // joined only when they belong to the same collection, in the order
+    // they were gathered. Arbitrary rings and hub spokes are not drawn.
+    const byCollection = new Map();
+    concepts.forEach((c) => {
+      if (!c.moduleId) return;
+      if (!byCollection.has(c.moduleId)) byCollection.set(c.moduleId, []);
+      byCollection.get(c.moduleId).push(c);
+    });
+    byCollection.forEach((members) => {
+      for (let i = 0; i < members.length - 1; i++) {
+        links.push({ aId: members[i].id, bId: members[i + 1].id, str: 0.62, type: "intra", cultureId: g.id });
+      }
     });
   });
 
@@ -1422,7 +1420,10 @@ function makeConstellations() {
     const curve = new THREE.CatmullRomCurve3([pA, mid, pB]);
     const colA = new THREE.Color(ca.color);
     const colB = new THREE.Color(cb.color);
-    const colAB = isIntra ? colA.clone() : colA.clone().lerp(colB, 0.5);
+    const kindHex = conn.kind ? THREAD_KIND_COLORS[conn.kind] : null;
+    const colAB = kindHex
+      ? new THREE.Color(kindHex)
+      : isIntra ? colA.clone() : colA.clone().lerp(colB, 0.5);
 
     const baseOpacity = isIntra
       ? (str > 0.7 ? str * (IS_MOBILE ? 0.22 : 0.30) : str * (IS_MOBILE ? 0.16 : 0.22))
@@ -1454,6 +1455,8 @@ function makeConstellations() {
       aId,
       bId,
       isIntra,
+      kind: conn.kind || null,
+      threadTitle: conn.threadTitle || null,
       cultureId: conn.cultureId || null,
       aGalaxyId: ca.galaxyId,
       bGalaxyId: cb.galaxyId,
@@ -1868,6 +1871,28 @@ const CULTURE_LABELS = { kanaka: "K\u0101naka Maoli", kemet: "Kemet", bridge: "T
 const CULTURE_COLORS = { kanaka: "#3cb371", kemet: "#f0c96a", bridge: "#7b88ff" };
 const LESSON_URL     = "LKP/lessons.html#";
 
+/* Relationship colours for thread lines (see LKP/js/knowledge/lkp-threads.js). */
+const THREAD_KIND_COLORS = {
+  ancestry:       0x2ecc87,
+  historical:     0xffd9a8,
+  parallel:       0x9cc8ff,
+  interpretation: 0xc7b8ff,
+  meeting:        0xf0c96a
+};
+
+function openWritingLabel() {
+  return `${IS_MOBILE ? "Tap" : "Click"} to read this writing →`;
+}
+
+/* Names the threads a writing belongs to, so a star says what it connects to. */
+function conceptThreadsHTML(c) {
+  const T = window.LKP_THREADS;
+  if (!T || !c?.lessonId) return "";
+  const threads = T.forLesson(c.lessonId);
+  if (!threads.length) return "";
+  return `<div class="lkp-tip__threads">✦ ${threads.map((t) => t.title).join(" · ")}</div>`;
+}
+
 function syncCultureMapsFromData(cultures) {
   if (!Array.isArray(cultures)) return;
   cultures.forEach((culture) => {
@@ -2032,7 +2057,8 @@ function updateMiniTooltip(e) {
     tooltip.innerHTML = `
       <div class="lkp-tip__title" style="color:${c.hex}">${c.label}</div>
       <div class="lkp-tip__culture" style="color:${CULTURE_COLORS[c.culture] || "#fff"}">◈ ${CULTURE_LABELS[c.culture] || ""}</div>
-      <div class="lkp-tip__action">${IS_MOBILE ? "Tap" : "Click"} to open this lesson →</div>
+      ${conceptThreadsHTML(c)}
+      <div class="lkp-tip__action">${openWritingLabel()}</div>
     `;
     tooltip.classList.remove("hidden");
     tooltip.classList.add("visible");
@@ -2053,6 +2079,7 @@ function updateAuxTooltip(hoverId, actionLabel) {
   tooltip.innerHTML = `
     <div class="lkp-tip__title" style="color:${c.hex}">${c.label}</div>
     <div class="lkp-tip__culture" style="color:${CULTURE_COLORS[c.culture] || "#fff"}">◈ ${CULTURE_LABELS[c.culture] || ""}</div>
+    ${conceptThreadsHTML(c)}
     <div class="lkp-tip__action">${actionLabel}</div>
   `;
   tooltip.classList.remove("hidden");
@@ -2130,13 +2157,13 @@ if (mobileViewerCanvas) {
   mobileViewerCanvas.addEventListener("pointermove", (e) => {
     setMobilePointerFromEvent(e);
     mobileHoveredId = getConceptFromEvent(e, mobileRenderer?.domElement, mobileCamera, mobileRaycaster)?.id || null;
-    updateAuxTooltip(mobileHoveredId, `${IS_MOBILE ? "Tap" : "Click"} to open this lesson →`);
+    updateAuxTooltip(mobileHoveredId, openWritingLabel());
   }, { passive: true });
 
   mobileViewerCanvas.addEventListener("pointerdown", (e) => {
     setMobilePointerFromEvent(e);
     mobileHoveredId = getConceptFromEvent(e, mobileRenderer?.domElement, mobileCamera, mobileRaycaster)?.id || null;
-    updateAuxTooltip(mobileHoveredId, `${IS_MOBILE ? "Tap" : "Click"} to open this lesson →`);
+    updateAuxTooltip(mobileHoveredId, openWritingLabel());
   }, { passive: true });
 
   mobileViewerCanvas.addEventListener("pointerleave", () => {
@@ -2184,7 +2211,8 @@ function updateTooltip() {
     tooltip.innerHTML = `
       <div class="lkp-tip__title" style="color:${c.hex}">${c.label}</div>
       <div class="lkp-tip__culture" style="color:${CULTURE_COLORS[c.culture] || "#fff"}">◈ ${CULTURE_LABELS[c.culture] || ""}</div>
-      <div class="lkp-tip__action">${IS_MOBILE ? "Tap" : "Click"} to study this lesson →</div>
+      ${conceptThreadsHTML(c)}
+      <div class="lkp-tip__action">${openWritingLabel()}</div>
     `;
     tooltip.classList.remove("hidden");
     tooltip.classList.add("visible");
@@ -2577,6 +2605,25 @@ async function init() {
         str,
         type: "cross"
       }));
+
+      // Threads (lkp-threads.js): lines that carry a stated relationship.
+      const threadLines = window.LKP_GALAXY_BUILDER.buildThreadConnections
+        ? window.LKP_GALAXY_BUILDER.buildThreadConnections()
+        : [];
+      const crossByKey = new Map(crossConnections.map((c) => [[c.aId, c.bId].sort().join("|"), c]));
+      threadLines.forEach((t) => {
+        const key = [t.aId, t.bId].sort().join("|");
+        const existing = crossByKey.get(key);
+        if (existing) {
+          existing.kind = existing.kind || t.kind;
+          existing.threadTitle = existing.threadTitle || t.threadTitle;
+          existing.str = Math.max(existing.str || 0.5, 0.8);
+        } else {
+          const line = { aId: t.aId, bId: t.bId, str: 0.8, type: "thread", kind: t.kind, threadTitle: t.threadTitle };
+          crossByKey.set(key, line);
+          crossConnections.push(line);
+        }
+      });
 
       CONNECTIONS.push(...intraConnections, ...crossConnections);
       debugLog('[LKP Three] Generated', intraConnections.length, 'intra-culture and', crossConnections.length, 'cross-culture connections');
