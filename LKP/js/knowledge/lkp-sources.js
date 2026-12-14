@@ -118,6 +118,82 @@
       review: 'verified',
       note: 'The Porapora genealogy (pp. 262–264) is credited to Mrs. Charlotte Platt (n. 21). Pages 95, 98 and 102 document the historical names Havaiʻi, Uporu and Vavau.'
     },
+    'beckwith-1951': {
+      author: 'Martha Warren Beckwith (editor, translator)',
+      short: 'Beckwith 1951',
+      title: 'The Kumulipo: A Hawaiian Creation Chant',
+      date: '1951',
+      edition: 'University of Chicago Press. Consulted through the line-by-line Hawaiian and English interlinear by David Stampe, University of Hawaiʻi Linguistics.',
+      kind: 'oral-tradition',
+      language: 'Hawaiian text with English translation',
+      urls: [
+        { label: 'Interlinear text (D. Stampe, UH Linguistics)', href: 'http://www.ling.hawaii.edu/faculty/stampe/Oral-Lit/Hawaiian/Kumulipo/' },
+        { label: 'Sacred-texts edition', href: 'https://sacred-texts.com/book/the-kumulipo-a-hawaiian-creation-chant/hawaiian-version-of-the-chant' }
+      ],
+      access: 'The Hawaiian chant belongs to its people. Beckwith’s translation is quoted only briefly, with attribution.',
+      review: 'verified',
+      note: 'Lines 1–60, 121–192, 272–296, 377–403, 480, 538, 565, 594–672, 1531, 1544 and 2093–2102 were read in the interlinear text; the 2,102 lines, the sixteen wā and the closing refrain of each wā were confirmed. Spelling follows Beckwith; the ʻokina is printed as in modern usage. Beckwith’s English is hers, and is labelled as hers.'
+    },
+    'liliuokalani-1897': {
+      author: 'Liliʻuokalani (translator)',
+      short: 'Liliʻuokalani 1897',
+      title: 'An Account of the Creation of the World According to Hawaiian Tradition',
+      date: '1897',
+      kind: 'historical-testimony',
+      language: 'English translation of the Kumulipo',
+      urls: [],
+      access: 'Public domain.',
+      review: 'not-consulted',
+      note: 'The Queen’s translation, made in the years after the overthrow. Not yet read here: none of her wording is quoted on this platform until it can be checked against the printed text.'
+    },
+    'kalakaua-1889': {
+      author: 'Kalākaua (publisher of the Hawaiian text)',
+      short: 'Kalākaua 1889',
+      title: 'Kumulipo (printed Hawaiian text)',
+      date: '1889',
+      kind: 'oral-tradition',
+      urls: [],
+      access: 'Public domain.',
+      review: 'not-consulted',
+      note: 'The first printing of the chant in Hawaiian. Not yet consulted here.'
+    },
+    'johnson-1981': {
+      author: 'Rubellite Kawena Johnson',
+      short: 'Johnson 1981',
+      title: 'Kumulipo: The Hawaiian Hymn of Creation, Vol. 1',
+      date: '1981',
+      kind: 'scholarly-interpretation',
+      language: 'English, with Hawaiian text',
+      urls: [],
+      access: 'In print and in libraries.',
+      review: 'not-consulted',
+      note: 'A study of the chant by a Hawaiian scholar. Not yet read here; nothing is attributed to it until it is.'
+    },
+    'pukui-elbert-1986': {
+      author: 'Mary Kawena Pukui and Samuel H. Elbert',
+      short: 'Pukui & Elbert',
+      title: 'Hawaiian Dictionary (revised and enlarged edition)',
+      date: '1986',
+      kind: 'scholarly-interpretation',
+      language: 'Hawaiian and English',
+      urls: [{ label: 'Wehewehe Wikiwiki (online dictionaries)', href: 'https://wehewehe.org/' }],
+      access: 'Searchable online.',
+      review: 'not-consulted',
+      note: 'The standard dictionary. Not yet consulted for this writing: the word readings on the Kumulipo page come from the chant’s own usage and Beckwith’s translations.'
+    },
+    'planck-2018': {
+      author: 'Planck Collaboration',
+      short: 'Planck 2018',
+      title: 'Planck 2018 results. VI. Cosmological parameters',
+      date: '2020',
+      edition: 'Astronomy & Astrophysics 641, A6 (2020). arXiv:1807.06209.',
+      kind: 'scientific',
+      language: 'English',
+      urls: [{ label: 'arXiv:1807.06209', href: 'https://arxiv.org/abs/1807.06209' }],
+      access: 'Open access.',
+      review: 'not-consulted',
+      note: 'The measurement behind the age of about 13.8 billion years. Cited for that figure; the paper has not been read in full here.'
+    },
     'kawaharada-1999': {
       author: 'Dennis Kawaharada',
       title: 'The Discovery and Settlement of Polynesia (with 2011 update notes)',

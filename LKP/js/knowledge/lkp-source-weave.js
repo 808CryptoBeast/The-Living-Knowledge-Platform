@@ -20,7 +20,7 @@
   var LAYERS = {
     record:  { label: 'Original records and testimony', note: 'Chant, genealogy, and the writing of knowledge holders and eyewitnesses.' },
     scholar: { label: 'Scholarly interpretation',       note: 'Arguments researchers have built from the records.' },
-    science: { label: 'Archaeology and science',        note: 'Excavation, dating, and material evidence.' },
+    science: { label: 'Archaeology and science',        note: 'Excavation, dating, measurement and experiment.' },
     archive: { label: 'Archives and collections',       note: 'Where the original documents are held.' },
     other:   { label: 'Further reading',                note: '' }
   };
@@ -33,6 +33,7 @@
     'scholarly-interpretation': 'scholar',
     'proposed-identification': 'scholar',
     'archaeological': 'science',
+    'scientific': 'science',
     'repository': 'archive'
   };
 

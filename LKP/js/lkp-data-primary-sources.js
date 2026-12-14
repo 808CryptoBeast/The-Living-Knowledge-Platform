@@ -39,18 +39,22 @@
     'km-kumulipo': {
       /* ── Content additions injected BEFORE existing content ── */
       contentPrefix: `
-<chant lang="ʻŌlelo Hawaiʻi" title="Kumulipo — Opening of Wā 1 (lines 1–8)">
+<chant lang="ʻŌlelo Hawaiʻi" title="Ka Wā Akahi, the opening (lines 1–12)">
 O ke au i kahuli wela ka honua
 O ke au i kahuli lole ka lani
-O ke au i kuka'iaka ka lā
-E ho'omalamalama i ka malama
-O ke au i mālamalama ka mahina
+O ke au i kukaʻiaka ka la
+E hoʻomalamalama i ka malama
+O ke au o Makaliʻi ka po
+O ka walewale hoʻokumu honua ia
+O ke kumu o ka lipo, i lipo ai
+O ke kumu o ka Po, i po ai
 O ka lipolipo, o ka lipolipo
-O ka lipolipo o ka lā
-O ka lipolipo o ka pō
+O ka lipo o ka la, o ka lipo o ka po
+Po wale hoʻi
+Hanau ka po
 </chant>
 
-<primary-source cite="Queen Lili'uokalani, translation, 1897" date="ca. 1700 CE original / 1897 translation">
+<primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 1–12">
 At the time when the earth became hot
 At the time when the heavens turned about
 At the time when the sun was darkened
@@ -59,32 +63,17 @@ The time of the rise of the Pleiades
 The slime, this was the source of the earth
 The source of the darkness that made darkness
 The source of the night that made night
+The intense darkness, the deep darkness
+Darkness of the sun, darkness of the night
+Nothing but night
+The night gave birth
 </primary-source>
 
-<callout type="gold">The opening does not begin with light. It begins with heat — kaʻau — and with turning. Creation is motion before it is form. This alone separates Hawaiian cosmology from many Western creation narratives that privilege light over dark, order over chaos.</callout>
+<p class="cv-source-note">Hawaiian text and English as printed in <src ref="beckwith-1951" at="lines 1–12">Beckwith’s 1951 edition</src>. The English is Beckwith’s. Queen Liliʻuokalani made her own translation, published in 1897; it is not quoted here until it can be read in print.</p>
 `,
 
       /* ── Content additions injected AFTER existing content ── */
       contentSuffix: `
-<chant lang="ʻŌlelo Hawaiʻi" title="Kumulipo — First Pairing (Wā 1, lines 9–12)">
-Hānau ka po uhe'e i ka wai
-He kai ka lipo i ka lipo
-O ke kiʻowao nui o Kāne
-O ka pōhaku, o ka pōhaka
-</chant>
-
-<primary-source cite="Queen Lili'uokalani, 1897 — on the first life pairing">
-Born was the coral, living in the sea
-The deep coral, the branching coral
-Born was the worm, living in the sea
-Born was the starfish, living in the sea
-</primary-source>
-
-<reflect title="Sitting with the Kumulipo">
-The opening of the Kumulipo begins in darkness — Pō. What does it mean that darkness is the source rather than the absence of something?
-The first life named is koʻa — the coral polyp. Why might the composers begin with the smallest marine organism, not with humans or gods?
-Queen Lili'uokalani translated this chant while under house arrest after the 1893 overthrow of the Hawaiian Kingdom. How does knowing that change how you receive her translation?
-</reflect>
 `,
       kidVersion: {
         story: `Imagine the biggest family tree ever made. But instead of starting with your great-grandparents, it starts with the very first tiny creatures that ever lived in the ocean — coral polyps, no bigger than a grain of rice.\n\nThe Kumulipo is a Hawaiian chant that tells this story. It starts in darkness — Pō — and says that darkness is not empty. It is full of potential, like a seed before it sprouts. From the darkness came heat, and from heat came the first life: koʻa, the coral.\n\nFrom coral came more sea creatures. From sea creatures came plants. From plants came land animals. And from all of that long chain of life came people — including the aliʻi, the Hawaiian chiefs, who were expected to carry that entire responsibility in their bodies.`,

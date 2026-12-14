@@ -1230,84 +1230,173 @@ function buildKumulipoWaSummaryCards() {
               id:       'km-kumulipo',
               num:      'KM·01',
               title:    'The Kumulipo — Sacred Chant of Creation',
-              readTime: '12 min',
+              readTime: '30 min',
               content: `
 <section class="kumu-hero kumu-reveal">
-  <p class="kumu-hero__eyebrow">Kānaka Maoli Sacred Knowledge</p>
+  <p class="kumu-hero__eyebrow">Kānaka Maoli · Moʻokūʻauhau of Creation</p>
   <h2 class="kumu-hero__title">Kumulipo</h2>
-  <p class="kumu-hero__subtitle">A Genealogy of Creation, Life, and Living Knowledge</p>
-  <p class="kumu-hero__lead">2,102 lines. 16 epochs. A complete cosmological genealogy from deep darkness into kuleana. The Kumulipo is the most profound knowledge system in Hawaiian tradition — and your entry point into everything Kānaka Maoli.</p>
+  <p class="kumu-hero__subtitle">A genealogy of existence</p>
+  <p class="kumu-hero__lead">Two thousand one hundred and two lines in sixteen wā. The chant opens in Pō, the deep night, and closes by naming the chiefs of Hawaiʻi Island. Everything between is genealogy: coral, sea creatures, plants, insects, birds, gods and people, each one born.</p>
 </section>
 
-<facts>2,102::Lines in the Chant|16 Wā::Epochs of Unfolding|Pō::Generative Darkness, Not Emptiness|1897::Liliʻuokalani Translation</facts>
+<facts>2,102::Lines in the chant|16::Wā, or sections|306::Times the word hanau, born, is sung|Lono-i-ka-makahiki::The name on its last line</facts>
 
-<section class="kumu-section kumu-reveal">
-  <h4>What Is the Kumulipo?</h4>
-  <p>The Kumulipo is a sacred Kānaka Maoli creation chant, genealogy, cosmology, and living knowledge system. It is a framework of pō, emergence, life, genealogy, ecology, relationship, and kuleana — carrying ancestral intelligence through chant, memory, protocol, and transmission across generations.</p>
-  <p>The Kumulipo is its own complete knowledge system — cosmology, genealogy, ethics, and ecology held together in living form. Modern science offers one lens on origins. The Kumulipo offers a distinct Kānaka Maoli ancestral lens. Where meaningful parallels arise, they can deepen understanding of both — each tradition keeping its own integrity.</p>
-</section>
-
-<section class="kumu-section kumu-reveal">
-  <h4>Pō — The Source Before All Things</h4>
-  <p><strong>Pō</strong> is where the Kumulipo opens. Deep, generative darkness — not void, not absence, but a fertile depth of potential before anything takes visible form. This is the first condition of the universe in Hawaiian thought.</p>
-  <p>The opening line — <strong>"O ke au i kahuli wela ka honua"</strong> — describes heat, turning, and motion within that primordial state. What modern cosmology might loosely compare to the earliest conditions before matter settles into form. From within Pō, the first beings begin to emerge in Wā 1, with <strong>koʻa</strong> — the coral polyp — as the first named life, the first genealogical ancestor in a long chain of becoming.</p>
-  <callout>The Kumulipo traces how coral, sea life, land, animals, and people all arise from the same generative source. Pō is prior. Everything else is emergence.</callout>
-</section>
+<p class="kumu-section__intro">The chant comes first on this page: the Hawaiian, then Beckwith’s English. The readings that follow are this writing’s commentary. Where science enters, each claim says how well established it is. Nothing here asks the chant to prove anything.</p>
 
 <!-- KM_KUMULIPO_SOURCE_INSERT -->
 
 <section class="kumu-section kumu-reveal">
-  <h4>Beyond Royal Lineage</h4>
-  <p>The Kumulipo has historically been used to affirm aliʻi genealogy and chiefly authority. That use is real and important. But it is not the whole meaning of the chant. Its deeper function is broader: preserving a worldview in which creation is genealogical, life is interconnected, and humans emerge within the same relational system as coral, ocean, plants, animals, stars, land, and sky.</p>
-  <p>This makes the Kumulipo a living body of ancestral knowledge, not a narrow political text. It preserves layered insight into origins, ecological relationships, continuity of life, and humanity's place within creation.</p>
+  <h4>The movement of the opening</h4>
+  <p>Before reading any single word, listen to how the twelve lines move. Four lines begin <em>“O ke au”</em>, at the time: the earth turning hot, the heavens turning, the sun darkened, the Pleiades rising. Then the chant stops naming the sky and begins naming sources: <em>walewale</em>, the slime that is the source of the earth; the source of darkness, the source of night. The darkness thickens by repetition, <em>lipolipo, lipolipo</em>, until there is <em>“po wale hoʻi”</em>, nothing but night. And from that point, with no maker named, <em>“Hanau ka po”</em>: the night gave birth (<src ref="beckwith-1951" at="lines 1–12">lines 1–12</src>).</p>
+  <p>The order is turning, then source, then depth, then birth. The chant does not describe a world made. It describes conditions that deepen until they become generative.</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
-  <h4>Four Living Parallels</h4>
-  <p>Hawaiian ancestors embedded deep structural wisdom in the Kumulipo. Modern learners can recognize resonances with contemporary frameworks — and the most meaningful connections are those that open Hawaiian understanding wider rather than translating it into a different vocabulary.</p>
-  <callout type="bridge">Use these as orientation aids, not replacements. The Kumulipo carries its own ancestral logic — where modern parallels appear, they can illuminate Hawaiian meaning without becoming the frame for it.</callout>
-  <div class="kumu-parallel-grid">
-    <article class="kumu-parallel-card">
-      <h5>Ecology</h5>
-      <p>Coral, sea life, plants, animals, land, and people are connected relations within one genealogical system — not isolated species in separate categories. The chant maps living systems through kinship, not taxonomy.</p>
-    </article>
-    <article class="kumu-parallel-card">
-      <h5>Genealogy as Structure</h5>
-      <p>Moʻokūʻauhau — genealogy — is not just lineage record. Human identity emerges inside ancestral and ecological continuity. You belong to creation, not above it. This reorders how identity, land, and responsibility connect.</p>
-    </article>
-    <article class="kumu-parallel-card">
-      <h5>Emergence</h5>
-      <p>Life appears through ordered, relational phases — not instant completion. Each wā establishes conditions for what follows. Creation is process, not event. Order unfolds from depth, not from nothing.</p>
-    </article>
-    <article class="kumu-parallel-card">
-      <h5>Kuleana</h5>
-      <p>Knowledge is never neutral in the Kumulipo. To know creation is to inherit obligation toward balance, stewardship, and right relationship. Wisdom always becomes kuleana — responsibility that must be lived, not just understood.</p>
-    </article>
-  </div>
+  <h4>Seven words, read in the chant’s own voice</h4>
+  <p>Each of these words carries more than one English gloss. The readings below come from how the words are used and translated inside the chant itself, line by line, rather than from a single dictionary definition.</p>
+  <dl class="kumu-words">
+    <dt>Pō</dt>
+    <dd>Night and darkness, and also a parent: <em>“Hanau ka po”</em>, the night gave birth (<src ref="beckwith-1951" at="line 12">line 12</src>). In the second wā two nights are named as a couple, Pō-uliuli the male and Pō-wehiwehi the female, and fish are born to them (<src ref="beckwith-1951" at="lines 134–138">lines 134–138</src>). Later <em>pō</em> names an age: <em>“ke au o ka po kinikini”</em>, the time when people multiplied (<src ref="beckwith-1951" at="line 596">line 596</src>). Pō is condition, ancestor and era at once.</dd>
+    <dt>Au</dt>
+    <dd>Beckwith most often translates it “time”: <em>“O ke au…”</em>, at the time (<src ref="beckwith-1951" at="lines 1–5">lines 1–5</src>); <em>“O lewa ke au”</em>, the time passes (<src ref="beckwith-1951" at="line 121">line 121</src>). Late in the chant the same word is a current of the sea: <em>“Hanau ka ʻino, hanau ke au”</em>, born was rough weather, born the current (<src ref="beckwith-1951" at="line 1531">line 1531</src>). Time in this chant moves the way water moves, and it too is born.</dd>
+    <dt>Kahuli</dt>
+    <dd>The verb of the first two lines, rendered by Beckwith once as “became” (the earth became hot) and once as “turned about” (the heavens turned about) (<src ref="beckwith-1951" at="lines 1–2">lines 1–2</src>). The chant begins with a change of state, not a first thing.</dd>
+    <dt>Kumu</dt>
+    <dd>Source, foundation: <em>“hoʻokumu honua”</em>, the source of the earth; <em>“ke kumu o ka lipo”</em>, the source of the darkness (<src ref="beckwith-1951" at="lines 6–8">lines 6–8</src>). The chant’s own name joins this word to the next.</dd>
+    <dt>Lipo</dt>
+    <dd>Deep darkness. The chant doubles it, <em>lipolipo</em>, and Beckwith gives two English phrases for the doubling: the intense darkness, the deep darkness (<src ref="beckwith-1951" at="line 9">line 9</src>). <em>Kumulipo</em>, the first being born and the name of the whole chant, holds both words: source and depth of darkness (<src ref="beckwith-1951" at="lines 7, 13">lines 7 and 13</src>).</dd>
+    <dt>Hānau</dt>
+    <dd>To be born, to give birth. It is the chant’s engine: the word appears 306 times in Beckwith’s text. Almost nothing in the Kumulipo is made, placed or commanded. It is born, and so it has parents, siblings and descendants.</dd>
+    <dt>Ao</dt>
+    <dd>Day, light. It is absent from the opening. The first seven wā each close with the same refrain, <em>“Po—no”</em>, still it is night (<src ref="beckwith-1951" at="lines 122, 272, 377, 480, 538, 565, 594">e.g. line 122</src>). The eighth wā, in which people are born, closes instead with <em>“Ua ao”</em>, it is day, and so does the ninth (<src ref="beckwith-1951" at="wā 8–9, after lines 643 and 671">end of wā 8 and 9</src>). People are born in the day: <em>“ʻOlohelohe kane hanau i ke ao”</em>, naked was man born in the day (<src ref="beckwith-1951" at="line 633">line 633</src>).</dd>
+  </dl>
+  <p>That last word gives the whole chant its shape. The Kumulipo is not divided simply into nature and people. It is divided into night and day, with the turning point at the birth of human beings.</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
-  <h4>Cross-Cultural Resonance</h4>
-  <p>The Kumulipo can be placed in respectful dialogue with other knowledge systems without collapsing difference. In Kemet thought, Nun names primordial waters before ordered creation. In the Kumulipo, pō and marine emergence hold a related structural role. The resonance is not identity — it is a shared insight that order emerges from primordial depth through distinct ancestral languages and protocols.</p>
-  <twocol left="Wā 1 in Kumulipo" right="Resonance in Kemet">Pō is generative darkness; koʻa marks foundational life; creation unfolds through genealogy and relation.||Nun is primordial depth before ordered form; creation emerges through named principles and cosmic ordering.</twocol>
+  <h4>The first births</h4>
+  <p>The first beings the night brings forth are a pair: <em>Kumulipo</em>, a male, and <em>Poʻele</em>, a female (<src ref="beckwith-1951" at="lines 13–14">lines 13–14</src>). Then the first living creature: <em>“Hanau ka ʻUku-koʻakoʻa, hanau kana, he ʻAkoʻakoʻa, puka”</em>, born was the coral polyp, born was the coral, came forth (<src ref="beckwith-1951" at="line 15">line 15</src>). From the coral the chant moves outward through the reef: the earthworm, the starfish, the sea cucumber, the sea urchins in their kinds, limpets, cowries and shellfish, each born, each with “his child” (<src ref="beckwith-1951" at="lines 16–33">lines 16–33</src>).</p>
+  <p>The smallest builder of the reef stands at the head of the line. Everything that follows, including the chiefs of the last line, descends through a genealogy that began with it.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Sea and land, born as guardians of each other</h4>
+  <p>Then the chant begins a pattern it repeats again and again. A being of the sea is born, and a being of the land is born to guard it.</p>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 34–39">
+Hanau kane ia Waiʻololi, o ka wahine ia Waiʻolola
+Hanau ka Ekaha noho i kai
+Kiaʻi ia e ka Ekahakaha noho i uka
+He po uheʻe i ka wawa
+He nuku, he wai ka ʻai a ka laʻau
+O ke Akua ke komo, ʻaʻoe komo kanaka
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 34–39">
+Born was man for the narrow stream, the woman for the broad stream
+Born was the Ekaha moss living in the sea
+Guarded by the Ekahakaha fern living on land
+Darkness slips into light
+Earth and water are the food of the plant
+The god enters, man can not enter
+  </primary-source>
+  <p>The pairs continue: seagrass guarded by landgrass, sea moss by a taro plant, seaweed by sugarcane (<src ref="beckwith-1951" at="lines 40–60">lines 40–60</src>). In the second wā the fish are paired the same way: the squid, <em>heʻe</em>, guarded by the <em>walaheʻe</em> shrub on land (<src ref="beckwith-1951" at="lines 185–186">lines 185–186</src>); the <em>ʻoʻopu</em> of the sea by the <em>ʻoʻopu</em> of fresh water (<src ref="beckwith-1951" at="lines 191–192">lines 191–192</src>). Often the names echo each other, so that the kinship can be heard in the words themselves.</p>
+  <p>Notice also the line <em>“The god enters, man can not enter.”</em> At this point in the genealogy there are no people yet. The world is already full and already related before humans arrive.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>A genealogy of existence</h4>
+  <p>Many genealogies begin with a founding ancestor. This one begins before any ancestor, with the conditions of existence: heat, turning, slime, depth, night. Human ancestry in the Kumulipo therefore runs back through the coral, the reef creatures, the plants of shore and upland, the fish, the flying things, the crawling things, the pig, the rat and the dog, before it reaches the first human births in the eighth wā.</p>
+  <p>Genealogy here is more than descent. To be placed in a line is to be given relatives, and relatives carry obligations. A chant that makes coral and seaweed into elder kin is also a statement about how people should stand toward them.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>A genealogy that ends in a chief</h4>
+  <p>The same chant that begins with the coral polyp ends by naming the rulers of Hawaiʻi Island. Its final lines give the chiefship to ʻI, with the right to offer human sacrifice and to cut ʻōhiʻa wood for images, and then pass to Ahu-a-ʻI and to Lono-i-ka-makahiki (<src ref="beckwith-1951" at="lines 2098–2102">lines 2098–2102</src>).</p>
+  <chant lang="ʻŌlelo Hawaiʻi" title="The closing lines (2098–2102)">
+O ʻI, ia ʻI ka moku, ka haina kanaka
+Ke kaulana ʻaina i Pakini
+Ka ʻohiʻa ko, ke kuʻina o ka moku o Hawaiʻi
+Ia Ahu, ia Ahu-a-ʻI, ia Lono
+Ia Lono-i-ka-makahiki hoʻi
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 2098–2102">
+ʻI, to ʻI is the chiefship, the right to offer human sacrifice
+The ruler over the land section of Pakini
+With the right to cut down ʻohiʻa wood for images, the protector of the island of Hawaiʻi
+To Ahu, Ahu son of ʻI, to Lono
+To Lono-i-ka-makahiki
+  </primary-source>
+  <p>A chiefly line is given its standing by being placed at the end of everything that has been born since the night. The cosmology and the genealogy are one text. The chief’s authority and the chief’s kinship with the reef come from the same lines, and reading one without the other loses what the chant is doing.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The opening and modern cosmology</h4>
+  <p>Modern cosmology also describes a universe that was not made all at once but changed. <span class="kumu-tier kumu-tier--established">Established</span> The universe was once far hotter and denser than it is now, and it has been expanding and cooling for about 13.8 billion years (<src ref="planck-2018">Planck 2018</src>). For roughly its first 380,000 years it was an opaque plasma that light could not cross. When it cooled enough for atoms to form, light travelled freely; that light is still measured today as the cosmic microwave background. Then followed a long era before the first stars, often called the cosmic dark ages. Stars, galaxies, heavier elements, planets and, much later, life emerged step by step, each stage building on the one before.</p>
+  <p>The resemblance with the chant is in the shape: a beginning in heat and darkness, then a movement in which conditions deepen until something new can be born. Complexity emerges through transformation rather than through a single act.</p>
+  <p>The differences matter just as much. The chant’s opening is not set before the stars: it already has a sun to be darkened, a moon made to shine and the Pleiades rising (<src ref="beckwith-1951" at="lines 3–5">lines 3–5</src>). Its first line speaks of <em>honua</em>, the earth, and its sky is the sky seen from these islands. <span class="kumu-tier kumu-tier--established">Established</span> The Big Bang theory describes how a hot, dense universe evolved; it does not describe a moment of creation from nothing, and physics cannot yet say what, if anything, came “before.”</p>
+  <p>So Pō should not be equated with the quantum vacuum, a singularity, dark matter or dark energy. Each of those has a precise meaning in physics, and Pō has its own meanings in the chant: night, parent, era. What makes the conversation interesting is not that the chant predicted the Big Bang. It did not need to. It is that two very different traditions of thought, watching the world in very different ways, both arrived at a beginning that is a process rather than a thing.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The order of births and the evolutionary record</h4>
+  <p>The chant’s order of life invites comparison with evolutionary biology. Set the two side by side honestly and both the resonances and the differences become visible.</p>
+  <table class="kumu-compare">
+    <thead><tr><th>In the chant</th><th>In the scientific record</th><th>Together</th></tr></thead>
+    <tbody>
+      <tr><td>Slime, <em>walewale</em>, is the source of the earth (line 6)</td><td>The earliest life known was microbial and aquatic, more than 3.5 billion years ago</td><td>A resonance readers often notice; the chant itself names no microbes</td></tr>
+      <tr><td>Coral polyp first, then starfish, sea cucumbers, urchins, shellfish (wā 1)</td><td>Cnidarians, the group that includes corals, are among the early branches of the animal tree; sea stars, urchins and molluscs are known from the Cambrian, over 500 million years ago</td><td>Close in spirit: life first appears in the sea, among simple animals</td></tr>
+      <tr><td>Sea plants and land plants born together as guardian pairs (wā 1)</td><td>Land plants appear around 470 million years ago, after the first fish</td><td>Different: the chant pairs by relationship, not by date</td></tr>
+      <tr><td>Fish, sharks and the porpoise born together in the sea (wā 2, line 138)</td><td>Porpoises are mammals whose ancestors returned to the sea about 50 million years ago</td><td>Different: the chant groups by where beings live and move, not by lineage</td></tr>
+      <tr><td>Insects and birds together, “and flew” (wā 3, lines 286, 296)</td><td>Insects flew more than 300 million years ago; birds appear about 150 million years ago</td><td>Different: grouped by the shared act of flight</td></tr>
+      <tr><td>The sea creeps to land; crawlers, turtles, geckos (wā 4, lines 380–403)</td><td>Turtles are older than birds; animals moved from water to land long before either</td><td>A striking image of sea becoming land, in a different order</td></tr>
+      <tr><td>Pig, rat, dog (wā 5–7), then people (wā 8)</td><td>In Hawaiʻi, pigs, dogs and rats arrived with voyaging people</td><td>A cultural order: the companions of people stand next to people</td></tr>
+    </tbody>
+  </table>
+  <p><span class="kumu-tier kumu-tier--established">Established</span> Evolutionary biology describes branching lineages from common ancestors, shaped by variation, inheritance and natural selection. It has no direction toward humans; people are one twig among millions. The Kumulipo is also a branching genealogy, but its branches lead somewhere on purpose: toward the chiefs whose names close it. One is a description of how lineages diverge; the other is a statement of who is related to whom, and what that relationship asks.</p>
+  <p>What the chant does show, unmistakably, is careful observation: parents and young among shellfish and urchins, fish matched by habitat, plants of the shore matched to plants of the upland, crawling things emerging where sea meets land. Calling it “an ancient Darwin” would flatten both. It is better read as an independent way of ordering the living world, built from close attention and from genealogy.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Relationship, emergence and the physics of the very small</h4>
+  <p>The chant’s own claim is simple and strong: things exist because they are born, and to be born is to be in relationship. Nothing in the Kumulipo stands alone; every being is somebody’s child. Contemporary physics raises questions that sit near this idea. It is worth being exact about which parts are measured, which are proposed, and which are only comparison.</p>
+  <p><span class="kumu-tier kumu-tier--established">Established</span> Quantum mechanics is among the most precisely tested theories in science. A quantum system can be described as a superposition of possibilities, and measurement yields definite outcomes with calculable probabilities. Entangled particles show correlations that no description of each particle alone can explain; these correlations have been confirmed in many experiments. In quantum field theory, the lowest-energy state, the vacuum, is not simply empty: it has measurable effects. Large-scale structure, from atoms to organisms, emerges from these underlying rules without being visible in them.</p>
+  <p><span class="kumu-tier kumu-tier--leading">Leading account, not confirmed</span> Many cosmologists hold that the seeds of galaxies were tiny quantum fluctuations stretched across space by an early burst of expansion called inflation. The pattern of the cosmic microwave background is consistent with this, but inflation itself has not been directly confirmed.</p>
+  <p><span class="kumu-tier kumu-tier--speculative">Speculative</span> Quantum gravity, string theory and quantum cosmology try to describe the earliest moments and the fabric of space and time. None yet has experimental support. Some interpretations of quantum mechanics, such as relational readings, propose that physical properties exist only in relation to other systems. These are philosophical interpretations, debated among physicists.</p>
+  <p><span class="kumu-tier kumu-tier--comparison">Comparison</span> Here the conversation with the chant becomes thoughtful rather than literal. Pō is not a wavefunction, and <em>hānau</em> is not measurement. But both traditions ask how definite things come out of conditions that are not yet things, and both suggest that what something is depends on what it is related to. The chant answers through genealogy; physics answers through mathematics and experiment. Neither needs the other’s vocabulary to be meaningful, and each can sharpen the questions we bring to the other.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Relatives, not resources</h4>
+  <p>The guardian pairs, sea plant and land plant, sea fish and freshwater fish, describe a world held together by relationship. Ecology describes something similar in its own language: ecosystems in which species depend on one another, where reefs shelter fish, where what happens upland reaches the sea through streams, where symbiosis and interdependence are the norm rather than the exception. Coral itself lives in partnership with algae inside its tissues; the first living creature in the chant is, in modern biology, a symbiosis.</p>
+  <p>In Hawaiian thought, relationship brings <em>kuleana</em>, responsibility. To call the reef, the forest and the stream elder kin is to accept obligations toward them, the practice spoken of as <em>mālama ʻāina</em>, caring for the land, and <em>aloha ʻāina</em>, love for the land. A resource can be used up. A relative has to be cared for. The question the chant leaves with a modern reader is what would change if we took that distinction seriously.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>In conversation with other traditions</h4>
+  <p>Night as a beginning appears across the world, but not always for the same reason, and the reason matters.</p>
+  <ul>
+    <li><strong>Shared ancestry.</strong> Tahitian and Māori traditions also begin in pō, and also tell existence as genealogy. These are relatives of the Kumulipo: Polynesian peoples carried these ideas with them as they voyaged, and the likeness is inherited.</li>
+    <li><strong>Independent parallels.</strong> Kemet’s Nun, the dark primordial waters, and the Vedic Nāsadīya hymn, which begins with darkness hidden in darkness, reach toward a similar beginning with no known contact with Hawaiʻi. The likeness here says something about what people everywhere have wondered, not about a shared source.</li>
+    <li><strong>Modern interpretation.</strong> Readings that link the Kumulipo to evolution or to cosmology, including the ones on this page, are interpretations made by modern readers. They belong to the conversation, not to the chant.</li>
+  </ul>
+  <p>The threads below follow each of these, and say which kind of relationship each one is.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>How the chant reached us</h4>
+  <p>The Kumulipo was carried in memory and voice before it was carried on paper. It was later printed in Hawaiian (<src ref="kalakaua-1889">Kalākaua, 1889</src>), translated into English by Queen Liliʻuokalani (<src ref="liliuokalani-1897">Liliʻuokalani, 1897</src>), and edited with a new translation by Martha Warren Beckwith (<src ref="beckwith-1951">Beckwith, 1951</src>). Every English line on this page is Beckwith’s, read through David Stampe’s line-by-line interlinear. Each of those works is a different act of keeping: a king printing his people’s chant, a deposed queen translating it, a scholar editing it for readers who would never hear it chanted.</p>
+  <p>Further study begins with Hawaiian scholarship, above all Rubellite Kawena Johnson’s work on the chant (<src ref="johnson-1981">Johnson, 1981</src>), and with the <em>Hawaiian Dictionary</em> of Pukui and Elbert (<src ref="pukui-elbert-1986">Pukui and Elbert</src>). Neither has yet been read for this page, so neither is quoted.</p>
 </section>
 
 <!-- CV_CREATION_ARC -->
 
-<section class="kumu-section kumu-reveal kumu-section--final">
-  <h4>Why the Kumulipo Matters Today</h4>
-  <p>The Kumulipo is not a simple origin story. It is a living knowledge system that speaks directly to modern questions about identity, ecology, sustainability, ancestry, consciousness, and responsibility. It teaches that creation is relational, life unfolds through genealogy, and knowledge carries kuleana.</p>
-  <p>Humans are part of nature, not above it. Relationship precedes hierarchy. Wisdom must become stewardship. These are not abstract principles — they are the interpretive key that opens everything in Kānaka Maoli cultural learning.</p>
-</section>
-
 <section class="kumu-section kumu-reveal">
-  <h4>Continue the Journey — The 16 Wā</h4>
-  <p class="kumu-section__intro">Each wā has its own dedicated lesson page with specific cultural framing, emergence focus, and modern dialogue. Follow this pathway after reading KM·01.</p>
+  <h4>The sixteen wā</h4>
+  <p class="kumu-section__intro">Each wā has its own writing. Begin wherever you like.</p>
   <ul>
-    <li><a href="#km-wa-01">Wā 1 — Wā o ke Koʻa: Pō, Coral, and Foundational Marine Emergence</a></li>
-    <li><a href="#km-wa-02">Wā 2 — Wā o nā Iʻa: The Great Fish Genealogy</a></li>
+    <li><a href="#km-wa-01">Wā 1 — Wā o ke Koʻa: Pō and Foundational Marine Emergence</a></li>
+    <li><a href="#km-wa-02">Wā 2 — Wā o nā Mea o ke Kai: Sea Multiplicity</a></li>
     <li><a href="#km-wa-03">Wā 3 — Wā o nā Mea Lele: Insects, Birds, and the Flying World</a></li>
-    <li><a href="#km-wa-04">Wā 4 — Wā o nā Mea Kolo: Crawlers — Turtles, Geckos, and Transitional Forms</a></li>
+    <li><a href="#km-wa-04">Wā 4 — Wā o nā Mea Kolo: Small and Transitional Forms</a></li>
     <li><a href="#km-wa-05">Wā 5 — Wā o ka Puaʻa: Pigs and Human Social Diversity</a></li>
     <li><a href="#km-wa-06">Wā 6 — Wā o ka ʻIole: Chiefly Lines, Cultivation, and Rats</a></li>
     <li><a href="#km-wa-07">Wā 7 — Wā o ka ʻĪlio: Dogs, Bats, and Sacred Dread</a></li>
@@ -1319,15 +1408,14 @@ function buildKumulipoWaSummaryCards() {
     <li><a href="#km-wa-13">Wā 13 — Wā o ka Hānau Moʻokūʻauhau: Human Genealogical Emergence</a></li>
     <li><a href="#km-wa-14">Wā 14 — Wā o ka Hoʻonui Hanauna: Expansion of Descendant Lines</a></li>
     <li><a href="#km-wa-15">Wā 15 — Wā o ke Kauoha a me ke Kuleana: Charge and Responsibility</a></li>
-    <li><a href="#km-wa-16">Wā 16 — Wā o ke Ao Kānaka: Human Realm in Light</a></li>
+    <li><a href="#km-wa-16">Wā 16 — Wā o ke Ao Kanaka: Human Realm in Light</a></li>
   </ul>
-  <callout type="bridge">Suggested path: (1) Read KM·01 as cosmological orientation → (2) Move through each dedicated Wā page → (3) Return to KM·01 to integrate the whole sequence.</callout>
 </section>
 
-<reflect title="Reflection Prompts">
-How does understanding darkness as generative change your view of beginnings?
-Where do you see relational thinking in your own community, ecology, or family history?
-What does kuleana look like when humans are understood as part of creation rather than above it?
+<reflect title="Questions to sit with">
+The chant’s first word for the source of everything is night, and its turning point is the coming of day with the birth of people. What changes when a beginning is imagined as darkness rather than light?
+The chant and evolutionary biology both describe life as a family that branches. Where do they agree, where do they differ, and what is each one for?
+If the reef, the stream and the forest are elder relatives, what responsibilities follow, and how would you live them?
 </reflect>
 `
             },
