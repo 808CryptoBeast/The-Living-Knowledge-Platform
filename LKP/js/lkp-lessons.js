@@ -2401,6 +2401,11 @@
 
     html = html.replace(/<objectives>[\s\S]*?<\/objectives>/gi, '');
 
+    // Kumulipo writings reference the canonical chant by line range and read in
+    // three views (writing, chant, connections). Runs before the source weave so
+    // the Connections view can list every <src> the writing cites.
+    if (window.LKPKumulipoReader) html = window.LKPKumulipoReader.transform(html, lesson);
+
     // Sources woven into the reading: <src ref at> doorways and <voice of> layers.
     if (window.LKPSourceWeave) html = window.LKPSourceWeave.transform(html);
 
@@ -3474,6 +3479,7 @@
 
       if (lesson.id === 'km-kumulipo' || lesson.id.startsWith('km-wa-')) {
         initKumulipoExperience(body);
+        if (window.LKPKumulipoReader) window.LKPKumulipoReader.bind(body);
         if (lesson.id === 'km-kumulipo' && window.KUMULIPO_WA_UI && typeof window.KUMULIPO_WA_UI.insert === 'function') {
           window.KUMULIPO_WA_UI.insert(document.getElementById('lessonActionStrip'), state.mode);
         }

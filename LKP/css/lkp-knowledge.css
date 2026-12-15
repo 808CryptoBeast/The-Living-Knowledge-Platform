@@ -341,3 +341,66 @@ body[data-theme="light"] .cv-thread { background: rgba(255, 255, 255, .9); color
 .kumu-wa-whole { margin: 1rem 0 1.6rem; border: 1px solid rgba(240, 201, 106, .25); border-radius: 12px; padding: .4rem 1rem 1rem; }
 .kumu-wa-whole > summary { cursor: pointer; padding: .6rem 0; font-size: .85rem; letter-spacing: .04em; opacity: .85; }
 .kumu-wa-whole .kumu-wa-full-chant { max-height: 70vh; overflow-y: auto; padding-right: .4rem; }
+
+/* ===== Kumulipo reader: three views, passages, chant, connections ===== */
+.kumu-views { position: relative; }
+.kumu-views__tabs { position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(3, 1fr); gap: .25rem; margin: 0 0 2.2rem; padding: .5rem 0; background: linear-gradient(to bottom, rgba(8, 10, 22, .96) 70%, rgba(8, 10, 22, 0)); }
+.kumu-views__tabs button { appearance: none; background: none; border: 0; border-bottom: 2px solid rgba(255, 255, 255, .12); color: inherit; padding: .7rem .4rem .6rem; text-align: left; font: inherit; font-size: .95rem; letter-spacing: .02em; cursor: pointer; opacity: .62; transition: opacity .2s, border-color .2s; }
+.kumu-views__tabs button small { display: block; font-size: .72rem; opacity: .75; margin-top: .15rem; letter-spacing: .03em; }
+.kumu-views__tabs button[aria-selected="true"] { opacity: 1; border-bottom-color: #f0c96a; }
+.kumu-views__tabs button:hover, .kumu-views__tabs button:focus-visible { opacity: 1; }
+.kumu-view { max-width: 46rem; margin: 0 auto; }
+.kumu-view[data-kumu-panel="writing"] p { line-height: 1.85; }
+.kumu-views__back { position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 20; padding: .6rem 1rem; border-radius: 999px; border: 1px solid rgba(240, 201, 106, .5); background: rgba(12, 14, 28, .94); color: #f0c96a; font: inherit; font-size: .85rem; cursor: pointer; box-shadow: 0 6px 24px rgba(0, 0, 0, .4); }
+
+.kumu-passage { margin: 2.2rem 0 2rem; padding: 1.2rem 1.3rem 1rem; border-left: 3px solid rgba(240, 201, 106, .55); background: rgba(255, 255, 255, .025); border-radius: 0 12px 12px 0; transition: box-shadow .4s; }
+.kumu-passage__head { display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; margin-bottom: .9rem; }
+.kumu-passage__range { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; opacity: .6; }
+.kumu-passage__title { font-family: var(--font-display, serif); font-size: 1.15rem; }
+.kumu-passage__cite { margin: .9rem 0 0; font-size: .8rem; opacity: .7; }
+.kumu-passage__goto, .kumu-conn button { appearance: none; background: none; border: 0; padding: 0; color: #f0c96a; font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.kumu-passage.is-target, .kumu-line.is-target { box-shadow: 0 0 0 2px rgba(240, 201, 106, .6); }
+
+.kumu-line { display: grid; grid-template-columns: 2.6rem 1fr; gap: .2rem .8rem; padding: .28rem .2rem; border-radius: 6px; }
+.kumu-line__num { font-size: .7rem; opacity: .45; padding-top: .3rem; font-variant-numeric: tabular-nums; text-align: right; }
+.kumu-line__haw { margin: 0; font-family: var(--font-display, serif); font-size: 1.06rem; line-height: 1.5; }
+.kumu-line__eng { margin: .05rem 0 0; font-size: .9rem; line-height: 1.5; opacity: .72; font-style: italic; }
+.kumu-line__cry { display: block; font-family: var(--font-display, serif); letter-spacing: .2em; color: #f0c96a; margin: .1rem 0; }
+.kumu-line--supplied .kumu-line__haw, .kumu-line--supplied .kumu-line__eng { opacity: .55; }
+.kumu-line__note { margin: .25rem 0 0; font-size: .76rem; opacity: .8; color: #f0b37a; }
+
+.kumu-chant__head h3 { margin: 0 0 .4rem; }
+.kumu-chant__edition { font-size: .82rem; line-height: 1.6; opacity: .72; }
+.kumu-chant__tools { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; align-items: center; margin: 1rem 0 1.4rem; font-size: .82rem; }
+.kumu-chant__tools input { margin-left: .4rem; padding: .35rem .55rem; border-radius: 8px; border: 1px solid rgba(255, 255, 255, .18); background: rgba(255, 255, 255, .04); color: inherit; font: inherit; }
+.kumu-chant__tools input[type="number"] { width: 5.5rem; }
+.kumu-chant__count { opacity: .7; }
+
+.kumu-conn__group { margin: 0 0 2.4rem; }
+.kumu-conn__group h3 { font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; opacity: .7; margin: 0 0 1rem; }
+.kumu-conn__kind { margin: 1.4rem 0 .6rem; font-size: 1rem; }
+.kumu-conn__kind--hawaiian { color: #f0c96a; }
+.kumu-conn__kind--cosmology, .kumu-conn__kind--physics { color: #9cc8ff; }
+.kumu-conn__kind--biology, .kumu-conn__kind--ecology { color: #7fd6a6; }
+.kumu-conn__kind--philosophy { color: #c7b8ff; }
+.kumu-conn__kind--tradition, .kumu-conn__kind--history { color: #f0b37a; }
+.kumu-conn ul, .kumu-conn ol { list-style: none; margin: 0; padding: 0; }
+.kumu-conn li { padding: .55rem 0; border-bottom: 1px solid rgba(255, 255, 255, .07); line-height: 1.6; }
+.kumu-conn li p { margin: .25rem 0 0; font-size: .9rem; opacity: .82; }
+.kumu-conn__passages button { text-decoration: none; text-align: left; color: inherit; }
+.kumu-conn__passages button span { display: inline-block; min-width: 7.5rem; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: #f0c96a; }
+.kumu-conn__at { margin-left: .4rem; font-size: .8rem; }
+.kumu-conn__refs, .kumu-conn__links { margin-top: .3rem; font-size: .8rem; }
+.kumu-conn__ref { display: inline-block; margin: 0 .35rem .2rem 0; padding: .05rem .5rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .16); }
+.kumu-conn__status { font-size: .7rem; padding: .05rem .45rem; border-radius: 999px; border: 1px solid currentColor; opacity: .8; }
+.kumu-conn__status--verified { color: #7fd6a6; }
+.kumu-conn__status--record-only { color: #9cc8ff; }
+.kumu-conn__status--not-consulted, .kumu-conn__status--secondary { color: #f0b37a; }
+
+@media (max-width: 640px) {
+  .kumu-views__tabs button { font-size: .82rem; padding: .6rem .2rem .5rem; }
+  .kumu-views__tabs button small { display: none; }
+  .kumu-passage { padding: 1rem .9rem .9rem; }
+  .kumu-line { grid-template-columns: 2rem 1fr; gap: .1rem .5rem; }
+}
+@media (prefers-reduced-motion: reduce) { .kumu-passage { transition: none; } }
