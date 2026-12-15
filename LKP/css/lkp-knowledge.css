@@ -336,3 +336,8 @@ body[data-theme="light"] .cv-thread { background: rgba(255, 255, 255, .9); color
 .kumu-compare th { font-size: .75rem; text-transform: uppercase; letter-spacing: .06em; opacity: .7; }
 .kumu-compare td:last-child { opacity: .8; font-style: italic; }
 @media (max-width: 640px) { .kumu-compare, .kumu-compare tbody, .kumu-compare tr, .kumu-compare td { display: block; } .kumu-compare thead { display: none; } .kumu-compare tr { padding: .5rem 0; border-bottom: 1px solid rgba(255, 255, 255, .12); } .kumu-compare td { border: 0; padding: .2rem 0; } }
+
+/* Kumulipo wa: the whole chant, collapsible */
+.kumu-wa-whole { margin: 1rem 0 1.6rem; border: 1px solid rgba(240, 201, 106, .25); border-radius: 12px; padding: .4rem 1rem 1rem; }
+.kumu-wa-whole > summary { cursor: pointer; padding: .6rem 0; font-size: .85rem; letter-spacing: .04em; opacity: .85; }
+.kumu-wa-whole .kumu-wa-full-chant { max-height: 70vh; overflow-y: auto; padding-right: .4rem; }
