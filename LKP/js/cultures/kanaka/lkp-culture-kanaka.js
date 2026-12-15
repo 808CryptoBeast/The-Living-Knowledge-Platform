@@ -1693,44 +1693,278 @@ The wā ends full of life and still in night. Where in your own experience has f
               id:       'km-wa-02',
               num:      'KM·W02',
               title:    'Wā 2 — Wā o nā Mea o ke Kai: Sea Multiplicity',
-              readTime: '7 min',
+              readTime: '20 min',
               image:    'assets/images/kumulipo/wa-2.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 2 — The Era of Sea Multiplicity',
-                heroSubtitle: 'Wā o nā Mea o ke Kai · Marine Diversification',
-                heroLead: 'Wā 2 deepens ocean genealogy through multiplicity. Life expands in sequence, relation, and complexity within the marine world.',
-                lines: KUMULIPO_WA_2_LINES,
-                lineTranslations: KUMULIPO_WA_2_TRANSLATIONS,
-                startLine: 123,
-                endLine: 272,
-                narrativeSection: `
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā Elua · Lines 123–272</p>
+  <h2 class="kumu-hero__title">Wā 2 — Two Nights and the Swimming Ones</h2>
+  <p class="kumu-hero__subtitle">Wā o nā Mea o ke Kai · the fish, and their guardians on land</p>
+  <p class="kumu-hero__lead">The second wā is born from two nights, one male and one female. From them come the fish, named in pairs, “in the sea there swimming.” Then the pattern of the first wā returns: each fish of the sea is guarded by a plant or tree of the land. It closes on a sea so full that the land disappears into it, and it is still night.</p>
+</section>
+
+<facts>150::Lines in this wā|29::Lines that end “i ke kai la holo”|15::Fish, each guarded by a being of the land|Po—no::Its last word: still it is night</facts>
+
 <section class="kumu-section kumu-reveal">
-  <h4>When One Becomes Many — The Sea Fills With Kin</h4>
-  <p>Wā 2 takes what Wā 1 began and multiplies it. The ocean, already seeded with koʻa and its first descendants, now fills with named sea life — fish, mollusks, echinoderms — species that Kānaka Maoli fishers and divers knew intimately over generations of direct relationship. But the chant is not a catalog. Each creature appears as a named genealogical member of a living family.</p>
-  <p>The structural move of Wā 2 is <em>patterned abundance</em>. Emergence is not random; it follows sequence. Each new form relates to what came before it. Complexity arrives as relationship becoming denser, richer, more intricate — not as scattered accumulation.</p>
-  <p>For Kānaka Maoli, this is not metaphor. The ocean is literally full of ancestors. The fish in the net is kin. Harvesting from it carries obligation — kuleana — because you are taking from family, not extracting from inventory.</p>
-  <callout>Where Wā 1 established the first life and the first threshold, Wā 2 establishes abundance as genealogical — not property to be owned, but kin to be tended and reciprocated.</callout>
-</section>`,
-                emergence: 'Sea beings multiply and diversify, expanding the living architecture of the ocean.',
-                relationships: 'This wā strengthens oceanic kinship by showing how many forms of life arise through relational unfolding rather than isolated events.',
-                structureRole: 'Wā 2 extends Wā 1 by turning foundational emergence into patterned marine abundance.',
-                deeper: 'Wā 2 functions as a knowledge layer of abundance-with-order. It teaches that complexity is not chaos; it is relationship becoming denser. The Kumulipo encodes life as genealogical interconnection rather than separate categories of species and resource.',
-                parallels: [
-                  {
-                    title: 'Evolution',
-                    body: 'This resonates with evolutionary diversification in aquatic systems, where multiplicity appears through successive emergence.'
-                  },
-                  {
-                    title: 'Biodiversity',
-                    body: 'This parallels modern biodiversity thinking by highlighting variety as strength within a living network.'
-                  },
-                  {
-                    title: 'Complexity Theory',
-                    body: 'This resembles complexity models in which interacting forms produce layered ecological structure over time.'
-                  }
-                ],
-                whyNow: 'Wā 2 matters today because it supports ocean-centered identity and sustainability ethics. It reminds communities that marine diversity is ancestral continuity, not expendable inventory.'
-              })
+  <h4>The chant</h4>
+  <p class="kumu-section__intro">The whole of Wā 2, Hawaiian with Beckwith’s English beneath each line.</p>
+  <details class="kumu-wa-whole" open>
+  <summary>The whole of Wā 2 · lines 123–272 · Hawaiian with Beckwith’s English</summary>
+  <div class="kumu-wa-full-chant" data-kumulipo-wa-lines="2">
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0123</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau kama a ka Powehiwehi</p><p class="kumu-wa-line-pair__english">Born is a child to Po-wehiwehi</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0124</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hoʻoleilei ka lana a ka Pouliuli</p><p class="kumu-wa-line-pair__english">Cradled in the arms of Po-uliuli[?]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0125</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Mahiuma, o Maʻapuia</p><p class="kumu-wa-line-pair__english">A wrestler, a pusher [?]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0126</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O noho i ka ʻaina o Pohomiluamea</p><p class="kumu-wa-line-pair__english">Dweller in the land of Poho-mi-luamea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0127</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kukala mai ka Haipu-aalamea</p><p class="kumu-wa-line-pair__english">The sacred scent from the gourd stem proclaims [itself]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0128</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O naha wilu ke au o Uliuli</p><p class="kumu-wa-line-pair__english">The stench breaks forth in the time of infancy</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0129</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O hoʻohewahewa a kumalamala</p><p class="kumu-wa-line-pair__english">He is doubtful and stands swelling</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0130</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O pohouli a pohoʻeleʻele</p><p class="kumu-wa-line-pair__english">He crooks himself and straddles</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0131</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O na wai ehiku e lana wale</p><p class="kumu-wa-line-pair__english">The seven waters just float</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0132</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau kama a hilu, a holo</p><p class="kumu-wa-line-pair__english">Born is the child of the hilu fish and swims</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0133</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka hilu ia pewa Iala kau</p><p class="kumu-wa-line-pair__english">The hilu fish rests with spreading tail-fin</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0134</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kau[l]ana a Pouliuli</p><p class="kumu-wa-line-pair__english">A child of renown for Po-uliuli</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0135</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kuemiemi a Powehiwehi</p><p class="kumu-wa-line-pair__english">A little one for Po-wehiwehi</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0136</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Pouliuli ke kane</p><p class="kumu-wa-line-pair__english">Po-uliuli the male</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0137</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Powehiwehi ka wahine</p><p class="kumu-wa-line-pair__english">Po-wehiwehi the female</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0138</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka iʻa, hanau ka Naiʻa i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the lʻa [fish], born the Naiʻa [porpoise] in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0139</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Mano, hanau ka Moano, i ke kai la holo,</p><p class="kumu-wa-line-pair__english">Born is the Mano [shark], born the Moano [goatfish] in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0140</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Mau, hanau ka Maumau i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Mau, born the Maumau in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0141</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Nana, hanau ka Mana i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Nana, born the Mana fish in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0142</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Nake, hanau ka Make i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Nake, born the Make in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0143</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Napa, hanau ka Nala i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Napa, born the Nala in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0144</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Pala, hanau ke Kala i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Pala, born the Kala [sturgeon ?] in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0145</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Paka, hanau ka Papa i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Paka eel, born is the Papa [crab] in die sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0146</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Kalakala, hanau ka Huluhulu i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Kalakala, born the Huluhulu [sea slug] in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0147</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Halahala, hanau ka Palapala i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Halahala, born the Palapala in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0148</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Peʻa, hanau ka Lupe i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Peʻa [octopus], born is the Lupe [sting ray] in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0149</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Ao, hanau ke Awa i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Ao, born is the ʻAwa [milkfish] in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0150</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Aku, hanau ke ʻAhi i ke kai la holo,</p><p class="kumu-wa-line-pair__english">Born is the Aku [bonito], born the Ahi [albacore] in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0151</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Opelu, hanau ke Akule i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Opelu [mackerel], born the Akule fish in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0152</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka ʻAmaʻama, hanau ka ʻAnae i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the ʻAmaʻama [mullet], born the ʻAnae [adult mullet] in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0153</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Ehu, hanau ka Nehu i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Ehu, born the Nehu fish in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0154</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka ʻIao, hanau ka ʻAoʻao i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the ʻIno, born the ʻAoʻao in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0155</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka ʻOno, hanau ke Omo i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the ʻOno fish, born the Omo in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0156</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Pahau, hanau ka Lauhau i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Pahau, born is the Lauhau in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0157</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Moi, hanau ka Loʻiloʻi i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Moi [threadfin], born the Loʻiloʻi in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0158</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Mao, hanau ka Maomao, i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Mao, born is the Maomao in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0159</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Kaku, hanau ke Aʻuaʻu i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Kaku, born the Aʻuaʻu in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0160</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Kupou, hanau ke Kupoupou i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Kupou, born the Kupouposu in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0161</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Weke, hanau ka Lele i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Weke [mackerel ? ], born the Lele in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0162</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Palani, hanau ka Nukumomi i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Palani [sturgeon], born the Nukumoni [cavalla] in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0163</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Ulua, hanau ka Hahalua i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Ulua fish, born the Hahalua [devilfish] in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0164</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka ʻAoʻaonui, hanau ka Pakuʻikuʻi i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the ʻAoʻaonui born the Pakuʻikuʻi fish in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0165</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Maʻiʻiʻi, hanau ka Alaʻihi i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the Maʻiʻiʻi fish, born the Alaʻihi fish in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0166</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka ʻOʻo, hanau ka ʻAkilolo i ke kai la holo</p><p class="kumu-wa-line-pair__english">Born is the ʻOʻo, born the ʻAkilolo fish in the sea there swimming</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0167</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Nenue, noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Nenue [pickerel] living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0168</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Lauhue noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Lauhue [gourd plant] living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0169</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0170</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0171</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0172</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0173</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Pahaha noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Pahaha [young mullet] living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0174</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Puhala noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Puhala [pandanus] living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0175</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0176</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0177</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0178</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0179</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Pahau noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Pahau living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0180</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Lauhau noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Hau tree [hibiscus] living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0181</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0182</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0183</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0184</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0185</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Heʻe noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Heʻe [squid] living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0186</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Walaheʻe noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Walaheʻe [shrub] living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0187</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0188</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0189</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0190</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0191</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka ʻOʻopukai noho i kai</p><p class="kumu-wa-line-pair__english">Born is the ʻOʻopu [gobey fish] living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0192</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka ʻOʻopuwai noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the ʻOʻopu [fish] living in fresh water</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0193</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0194</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0195</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0196</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0197</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka puhi Kauwila noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Kauila eel living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0198</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Uwila noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Kauila tree living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0199</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0200</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0201</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0202</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0203</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Umaumalei noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Umaumalei eel living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0204</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka ʻUlei noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the ʻUlei tree living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0205</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0206</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0207</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0208</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0209</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Pakuʻikuʻi noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Pakuʻikuʻi fish living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0210</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka laʻau Kukui noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Kukui tree [candlenut] living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0211</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0212</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0213</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0214</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0215</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Laumilo noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Laumilo eel living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0216</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka [laʻau] Milo noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Milo tree living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0217</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0218</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0219</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0220</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia, Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0221</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Kupoupou noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Kupoupou fish living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0222</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ke Kou noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Kou tree living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0223</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0224</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0225</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0226</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0227</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Hauliuli noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Hauliuli [snake mackerel] living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0228</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Uhi noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Uhi yam living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0229</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0230</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0231</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0232</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0233</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Weke noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Weke [mackerel] living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0234</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Wauke noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Wauke plant living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0235</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0236</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0237</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0238</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0239</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka ʻAʻawa noho i kai</p><p class="kumu-wa-line-pair__english">Born is the ʻAʻawa fish living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0240</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka ʻAwa noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the ʻAwa plant living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0241</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0242</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0243</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0244</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0245</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Ulae noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Ulae [lizard fish] living in the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0246</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Mokae noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Mokae rush living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0247</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0248</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0249</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0250</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0251</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Palaoa noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Palaoa [walrus] living in the sea [?]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0252</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Aoa noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Aoa [sandalwood] living on land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0253</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0254</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he kai ka ʻai a ka iʻa</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0255</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0256</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke kaʻina a palaoa e kaʻi nei</p><p class="kumu-wa-line-pair__english">The train of walruses passing by [?]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0257</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">E kuwili o haʻahaʻa i ka moana</p><p class="kumu-wa-line-pair__english">Milling about in the depths of the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0258</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka opule kaʻi loloa</p><p class="kumu-wa-line-pair__english">The long lines of opule fish</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0259</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Manoa wale ke kai ia lakou</p><p class="kumu-wa-line-pair__english">The sea is thick with them</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0260</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kumimi, o ka lohelohe a paʻa</p><p class="kumu-wa-line-pair__english">Crabs and hardshelled creatures</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0261</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kaʻa monimoni i ke ala</p><p class="kumu-wa-line-pair__english">[They] go swallowing on the way</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0262</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke ala o Kolomio o miomio i hele ai</p><p class="kumu-wa-line-pair__english">Rising and diving under swiftly and silently</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0263</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Loaʻa Pimoe i ke polikua</p><p class="kumu-wa-line-pair__english">Pimoe lurks behind the horizon</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0264</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Hikawainui, o Hikawaina</p><p class="kumu-wa-line-pair__english">On the long waves, the crested waves</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0265</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O pulehulehu hakoʻakoʻa</p><p class="kumu-wa-line-pair__english">Innumerable the coral ridges</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0266</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ka mene ʻaʻahu waʻawaʻa</p><p class="kumu-wa-line-pair__english">Low, heaped-up, jagged</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0267</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O holi ka pokiʻi i ke au ia uliuli</p><p class="kumu-wa-line-pair__english">The little ones seek the dark places</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0268</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Poʻele wale ka moana powehiwehi</p><p class="kumu-wa-line-pair__english">Very dark is the ocean and obscure</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0269</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He kai koʻakoʻa no ka uli o Paliuli</p><p class="kumu-wa-line-pair__english">A sea of coral like the green heights of Paliuli</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0270</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O heʻe wale ka ʻaina ia lakou</p><p class="kumu-wa-line-pair__english">The land disappears into them</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0271</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kaha uliuli wale i ka po--la</p><p class="kumu-wa-line-pair__english">Covered by the darkness of night</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0272</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Po--no</p><p class="kumu-wa-line-pair__english">Still it is night</p></div></article>
+  </div>
+</details>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Two nights as parents</h4>
+  <p>Wā 1 began with conditions. Wā 2 begins with parents. A child is born to Pō-wehiwehi and cradled by Pō-uliuli, <em>“the seven waters just float,”</em> and the child is a fish (<src ref="beckwith-1951" at="lines 123–133">lines 123–133</src>). Then the chant names the couple plainly:</p>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 136–138">
+O Pouliuli ke kane
+O Powehiwehi ka wahine
+Hanau ka iʻa, hanau ka Naiʻa i ke kai la holo
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 136–138">
+Po-uliuli the male
+Po-wehiwehi the female
+Born is the Iʻa [fish], born the Naiʻa [porpoise] in the sea there swimming
+  </primary-source>
+  <p>Night is no longer a single source. It has become two, a male darkness and a female darkness, and the fish are their children. Whatever else the second wā says, it says that the beings of the sea are born of a pairing.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>“In the sea there swimming”</h4>
+  <p>From line 138 the chant moves in twos: <em>“Hanau ka Mano, hanau ka Moano, i ke kai la holo,”</em> born is the shark, born the goatfish, in the sea there swimming (<src ref="beckwith-1951" at="line 139">line 139</src>). The aku and the ʻahi, the ʻōpelu and the akule, the mullet as <em>ʻamaʻama</em> and again as the grown <em>ʻanae</em> (<src ref="beckwith-1951" at="lines 150–152">lines 150–152</src>). Twenty-nine lines end with the same phrase. Read aloud, they move like a school of fish.</p>
+  <p>The pairs are often bound by sound: <em>Mau</em> and <em>Maumau</em>, <em>Nake</em> and <em>Make</em>, <em>Ehu</em> and <em>Nehu</em> (<src ref="beckwith-1951" at="lines 140–153">lines 140–153</src>). Some are kinds of one fish at different ages, as with the mullet. The list records a fishing people’s knowledge: which fish travel together, which change their names as they grow.</p>
+  <p><span class="kumu-tier kumu-tier--comparison">Comparison</span> The first pair in the list sets the porpoise, <em>naiʻa</em>, beside the fish (<src ref="beckwith-1951" at="line 138">line 138</src>). In modern biology porpoises are mammals, whose land-dwelling ancestors returned to the sea. The chant groups beings by where they live and how they move, not by lineage. Both are true ways of ordering the world; they answer different questions.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Fish of the sea, guardians of the land</h4>
+  <p>From line 167 the pattern of Wā 1 returns. Fifteen times a fish is born <em>“noho i kai,”</em> living in the sea, and a being of the land guards it. The names echo across the shoreline more often than in the first wā:</p>
+  <ul>
+    <li>the <em>Weke</em> fish and the <em>Wauke</em> plant (<src ref="beckwith-1951" at="lines 233–234">lines 233–234</src>)</li>
+    <li>the <em>ʻAʻawa</em> fish and the <em>ʻAwa</em> plant (<src ref="beckwith-1951" at="lines 239–240">lines 239–240</src>)</li>
+    <li>the <em>Kauwila</em> eel and the <em>Kauila</em> tree (<src ref="beckwith-1951" at="lines 197–198">lines 197–198</src>)</li>
+    <li>the <em>Laumilo</em> eel and the <em>Milo</em> tree (<src ref="beckwith-1951" at="lines 215–216">lines 215–216</src>)</li>
+    <li>the <em>Umaumalei</em> eel and the <em>ʻUlei</em> tree (<src ref="beckwith-1951" at="lines 203–204">lines 203–204</src>)</li>
+    <li>the <em>Heʻe</em>, octopus or squid, and the <em>Walaheʻe</em> shrub (<src ref="beckwith-1951" at="lines 185–186">lines 185–186</src>)</li>
+  </ul>
+  <p>The guardians of the land are the useful plants of island life: wauke, whose bark becomes kapa; ʻawa; kukui; kou; milo; hau; the uhi yam. The sea’s fish are joined, name by name, to the plants people lived by.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>A refrain that changes</h4>
+  <p>The five-line refrain of Wā 1 returns after each pair, but one line has changed.</p>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Line 38 (Wā 1) and line 170 (Wā 2)">
+He nuku, he wai ka ʻai a ka laʻau
+He nuku, he kai ka ʻai a ka iʻa
+  </chant>
+  <p>In Wā 1 the food is <em>wai</em>, fresh water, and the one fed is <em>laʻau</em>, the plant (<src ref="beckwith-1951" at="line 38">line 38</src>). In Wā 2 it is <em>kai</em>, the sea, and <em>iʻa</em>, the fish (<src ref="beckwith-1951" at="line 170">line 170</src>). The chant itself gives both words their meaning: <em>“noho i kai,”</em> living in the sea (line 35); <em>“ka iʻa,”</em> the fish (line 138). The interlinear text repeats Beckwith’s English from Wā 1, “Earth and water are the food of the plant,” beneath the new Hawaiian line. Read in the chant’s own words, the line now says that earth and sea are the food of the fish.</p>
+  <p>The refrain is not a fixed formula. It changes to fit the beings of each wā: plants are fed by fresh water, fish by the sea. Someone composing it was paying attention to what feeds what.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The ʻoʻopu of the sea and of the stream</h4>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 191–192">
+Hanau ka ʻOʻopukai noho i kai
+Kiaʻi ia e ka ʻOʻopuwai noho i uka
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 191–192">
+Born is the ʻOʻopu [gobey fish] living in the sea
+Guarded by the ʻOʻopu [fish] living in fresh water
+  </primary-source>
+  <p><span class="kumu-tier kumu-tier--established">Established</span> Hawaiʻi’s native freshwater gobies, the ʻoʻopu, live between two worlds. Their newly hatched young are carried down the streams to the ocean, grow there, and then return to climb back up into the streams where they spend their adult lives. Some species climb waterfalls to do it.</p>
+  <p><span class="kumu-tier kumu-tier--comparison">Comparison</span> The chant pairs an ʻoʻopu of the sea with an ʻoʻopu of fresh water as guardian and guarded. Whether or not this line was composed with that life cycle in mind, it names a real connection between the sea and the upland that ecologists now study closely: streams that reach the ocean unbroken are what allow these fish to complete their lives.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>A sea too full to see the land</h4>
+  <p>After the last guardian pair the chant widens to the open ocean. The <em>palaoa</em> pass in a train; Beckwith translated the word “walrus,” with a question mark, and there are no walruses in Hawaiian waters; <em>palaoa</em> is the word for the whale ivory of the <em>lei palaoa</em>. The long lines of ʻōpule fish follow, <em>“Manoa wale ke kai ia lakou,”</em> the sea is thick with them (<src ref="beckwith-1951" at="lines 256–259">lines 256–259</src>).</p>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 265–272">
+O pulehulehu hakoʻakoʻa
+Ka mene ʻaʻahu waʻawaʻa
+O holi ka pokiʻi i ke au ia uliuli
+Poʻele wale ka moana powehiwehi
+He kai koʻakoʻa no ka uli o Paliuli
+O heʻe wale ka ʻaina ia lakou
+O kaha uliuli wale i ka po—la
+Po—no
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 265–272">
+Innumerable the coral ridges
+Low, heaped-up, jagged
+The little ones seek the dark places
+Very dark is the ocean and obscure
+A sea of coral like the green heights of Paliuli
+The land disappears into them
+Covered by the darkness of night
+Still it is night
+  </primary-source>
+  <p>The wā that began with two nights ends inside them again: <em>powehiwehi</em>, the dark and obscure ocean, carries the name of the mother night. The coral of Wā 1 has become ridges beyond counting. The reef is now so full of life that the land vanishes into it.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Where this leads</h4>
+  <p>Before this wā is <a href="#km-wa-01">Wā 1</a>, the night that gives birth. After it, in <a href="#km-wa-03">Wā 3</a>, a male and a female night bring forth the first things that fly. For the whole chant, return to <a href="#km-kumulipo">the Kumulipo</a>.</p>
+  <p class="cv-source-note">Hawaiian text and English from <src ref="beckwith-1951" at="lines 123–272">Beckwith’s 1951 edition</src>, read through David Stampe’s interlinear. Where the interlinear repeats an English line that no longer matches the Hawaiian, as with line 170, this writing says so rather than quoting it as a translation.</p>
+</section>
+
+<reflect title="Questions to sit with">
+This wā gives the fish two parents, a male night and a female night. What changes when the source of life is a relationship rather than a single beginning?
+The refrain changes from “water is the food of the plant” to “the sea is the food of the fish.” What feeds the life around you, and would you know to change the line?
+The ʻoʻopu belongs to both the sea and the stream. What in your own life depends on a connection that must stay unbroken?
+</reflect>
+`
             },
             {
               id:       'km-wa-03',
