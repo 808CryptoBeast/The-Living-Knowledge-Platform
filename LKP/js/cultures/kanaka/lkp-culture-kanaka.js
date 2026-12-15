@@ -2625,71 +2625,270 @@ Beckwith’s 1951 English carries the assumptions of her time. How do you read a
               id:       'km-wa-06',
               num:      'KM·W06',
               title:    'Wā 6 — Wā o ka ʻIole: Chiefly Lines, Cultivation, and Rats',
-              readTime: '7 min',
+              readTime: '12 min',
               image:    'assets/images/kumulipo/wa-6.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 6 — The Era of Chiefly Lines, Cultivation, and Rats',
-                heroSubtitle: 'Wā o ka ʻIole · Many Lines of Chiefs Sprout; the Rat Inhabits the Land',
-                heroLead: 'Wā 6 opens with new chiefly lines multiplying like growth, moves into the emergence of cultivation and food, and names the rat — upland and by the sea — as the creature of this era of habitation and spread.',
-                lines: KUMULIPO_WA_6_LINES,
-                lineTranslations: KUMULIPO_WA_6_TRANSLATIONS,
-                startLine: 539,
-                endLine: 565,
-                emergence: 'Chiefly lines proliferate; cultivation appears alongside the rat as a marker of inhabited and productive land.',
-                relationships: 'This wā connects social expansion — new chiefly lines — with ecological expansion: food grown by water, food grown by the sea, and the rat as a sign of settled life.',
-                structureRole: 'Wā 6 is where agriculture, social structure, and the inhabited landscape enter the genealogical sequence together.',
-                deeper: 'Wā 6 teaches that social and ecological emergence happen together. The sprouting of chiefly lines and the appearance of the ʻiole (rat) in the upland and by the sea are part of the same moment: the land is now inhabited, tended, and alive with multiplying life. The rat in Hawaiian tradition is not merely pest — it is a creature whose presence marks a living, inhabited place. Cultivation arises full of kapu (taboo), meaning that food production is not secular — it is sacred from the start.',
-                parallels: [
-                  {
-                    title: 'Agriculture and Social Complexity',
-                    body: 'This resonates with anthropological accounts of how agriculture and social differentiation emerge together — cultivation and chiefly hierarchy are co-arising, not sequential.'
-                  },
-                  {
-                    title: 'Commensal Species',
-                    body: 'The rat as a companion species of human habitation parallels modern understandings of commensal animals — creatures whose range expands with human settlement.'
-                  },
-                  {
-                    title: 'Sacred Food Systems',
-                    body: 'Cultivation arising "full of kapu" parallels indigenous food sovereignty frameworks in which growing food is a spiritual and relational practice, not merely economic production.'
-                  }
-                ],
-                whyNow: 'Wā 6 matters today because food sovereignty, agricultural sustainability, and the integrity of chiefly traditions are all live questions in Hawaiʻi — and this wā places them within the same ancestral breath.'
-              })
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā Eono · Lines 539–565</p>
+  <h2 class="kumu-hero__title">Wā 6 — The Night Begins to Fall Away</h2>
+  <p class="kumu-hero__subtitle">Wā o ka ʻIole · cultivation, the rats, and the little tolls of the land</p>
+  <p class="kumu-hero__lead">The shortest wā so far opens on cultivated land, full of kapu, with food grown by the streams and by the sea. Then come the rats: the parents in their holes, the little ones huddled together, taking their small tolls. Their parents are nights with new names, the night falling away and the night creeping away. Darkness is beginning to leave.</p>
+</section>
+
+<facts>27::Lines in this wā|“Pohiolo”::The night falling away|“Poneʻeaku”::The night creeping away|Po—no::Its last word: still it is night</facts>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The chant</h4>
+  <p class="kumu-section__intro">The whole of Wā 6, Hawaiian with Beckwith’s English beneath each line.</p>
+  <details class="kumu-wa-whole" open>
+  <summary>The whole of Wā 6 · lines 539–565 · Hawaiian with Beckwith’s English</summary>
+  <div class="kumu-wa-full-chant" data-kumulipo-wa-lines="6">
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0539</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kupukupu kahili o Kua-ka-mano</p><p class="kumu-wa-line-pair__english">Many new fines of chiefs spring up</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0540</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kuku ka mahimahi, o ka pihapiha kapu</p><p class="kumu-wa-line-pair__english">Cultivation arises, full of taboos</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0541</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka holo [a]na kuwaluwalu ka linalina</p><p class="kumu-wa-line-pair__english">[They go about scratching at the wet lands</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0542</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Holi [a]na, hoʻomaka, hoʻomakamaka ka ʻai</p><p class="kumu-wa-line-pair__english">It sprouts, the first blades appear, the food is ready] [?]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0543</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ka ʻai ana ka piʻipiʻi wai</p><p class="kumu-wa-line-pair__english">Food grown by the water courses</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0544</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ka ʻai ana ka piʻipiʻi kai</p><p class="kumu-wa-line-pair__english">Food grown by the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0545</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ka henehene a lualua</p><p class="kumu-wa-line-pair__english">Plentiful and heaped up</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0546</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Noho poʻopoʻo ka ʻiole makua</p><p class="kumu-wa-line-pair__english">The parent rats dwell in holes</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0547</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Noho pupiʻi ka ʻiole liʻiliʻi</p><p class="kumu-wa-line-pair__english">The little rats huddle together</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0548</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka hulu ai malama</p><p class="kumu-wa-line-pair__english">Those who mark the seasons</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0549</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">ʻUku liʻi o ka ʻaina</p><p class="kumu-wa-line-pair__english">Little tolls from the land</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0550</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">ʻUku liʻi o ka wai</p><p class="kumu-wa-line-pair__english">Little tolls from the water courses</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0551</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O mehe[u] ka ʻakiʻaki a nei[a] haʻula</p><p class="kumu-wa-line-pair__english">Trace of the nibblings of these brown-coated ones</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0552</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O lihilihi kuku</p><p class="kumu-wa-line-pair__english">With whiskers upstanding</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0553</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O peʻepeʻe a uma</p><p class="kumu-wa-line-pair__english">They hide here and there</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0554</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ʻiole ko uka, he ʻiole ko kai</p><p class="kumu-wa-line-pair__english">A rat in the upland, a rat by the sea</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0555</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ʻiole holo i ka uaua</p><p class="kumu-wa-line-pair__english">A rat running beside the wave</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0556</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau laua a ka Pohiolo</p><p class="kumu-wa-line-pair__english">Born to the two, child of the Night-falling-away</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0557</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau laua a ka Poneʻeaku</p><p class="kumu-wa-line-pair__english">Born to the two, child of the Night-creeping-away</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0558</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He neneʻe ka holo a ka ʻiole ʻuku</p><p class="kumu-wa-line-pair__english">The little child creeps as it moves</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0559</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He mahimahi ka lele a ka ʻiole ʻuku</p><p class="kumu-wa-line-pair__english">The little child moves with a spring</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0560</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He lalama i ka ʻiliʻili</p><p class="kumu-wa-line-pair__english">Pilfering at the rind</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0561</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ka ʻiliʻili hua ʻohiʻa, hua ʻole o ka uka</p><p class="kumu-wa-line-pair__english">Rind of the ʻohiʻa fruit, not a fruit of the upland</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0562</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He pepe kama a ka po, hiolo i hanau</p><p class="kumu-wa-line-pair__english">A tiny child born as the darkness falls away</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0563</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He lele kama a laua o ka po neʻe aku</p><p class="kumu-wa-line-pair__english">A springing child born as the darkness creeps away</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0564</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kama a uli a kama i ka po, nei la</p><p class="kumu-wa-line-pair__english">Child of the dark and child in the night now here</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0565</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Po--no</p><p class="kumu-wa-line-pair__english">Still it is night</p></div></article>
+  </div>
+</details>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Food by the streams, food by the sea</h4>
+  <p>The wā begins in a cultivated world. <em>“Cultivation arises, full of taboos,”</em> Beckwith renders line 540, and then the food comes up: <em>“Ka ʻai ana ka piʻipiʻi wai, Ka ʻai ana ka piʻipiʻi kai,”</em> food grown by the water courses, food grown by the sea, plentiful and heaped up (<src ref="beckwith-1951" at="lines 540–545">lines 540–545</src>). The pig of Wā 5 dug the taro patches; now the harvest stands ready. Kapu, the ordering of what may and may not be done, has entered the chant together with cultivation.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The rats and their little tolls</h4>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 546–555">
+Noho poʻopoʻo ka ʻiole makua
+Noho pupiʻi ka ʻiole liʻiliʻi
+O ka hulu ai malama
+ʻUku liʻi o ka ʻaina
+ʻUku liʻi o ka wai
+O mehe[u] ka ʻakiʻaki a nei[a] haʻula
+O lihilihi kuku
+O peʻepeʻe a uma
+He ʻiole ko uka, he ʻiole ko kai
+He ʻiole holo i ka uaua
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 546–555">
+The parent rats dwell in holes
+The little rats huddle together
+Those who mark the seasons
+Little tolls from the land
+Little tolls from the water courses
+Trace of the nibblings of these brown-coated ones
+With whiskers upstanding
+They hide here and there
+A rat in the upland, a rat by the sea
+A rat running beside the wave
+  </primary-source>
+  <p>This is some of the most closely watched description in the chant: the parent rats in their holes, the young huddled together, the nibble marks, the whiskers, the hiding. And the rats are placed exactly where the harvest is. The food grows by the streams and by the sea; the rats take <em>“little tolls from the land, little tolls from the water courses,”</em> a rat in the upland and a rat by the sea. The chant does not curse them. It names their share.</p>
+  <p>They pilfer at the rind of the ʻōhiʻa fruit (<src ref="beckwith-1951" at="lines 560–561">lines 560–561</src>), and they move as rats move: the little one creeps, and then it springs (<src ref="beckwith-1951" at="lines 558–559">lines 558–559</src>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The night falling away</h4>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 556–557 and 562–565">
+Hanau laua a ka Pohiolo
+Hanau laua a ka Poneʻeaku
+He pepe kama a ka po, hiolo i hanau
+He lele kama a laua o ka po neʻe aku
+O kama a uli a kama i ka po, nei la
+Po—no
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 556–557 and 562–565">
+Born to the two, child of the Night-falling-away
+Born to the two, child of the Night-creeping-away
+A tiny child born as the darkness falls away
+A springing child born as the darkness creeps away
+Child of the dark and child in the night now here
+Still it is night
+  </primary-source>
+  <p>Look at the names of the parent nights across the wā. In Wā 2 they were Pō-uliuli and Pō-wehiwehi, deep dark and obscure. In Wā 3, black night and groping night, already breaking into dawn. Here they are <em>Pōhiolo</em> and <em>Pōneʻeaku</em>, the night falling away and the night creeping away. The night is still the parent, but it is leaving. The rats are born at the edge of darkness, and the wā still closes, <em>“Po—no.”</em></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>A companion that came with people</h4>
+  <p><span class="kumu-tier kumu-tier--established">Established</span> The rat of old Hawaiʻi, the Polynesian rat, was carried across the Pacific in voyaging canoes, as the pig was. Wherever Polynesians settled, it came too. On many islands it fed on seeds and on the eggs and young of ground-nesting birds, and it changed island ecosystems.</p>
+  <p><span class="kumu-tier kumu-tier--leading">Debated in research</span> How much the rat, rather than people clearing land, contributed to the loss of Hawaiʻi’s lowland forests is still argued among researchers.</p>
+  <p><span class="kumu-tier kumu-tier--comparison">Comparison</span> The chant places the rat inside the household of the land: a creature that takes a small toll from the harvest of upland and shore. Modern ecology adds that small tolls, taken by many, over centuries, can reshape a forest. Both are ways of naming the same relationship; one counts it in a single harvest, the other across a thousand years.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Where this leads</h4>
+  <p>Before this wā is <a href="#km-wa-05">Wā 5</a>, the Night-digger. After it, in <a href="#km-wa-07">Wā 7</a>, fear and awe fall on the mountain top, and the dog is born of the night creeping away. For the whole chant, return to <a href="#km-kumulipo">the Kumulipo</a>.</p>
+  <p class="cv-source-note">Hawaiian text and English from <src ref="beckwith-1951" at="lines 539–565">Beckwith’s 1951 edition</src>, read through David Stampe’s interlinear. Lines 541–542 are bracketed and queried in Beckwith’s own English and are not quoted here.</p>
+</section>
+
+<reflect title="Questions to sit with">
+The chant names the rats’ share of the harvest as “little tolls” rather than theft. How would it change things to see the small takings of other beings as a share rather than a loss?
+The parent nights are now named as falling away and creeping away. What changes in you when darkness begins to leave, before light has fully come?
+A single small toll is nothing; many over centuries can reshape a forest. Where in your own life do small takings add up?
+</reflect>
+`
             },
             {
               id:       'km-wa-07',
               num:      'KM·W07',
               title:    'Wā 7 — Wā o ka ʻĪlio: Dogs, Bats, and Sacred Dread',
-              readTime: '7 min',
+              readTime: '12 min',
               image:    'assets/images/kumulipo/wa-7.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 7 — The Era of Dogs, Bats, and Sacred Dread',
-                heroSubtitle: 'Wā o ka ʻĪlio · Fear on the Mountain Top, Dogs as Sacred Beings',
-                heroLead: 'Wā 7 opens not with birth but with fear — dread of the night, the offering place, and the law. Then dogs appear in many forms: dark red, brindled, hairless, sacred. The bat joins them as a creature of threshold and night.',
-                lines: KUMULIPO_WA_7_LINES,
-                lineTranslations: KUMULIPO_WA_7_TRANSLATIONS,
-                startLine: 566,
-                endLine: 594,
-                emergence: 'Sacred awe precedes the named creatures: dogs in multiple forms and the bat appear as genealogical beings within this era of sacred approach.',
-                relationships: 'This wā links the emotional register of sacred dread to the specific animals — dog and bat — who inhabit the boundary between night and inhabited land.',
-                structureRole: 'Wā 7 teaches the proper stance before sacred knowledge: fear and reverence are not obstacles but openings. The dog and the bat are the creatures who live closest to that threshold.',
-                deeper: 'Wā 7 is unique in the Kumulipo for opening with the feeling of standing before the sacred — "kau ke anoano, iaʻu kualono" (fear falls upon me on the mountain top). This is not terror but awe: the recognition that some knowledge requires a particular approach. The ʻīlio (dog) is named in multiple forms — dark red, brindled, hairless — and appears as an offering, a sacred animal whose life is given over to the akua. The peʻapeʻa (bat), the only native land mammal of Hawaiʻi, appears here as a creature of the night and the forest edge, named within the genealogy as a being of its own standing.',
-                parallels: [
-                  {
-                    title: 'Sacred Ecology',
-                    body: 'The opening dread-language parallels indigenous sacred ecology frameworks in which approaching certain places, species, or knowledge requires protocol, preparation, and appropriate feeling.'
-                  },
-                  {
-                    title: 'Dogs and Human Culture',
-                    body: 'The detailed naming of dog types reflects the deep human-dog relationship in Polynesian culture — dogs as companions, offerings, and sacred figures, not merely domestic animals.'
-                  },
-                  {
-                    title: 'Bats and Ecosystems',
-                    body: 'The ʻōpeʻapeʻa (Hawaiian hoary bat) is Hawaiʻiʻs only native land mammal and an essential pollinator — its appearance in the Kumulipo as a named genealogical being reflects an ancestral awareness of its ecological importance.'
-                  }
-                ],
-                whyNow: 'Wā 7 matters today because it teaches the emotional and ethical preparation required for encountering sacred knowledge — and because the Hawaiian hoary bat and native dog traditions are both part of an ancestral ecological memory worth protecting.'
-              })
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā Ehiku · Lines 566–594</p>
+  <h2 class="kumu-hero__title">Wā 7 — Fear on the Mountain Top</h2>
+  <p class="kumu-hero__subtitle">Wā o ka ʻĪlio · awe, the dog, and the last of the night</p>
+  <p class="kumu-hero__lead">The seventh wā opens with a voice afraid on a mountain top: afraid of the night going and the night coming, of the breaking of law, of the place of offering. The dog is born of the night creeping away, and offered. Then naked ones walk without covering, young growth comes out from the slime, and the wā ends “in the time when men came from afar.” It is the last wā of night.</p>
+</section>
+
+<facts>29::Lines in this wā|“He ano…”::Fear, named five times|“ʻolohe”::The naked ones, who lead toward people|Po—no::The last time a wā ends in night</facts>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The chant</h4>
+  <p class="kumu-section__intro">The whole of Wā 7, Hawaiian with Beckwith’s English beneath each line.</p>
+  <details class="kumu-wa-whole" open>
+  <summary>The whole of Wā 7 · lines 566–594 · Hawaiian with Beckwith’s English</summary>
+  <div class="kumu-wa-full-chant" data-kumulipo-wa-lines="7">
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0566</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kau ke anoano, iaʻu kualono</p><p class="kumu-wa-line-pair__english">Fear falls upon me on the mountain top</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0567</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ano no ka po haneʻe aku</p><p class="kumu-wa-line-pair__english">Fear of the passing night</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0568</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ano no ka po haneʻe mai</p><p class="kumu-wa-line-pair__english">Fear of the night approaching</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0569</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ano no ka po pihapiha</p><p class="kumu-wa-line-pair__english">Fear of the pregnant night</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0570</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ano no ka haʻihaʻi</p><p class="kumu-wa-line-pair__english">Fear of the breach of the law</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0571</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He weliweli ka nuʻu a hoʻomoali</p><p class="kumu-wa-line-pair__english">Dread of the place of offering and the narrow trail</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0572</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He weliweli ka ʻai a keʻe koe koena</p><p class="kumu-wa-line-pair__english">Dread of the food and the waste part remaining</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0573</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He weliweli a ka po haneʻe aku</p><p class="kumu-wa-line-pair__english">Dread of the receding night</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0574</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ʻiliʻilihia na ka po heʻe mai</p><p class="kumu-wa-line-pair__english">Awe of the night approaching</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0575</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ʻili[hia] ʻilio kama a ka po h[an]eʻe aku</p><p class="kumu-wa-line-pair__english">Awe of the dog child of the Night-creeping-away</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0576</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ʻilio kama a ka po heʻe mai</p><p class="kumu-wa-line-pair__english">A dog child of the Night-creeping-hither</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0577</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ʻilio ʻiʻi, he ʻilio, ʻaʻa</p><p class="kumu-wa-line-pair__english">A dark red dog, a brindled dog</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0578</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ʻilio ʻolohe na ka lohelohe</p><p class="kumu-wa-line-pair__english">A hairless dog of the hairless ones</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0579</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He ʻilio alana na ka ʻaʻalua</p><p class="kumu-wa-line-pair__english">A dog as an offering for the oven</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0580</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He manu ke haʻi o Pulepule</p><p class="kumu-wa-line-pair__english">Palatable is the sacrifice for supplication</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0581</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O mihi i ke anuanu, huluhulu ʻole</p><p class="kumu-wa-line-pair__english">Pitiful in the cold without covering</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0582</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O mihi i ka welawela i ke ʻaʻahu ʻole</p><p class="kumu-wa-line-pair__english">Pitiful in the heat without a garment</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0583</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hele wale i ke ala o Malama</p><p class="kumu-wa-line-pair__english">He goes naked on the way to Malama</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0584</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kanahaʻi a ka po i na kama</p><p class="kumu-wa-line-pair__english">[Where] the night ends for the children [of night]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0585</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Mai ka uluulu a ka welewele--a</p><p class="kumu-wa-line-pair__english">From the growth and the parching [?]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0586</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Mai ka nahu [a]na a ka nenehe</p><p class="kumu-wa-line-pair__english">From the cutting off and the quiet [?]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0587</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Hula ka makani kona hoa</p><p class="kumu-wa-line-pair__english">The driving Hula wind his companion</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0588</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke kaikaina muli o ka Lohelohe no</p><p class="kumu-wa-line-pair__english">Younger brother of the naked ones, the ʻOlohe</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0589</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Puka ka peʻapeʻa lohelohe</p><p class="kumu-wa-line-pair__english">Out from the slime come rootlets</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0590</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Puka ka peʻapeʻa huluhulu</p><p class="kumu-wa-line-pair__english">Out from the slime comes young growth</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0591</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Puka ka peʻapeʻa lau manamana</p><p class="kumu-wa-line-pair__english">Out from the slime come branching leaves</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0592</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Puka ka peʻapeʻa haneʻe aku</p><p class="kumu-wa-line-pair__english">Out from the slime comes outgrowth</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0593</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">A ka po heʻenalu mai i hanau</p><p class="kumu-wa-line-pair__english">Born in the time when men came from afar</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0594</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Po--no</p><p class="kumu-wa-line-pair__english">Still it is night</p></div></article>
+  </div>
+</details>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>A voice afraid</h4>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 566–572">
+O kau ke anoano, iaʻu kualono
+He ano no ka po haneʻe aku
+He ano no ka po haneʻe mai
+He ano no ka po pihapiha
+He ano no ka haʻihaʻi
+He weliweli ka nuʻu a hoʻomoali
+He weliweli ka ʻai a keʻe koe koena
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 566–572">
+Fear falls upon me on the mountain top
+Fear of the passing night
+Fear of the night approaching
+Fear of the pregnant night
+Fear of the breach of the law
+Dread of the place of offering and the narrow trail
+Dread of the food and the waste part remaining
+  </primary-source>
+  <p>Until now the chant has spoken mostly in the third person: born was this, born was that. Here a voice says <em>iaʻu</em>, upon me, and what it feels is fear. Not fear of an animal or a storm, but of the night itself, going and coming and full, and of the human order now in place: <em>“the breach of the law,”</em> <em>“the place of offering.”</em> The kapu that entered with cultivation in Wā 6 has become something one can break, and something to dread.</p>
+  <p>This is the threshold before people are born. The chant marks it not with triumph but with awe.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The dog child of the night creeping away</h4>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 575–579">
+He ʻili[hia] ʻilio kama a ka po h[an]eʻe aku
+He ʻilio kama a ka po heʻe mai
+He ʻilio ʻiʻi, he ʻilio, ʻaʻa
+He ʻilio ʻolohe na ka lohelohe
+He ʻilio alana na ka ʻaʻalua
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 575–579">
+Awe of the dog child of the Night-creeping-away
+A dog child of the Night-creeping-hither
+A dark red dog, a brindled dog
+A hairless dog of the hairless ones
+A dog as an offering for the oven
+  </primary-source>
+  <p>The dog is born of the same kind of night as the rats, a night creeping away. It is described by its coat, dark red, brindled, hairless, and by its use: <em>“a dog as an offering for the oven.”</em> In this wā the dog belongs to the world of sacrifice that the voice fears: <em>“palatable is the sacrifice for supplication”</em> (<src ref="beckwith-1951" at="line 580">line 580</src>).</p>
+  <p><span class="kumu-tier kumu-tier--established">Established</span> Like the pig and the rat, the dog came to Hawaiʻi in voyaging canoes. Pig, rat and dog, the companions of Wā 5, 6 and 7, are exactly the animals Polynesian voyagers carried with them.</p>
+  <p><span class="kumu-tier kumu-tier--comparison">Comparison</span> That makes the order of these three wā striking. In the evolutionary record pigs, rats and dogs are mammals that appeared long before humans, but not in this part of the world. In the chant they come just before people, in the very order that people would have known them: as the animals that travelled with the ancestors. The chant’s sequence here follows the arrival of a people, not the age of a species.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The naked ones</h4>
+  <p>Then the chant turns to someone pitiful: <em>“Pitiful in the cold without covering, pitiful in the heat without a garment,”</em> going naked on the way to Malama, with the driving Hula wind as his companion, <em>“younger brother of the naked ones, the ʻOlohe”</em> (<src ref="beckwith-1951" at="lines 581–588">lines 581–588</src>). The word <em>ʻolohe</em>, hairless, has just been used for a dog (line 578). Now it names the naked ones, and in Wā 8 it will name people: <em>“ʻOlohelohe kane hanau i ke ao,”</em> naked was man born in the day (<src ref="beckwith-1951" at="line 633">line 633</src>). One word carries the chant from the hairless dog to the first humans.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Out from the slime, and the last night</h4>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 589–594">
+Puka ka peʻapeʻa lohelohe
+Puka ka peʻapeʻa huluhulu
+Puka ka peʻapeʻa lau manamana
+Puka ka peʻapeʻa haneʻe aku
+A ka po heʻenalu mai i hanau
+Po—no
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 589–594">
+Out from the slime come rootlets
+Out from the slime comes young growth
+Out from the slime come branching leaves
+Out from the slime comes outgrowth
+Born in the time when men came from afar
+Still it is night
+  </primary-source>
+  <p>The chant began with <em>walewale</em>, the slime that was the source of the earth (<src ref="beckwith-1951" at="line 6">line 6</src>). Here, at the end of the seventh wā, things come out from the slime again: rootlets, young growth, branching leaves, outgrowth. The beginning is renewed just before the great turn. And the next line speaks of people for the first time as arriving: <em>“born in the time when men came from afar.”</em></p>
+  <p>Then, for the last time, <em>“Po—no.”</em> Seven wā have ended in night. The eighth will end in day.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Where this leads</h4>
+  <p>Before this wā is <a href="#km-wa-06">Wā 6</a>, the night falling away. After it, in <a href="#km-wa-08">Wā 8</a>, people are born, Laʻilaʻi and Kiʻi, Kāne and Kanaloa, and the chant says for the first time, <em>“Ua ao,”</em> it is day. For the whole chant, return to <a href="#km-kumulipo">the Kumulipo</a>.</p>
+  <p class="cv-source-note">Hawaiian text and English from <src ref="beckwith-1951" at="lines 566–594">Beckwith’s 1951 edition</src>, read through David Stampe’s interlinear. Lines 585–586 are queried in Beckwith’s own English and are not quoted here.</p>
+</section>
+
+<reflect title="Questions to sit with">
+On the threshold of human birth the chant speaks not of triumph but of fear and awe. What is the right feeling to bring to a great beginning?
+Pig, rat and dog, the animals that travelled with the ancestors, come just before people in the chant. What travels with you, and what does it say about who you are?
+One word, ʻolohe, carries the chant from a hairless dog to naked people. What do you share with the beings just before you in the line?
+</reflect>
+`
             },
             {
               id:       'km-wa-08',
