@@ -3,6 +3,12 @@
  * Source: Martha Warren Beckwith translation, interlinearized by David Stampe,
  * downloaded as kumulipo-text.pdf from blogs.ksbe.edu/adakina/files/2008/02/kumulipo-text.pdf.
  * Generated from the line-numbered source so each Wā can render the chant before lesson breakdowns.
+ *
+ * Checked against the Beckwith/Stampe text (Dec 2026): English appears only where Beckwith gives it.
+ * Most genealogical name lines (roughly 717-2088) have no English in her edition and are left empty;
+ * generated filler such as "Genealogical pairing: ..." was removed, and English that had been pasted
+ * into Hawaiian lines was taken out. Known open issue: numbering around lines 741-749 and 1110
+ * does not yet match the PDF.
  */
 (function () {
   'use strict';
@@ -591,13 +597,13 @@
     },
     {
       "number": "0117",
-      "hawaiian": "O piha, o pihapiha / Fruitful, very fruitful",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "O piha, o pihapiha",
+      "english": "Fruitful, very fruitful"
     },
     {
       "number": "0118",
-      "hawaiian": "O piha-u, o piha-a / Spreading here, spreading there",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "O piha-u, o piha-a",
+      "english": "Spreading here, spreading there"
     },
     {
       "number": "0119",
@@ -1314,7 +1320,7 @@
     {
       "number": "0261",
       "hawaiian": "O ka‘a monimoni i ke ala",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": "[They] go swallowing on the way"
     },
     {
       "number": "0262",
@@ -1338,8 +1344,8 @@
     },
     {
       "number": "0266",
-      "hawaiian": "Ka mene ‘a‘ahu wa‘awa‘a / Low, heaped-up, jagged",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Ka mene ‘a‘ahu wa‘awa‘a",
+      "english": "Low, heaped-up, jagged"
     },
     {
       "number": "0267",
@@ -2357,8 +2363,8 @@
     },
     {
       "number": "0469",
-      "hawaiian": "O kukonakona o kukonakona / Sullenly, sullenly",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "O kukonakona o kukonakona",
+      "english": "Sullenly, sullenly"
     },
     {
       "number": "0470",
@@ -2377,13 +2383,13 @@
     },
     {
       "number": "0473",
-      "hawaiian": "Ka ‘ai [a] na a kauwa hewahewa / Eating like common people",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Ka ‘ai [a] na a kauwa hewahewa",
+      "english": "Eating like common people"
     },
     {
       "number": "0474",
-      "hawaiian": "A pilihua wale ka ‘ai [a]na / Distressful is their eating",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "A pilihua wale ka ‘ai [a]na",
+      "english": "Distressful is their eating"
     },
     {
       "number": "0475",
@@ -2722,7 +2728,7 @@
     {
       "number": "0541",
       "hawaiian": "O ka holo [a]na kuwaluwalu ka linalina",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": "[They go about scratching at the wet lands"
     },
     {
       "number": "0542",
@@ -2939,7 +2945,7 @@
     {
       "number": "0584",
       "hawaiian": "Kanaha‘i a ka po i na kama",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": "[Where] the night ends for the children [of night]"
     },
     {
       "number": "0585",
@@ -3105,8 +3111,8 @@
     },
     {
       "number": "0617",
-      "hawaiian": "O Moanaliha / Ocean-edge",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "O Moanaliha",
+      "english": "Ocean-edge"
     },
     {
       "number": "0618",
@@ -3125,8 +3131,8 @@
     },
     {
       "number": "0621",
-      "hawaiian": "O kupo, o kupo / Scoop out, scoop out,",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "O kupo, o kupo",
+      "english": "Scoop out, scoop out,"
     },
     {
       "number": "0622",
@@ -3176,12 +3182,12 @@
     {
       "number": "0631",
       "hawaiian": "Noho i ka ‘aina o Lua",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": "[She] lived in the land of Lua [pit]"
     },
     {
       "number": "0632",
       "hawaiian": "Kapa ai ia wahi o ‘Olohelohe Lua",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": "[At] that place called \"pit of the ‘Olohe\""
     },
     {
       "number": "0633",
@@ -3196,7 +3202,7 @@
     {
       "number": "0635",
       "hawaiian": "Noho mai la ia kane",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": "[She] lived here with man [?]"
     },
     {
       "number": "0636",
@@ -3383,7 +3389,7 @@
     {
       "number": "0672",
       "hawaiian": "Ua--ao--",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": ""
     }
   ],
   "10": [
@@ -3459,13 +3465,13 @@
     },
     {
       "number": "0687",
-      "hawaiian": "Mulea, kukuku, kunenewa / Smacking, tut-tutting, head-shaking",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Mulea, kukuku, kunenewa",
+      "english": "Smacking, tut-tutting, head-shaking"
     },
     {
       "number": "0688",
-      "hawaiian": "Moku, monu, mumule ana / Sulking, sullenness, silence",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Moku, monu, mumule ana",
+      "english": "Sulking, sullenness, silence"
     },
     {
       "number": "0689",
@@ -3474,8 +3480,8 @@
     },
     {
       "number": "0690",
-      "hawaiian": "I mule, i ke‘eo, i ka maua / Sullen, angry, resentful",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "I mule, i ke‘eo, i ka maua",
+      "english": "Sullen, angry, resentful"
     },
     {
       "number": "0691",
@@ -3490,7 +3496,7 @@
     {
       "number": "0693",
       "hawaiian": "E ho‘ohanau kama i kana keiki",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": "[The man] to whom her children were born [?]"
     },
     {
       "number": "0694",
@@ -3612,4067 +3618,4067 @@
     {
       "number": "0717",
       "hawaiian": "Hanau o Loa‘a ke kane",
-      "english": "Born was o Loa‘a ke kane."
+      "english": ""
     },
     {
       "number": "0718",
       "hawaiian": "Loa‘a ke kane -- Nakelea ka wahine",
-      "english": "Genealogical pairing: Loa‘a ke kane and Nakelea ka wahine."
+      "english": ""
     },
     {
       "number": "0719",
       "hawaiian": "Le -- Kanu",
-      "english": "Genealogical pairing: Le and Kanu."
+      "english": ""
     },
     {
       "number": "0720",
       "hawaiian": "Kalawe -- Kamau",
-      "english": "Genealogical pairing: Kalawe and Kamau."
+      "english": ""
     },
     {
       "number": "0721",
       "hawaiian": "Kulou -- Haliau",
-      "english": "Genealogical pairing: Kulou and Haliau."
+      "english": ""
     },
     {
       "number": "0722",
       "hawaiian": "Na‘u -- Ka-le",
-      "english": "Genealogical pairing: Na‘u and Ka-le."
+      "english": ""
     },
     {
       "number": "0723",
       "hawaiian": "‘A‘a -- Hehe",
-      "english": "Genealogical pairing: ‘A‘a and Hehe."
+      "english": ""
     },
     {
       "number": "0724",
       "hawaiian": "Pulepule -- Ma‘i",
-      "english": "Genealogical pairing: Pulepule and Ma‘i."
+      "english": ""
     },
     {
       "number": "0725",
       "hawaiian": "Nahu -- Luke",
-      "english": "Genealogical pairing: Nahu and Luke."
+      "english": ""
     },
     {
       "number": "0726",
       "hawaiian": "Pono -- Pono‘i",
-      "english": "Genealogical pairing: Pono and Pono‘i."
+      "english": ""
     },
     {
       "number": "0727",
       "hawaiian": "Kalau -- Ma-ina",
-      "english": "Genealogical pairing: Kalau and Ma-ina."
+      "english": ""
     },
     {
       "number": "0728",
       "hawaiian": "Kulewa -- Kune",
-      "english": "Genealogical pairing: Kulewa and Kune."
+      "english": ""
     },
     {
       "number": "0729",
       "hawaiian": "Po‘u -- Kala‘i",
-      "english": "Genealogical pairing: Po‘u and Kala‘i."
+      "english": ""
     },
     {
       "number": "0730",
       "hawaiian": "Po‘ulua -- Kukulukulu",
-      "english": "Genealogical pairing: Po‘ulua and Kukulukulu."
+      "english": ""
     },
     {
       "number": "0731",
       "hawaiian": "Pae -- Ha‘a‘a",
-      "english": "Genealogical pairing: Pae and Ha‘a‘a."
+      "english": ""
     },
     {
       "number": "0732",
       "hawaiian": "Paeheunui -- Ki‘eki‘e",
-      "english": "Genealogical pairing: Paeheunui and Ki‘eki‘e."
+      "english": ""
     },
     {
       "number": "0733",
       "hawaiian": "Hewa -- Kulu",
-      "english": "Genealogical pairing: Hewa and Kulu."
+      "english": ""
     },
     {
       "number": "0734",
       "hawaiian": "Maku -- Niau",
-      "english": "Genealogical pairing: Maku and Niau."
+      "english": ""
     },
     {
       "number": "0735",
       "hawaiian": "Wala -- Kunewa",
-      "english": "Genealogical pairing: Wala and Kunewa."
+      "english": ""
     },
     {
       "number": "0736",
       "hawaiian": "Piha -- Pihapiha",
-      "english": "Genealogical pairing: Piha and Pihapiha."
+      "english": ""
     },
     {
       "number": "0737",
       "hawaiian": "Mu -- Kuku",
-      "english": "Genealogical pairing: Mu and Kuku."
+      "english": ""
     },
     {
       "number": "0738",
       "hawaiian": "Nawai -- Hele",
-      "english": "Genealogical pairing: Nawai and Hele."
+      "english": ""
     },
     {
       "number": "0739",
       "hawaiian": "Wawa -- Hanehane",
-      "english": "Genealogical pairing: Wawa and Hanehane."
+      "english": ""
     },
     {
       "number": "0740",
       "hawaiian": "Kua‘i -- ‘A‘anai",
-      "english": "Genealogical pairing: Kua‘i and ‘A‘anai."
+      "english": ""
     },
     {
       "number": "0741",
       "hawaiian": "Lu‘u -- Lu‘ule‘a",
-      "english": "Genealogical pairing: Lu‘u and Lu‘ule‘a."
+      "english": ""
     },
     {
       "number": "0742",
       "hawaiian": "Mai -- Mai‘a",
-      "english": "Genealogical pairing: Mai and Mai‘a."
+      "english": ""
     },
     {
       "number": "0743",
       "hawaiian": "Mai‘a -- Paua",
-      "english": "Genealogical pairing: Mai‘a and Paua."
+      "english": ""
     },
     {
       "number": "0744",
       "hawaiian": "Lana -- Kilo",
-      "english": "Genealogical pairing: Lana and Kilo."
+      "english": ""
     },
     {
       "number": "0745",
       "hawaiian": "Lanalana -- Paepae",
-      "english": "Genealogical pairing: Lanalana and Paepae."
+      "english": ""
     },
     {
       "number": "0746",
       "hawaiian": "Pulu -- Lepea",
-      "english": "Genealogical pairing: Pulu and Lepea."
+      "english": ""
     },
     {
       "number": "0747",
       "hawaiian": "Puluka -- Lelepe",
-      "english": "Genealogical pairing: Puluka and Lelepe."
+      "english": ""
     },
     {
       "number": "0748",
       "hawaiian": "Pulukene -- Lelekau",
-      "english": "Genealogical pairing: Pulukene and Lelekau."
+      "english": ""
     },
     {
       "number": "0749",
       "hawaiian": "Pulumakau -- Lelemau",
-      "english": "Genealogical pairing: Pulumakau and Lelemau."
+      "english": ""
     },
     {
       "number": "0750",
       "hawaiian": "Pulukea -- ‘Umala",
-      "english": "Genealogical pairing: Pulukea and ‘Umala."
+      "english": ""
     },
     {
       "number": "0751",
       "hawaiian": "Nekue -- Mahili",
-      "english": "Genealogical pairing: Nekue and Mahili."
+      "english": ""
     },
     {
       "number": "0752",
       "hawaiian": "Nakai -- Napo‘o",
-      "english": "Genealogical pairing: Nakai and Napo‘o."
+      "english": ""
     },
     {
       "number": "0753",
       "hawaiian": "Kuleha -- Ma-ka",
-      "english": "Genealogical pairing: Kuleha and Ma-ka."
+      "english": ""
     },
     {
       "number": "0754",
       "hawaiian": "‘Ike -- ‘Ao‘ao",
-      "english": "Genealogical pairing: ‘Ike and ‘Ao‘ao."
+      "english": ""
     },
     {
       "number": "0755",
       "hawaiian": "Mala -- Hu‘i",
-      "english": "Genealogical pairing: Mala and Hu‘i."
+      "english": ""
     },
     {
       "number": "0756",
       "hawaiian": "Malama -- Puiki",
-      "english": "Genealogical pairing: Malama and Puiki."
+      "english": ""
     },
     {
       "number": "0757",
       "hawaiian": "Eho -- Pulama",
-      "english": "Genealogical pairing: Eho and Pulama."
+      "english": ""
     },
     {
       "number": "0758",
       "hawaiian": "Ehoaka -- Pulanaia",
-      "english": "Genealogical pairing: Ehoaka and Pulanaia."
+      "english": ""
     },
     {
       "number": "0759",
       "hawaiian": "Ehoku -- Malaia",
-      "english": "Genealogical pairing: Ehoku and Malaia."
+      "english": ""
     },
     {
       "number": "0760",
       "hawaiian": "Keoma -- Haho‘oili",
-      "english": "Genealogical pairing: Keoma and Haho‘oili."
+      "english": ""
     },
     {
       "number": "0761",
       "hawaiian": "Kinohi -- Mu‘ala",
-      "english": "Genealogical pairing: Kinohi and Mu‘ala."
+      "english": ""
     },
     {
       "number": "0762",
       "hawaiian": "Ponia -- Luka",
-      "english": "Genealogical pairing: Ponia and Luka."
+      "english": ""
     },
     {
       "number": "0763",
       "hawaiian": "Meu‘a -- Mamau",
-      "english": "Genealogical pairing: Meu‘a and Mamau."
+      "english": ""
     },
     {
       "number": "0764",
       "hawaiian": "Meu‘alua -- Maukele",
-      "english": "Genealogical pairing: Meu‘alua and Maukele."
+      "english": ""
     },
     {
       "number": "0765",
       "hawaiian": "Ho‘olana -- Ho‘ohuli",
-      "english": "Genealogical pairing: Ho‘olana and Ho‘ohuli."
+      "english": ""
     },
     {
       "number": "0766",
       "hawaiian": "Ho‘omeha -- Memeha",
-      "english": "Genealogical pairing: Ho‘omeha and Memeha."
+      "english": ""
     },
     {
       "number": "0767",
       "hawaiian": "Pula -- Kua",
-      "english": "Genealogical pairing: Pula and Kua."
+      "english": ""
     },
     {
       "number": "0768",
       "hawaiian": "Kuamu -- Kuawa",
-      "english": "Genealogical pairing: Kuamu and Kuawa."
+      "english": ""
     },
     {
       "number": "0769",
       "hawaiian": "Ko‘u -- Ko‘uko‘u",
-      "english": "Genealogical pairing: Ko‘u and Ko‘uko‘u."
+      "english": ""
     },
     {
       "number": "0770",
       "hawaiian": "Meia -- Pekau",
-      "english": "Genealogical pairing: Meia and Pekau."
+      "english": ""
     },
     {
       "number": "0771",
       "hawaiian": "Kawala -- Mahuli",
-      "english": "Genealogical pairing: Kawala and Mahuli."
+      "english": ""
     },
     {
       "number": "0772",
       "hawaiian": "Huli -- ‘Imi",
-      "english": "Genealogical pairing: Huli and ‘Imi."
+      "english": ""
     },
     {
       "number": "0773",
       "hawaiian": "Loa‘a -- ‘Oli‘oli",
-      "english": "Genealogical pairing: Loa‘a and ‘Oli‘oli."
+      "english": ""
     },
     {
       "number": "0774",
       "hawaiian": "Huhu -- Le‘awale",
-      "english": "Genealogical pairing: Huhu and Le‘awale."
+      "english": ""
     },
     {
       "number": "0775",
       "hawaiian": "Makuma -- Manoa",
-      "english": "Genealogical pairing: Makuma and Manoa."
+      "english": ""
     },
     {
       "number": "0776",
       "hawaiian": "Manomano -- Lauahi",
-      "english": "Genealogical pairing: Manomano and Lauahi."
+      "english": ""
     },
     {
       "number": "0777",
       "hawaiian": "Kini -- Mau",
-      "english": "Genealogical pairing: Kini and Mau."
+      "english": ""
     },
     {
       "number": "0778",
       "hawaiian": "Leha -- Maua",
-      "english": "Genealogical pairing: Leha and Maua."
+      "english": ""
     },
     {
       "number": "0779",
       "hawaiian": "Pu‘a -- ‘Ena",
-      "english": "Genealogical pairing: Pu‘a and ‘Ena."
+      "english": ""
     },
     {
       "number": "0780",
       "hawaiian": "Pu‘a‘ena -- ‘Ena‘ena",
-      "english": "Genealogical pairing: Pu‘a‘ena and ‘Ena‘ena."
+      "english": ""
     },
     {
       "number": "0781",
       "hawaiian": "Wela -- Ahi",
-      "english": "Genealogical pairing: Wela and Ahi."
+      "english": ""
     },
     {
       "number": "0782",
       "hawaiian": "Maiko -- Kulewa",
-      "english": "Genealogical pairing: Maiko and Kulewa."
+      "english": ""
     },
     {
       "number": "0783",
       "hawaiian": "Maikokahi -- Kuakahi",
-      "english": "Genealogical pairing: Maikokahi and Kuakahi."
+      "english": ""
     },
     {
       "number": "0784",
       "hawaiian": "Maikolua -- Pahila",
-      "english": "Genealogical pairing: Maikolua and Pahila."
+      "english": ""
     },
     {
       "number": "0785",
       "hawaiian": "Hilahila -- Ho‘ohila",
-      "english": "Genealogical pairing: Hilahila and Ho‘ohila."
+      "english": ""
     },
     {
       "number": "0786",
       "hawaiian": "Kelau -- Lukau",
-      "english": "Genealogical pairing: Kelau and Lukau."
+      "english": ""
     },
     {
       "number": "0787",
       "hawaiian": "Paio -- Haluku",
-      "english": "Genealogical pairing: Paio and Haluku."
+      "english": ""
     },
     {
       "number": "0788",
       "hawaiian": "Paia -- Kalaku",
-      "english": "Genealogical pairing: Paia and Kalaku."
+      "english": ""
     },
     {
       "number": "0789",
       "hawaiian": "Keala -- Keala‘ula",
-      "english": "Genealogical pairing: Keala and Keala‘ula."
+      "english": ""
     },
     {
       "number": "0790",
       "hawaiian": "Pi‘ao -- Nai‘a",
-      "english": "Genealogical pairing: Pi‘ao and Nai‘a."
+      "english": ""
     },
     {
       "number": "0791",
       "hawaiian": "Niau -- Kekumu",
-      "english": "Genealogical pairing: Niau and Kekumu."
+      "english": ""
     },
     {
       "number": "0792",
       "hawaiian": "Launie -- Huluhe",
-      "english": "Genealogical pairing: Launie and Huluhe."
+      "english": ""
     },
     {
       "number": "0793",
       "hawaiian": "Mono -- Pa‘a",
-      "english": "Genealogical pairing: Mono and Pa‘a."
+      "english": ""
     },
     {
       "number": "0794",
       "hawaiian": "Hekau -- Ka‘ili",
-      "english": "Genealogical pairing: Hekau and Ka‘ili."
+      "english": ""
     },
     {
       "number": "0795",
       "hawaiian": "Ho‘opa‘a -- Ha",
-      "english": "Genealogical pairing: Ho‘opa‘a and Ha."
+      "english": ""
     },
     {
       "number": "0796",
       "hawaiian": "Kalama -- Kapala",
-      "english": "Genealogical pairing: Kalama and Kapala."
+      "english": ""
     },
     {
       "number": "0797",
       "hawaiian": "Helu -- Namu",
-      "english": "Genealogical pairing: Helu and Namu."
+      "english": ""
     },
     {
       "number": "0798",
       "hawaiian": "Paila -- Opuopu",
-      "english": "Genealogical pairing: Paila and Opuopu."
+      "english": ""
     },
     {
       "number": "0799",
       "hawaiian": "Halale -- Malu",
-      "english": "Genealogical pairing: Halale and Malu."
+      "english": ""
     },
     {
       "number": "0800",
       "hawaiian": "Malie -- Kalino",
-      "english": "Genealogical pairing: Malie and Kalino."
+      "english": ""
     },
     {
       "number": "0801",
       "hawaiian": "Ma‘oki -- Hulahe",
-      "english": "Genealogical pairing: Ma‘oki and Hulahe."
+      "english": ""
     },
     {
       "number": "0802",
       "hawaiian": "Kaiwi -- Iwi‘a",
-      "english": "Genealogical pairing: Kaiwi and Iwi‘a."
+      "english": ""
     },
     {
       "number": "0803",
       "hawaiian": "Kulea -- Kulia",
-      "english": "Genealogical pairing: Kulea and Kulia."
+      "english": ""
     },
     {
       "number": "0804",
       "hawaiian": "Makou -- Koulu",
-      "english": "Genealogical pairing: Makou and Koulu."
+      "english": ""
     },
     {
       "number": "0805",
       "hawaiian": "Ia‘u -- Mahea",
-      "english": "Genealogical pairing: Ia‘u and Mahea."
+      "english": ""
     },
     {
       "number": "0806",
       "hawaiian": "Iaka -- Meia",
-      "english": "Genealogical pairing: Iaka and Meia."
+      "english": ""
     },
     {
       "number": "0807",
       "hawaiian": "Makili -- Lulu",
-      "english": "Genealogical pairing: Makili and Lulu."
+      "english": ""
     },
     {
       "number": "0808",
       "hawaiian": "Heamo -- Lou",
-      "english": "Genealogical pairing: Heamo and Lou."
+      "english": ""
     },
     {
       "number": "0809",
       "hawaiian": "Heamokau -- Makea",
-      "english": "Genealogical pairing: Heamokau and Makea."
+      "english": ""
     },
     {
       "number": "0810",
       "hawaiian": "Pu‘ili -- Apomai",
-      "english": "Genealogical pairing: Pu‘ili and Apomai."
+      "english": ""
     },
     {
       "number": "0811",
       "hawaiian": "Pu‘ili‘ili -- Li‘ili‘i",
-      "english": "Genealogical pairing: Pu‘ili‘ili and Li‘ili‘i."
+      "english": ""
     },
     {
       "number": "0812",
       "hawaiian": "Pu‘iliaku -- Heleihea",
-      "english": "Genealogical pairing: Pu‘iliaku and Heleihea."
+      "english": ""
     },
     {
       "number": "0813",
       "hawaiian": "Mokukapewa -- Na‘alo",
-      "english": "Genealogical pairing: Mokukapewa and Na‘alo."
+      "english": ""
     },
     {
       "number": "0814",
       "hawaiian": "Mokukai‘a -- Naele",
-      "english": "Genealogical pairing: Mokukai‘a and Naele."
+      "english": ""
     },
     {
       "number": "0815",
       "hawaiian": "Pi‘ala -- Heleua",
-      "english": "Genealogical pairing: Pi‘ala and Heleua."
+      "english": ""
     },
     {
       "number": "0816",
       "hawaiian": "Kiamo -- Komo",
-      "english": "Genealogical pairing: Kiamo and Komo."
+      "english": ""
     },
     {
       "number": "0817",
       "hawaiian": "Koikua -- Keaho",
-      "english": "Genealogical pairing: Koikua and Keaho."
+      "english": ""
     },
     {
       "number": "0818",
       "hawaiian": "Koi‘ele -- Kauhi",
-      "english": "Genealogical pairing: Koi‘ele and Kauhi."
+      "english": ""
     },
     {
       "number": "0819",
       "hawaiian": "Pa‘ele -- Peleiomo",
-      "english": "Genealogical pairing: Pa‘ele and Peleiomo."
+      "english": ""
     },
     {
       "number": "0820",
       "hawaiian": "Keomo -- Omoomo",
-      "english": "Genealogical pairing: Keomo and Omoomo."
+      "english": ""
     },
     {
       "number": "0821",
       "hawaiian": "Hulimakani -- Nanailuna",
-      "english": "Genealogical pairing: Hulimakani and Nanailuna."
+      "english": ""
     },
     {
       "number": "0822",
       "hawaiian": "Nanaikala -- Haipule",
-      "english": "Genealogical pairing: Nanaikala and Haipule."
+      "english": ""
     },
     {
       "number": "0823",
       "hawaiian": "Kalawela -- Kalahuiwale",
-      "english": "Genealogical pairing: Kalawela and Kalahuiwale."
+      "english": ""
     },
     {
       "number": "0824",
       "hawaiian": "Kealakau -- Hoku",
-      "english": "Genealogical pairing: Kealakau and Hoku."
+      "english": ""
     },
     {
       "number": "0825",
       "hawaiian": "Kamau -- Meu",
-      "english": "Genealogical pairing: Kamau and Meu."
+      "english": ""
     },
     {
       "number": "0826",
       "hawaiian": "‘Opala -- Wene",
-      "english": "Genealogical pairing: ‘Opala and Wene."
+      "english": ""
     },
     {
       "number": "0827",
       "hawaiian": "Hali -- Halima",
-      "english": "Genealogical pairing: Hali and Halima."
+      "english": ""
     },
     {
       "number": "0828",
       "hawaiian": "Haliluna -- Halilalo",
-      "english": "Genealogical pairing: Haliluna and Halilalo."
+      "english": ""
     },
     {
       "number": "0829",
       "hawaiian": "Halimau -- Halelo",
-      "english": "Genealogical pairing: Halimau and Halelo."
+      "english": ""
     },
     {
       "number": "0830",
       "hawaiian": "Halipau -- Muakau",
-      "english": "Genealogical pairing: Halipau and Muakau."
+      "english": ""
     },
     {
       "number": "0831",
       "hawaiian": "Nunua -- Nene‘e",
-      "english": "Genealogical pairing: Nunua and Nene‘e."
+      "english": ""
     },
     {
       "number": "0832",
       "hawaiian": "Nananaka -- Lele‘io",
-      "english": "Genealogical pairing: Nananaka and Lele‘io."
+      "english": ""
     },
     {
       "number": "0833",
       "hawaiian": "Oamio -- Ololi",
-      "english": "Genealogical pairing: Oamio and Ololi."
+      "english": ""
     },
     {
       "number": "0834",
       "hawaiian": "Omiomio -- Wiwini",
-      "english": "Genealogical pairing: Omiomio and Wiwini."
+      "english": ""
     },
     {
       "number": "0835",
       "hawaiian": "Aila -- Kukala",
-      "english": "Genealogical pairing: Aila and Kukala."
+      "english": ""
     },
     {
       "number": "0836",
       "hawaiian": "Ailamua -- Heia",
-      "english": "Genealogical pairing: Ailamua and Heia."
+      "english": ""
     },
     {
       "number": "0837",
       "hawaiian": "Ailakau -- Hele",
-      "english": "Genealogical pairing: Ailakau and Hele."
+      "english": ""
     },
     {
       "number": "0838",
       "hawaiian": "Ailapau -- Kaiwi",
-      "english": "Genealogical pairing: Ailapau and Kaiwi."
+      "english": ""
     },
     {
       "number": "0839",
       "hawaiian": "Manu -- Hele‘upa",
-      "english": "Genealogical pairing: Manu and Hele‘upa."
+      "english": ""
     },
     {
       "number": "0840",
       "hawaiian": "Lilio -- Makini",
-      "english": "Genealogical pairing: Lilio and Makini."
+      "english": ""
     },
     {
       "number": "0841",
       "hawaiian": "Leheluhe -- ‘Aina",
-      "english": "Genealogical pairing: Leheluhe and ‘Aina."
+      "english": ""
     },
     {
       "number": "0842",
       "hawaiian": "Kelemau -- Hinapu",
-      "english": "Genealogical pairing: Kelemau and Hinapu."
+      "english": ""
     },
     {
       "number": "0843",
       "hawaiian": "Kaumau -- Puoho",
-      "english": "Genealogical pairing: Kaumau and Puoho."
+      "english": ""
     },
     {
       "number": "0844",
       "hawaiian": "Kaukahi -- Ma‘ele",
-      "english": "Genealogical pairing: Kaukahi and Ma‘ele."
+      "english": ""
     },
     {
       "number": "0845",
       "hawaiian": "Mauka -- Kai",
-      "english": "Genealogical pairing: Mauka and Kai."
+      "english": ""
     },
     {
       "number": "0846",
       "hawaiian": "Ohi -- Laulau",
-      "english": "Genealogical pairing: Ohi and Laulau."
+      "english": ""
     },
     {
       "number": "0847",
       "hawaiian": "Ikamu -- Namu",
-      "english": "Genealogical pairing: Ikamu and Namu."
+      "english": ""
     },
     {
       "number": "0848",
       "hawaiian": "Kalu -- Moena",
-      "english": "Genealogical pairing: Kalu and Moena."
+      "english": ""
     },
     {
       "number": "0849",
       "hawaiian": "Kalukalu -- Hilipo",
-      "english": "Genealogical pairing: Kalukalu and Hilipo."
+      "english": ""
     },
     {
       "number": "0850",
       "hawaiian": "Lipo -- Na‘o",
-      "english": "Genealogical pairing: Lipo and Na‘o."
+      "english": ""
     },
     {
       "number": "0851",
       "hawaiian": "Lipowao -- Naele",
-      "english": "Genealogical pairing: Lipowao and Naele."
+      "english": ""
     },
     {
       "number": "0852",
       "hawaiian": "Pili -- ‘Aiku",
-      "english": "Genealogical pairing: Pili and ‘Aiku."
+      "english": ""
     },
     {
       "number": "0853",
       "hawaiian": "Pilimau -- Maumaua",
-      "english": "Genealogical pairing: Pilimau and Maumaua."
+      "english": ""
     },
     {
       "number": "0854",
       "hawaiian": "Kahale -- Mua",
-      "english": "Genealogical pairing: Kahale and Mua."
+      "english": ""
     },
     {
       "number": "0855",
       "hawaiian": "Kahale‘ai -- Nu‘u",
-      "english": "Genealogical pairing: Kahale‘ai and Nu‘u."
+      "english": ""
     },
     {
       "number": "0856",
       "hawaiian": "Lawai‘a -- Ka‘i‘o",
-      "english": "Genealogical pairing: Lawai‘a and Ka‘i‘o."
+      "english": ""
     },
     {
       "number": "0857",
       "hawaiian": "Mauaka -- Lehu",
-      "english": "Genealogical pairing: Mauaka and Lehu."
+      "english": ""
     },
     {
       "number": "0858",
       "hawaiian": "Wana -- Kala",
-      "english": "Genealogical pairing: Wana and Kala."
+      "english": ""
     },
     {
       "number": "0859",
       "hawaiian": "Wanawana -- Wanakau",
-      "english": "Genealogical pairing: Wanawana and Wanakau."
+      "english": ""
     },
     {
       "number": "0860",
       "hawaiian": "Wanakaulani -- Melu",
-      "english": "Genealogical pairing: Wanakaulani and Melu."
+      "english": ""
     },
     {
       "number": "0861",
       "hawaiian": "Wanamelu -- Hulili",
-      "english": "Genealogical pairing: Wanamelu and Hulili."
+      "english": ""
     },
     {
       "number": "0862",
       "hawaiian": "Kaulua -- Kaohi",
-      "english": "Genealogical pairing: Kaulua and Kaohi."
+      "english": ""
     },
     {
       "number": "0863",
       "hawaiian": "Wala‘au -- Eiaau",
-      "english": "Genealogical pairing: Wala‘au and Eiaau."
+      "english": ""
     },
     {
       "number": "0864",
       "hawaiian": "Hanehane -- Hahane",
-      "english": "Genealogical pairing: Hanehane and Hahane."
+      "english": ""
     },
     {
       "number": "0865",
       "hawaiian": "Hawane -- Kuamu",
-      "english": "Genealogical pairing: Hawane and Kuamu."
+      "english": ""
     },
     {
       "number": "0866",
       "hawaiian": "Heleau -- Ma‘aku",
-      "english": "Genealogical pairing: Heleau and Ma‘aku."
+      "english": ""
     },
     {
       "number": "0867",
       "hawaiian": "Hulimea -- ‘Aiko",
-      "english": "Genealogical pairing: Hulimea and ‘Aiko."
+      "english": ""
     },
     {
       "number": "0868",
       "hawaiian": "Hulimua -- Newa",
-      "english": "Genealogical pairing: Hulimua and Newa."
+      "english": ""
     },
     {
       "number": "0869",
       "hawaiian": "‘Ewa -- ‘Ewa‘ewa",
-      "english": "Genealogical pairing: ‘Ewa and ‘Ewa‘ewa."
+      "english": ""
     },
     {
       "number": "0870",
       "hawaiian": "Omali -- Malimali",
-      "english": "Genealogical pairing: Omali and Malimali."
+      "english": ""
     },
     {
       "number": "0871",
       "hawaiian": "Huelo -- Kakai",
-      "english": "Genealogical pairing: Huelo and Kakai."
+      "english": ""
     },
     {
       "number": "0872",
       "hawaiian": "Niolo -- Eiaku",
-      "english": "Genealogical pairing: Niolo and Eiaku."
+      "english": ""
     },
     {
       "number": "0873",
       "hawaiian": "Pilimai -- Kona",
-      "english": "Genealogical pairing: Pilimai and Kona."
+      "english": ""
     },
     {
       "number": "0874",
       "hawaiian": "Keanu -- Peleau",
-      "english": "Genealogical pairing: Keanu and Peleau."
+      "english": ""
     },
     {
       "number": "0875",
       "hawaiian": "Ka‘io -- Pueo",
-      "english": "Genealogical pairing: Ka‘io and Pueo."
+      "english": ""
     },
     {
       "number": "0876",
       "hawaiian": "Haluaka -- Kaolo",
-      "english": "Genealogical pairing: Haluaka and Kaolo."
+      "english": ""
     },
     {
       "number": "0877",
       "hawaiian": "Kapuhi -- Mula",
-      "english": "Genealogical pairing: Kapuhi and Mula."
+      "english": ""
     },
     {
       "number": "0878",
       "hawaiian": "Ehio -- Emio",
-      "english": "Genealogical pairing: Ehio and Emio."
+      "english": ""
     },
     {
       "number": "0879",
       "hawaiian": "Kakai -- Alakai",
-      "english": "Genealogical pairing: Kakai and Alakai."
+      "english": ""
     },
     {
       "number": "0880",
       "hawaiian": "Amo -- Koikoi",
-      "english": "Genealogical pairing: Amo and Koikoi."
+      "english": ""
     },
     {
       "number": "0881",
       "hawaiian": "Amoaku -- Kuwala",
-      "english": "Genealogical pairing: Amoaku and Kuwala."
+      "english": ""
     },
     {
       "number": "0882",
       "hawaiian": "Helemai -- Heleaku",
-      "english": "Genealogical pairing: Helemai and Heleaku."
+      "english": ""
     },
     {
       "number": "0883",
       "hawaiian": "Onaho -- Keanali‘i",
-      "english": "Genealogical pairing: Onaho and Keanali‘i."
+      "english": ""
     },
     {
       "number": "0884",
       "hawaiian": "Piliko‘a -- Ukuli‘i",
-      "english": "Genealogical pairing: Piliko‘a and Ukuli‘i."
+      "english": ""
     },
     {
       "number": "0885",
       "hawaiian": "Mahinahina -- Halepo‘i",
-      "english": "Genealogical pairing: Mahinahina and Halepo‘i."
+      "english": ""
     },
     {
       "number": "0886",
       "hawaiian": "Po‘opo‘o -- Nawai",
-      "english": "Genealogical pairing: Po‘opo‘o and Nawai."
+      "english": ""
     },
     {
       "number": "0887",
       "hawaiian": "Omana -- Manamana",
-      "english": "Genealogical pairing: Omana and Manamana."
+      "english": ""
     },
     {
       "number": "0888",
       "hawaiian": "Omana‘io -- Huluheu",
-      "english": "Genealogical pairing: Omana‘io and Huluheu."
+      "english": ""
     },
     {
       "number": "0889",
       "hawaiian": "Mana‘ina‘i -- Malana‘i",
-      "english": "Genealogical pairing: Mana‘ina‘i and Malana‘i."
+      "english": ""
     },
     {
       "number": "0890",
       "hawaiian": "Huluemau -- Ka‘alo",
-      "english": "Genealogical pairing: Huluemau and Ka‘alo."
+      "english": ""
     },
     {
       "number": "0891",
       "hawaiian": "Kaluli -- Pau",
-      "english": "Genealogical pairing: Kaluli and Pau."
+      "english": ""
     },
     {
       "number": "0892",
       "hawaiian": "Nakino -- Kinohi",
-      "english": "Genealogical pairing: Nakino and Kinohi."
+      "english": ""
     },
     {
       "number": "0893",
       "hawaiian": "Nakinolua -- Ewalu",
-      "english": "Genealogical pairing: Nakinolua and Ewalu."
+      "english": ""
     },
     {
       "number": "0894",
       "hawaiian": "Ukiki -- Eau",
-      "english": "Genealogical pairing: Ukiki and Eau."
+      "english": ""
     },
     {
       "number": "0895",
       "hawaiian": "Uli -- Uliuli",
-      "english": "Genealogical pairing: Uli and Uliuli."
+      "english": ""
     },
     {
       "number": "0896",
       "hawaiian": "Mele -- Melemele",
-      "english": "Genealogical pairing: Mele and Melemele."
+      "english": ""
     },
     {
       "number": "0897",
       "hawaiian": "Lanai -- Po‘i",
-      "english": "Genealogical pairing: Lanai and Po‘i."
+      "english": ""
     },
     {
       "number": "0898",
       "hawaiian": "Ha‘o -- Au",
-      "english": "Genealogical pairing: Ha‘o and Au."
+      "english": ""
     },
     {
       "number": "0899",
       "hawaiian": "Pakaikai -- Puehu",
-      "english": "Genealogical pairing: Pakaikai and Puehu."
+      "english": ""
     },
     {
       "number": "0900",
       "hawaiian": "Moana -- Hilo",
-      "english": "Genealogical pairing: Moana and Hilo."
+      "english": ""
     },
     {
       "number": "0901",
       "hawaiian": "Hulu -- Makali",
-      "english": "Genealogical pairing: Hulu and Makali."
+      "english": ""
     },
     {
       "number": "0902",
       "hawaiian": "He -- Ho‘eue",
-      "english": "Genealogical pairing: He and Ho‘eue."
+      "english": ""
     },
     {
       "number": "0903",
       "hawaiian": "Makilo -- Moi",
-      "english": "Genealogical pairing: Makilo and Moi."
+      "english": ""
     },
     {
       "number": "0904",
       "hawaiian": "Naua -- ‘Upa",
-      "english": "Genealogical pairing: Naua and ‘Upa."
+      "english": ""
     },
     {
       "number": "0905",
       "hawaiian": "Ua -- Hama",
-      "english": "Genealogical pairing: Ua and Hama."
+      "english": ""
     },
     {
       "number": "0906",
       "hawaiian": "Pele‘u -- Hamahuna",
-      "english": "Genealogical pairing: Pele‘u and Hamahuna."
+      "english": ""
     },
     {
       "number": "0907",
       "hawaiian": "Mahina -- Hina",
-      "english": "Genealogical pairing: Mahina and Hina."
+      "english": ""
     },
     {
       "number": "0908",
       "hawaiian": "Mahinale -- Ulukua",
-      "english": "Genealogical pairing: Mahinale and Ulukua."
+      "english": ""
     },
     {
       "number": "0909",
       "hawaiian": "Mahinale‘a -- Palemo",
-      "english": "Genealogical pairing: Mahinale‘a and Palemo."
+      "english": ""
     },
     {
       "number": "0910",
       "hawaiian": "Pipika -- Kuhinu",
-      "english": "Genealogical pairing: Pipika and Kuhinu."
+      "english": ""
     },
     {
       "number": "0911",
       "hawaiian": "Mahele -- Pu‘unaue",
-      "english": "Genealogical pairing: Mahele and Pu‘unaue."
+      "english": ""
     },
     {
       "number": "0912",
       "hawaiian": "Kaohi -- Kaohiohi",
-      "english": "Genealogical pairing: Kaohi and Kaohiohi."
+      "english": ""
     },
     {
       "number": "0913",
       "hawaiian": "Kona -- Konakona",
-      "english": "Genealogical pairing: Kona and Konakona."
+      "english": ""
     },
     {
       "number": "0914",
       "hawaiian": "Iho -- Pelu",
-      "english": "Genealogical pairing: Iho and Pelu."
+      "english": ""
     },
     {
       "number": "0915",
       "hawaiian": "Kula‘a -- Mailu",
-      "english": "Genealogical pairing: Kula‘a and Mailu."
+      "english": ""
     },
     {
       "number": "0916",
       "hawaiian": "Kuamau‘u -- Holehole",
-      "english": "Genealogical pairing: Kuamau‘u and Holehole."
+      "english": ""
     },
     {
       "number": "0917",
       "hawaiian": "Pahili -- Halulu",
-      "english": "Genealogical pairing: Pahili and Halulu."
+      "english": ""
     },
     {
       "number": "0918",
       "hawaiian": "Keia -- Luluka",
-      "english": "Genealogical pairing: Keia and Luluka."
+      "english": ""
     },
     {
       "number": "0919",
       "hawaiian": "Maki‘oi -- Meihiolo",
-      "english": "Genealogical pairing: Maki‘oi and Meihiolo."
+      "english": ""
     },
     {
       "number": "0920",
       "hawaiian": "Helehele -- Pineha",
-      "english": "Genealogical pairing: Helehele and Pineha."
+      "english": ""
     },
     {
       "number": "0921",
       "hawaiian": "‘Aukai -- Milo",
-      "english": "Genealogical pairing: ‘Aukai and Milo."
+      "english": ""
     },
     {
       "number": "0922",
       "hawaiian": "Moekau -- Helemau",
-      "english": "Genealogical pairing: Moekau and Helemau."
+      "english": ""
     },
     {
       "number": "0923",
       "hawaiian": "Huluau -- Pulama",
-      "english": "Genealogical pairing: Huluau and Pulama."
+      "english": ""
     },
     {
       "number": "0924",
       "hawaiian": "Melemele -- Milokua",
-      "english": "Genealogical pairing: Melemele and Milokua."
+      "english": ""
     },
     {
       "number": "0925",
       "hawaiian": "Kumuniu -- Pilia",
-      "english": "Genealogical pairing: Kumuniu and Pilia."
+      "english": ""
     },
     {
       "number": "0926",
       "hawaiian": "Amoi -- Akua",
-      "english": "Genealogical pairing: Amoi and Akua."
+      "english": ""
     },
     {
       "number": "0927",
       "hawaiian": "Kunewa -- Hulema",
-      "english": "Genealogical pairing: Kunewa and Hulema."
+      "english": ""
     },
     {
       "number": "0928",
       "hawaiian": "Pahilo -- Pili‘aiku",
-      "english": "Genealogical pairing: Pahilo and Pili‘aiku."
+      "english": ""
     },
     {
       "number": "0929",
       "hawaiian": "Napo‘i -- Ka‘ale",
-      "english": "Genealogical pairing: Napo‘i and Ka‘ale."
+      "english": ""
     },
     {
       "number": "0930",
       "hawaiian": "Kulana -- Na-wa",
-      "english": "Genealogical pairing: Kulana and Na-wa."
+      "english": ""
     },
     {
       "number": "0931",
       "hawaiian": "Kakau -- Po‘ipo‘i",
-      "english": "Genealogical pairing: Kakau and Po‘ipo‘i."
+      "english": ""
     },
     {
       "number": "0932",
       "hawaiian": "Holeha -- Hulupehu",
-      "english": "Genealogical pairing: Holeha and Hulupehu."
+      "english": ""
     },
     {
       "number": "0933",
       "hawaiian": "Pa‘ani -- Malana‘opi",
-      "english": "Genealogical pairing: Pa‘ani and Malana‘opi."
+      "english": ""
     },
     {
       "number": "0934",
       "hawaiian": "Lewa -- Kukelemio",
-      "english": "Genealogical pairing: Lewa and Kukelemio."
+      "english": ""
     },
     {
       "number": "0935",
       "hawaiian": "Pihaulu -- Hoiha",
-      "english": "Genealogical pairing: Pihaulu and Hoiha."
+      "english": ""
     },
     {
       "number": "0936",
       "hawaiian": "Kelewa‘a -- Kinohili",
-      "english": "Genealogical pairing: Kelewa‘a and Kinohili."
+      "english": ""
     },
     {
       "number": "0937",
       "hawaiian": "Kaki‘o -- Hiliha",
-      "english": "Genealogical pairing: Kaki‘o and Hiliha."
+      "english": ""
     },
     {
       "number": "0938",
       "hawaiian": "Hulipena -- Miko",
-      "english": "Genealogical pairing: Hulipena and Miko."
+      "english": ""
     },
     {
       "number": "0939",
       "hawaiian": "Mokiweo -- Pakala",
-      "english": "Genealogical pairing: Mokiweo and Pakala."
+      "english": ""
     },
     {
       "number": "0940",
       "hawaiian": "Kapalama -- Kepo‘oha",
-      "english": "Genealogical pairing: Kapalama and Kepo‘oha."
+      "english": ""
     },
     {
       "number": "0941",
       "hawaiian": "Kapalamalama -- Kepo‘olimaha",
-      "english": "Genealogical pairing: Kapalamalama and Kepo‘olimaha."
+      "english": ""
     },
     {
       "number": "0942",
       "hawaiian": "Wikani -- Kamakolu",
-      "english": "Genealogical pairing: Wikani and Kamakolu."
+      "english": ""
     },
     {
       "number": "0943",
       "hawaiian": "Kapehi -- Kaluku‘u",
-      "english": "Genealogical pairing: Kapehi and Kaluku‘u."
+      "english": ""
     },
     {
       "number": "0944",
       "hawaiian": "Hiwa -- Kahiwahiwa",
-      "english": "Genealogical pairing: Hiwa and Kahiwahiwa."
+      "english": ""
     },
     {
       "number": "0945",
       "hawaiian": "Pano -- Kekaliholiho",
-      "english": "Genealogical pairing: Pano and Kekaliholiho."
+      "english": ""
     },
     {
       "number": "0946",
       "hawaiian": "Opelau -- Maha",
-      "english": "Genealogical pairing: Opelau and Maha."
+      "english": ""
     },
     {
       "number": "0947",
       "hawaiian": "Mahilu -- Kaene",
-      "english": "Genealogical pairing: Mahilu and Kaene."
+      "english": ""
     },
     {
       "number": "0948",
       "hawaiian": "Ho‘olewa -- Waiau",
-      "english": "Genealogical pairing: Ho‘olewa and Waiau."
+      "english": ""
     },
     {
       "number": "0949",
       "hawaiian": "Kumau -- Kahaka",
-      "english": "Genealogical pairing: Kumau and Kahaka."
+      "english": ""
     },
     {
       "number": "0950",
       "hawaiian": "Papalele -- Kukala",
-      "english": "Genealogical pairing: Papalele and Kukala."
+      "english": ""
     },
     {
       "number": "0951",
       "hawaiian": "Haole -- Kuwahine",
-      "english": "Genealogical pairing: Haole and Kuwahine."
+      "english": ""
     },
     {
       "number": "0952",
       "hawaiian": "Makua -- Kaluakekane",
-      "english": "Genealogical pairing: Makua and Kaluakekane."
+      "english": ""
     },
     {
       "number": "0953",
       "hawaiian": "Leho -- Holomau",
-      "english": "Genealogical pairing: Leho and Holomau."
+      "english": ""
     },
     {
       "number": "0954",
       "hawaiian": "Opikana -- Nahenahe",
-      "english": "Genealogical pairing: Opikana and Nahenahe."
+      "english": ""
     },
     {
       "number": "0955",
       "hawaiian": "Helemaka -- Liko",
-      "english": "Genealogical pairing: Helemaka and Liko."
+      "english": ""
     },
     {
       "number": "0956",
       "hawaiian": "Kukuhale -- Hinaulu",
-      "english": "Genealogical pairing: Kukuhale and Hinaulu."
+      "english": ""
     },
     {
       "number": "0957",
       "hawaiian": "Pohakukau -- Hinamai",
-      "english": "Genealogical pairing: Pohakukau and Hinamai."
+      "english": ""
     },
     {
       "number": "0958",
       "hawaiian": "Helua -- Kalani",
-      "english": "Genealogical pairing: Helua and Kalani."
+      "english": ""
     },
     {
       "number": "0959",
       "hawaiian": "Komokomo -- Malie",
-      "english": "Genealogical pairing: Komokomo and Malie."
+      "english": ""
     },
     {
       "number": "0960",
       "hawaiian": "Po‘ele‘ele -- Ho‘olua",
-      "english": "Genealogical pairing: Po‘ele‘ele and Ho‘olua."
+      "english": ""
     },
     {
       "number": "0961",
       "hawaiian": "Nuku‘ele‘ele -- Papakele",
-      "english": "Genealogical pairing: Nuku‘ele‘ele and Papakele."
+      "english": ""
     },
     {
       "number": "0962",
       "hawaiian": "Mama -- Papakapa",
-      "english": "Genealogical pairing: Mama and Papakapa."
+      "english": ""
     },
     {
       "number": "0963",
       "hawaiian": "Hamama -- Malele",
-      "english": "Genealogical pairing: Hamama and Malele."
+      "english": ""
     },
     {
       "number": "0964",
       "hawaiian": "Kuemi -- Kulua",
-      "english": "Genealogical pairing: Kuemi and Kulua."
+      "english": ""
     },
     {
       "number": "0965",
       "hawaiian": "Opiliwale -- Kapoulena",
-      "english": "Genealogical pairing: Opiliwale and Kapoulena."
+      "english": ""
     },
     {
       "number": "0966",
       "hawaiian": "Ahulimai -- Mahinu‘ele",
-      "english": "Genealogical pairing: Ahulimai and Mahinu‘ele."
+      "english": ""
     },
     {
       "number": "0967",
       "hawaiian": "Ma‘ikomo, -- Pelemau",
-      "english": "Genealogical pairing: Ma‘ikomo and Pelemau."
+      "english": ""
     },
     {
       "number": "0968",
       "hawaiian": "Hununu -- Kamanu",
-      "english": "Genealogical pairing: Hununu and Kamanu."
+      "english": ""
     },
     {
       "number": "0969",
       "hawaiian": "Ho‘olohe -- Nawaikaua",
-      "english": "Genealogical pairing: Ho‘olohe and Nawaikaua."
+      "english": ""
     },
     {
       "number": "0970",
       "hawaiian": "Kumaua -- Kulukaua",
-      "english": "Genealogical pairing: Kumaua and Kulukaua."
+      "english": ""
     },
     {
       "number": "0971",
       "hawaiian": "Koikoi -- Hau",
-      "english": "Genealogical pairing: Koikoi and Hau."
+      "english": ""
     },
     {
       "number": "0972",
       "hawaiian": "Mau‘awa -- Kolokolo,",
-      "english": "Genealogical pairing: Mau‘awa and Kolokolo."
+      "english": ""
     },
     {
       "number": "0973",
       "hawaiian": "Kelelua -- ‘A‘a",
-      "english": "Genealogical pairing: Kelelua and ‘A‘a."
+      "english": ""
     },
     {
       "number": "0974",
       "hawaiian": "Mukana -- Mahi‘opu",
-      "english": "Genealogical pairing: Mukana and Mahi‘opu."
+      "english": ""
     },
     {
       "number": "0975",
       "hawaiian": "Mahili -- Wili",
-      "english": "Genealogical pairing: Mahili and Wili."
+      "english": ""
     },
     {
       "number": "0976",
       "hawaiian": "Kukona -- Naka",
-      "english": "Genealogical pairing: Kukona and Naka."
+      "english": ""
     },
     {
       "number": "0977",
       "hawaiian": "Kanawai -- Hapele",
-      "english": "Genealogical pairing: Kanawai and Hapele."
+      "english": ""
     },
     {
       "number": "0978",
       "hawaiian": "Lohilohi -- Hapeleau",
-      "english": "Genealogical pairing: Lohilohi and Hapeleau."
+      "english": ""
     },
     {
       "number": "0979",
       "hawaiian": "Apikili -- Nohilo",
-      "english": "Genealogical pairing: Apikili and Nohilo."
+      "english": ""
     },
     {
       "number": "0980",
       "hawaiian": "Ho‘omaku -- Nohalau",
-      "english": "Genealogical pairing: Ho‘omaku and Nohalau."
+      "english": ""
     },
     {
       "number": "0981",
       "hawaiian": "Olepe -- Makau",
-      "english": "Genealogical pairing: Olepe and Makau."
+      "english": ""
     },
     {
       "number": "0982",
       "hawaiian": "Kala -- Heleana",
-      "english": "Genealogical pairing: Kala and Heleana."
+      "english": ""
     },
     {
       "number": "0983",
       "hawaiian": "Hulipau -- Hulimakeau",
-      "english": "Genealogical pairing: Hulipau and Hulimakeau."
+      "english": ""
     },
     {
       "number": "0984",
       "hawaiian": "Makohi -- Hulimakele",
-      "english": "Genealogical pairing: Makohi and Hulimakele."
+      "english": ""
     },
     {
       "number": "0985",
       "hawaiian": "‘O‘opuola -- Nahalau",
-      "english": "Genealogical pairing: ‘O‘opuola and Nahalau."
+      "english": ""
     },
     {
       "number": "0986",
       "hawaiian": "Niuhuli -- Nakuli‘i",
-      "english": "Genealogical pairing: Niuhuli and Nakuli‘i."
+      "english": ""
     },
     {
       "number": "0987",
       "hawaiian": "Ohao -- Nakumau",
-      "english": "Genealogical pairing: Ohao and Nakumau."
+      "english": ""
     },
     {
       "number": "0988",
       "hawaiian": "Nu‘u -- Helemai",
-      "english": "Genealogical pairing: Nu‘u and Helemai."
+      "english": ""
     },
     {
       "number": "0989",
       "hawaiian": "Lena -- Palemo",
-      "english": "Genealogical pairing: Lena and Palemo."
+      "english": ""
     },
     {
       "number": "0990",
       "hawaiian": "Ahiahi -- Opihi",
-      "english": "Genealogical pairing: Ahiahi and Opihi."
+      "english": ""
     },
     {
       "number": "0991",
       "hawaiian": "Ahiahihia -- Ounauna,",
-      "english": "Genealogical pairing: Ahiahihia and Ounauna."
+      "english": ""
     },
     {
       "number": "0992",
       "hawaiian": "Ahiakane -- Wanaku",
-      "english": "Genealogical pairing: Ahiakane and Wanaku."
+      "english": ""
     },
     {
       "number": "0993",
       "hawaiian": "Ahiakapoloa -- Kikala",
-      "english": "Genealogical pairing: Ahiakapoloa and Kikala."
+      "english": ""
     },
     {
       "number": "0994",
       "hawaiian": "Ahiakapokau -- Hapu‘u",
-      "english": "Genealogical pairing: Ahiakapokau and Hapu‘u."
+      "english": ""
     },
     {
       "number": "0995",
       "hawaiian": "Ahiakulumau -- Makani",
-      "english": "Genealogical pairing: Ahiakulumau and Makani."
+      "english": ""
     },
     {
       "number": "0996",
       "hawaiian": "Ahiakamake -- Kilau",
-      "english": "Genealogical pairing: Ahiakamake and Kilau."
+      "english": ""
     },
     {
       "number": "0997",
       "hawaiian": "Ahiaka‘olu -- Honika",
-      "english": "Genealogical pairing: Ahiaka‘olu and Honika."
+      "english": ""
     },
     {
       "number": "0998",
       "hawaiian": "Pohinakau -- Hilahea",
-      "english": "Genealogical pairing: Pohinakau and Hilahea."
+      "english": ""
     },
     {
       "number": "0999",
       "hawaiian": "Moulikaina -- Ho‘omaka",
-      "english": "Genealogical pairing: Moulikaina and Ho‘omaka."
+      "english": ""
     },
     {
       "number": "1000",
       "hawaiian": "Ho‘oku -- Nanana",
-      "english": "Genealogical pairing: Ho‘oku and Nanana."
+      "english": ""
     },
     {
       "number": "1001",
       "hawaiian": "Manaweulani -- Laukunu",
-      "english": "Genealogical pairing: Manaweulani and Laukunu."
+      "english": ""
     },
     {
       "number": "1002",
       "hawaiian": "Ho‘omailu -- Puluea",
-      "english": "Genealogical pairing: Ho‘omailu and Puluea."
+      "english": ""
     },
     {
       "number": "1003",
       "hawaiian": "Mailu -- Lehuane",
-      "english": "Genealogical pairing: Mailu and Lehuane."
+      "english": ""
     },
     {
       "number": "1004",
       "hawaiian": "Polehua -- Keahu",
-      "english": "Genealogical pairing: Polehua and Keahu."
+      "english": ""
     },
     {
       "number": "1005",
       "hawaiian": "Pu‘ulele -- Noelo",
-      "english": "Genealogical pairing: Pu‘ulele and Noelo."
+      "english": ""
     },
     {
       "number": "1006",
       "hawaiian": "Hamohulu -- Noe‘ula",
-      "english": "Genealogical pairing: Hamohulu and Noe‘ula."
+      "english": ""
     },
     {
       "number": "1007",
       "hawaiian": "I‘amama -- Noenoe",
-      "english": "Genealogical pairing: I‘amama and Noenoe."
+      "english": ""
     },
     {
       "number": "1008",
       "hawaiian": "Kuinewa -- Pilimau‘u",
-      "english": "Genealogical pairing: Kuinewa and Pilimau‘u."
+      "english": ""
     },
     {
       "number": "1009",
       "hawaiian": "Holopulau -- Hinakona,",
-      "english": "Genealogical pairing: Holopulau and Hinakona."
+      "english": ""
     },
     {
       "number": "1010",
       "hawaiian": "Makanewanewa -- Helepuau",
-      "english": "Genealogical pairing: Makanewanewa and Helepuau."
+      "english": ""
     },
     {
       "number": "1011",
       "hawaiian": "Melia -- Melemele",
-      "english": "Genealogical pairing: Melia and Melemele."
+      "english": ""
     },
     {
       "number": "1012",
       "hawaiian": "Humuhumu -- Palamau",
-      "english": "Genealogical pairing: Humuhumu and Palamau."
+      "english": ""
     },
     {
       "number": "1013",
       "hawaiian": "Ukianu -- Nenue",
-      "english": "Genealogical pairing: Ukianu and Nenue."
+      "english": ""
     },
     {
       "number": "1014",
       "hawaiian": "Ukinala -- Ilimaka",
-      "english": "Genealogical pairing: Ukinala and Ilimaka."
+      "english": ""
     },
     {
       "number": "1015",
       "hawaiian": "Ukikamau -- Keohoko",
-      "english": "Genealogical pairing: Ukikamau and Keohoko."
+      "english": ""
     },
     {
       "number": "1016",
       "hawaiian": "Ukilelewa -- Laumeki",
-      "english": "Genealogical pairing: Ukilelewa and Laumeki."
+      "english": ""
     },
     {
       "number": "1017",
       "hawaiian": "Ukinahina -- Nilea",
-      "english": "Genealogical pairing: Ukinahina and Nilea."
+      "english": ""
     },
     {
       "number": "1018",
       "hawaiian": "Ho‘opulu -- ‘Olo‘olohu",
-      "english": "Genealogical pairing: Ho‘opulu and ‘Olo‘olohu."
+      "english": ""
     },
     {
       "number": "1019",
       "hawaiian": "Nahiole -- Kealapi‘i",
-      "english": "Genealogical pairing: Nahiole and Kealapi‘i."
+      "english": ""
     },
     {
       "number": "1020",
       "hawaiian": "Mukiki -- Makino",
-      "english": "Genealogical pairing: Mukiki and Makino."
+      "english": ""
     },
     {
       "number": "1021",
       "hawaiian": "Kiola -- I‘ai‘a",
-      "english": "Genealogical pairing: Kiola and I‘ai‘a."
+      "english": ""
     },
     {
       "number": "1022",
       "hawaiian": "Mulemulea -- Helelu",
-      "english": "Genealogical pairing: Mulemulea and Helelu."
+      "english": ""
     },
     {
       "number": "1023",
       "hawaiian": "Kukawa -- Maika‘iwa",
-      "english": "Genealogical pairing: Kukawa and Maika‘iwa."
+      "english": ""
     },
     {
       "number": "1024",
       "hawaiian": "Kamio, -- Molemole",
-      "english": "Genealogical pairing: Kamio and Molemole."
+      "english": ""
     },
     {
       "number": "1025",
       "hawaiian": "Ho‘omu -- Unauna",
-      "english": "Genealogical pairing: Ho‘omu and Unauna."
+      "english": ""
     },
     {
       "number": "1026",
       "hawaiian": "Hailau -- Pamakani",
-      "english": "Genealogical pairing: Hailau and Pamakani."
+      "english": ""
     },
     {
       "number": "1027",
       "hawaiian": "Ho‘omauke‘a -- Muli",
-      "english": "Genealogical pairing: Ho‘omauke‘a and Muli."
+      "english": ""
     },
     {
       "number": "1028",
       "hawaiian": "Pulune -- Kahe",
-      "english": "Genealogical pairing: Pulune and Kahe."
+      "english": ""
     },
     {
       "number": "1029",
       "hawaiian": "Kuaua -- Wailuhi",
-      "english": "Genealogical pairing: Kuaua and Wailuhi."
+      "english": ""
     },
     {
       "number": "1030",
       "hawaiian": "Moeiho -- ‘Imihia",
-      "english": "Genealogical pairing: Moeiho and ‘Imihia."
+      "english": ""
     },
     {
       "number": "1031",
       "hawaiian": "Manu‘ala -- Kawele",
-      "english": "Genealogical pairing: Manu‘ala and Kawele."
+      "english": ""
     },
     {
       "number": "1032",
       "hawaiian": "Kolealea -- Kauwewe",
-      "english": "Genealogical pairing: Kolealea and Kauwewe."
+      "english": ""
     },
     {
       "number": "1033",
       "hawaiian": "Hilohilo -- Hokelona",
-      "english": "Genealogical pairing: Hilohilo and Hokelona."
+      "english": ""
     },
     {
       "number": "1034",
       "hawaiian": "Maluipo -- Hoki‘i",
-      "english": "Genealogical pairing: Maluipo and Hoki‘i."
+      "english": ""
     },
     {
       "number": "1035",
       "hawaiian": "‘Awaia -- Milo",
-      "english": "Genealogical pairing: ‘Awaia and Milo."
+      "english": ""
     },
     {
       "number": "1036",
       "hawaiian": "Ho‘ohinu -- Ohouma",
-      "english": "Genealogical pairing: Ho‘ohinu and Ohouma."
+      "english": ""
     },
     {
       "number": "1037",
       "hawaiian": "Eapu -- Uluoha",
-      "english": "Genealogical pairing: Eapu and Uluoha."
+      "english": ""
     },
     {
       "number": "1038",
       "hawaiian": "lalo -- Makalewa",
-      "english": "Genealogical pairing: lalo and Makalewa."
+      "english": ""
     },
     {
       "number": "1039",
       "hawaiian": "Heiau -- Pi‘ioha",
-      "english": "Genealogical pairing: Heiau and Pi‘ioha."
+      "english": ""
     },
     {
       "number": "1040",
       "hawaiian": "Hei‘aumana -- Ho‘ohiwa",
-      "english": "Genealogical pairing: Hei‘aumana and Ho‘ohiwa."
+      "english": ""
     },
     {
       "number": "1041",
       "hawaiian": "Pulemo -- Maluolua",
-      "english": "Genealogical pairing: Pulemo and Maluolua."
+      "english": ""
     },
     {
       "number": "1042",
       "hawaiian": "Kaukeoa -- Hi‘ileia",
-      "english": "Genealogical pairing: Kaukeoa and Hi‘ileia."
+      "english": ""
     },
     {
       "number": "1043",
       "hawaiian": "Helemua -- Puainea",
-      "english": "Genealogical pairing: Helemua and Puainea."
+      "english": ""
     },
     {
       "number": "1044",
       "hawaiian": "Kalele -- Wamakona",
-      "english": "Genealogical pairing: Kalele and Wamakona."
+      "english": ""
     },
     {
       "number": "1045",
       "hawaiian": "Paepae -- Lima‘auki",
-      "english": "Genealogical pairing: Paepae and Lima‘auki."
+      "english": ""
     },
     {
       "number": "1046",
       "hawaiian": "Keoa -- Puameli",
-      "english": "Genealogical pairing: Keoa and Puameli."
+      "english": ""
     },
     {
       "number": "1047",
       "hawaiian": "Kapouhina -- Kuamaulu",
-      "english": "Genealogical pairing: Kapouhina and Kuamaulu."
+      "english": ""
     },
     {
       "number": "1048",
       "hawaiian": "Kapouhinaha -- Hoku‘a‘ala",
-      "english": "Genealogical pairing: Kapouhinaha and Hoku‘a‘ala."
+      "english": ""
     },
     {
       "number": "1049",
       "hawaiian": "Ho‘opi‘opi‘o -- Pi‘onu‘u",
-      "english": "Genealogical pairing: Ho‘opi‘opi‘o and Pi‘onu‘u."
+      "english": ""
     },
     {
       "number": "1050",
       "hawaiian": "Ho‘opi‘oaka -- Pi‘oanuenue",
-      "english": "Genealogical pairing: Ho‘opi‘oaka and Pi‘oanuenue."
+      "english": ""
     },
     {
       "number": "1051",
       "hawaiian": "Ho‘olahalaha -- Pulau",
-      "english": "Genealogical pairing: Ho‘olahalaha and Pulau."
+      "english": ""
     },
     {
       "number": "1052",
       "hawaiian": "Ho‘omahilu -- Makua",
-      "english": "Genealogical pairing: Ho‘omahilu and Makua."
+      "english": ""
     },
     {
       "number": "1053",
       "hawaiian": "Nanewa -- Peleuwao",
-      "english": "Genealogical pairing: Nanewa and Peleuwao."
+      "english": ""
     },
     {
       "number": "1054",
       "hawaiian": "Nanawa‘a -- Oma",
-      "english": "Genealogical pairing: Nanawa‘a and Oma."
+      "english": ""
     },
     {
       "number": "1055",
       "hawaiian": "Ho‘okilo -- Pilikamau",
-      "english": "Genealogical pairing: Ho‘okilo and Pilikamau."
+      "english": ""
     },
     {
       "number": "1056",
       "hawaiian": "Kumeheu -- Leleawa",
-      "english": "Genealogical pairing: Kumeheu and Leleawa."
+      "english": ""
     },
     {
       "number": "1057",
       "hawaiian": "Leleiluna -- Mainahu",
-      "english": "Genealogical pairing: Leleiluna and Mainahu."
+      "english": ""
     },
     {
       "number": "1058",
       "hawaiian": "Halekumu -- Kimonaue",
-      "english": "Genealogical pairing: Halekumu and Kimonaue."
+      "english": ""
     },
     {
       "number": "1059",
       "hawaiian": "Halepaio -- Holio",
-      "english": "Genealogical pairing: Halepaio and Holio."
+      "english": ""
     },
     {
       "number": "1060",
       "hawaiian": "Halemoeanu -- Ke‘oke‘o",
-      "english": "Genealogical pairing: Halemoeanu and Ke‘oke‘o."
+      "english": ""
     },
     {
       "number": "1061",
       "hawaiian": "Haleluakini -- Mali‘i",
-      "english": "Genealogical pairing: Haleluakini and Mali‘i."
+      "english": ""
     },
     {
       "number": "1062",
       "hawaiian": "Halekuamu -- Noio",
-      "english": "Genealogical pairing: Halekuamu and Noio."
+      "english": ""
     },
     {
       "number": "1063",
       "hawaiian": "Ha‘iola -- Laulaha",
-      "english": "Genealogical pairing: Ha‘iola and Laulaha."
+      "english": ""
     },
     {
       "number": "1064",
       "hawaiian": "Kalelemauliaka -- Miloha",
-      "english": "Genealogical pairing: Kalelemauliaka and Miloha."
+      "english": ""
     },
     {
       "number": "1065",
       "hawaiian": "Ko‘iniho -- Naku",
-      "english": "Genealogical pairing: Ko‘iniho and Naku."
+      "english": ""
     },
     {
       "number": "1066",
       "hawaiian": "Po‘oku -- Paleamakau",
-      "english": "Genealogical pairing: Po‘oku and Paleamakau."
+      "english": ""
     },
     {
       "number": "1067",
       "hawaiian": "Hale‘imiloea -- Hilohilo",
-      "english": "Genealogical pairing: Hale‘imiloea and Hilohilo."
+      "english": ""
     },
     {
       "number": "1068",
       "hawaiian": "Pani‘oni‘o -- Liho",
-      "english": "Genealogical pairing: Pani‘oni‘o and Liho."
+      "english": ""
     },
     {
       "number": "1069",
       "hawaiian": "Kealakike‘e -- Maiau",
-      "english": "Genealogical pairing: Kealakike‘e and Maiau."
+      "english": ""
     },
     {
       "number": "1070",
       "hawaiian": "Oiaku -- Kaniho",
-      "english": "Genealogical pairing: Oiaku and Kaniho."
+      "english": ""
     },
     {
       "number": "1071",
       "hawaiian": "Huini -- Naihu",
-      "english": "Genealogical pairing: Huini and Naihu."
+      "english": ""
     },
     {
       "number": "1072",
       "hawaiian": "Pa -- ‘Ai‘ano",
-      "english": "Genealogical pairing: Pa and ‘Ai‘ano."
+      "english": ""
     },
     {
       "number": "1073",
       "hawaiian": "Pana -- Koliau",
-      "english": "Genealogical pairing: Pana and Koliau."
+      "english": ""
     },
     {
       "number": "1074",
       "hawaiian": "Panakahi -- Alia‘oe",
-      "english": "Genealogical pairing: Panakahi and Alia‘oe."
+      "english": ""
     },
     {
       "number": "1075",
       "hawaiian": "Pa‘ikekalua -- Piliwale",
-      "english": "Genealogical pairing: Pa‘ikekalua and Piliwale."
+      "english": ""
     },
     {
       "number": "1076",
       "hawaiian": "Pu‘ukolukolu -- Hele‘iamai",
-      "english": "Genealogical pairing: Pu‘ukolukolu and Hele‘iamai."
+      "english": ""
     },
     {
       "number": "1077",
       "hawaiian": "Napu‘ueha -- Ho‘okonokono",
-      "english": "Genealogical pairing: Napu‘ueha and Ho‘okonokono."
+      "english": ""
     },
     {
       "number": "1078",
       "hawaiian": "Palimakahana -- Helemaia",
-      "english": "Genealogical pairing: Palimakahana and Helemaia."
+      "english": ""
     },
     {
       "number": "1079",
       "hawaiian": "Waiakea -- Hepahuno",
-      "english": "Genealogical pairing: Waiakea and Hepahuno."
+      "english": ""
     },
     {
       "number": "1080",
       "hawaiian": "Kaeamauli -- ‘Eleiku",
-      "english": "Genealogical pairing: Kaeamauli and ‘Eleiku."
+      "english": ""
     },
     {
       "number": "1081",
       "hawaiian": "Kokoi‘ele -- Maumau",
-      "english": "Genealogical pairing: Kokoi‘ele and Maumau."
+      "english": ""
     },
     {
       "number": "1082",
       "hawaiian": "Kaholookalwa -- Heoioi",
-      "english": "Genealogical pairing: Kaholookalwa and Heoioi."
+      "english": ""
     },
     {
       "number": "1083",
       "hawaiian": "Kalelenohinalea -- Aluaku",
-      "english": "Genealogical pairing: Kalelenohinalea and Aluaku."
+      "english": ""
     },
     {
       "number": "1084",
       "hawaiian": "Pana‘akahiahinalea -- Helule",
-      "english": "Genealogical pairing: Pana‘akahiahinalea and Helule."
+      "english": ""
     },
     {
       "number": "1085",
       "hawaiian": "Panaikaluakahinalea -- Painaina",
-      "english": "Genealogical pairing: Panaikaluakahinalea and Painaina."
+      "english": ""
     },
     {
       "number": "1086",
       "hawaiian": "Pu‘ukoluakukahinalea -- Noakawalu",
-      "english": "Genealogical pairing: Pu‘ukoluakukahinalea and Noakawalu."
+      "english": ""
     },
     {
       "number": "1087",
       "hawaiian": "Napu‘uikahakahinalea -- Piliamoa",
-      "english": "Genealogical pairing: Napu‘uikahakahinalea and Piliamoa."
+      "english": ""
     },
     {
       "number": "1088",
       "hawaiian": "Palimawaleahinalea -- Manu",
-      "english": "Genealogical pairing: Palimawaleahinalea and Manu."
+      "english": ""
     },
     {
       "number": "1089",
       "hawaiian": "Akahiakaea‘akilolo -- Lekeamo",
-      "english": "Genealogical pairing: Akahiakaea‘akilolo and Lekeamo."
+      "english": ""
     },
     {
       "number": "1090",
       "hawaiian": "Paluaakaea‘akilolo -- Kelekeau",
-      "english": "Genealogical pairing: Paluaakaea‘akilolo and Kelekeau."
+      "english": ""
     },
     {
       "number": "1091",
       "hawaiian": "Pu‘ukoluakaea‘akilolo -- ‘Umikaua",
-      "english": "Genealogical pairing: Pu‘ukoluakaea‘akilolo and ‘Umikaua."
+      "english": ""
     },
     {
       "number": "1092",
       "hawaiian": "Pu‘uhakahaa‘akilolo -- Mailo",
-      "english": "Genealogical pairing: Pu‘uhakahaa‘akilolo and Mailo."
+      "english": ""
     },
     {
       "number": "1093",
       "hawaiian": "Pu‘ulimakaeaaka‘akilolo -- Nihohoe",
-      "english": "Genealogical pairing: Pu‘ulimakaeaaka‘akilolo and Nihohoe."
+      "english": ""
     },
     {
       "number": "1094",
       "hawaiian": "Akahikeewe -- Paliiuka",
-      "english": "Genealogical pairing: Akahikeewe and Paliiuka."
+      "english": ""
     },
     {
       "number": "1095",
       "hawaiian": "Paluakeewe -- Paliikai",
-      "english": "Genealogical pairing: Paluakeewe and Paliikai."
+      "english": ""
     },
     {
       "number": "1096",
       "hawaiian": "Paukolu -- Makaimoimo",
-      "english": "Genealogical pairing: Paukolu and Makaimoimo."
+      "english": ""
     },
     {
       "number": "1097",
       "hawaiian": "Pu‘uhakeewe -- Lauohokena",
-      "english": "Genealogical pairing: Pu‘uhakeewe and Lauohokena."
+      "english": ""
     },
     {
       "number": "1098",
       "hawaiian": "Pulimakaewe -- Piu",
-      "english": "Genealogical pairing: Pulimakaewe and Piu."
+      "english": ""
     },
     {
       "number": "1099",
       "hawaiian": "Waiakaeakaewe -- Nahinahi",
-      "english": "Genealogical pairing: Waiakaeakaewe and Nahinahi."
+      "english": ""
     },
     {
       "number": "1100",
       "hawaiian": "Kamauliakaewe -- Kamehai",
-      "english": "Genealogical pairing: Kamauliakaewe and Kamehai."
+      "english": ""
     },
     {
       "number": "1101",
       "hawaiian": "Koieleakaewe -- Ulupo",
-      "english": "Genealogical pairing: Koieleakaewe and Ulupo."
+      "english": ""
     },
     {
       "number": "1102",
       "hawaiian": "Kuaiwaakaewe -- Newaiku",
-      "english": "Genealogical pairing: Kuaiwaakaewe and Newaiku."
+      "english": ""
     },
     {
       "number": "1103",
       "hawaiian": "Henahuno -- Puhemo",
-      "english": "Genealogical pairing: Henahuno and Puhemo."
+      "english": ""
     },
     {
       "number": "1104",
       "hawaiian": "Panakahikenahu -- Lahilahi",
-      "english": "Genealogical pairing: Panakahikenahu and Lahilahi."
+      "english": ""
     },
     {
       "number": "1105",
       "hawaiian": "Panaluakenahu -- Kaukeahu",
-      "english": "Genealogical pairing: Panaluakenahu and Kaukeahu."
+      "english": ""
     },
     {
       "number": "1106",
       "hawaiian": "Panakolukenahu -- ‘Ulalena",
-      "english": "Genealogical pairing: Panakolukenahu and ‘Ulalena."
+      "english": ""
     },
     {
       "number": "1107",
       "hawaiian": "Panahakenahu -- Eiawale",
-      "english": "Genealogical pairing: Panahakenahu and Eiawale."
+      "english": ""
     },
     {
       "number": "1108",
       "hawaiian": "Lewelimakenahu -- Konukonu",
-      "english": "Genealogical pairing: Lewelimakenahu and Konukonu."
+      "english": ""
     },
     {
       "number": "1109",
       "hawaiian": "Paakaeakenahu -- Uli",
-      "english": "Genealogical pairing: Paakaeakenahu and Uli."
+      "english": ""
     },
     {
       "number": "1110",
       "hawaiian": "Omaulikenahu -- Na‘ina‘i",
-      "english": "Genealogical pairing: Omaulikenahu and Na‘ina‘i."
+      "english": ""
     },
     {
       "number": "1111",
       "hawaiian": "Ko‘ielehakenahu -- Pilomoku",
-      "english": "Genealogical pairing: Ko‘ielehakenahu and Pilomoku."
+      "english": ""
     },
     {
       "number": "1112",
       "hawaiian": "Kuaiwakelekenahu -- Nahae",
-      "english": "Genealogical pairing: Kuaiwakelekenahu and Nahae."
+      "english": ""
     },
     {
       "number": "1113",
       "hawaiian": "Hekaunano -- Welawela",
-      "english": "Genealogical pairing: Hekaunano and Welawela."
+      "english": ""
     },
     {
       "number": "1114",
       "hawaiian": "Papio -- Lo‘ilo‘i",
-      "english": "Genealogical pairing: Papio and Lo‘ilo‘i."
+      "english": ""
     },
     {
       "number": "1115",
       "hawaiian": "Manu‘akele -- Kealo",
-      "english": "Genealogical pairing: Manu‘akele and Kealo."
+      "english": ""
     },
     {
       "number": "1116",
       "hawaiian": "Kaunuka -- Kukamaka",
-      "english": "Genealogical pairing: Kaunuka and Kukamaka."
+      "english": ""
     },
     {
       "number": "1117",
       "hawaiian": "Maki‘i -- Auhe‘e",
-      "english": "Genealogical pairing: Maki‘i and Auhe‘e."
+      "english": ""
     },
     {
       "number": "1118",
       "hawaiian": "Kupololi‘ili -- Ha‘ihae",
-      "english": "Genealogical pairing: Kupololi‘ili and Ha‘ihae."
+      "english": ""
     },
     {
       "number": "1119",
       "hawaiian": "Kupoka -- Milio",
-      "english": "Genealogical pairing: Kupoka and Milio."
+      "english": ""
     },
     {
       "number": "1120",
       "hawaiian": "Kupokanaha -- Hamunu",
-      "english": "Genealogical pairing: Kupokanaha and Hamunu."
+      "english": ""
     },
     {
       "number": "1121",
       "hawaiian": "Kupone‘e -- Naia",
-      "english": "Genealogical pairing: Kupone‘e and Naia."
+      "english": ""
     },
     {
       "number": "1122",
       "hawaiian": "Kupohaha -- Pakau",
-      "english": "Genealogical pairing: Kupohaha and Pakau."
+      "english": ""
     },
     {
       "number": "1123",
       "hawaiian": "Kupoko -- Hemolua",
-      "english": "Genealogical pairing: Kupoko and Hemolua."
+      "english": ""
     },
     {
       "number": "1124",
       "hawaiian": "Kupo-e -- Naio",
-      "english": "Genealogical pairing: Kupo-e and Naio."
+      "english": ""
     },
     {
       "number": "1125",
       "hawaiian": "Kupou -- Kelekele",
-      "english": "Genealogical pairing: Kupou and Kelekele."
+      "english": ""
     },
     {
       "number": "1126",
       "hawaiian": "Kupolele -- Hapulu",
-      "english": "Genealogical pairing: Kupolele and Hapulu."
+      "english": ""
     },
     {
       "number": "1127",
       "hawaiian": "Kupololo -- Napulu",
-      "english": "Genealogical pairing: Kupololo and Napulu."
+      "english": ""
     },
     {
       "number": "1128",
       "hawaiian": "Kupolili -- Kuamo‘o",
-      "english": "Genealogical pairing: Kupolili and Kuamo‘o."
+      "english": ""
     },
     {
       "number": "1129",
       "hawaiian": "Kuponakanaka -- Mu‘umu‘u",
-      "english": "Genealogical pairing: Kuponakanaka and Mu‘umu‘u."
+      "english": ""
     },
     {
       "number": "1130",
       "hawaiian": "Kupohilili -- Mo‘onawe",
-      "english": "Genealogical pairing: Kupohilili and Mo‘onawe."
+      "english": ""
     },
     {
       "number": "1131",
       "hawaiian": "Kupohalalu -- Helua",
-      "english": "Genealogical pairing: Kupohalalu and Helua."
+      "english": ""
     },
     {
       "number": "1132",
       "hawaiian": "Kupohelemai -- Poiwa",
-      "english": "Genealogical pairing: Kupohelemai and Poiwa."
+      "english": ""
     },
     {
       "number": "1133",
       "hawaiian": "Kupokalalau -- Nana",
-      "english": "Genealogical pairing: Kupokalalau and Nana."
+      "english": ""
     },
     {
       "number": "1134",
       "hawaiian": "Kupolahauma, -- Nakulu",
-      "english": "Genealogical pairing: Kupolahauma and Nakulu."
+      "english": ""
     },
     {
       "number": "1135",
       "hawaiian": "Kupoli‘ili‘i -- Eiamae",
-      "english": "Genealogical pairing: Kupoli‘ili‘i and Eiamae."
+      "english": ""
     },
     {
       "number": "1136",
       "hawaiian": "Kupolona‘ana‘a -- Lelehewa",
-      "english": "Genealogical pairing: Kupolona‘ana‘a and Lelehewa."
+      "english": ""
     },
     {
       "number": "1137",
       "hawaiian": "Kupolomaikau -- Kimopu",
-      "english": "Genealogical pairing: Kupolomaikau and Kimopu."
+      "english": ""
     },
     {
       "number": "1138",
       "hawaiian": "Kupolohelele -- Holi",
-      "english": "Genealogical pairing: Kupolohelele and Holi."
+      "english": ""
     },
     {
       "number": "1139",
       "hawaiian": "Kupolopa‘iuma -- Kupolupa‘iuma",
-      "english": "Genealogical pairing: Kupolopa‘iuma and Kupolupa‘iuma."
+      "english": ""
     },
     {
       "number": "1140",
       "hawaiian": "Kupoloha‘iha‘i -- Luli",
-      "english": "Genealogical pairing: Kupoloha‘iha‘i and Luli."
+      "english": ""
     },
     {
       "number": "1141",
       "hawaiian": "Kupolokeleau -- Makeamo",
-      "english": "Genealogical pairing: Kupolokeleau and Makeamo."
+      "english": ""
     },
     {
       "number": "1142",
       "hawaiian": "Kupolonaunau -- ‘Imo",
-      "english": "Genealogical pairing: Kupolonaunau and ‘Imo."
+      "english": ""
     },
     {
       "number": "1143",
       "hawaiian": "Kupoloahilo -- Lua",
-      "english": "Genealogical pairing: Kupoloahilo and Lua."
+      "english": ""
     },
     {
       "number": "1144",
       "hawaiian": "Kupolomakanui -- Hulili",
-      "english": "Genealogical pairing: Kupolomakanui and Hulili."
+      "english": ""
     },
     {
       "number": "1145",
       "hawaiian": "Kupolomaiana -- Manu",
-      "english": "Genealogical pairing: Kupolomaiana and Manu."
+      "english": ""
     },
     {
       "number": "1146",
       "hawaiian": "Kupolokahuli -- Hulu",
-      "english": "Genealogical pairing: Kupolokahuli and Hulu."
+      "english": ""
     },
     {
       "number": "1147",
       "hawaiian": "Kupololili -- Namaka",
-      "english": "Genealogical pairing: Kupololili and Namaka."
+      "english": ""
     },
     {
       "number": "1148",
       "hawaiian": "Kupololililili -- Pulupuli",
-      "english": "Genealogical pairing: Kupololililili and Pulupuli."
+      "english": ""
     },
     {
       "number": "1149",
       "hawaiian": "Kupololalala -- Naku",
-      "english": "Genealogical pairing: Kupololalala and Naku."
+      "english": ""
     },
     {
       "number": "1150",
       "hawaiian": "Kupolohalala -- Ahi",
-      "english": "Genealogical pairing: Kupolohalala and Ahi."
+      "english": ""
     },
     {
       "number": "1151",
       "hawaiian": "Kupololuana -- Hoaka",
-      "english": "Genealogical pairing: Kupololuana and Hoaka."
+      "english": ""
     },
     {
       "number": "1152",
       "hawaiian": "Kupolola‘ila‘i -- Lelea",
-      "english": "Genealogical pairing: Kupolola‘ila‘i and Lelea."
+      "english": ""
     },
     {
       "number": "1153",
       "hawaiian": "Kupolola‘iolo -- Hanau",
-      "english": "Genealogical pairing: Kupolola‘iolo and Hanau."
+      "english": ""
     },
     {
       "number": "1154",
       "hawaiian": "Kupolola‘imai -- Ilimai",
-      "english": "Genealogical pairing: Kupolola‘imai and Ilimai."
+      "english": ""
     },
     {
       "number": "1155",
       "hawaiian": "Kupolola‘iaku -- Ho‘oilo",
-      "english": "Genealogical pairing: Kupolola‘iaku and Ho‘oilo."
+      "english": ""
     },
     {
       "number": "1156",
       "hawaiian": "Kupolohilihili -- Makanalau",
-      "english": "Genealogical pairing: Kupolohilihili and Makanalau."
+      "english": ""
     },
     {
       "number": "1157",
       "hawaiian": "Kupolomalimali -- Hulipumai",
-      "english": "Genealogical pairing: Kupolomalimali and Hulipumai."
+      "english": ""
     },
     {
       "number": "1158",
       "hawaiian": "Kupolo‘ale -- Leleiluna",
-      "english": "Genealogical pairing: Kupolo‘ale and Leleiluna."
+      "english": ""
     },
     {
       "number": "1159",
       "hawaiian": "Kupolo‘imo -- Holo‘oko‘a",
-      "english": "Genealogical pairing: Kupolo‘imo and Holo‘oko‘a."
+      "english": ""
     },
     {
       "number": "1160",
       "hawaiian": "Kupolokalili -- Uliuli",
-      "english": "Genealogical pairing: Kupolokalili and Uliuli."
+      "english": ""
     },
     {
       "number": "1161",
       "hawaiian": "Kupolomene -- Hiwauli",
-      "english": "Genealogical pairing: Kupolomene and Hiwauli."
+      "english": ""
     },
     {
       "number": "1162",
       "hawaiian": "Kupolohulu -- Kinopu",
-      "english": "Genealogical pairing: Kupolohulu and Kinopu."
+      "english": ""
     },
     {
       "number": "1163",
       "hawaiian": "Kupolohulilau -- Makiao",
-      "english": "Genealogical pairing: Kupolohulilau and Makiao."
+      "english": ""
     },
     {
       "number": "1164",
       "hawaiian": "Kupolohulimai -- Makiaoea",
-      "english": "Genealogical pairing: Kupolohulimai and Makiaoea."
+      "english": ""
     },
     {
       "number": "1165",
       "hawaiian": "Kupolokamana‘o -- ‘Ewa",
-      "english": "Genealogical pairing: Kupolokamana‘o and ‘Ewa."
+      "english": ""
     },
     {
       "number": "1166",
       "hawaiian": "Kupolokeweka -- Lukona",
-      "english": "Genealogical pairing: Kupolokeweka and Lukona."
+      "english": ""
     },
     {
       "number": "1167",
       "hawaiian": "Kupolokulu -- Eapa‘ipa‘i",
-      "english": "Genealogical pairing: Kupolokulu and Eapa‘ipa‘i."
+      "english": ""
     },
     {
       "number": "1168",
       "hawaiian": "Kupolonehea -- Hulihele",
-      "english": "Genealogical pairing: Kupolonehea and Hulihele."
+      "english": ""
     },
     {
       "number": "1169",
       "hawaiian": "Kupolohaliu -- Maliu",
-      "english": "Genealogical pairing: Kupolohaliu and Maliu."
+      "english": ""
     },
     {
       "number": "1170",
       "hawaiian": "Kupolonakunaku -- Uliau",
-      "english": "Genealogical pairing: Kupolonakunaku and Uliau."
+      "english": ""
     },
     {
       "number": "1171",
       "hawaiian": "Kupolo‘ololo -- Kio‘io",
-      "english": "Genealogical pairing: Kupolo‘ololo and Kio‘io."
+      "english": ""
     },
     {
       "number": "1172",
       "hawaiian": "Kupolo‘ololi -- Holeaku",
-      "english": "Genealogical pairing: Kupolo‘ololi and Holeaku."
+      "english": ""
     },
     {
       "number": "1173",
       "hawaiian": "O Polo -- Nolu",
-      "english": "Genealogical pairing: O Polo and Nolu."
+      "english": ""
     },
     {
       "number": "1174",
       "hawaiian": "Polohili -- Kau",
-      "english": "Genealogical pairing: Polohili and Kau."
+      "english": ""
     },
     {
       "number": "1175",
       "hawaiian": "Polokau -- Uli",
-      "english": "Genealogical pairing: Polokau and Uli."
+      "english": ""
     },
     {
       "number": "1176",
       "hawaiian": "Polouli -- Polo",
-      "english": "Genealogical pairing: Polouli and Polo."
+      "english": ""
     },
     {
       "number": "1177",
       "hawaiian": "Polopolo -- Hamu",
-      "english": "Genealogical pairing: Polopolo and Hamu."
+      "english": ""
     },
     {
       "number": "1178",
       "hawaiian": "Polohamu -- Nini",
-      "english": "Genealogical pairing: Polohamu and Nini."
+      "english": ""
     },
     {
       "number": "1179",
       "hawaiian": "Polonini -- Ha‘iha‘i",
-      "english": "Genealogical pairing: Polonini and Ha‘iha‘i."
+      "english": ""
     },
     {
       "number": "1180",
       "hawaiian": "Poloha‘iha‘i -- Hei",
-      "english": "Genealogical pairing: Poloha‘iha‘i and Hei."
+      "english": ""
     },
     {
       "number": "1181",
       "hawaiian": "Poloheihei -- Hanu‘ai",
-      "english": "Genealogical pairing: Poloheihei and Hanu‘ai."
+      "english": ""
     },
     {
       "number": "1182",
       "hawaiian": "Polohanu‘ai -- ‘Ewa",
-      "english": "Genealogical pairing: Polohanu‘ai and ‘Ewa."
+      "english": ""
     },
     {
       "number": "1183",
       "hawaiian": "Polomahimahi -- Kolo",
-      "english": "Genealogical pairing: Polomahimahi and Kolo."
+      "english": ""
     },
     {
       "number": "1184",
       "hawaiian": "Poloaku -- Malu‘ape",
-      "english": "Genealogical pairing: Poloaku and Malu‘ape."
+      "english": ""
     },
     {
       "number": "1185",
       "hawaiian": "Polomai -- Pelepele",
-      "english": "Genealogical pairing: Polomai and Pelepele."
+      "english": ""
     },
     {
       "number": "1186",
       "hawaiian": "Eliakapolo -- Pua‘a",
-      "english": "Genealogical pairing: Eliakapolo and Pua‘a."
+      "english": ""
     },
     {
       "number": "1187",
       "hawaiian": "Ekukukapolo -- Pua‘akame",
-      "english": "Genealogical pairing: Ekukukapolo and Pua‘akame."
+      "english": ""
     },
     {
       "number": "1188",
       "hawaiian": "Halimaikapolo -- Uluea",
-      "english": "Genealogical pairing: Halimaikapolo and Uluea."
+      "english": ""
     },
     {
       "number": "1189",
       "hawaiian": "Ho‘opoloiho -- Hiamanu",
-      "english": "Genealogical pairing: Ho‘opoloiho and Hiamanu."
+      "english": ""
     },
     {
       "number": "1190",
       "hawaiian": "Poloku -- Paka",
-      "english": "Genealogical pairing: Poloku and Paka."
+      "english": ""
     },
     {
       "number": "1191",
       "hawaiian": "Polokane -- Leleamia",
-      "english": "Genealogical pairing: Polokane and Leleamia."
+      "english": ""
     },
     {
       "number": "1192",
       "hawaiian": "Polohiwa, -- Halu",
-      "english": "Genealogical pairing: Polohiwa and Halu."
+      "english": ""
     },
     {
       "number": "1193",
       "hawaiian": "Polomua -- Menea",
-      "english": "Genealogical pairing: Polomua and Menea."
+      "english": ""
     },
     {
       "number": "1194",
       "hawaiian": "Popolomea, -- Miomio",
-      "english": "Genealogical pairing: Popolomea and Miomio."
+      "english": ""
     },
     {
       "number": "1195",
       "hawaiian": "Popolohuamea -- Omo",
-      "english": "Genealogical pairing: Popolohuamea and Omo."
+      "english": ""
     },
     {
       "number": "1196",
       "hawaiian": "Popolokai‘a -- Lanaki",
-      "english": "Genealogical pairing: Popolokai‘a and Lanaki."
+      "english": ""
     },
     {
       "number": "1197",
       "hawaiian": "Polonananana -- Manahulu",
-      "english": "Genealogical pairing: Polonananana and Manahulu."
+      "english": ""
     },
     {
       "number": "1198",
       "hawaiian": "Polomakiawa -- La‘ohe",
-      "english": "Genealogical pairing: Polomakiawa and La‘ohe."
+      "english": ""
     },
     {
       "number": "1199",
       "hawaiian": "Poloanewa -- Peleaku",
-      "english": "Genealogical pairing: Poloanewa and Peleaku."
+      "english": ""
     },
     {
       "number": "1200",
       "hawaiian": "Polohauhau -- Nanale",
-      "english": "Genealogical pairing: Polohauhau and Nanale."
+      "english": ""
     },
     {
       "number": "1201",
       "hawaiian": "Polohehewa -- Huamua",
-      "english": "Genealogical pairing: Polohehewa and Huamua."
+      "english": ""
     },
     {
       "number": "1202",
       "hawaiian": "Polomehewa -- Hewa",
-      "english": "Genealogical pairing: Polomehewa and Hewa."
+      "english": ""
     },
     {
       "number": "1203",
       "hawaiian": "Poloula‘a -- Makolu",
-      "english": "Genealogical pairing: Poloula‘a and Makolu."
+      "english": ""
     },
     {
       "number": "1204",
       "hawaiian": "Poloahiwa -- Hiwa",
-      "english": "Genealogical pairing: Poloahiwa and Hiwa."
+      "english": ""
     },
     {
       "number": "1205",
       "hawaiian": "Polo‘ula -- ‘Ula",
-      "english": "Genealogical pairing: Polo‘ula and ‘Ula."
+      "english": ""
     },
     {
       "number": "1206",
       "hawaiian": "Polowena -- We-na",
-      "english": "Genealogical pairing: Polowena and We-na."
+      "english": ""
     },
     {
       "number": "1207",
       "hawaiian": "Poloimu -- Mohalu",
-      "english": "Genealogical pairing: Poloimu and Mohalu."
+      "english": ""
     },
     {
       "number": "1208",
       "hawaiian": "Polokakahia -- Kanakau",
-      "english": "Genealogical pairing: Polokakahia and Kanakau."
+      "english": ""
     },
     {
       "number": "1209",
       "hawaiian": "Polo‘i -- ‘I‘i",
-      "english": "Genealogical pairing: Polo‘i and ‘I‘i."
+      "english": ""
     },
     {
       "number": "1210",
       "hawaiian": "Polo‘i‘i -- Hipa",
-      "english": "Genealogical pairing: Polo‘i‘i and Hipa."
+      "english": ""
     },
     {
       "number": "1211",
       "hawaiian": "Polohi-pa -- Pe-pa",
-      "english": "Genealogical pairing: Polohi-pa and Pe-pa."
+      "english": ""
     },
     {
       "number": "1212",
       "hawaiian": "Polohi-pakeke -- Meao",
-      "english": "Genealogical pairing: Polohi-pakeke and Meao."
+      "english": ""
     },
     {
       "number": "1213",
       "hawaiian": "Polohi-pakaka -- Lahiki",
-      "english": "Genealogical pairing: Polohi-pakaka and Lahiki."
+      "english": ""
     },
     {
       "number": "1214",
       "hawaiian": "Polohi-helehele-lahiki -- Kahiki",
-      "english": "Genealogical pairing: Polohi-helehele-lahiki and Kahiki."
+      "english": ""
     },
     {
       "number": "1215",
       "hawaiian": "Polohi-paukahiki -- Ka‘ahiki",
-      "english": "Genealogical pairing: Polohi-paukahiki and Ka‘ahiki."
+      "english": ""
     },
     {
       "number": "1216",
       "hawaiian": "Polohilele -- Haumea",
-      "english": "Genealogical pairing: Polohilele and Haumea."
+      "english": ""
     },
     {
       "number": "1217",
       "hawaiian": "Poloahaumea -- Ahiluna",
-      "english": "Genealogical pairing: Poloahaumea and Ahiluna."
+      "english": ""
     },
     {
       "number": "1218",
       "hawaiian": "Poloahiluna -- Kaumai",
-      "english": "Genealogical pairing: Poloahiluna and Kaumai."
+      "english": ""
     },
     {
       "number": "1219",
       "hawaiian": "Polokaumai -- Kaulani",
-      "english": "Genealogical pairing: Polokaumai and Kaulani."
+      "english": ""
     },
     {
       "number": "1220",
       "hawaiian": "Polokaulani -- Kamakani",
-      "english": "Genealogical pairing: Polokaulani and Kamakani."
+      "english": ""
     },
     {
       "number": "1221",
       "hawaiian": "Poloikamakani -- Ikai",
-      "english": "Genealogical pairing: Poloikamakani and Ikai."
+      "english": ""
     },
     {
       "number": "1222",
       "hawaiian": "Poloikai -- Kamehani",
-      "english": "Genealogical pairing: Poloikai and Kamehani."
+      "english": ""
     },
     {
       "number": "1223",
       "hawaiian": "Poloikamehani -- Maumau",
-      "english": "Genealogical pairing: Poloikamehani and Maumau."
+      "english": ""
     },
     {
       "number": "1224",
       "hawaiian": "Poloimaumau -- Mauna",
-      "english": "Genealogical pairing: Poloimaumau and Mauna."
+      "english": ""
     },
     {
       "number": "1225",
       "hawaiian": "Poloimauna -- La‘au",
-      "english": "Genealogical pairing: Poloimauna and La‘au."
+      "english": ""
     },
     {
       "number": "1226",
       "hawaiian": "Poloila‘au -- Kanahele",
-      "english": "Genealogical pairing: Poloila‘au and Kanahele."
+      "english": ""
     },
     {
       "number": "1227",
       "hawaiian": "Poloikanahele -- Kukulu",
-      "english": "Genealogical pairing: Poloikanahele and Kukulu."
+      "english": ""
     },
     {
       "number": "1228",
       "hawaiian": "Poloikukulu -- Ho‘omoe",
-      "english": "Genealogical pairing: Poloikukulu and Ho‘omoe."
+      "english": ""
     },
     {
       "number": "1229",
       "hawaiian": "Poloiho‘omoe -- Hanahana",
-      "english": "Genealogical pairing: Poloiho‘omoe and Hanahana."
+      "english": ""
     },
     {
       "number": "1230",
       "hawaiian": "Poloihanahana -- Ka-haiau",
-      "english": "Genealogical pairing: Poloihanahana and Ka-haiau."
+      "english": ""
     },
     {
       "number": "1231",
       "hawaiian": "Polokahiau -- Luahiko",
-      "english": "Genealogical pairing: Polokahiau and Luahiko."
+      "english": ""
     },
     {
       "number": "1232",
       "hawaiian": "Poloikalua -- Hiko",
-      "english": "Genealogical pairing: Poloikalua and Hiko."
+      "english": ""
     },
     {
       "number": "1233",
       "hawaiian": "Poloahiko -- Kahá",
-      "english": "Genealogical pairing: Poloahiko and Kahá."
+      "english": ""
     },
     {
       "number": "1234",
       "hawaiian": "Poloikaha -- Lima",
-      "english": "Genealogical pairing: Poloikaha and Lima."
+      "english": ""
     },
     {
       "number": "1235",
       "hawaiian": "Poloihilima -- Waiku",
-      "english": "Genealogical pairing: Poloihilima and Waiku."
+      "english": ""
     },
     {
       "number": "1236",
       "hawaiian": "Poloioaiku -- Mauli",
-      "english": "Genealogical pairing: Poloioaiku and Mauli."
+      "english": ""
     },
     {
       "number": "1237",
       "hawaiian": "Polomauli -- Koiele",
-      "english": "Genealogical pairing: Polomauli and Koiele."
+      "english": ""
     },
     {
       "number": "1238",
       "hawaiian": "Polokokoiele -- ‘I‘iwa",
-      "english": "Genealogical pairing: Polokokoiele and ‘I‘iwa."
+      "english": ""
     },
     {
       "number": "1239",
       "hawaiian": "Polokuaiwa -- Hemo",
-      "english": "Genealogical pairing: Polokuaiwa and Hemo."
+      "english": ""
     },
     {
       "number": "1240",
       "hawaiian": "Polohemo -- Nahunahu",
-      "english": "Genealogical pairing: Polohemo and Nahunahu."
+      "english": ""
     },
     {
       "number": "1241",
       "hawaiian": "Polokina‘u -- Oli‘iloa",
-      "english": "Genealogical pairing: Polokina‘u and Oli‘iloa."
+      "english": ""
     },
     {
       "number": "1242",
       "hawaiian": "Poloki‘i -- Mano",
-      "english": "Genealogical pairing: Poloki‘i and Mano."
+      "english": ""
     },
     {
       "number": "1243",
       "hawaiian": "Pololi‘i -- Halula",
-      "english": "Genealogical pairing: Pololi‘i and Halula."
+      "english": ""
     },
     {
       "number": "1244",
       "hawaiian": "Polowaikaua -- Pomea",
-      "english": "Genealogical pairing: Polowaikaua and Pomea."
+      "english": ""
     },
     {
       "number": "1245",
       "hawaiian": "Li‘ili -- Auau",
-      "english": "Genealogical pairing: Li‘ili and Auau."
+      "english": ""
     },
     {
       "number": "1246",
       "hawaiian": "Li‘iliauau -- Kamau",
-      "english": "Genealogical pairing: Li‘iliauau and Kamau."
+      "english": ""
     },
     {
       "number": "1247",
       "hawaiian": "Li‘ilikamau -- Holiholi",
-      "english": "Genealogical pairing: Li‘ilikamau and Holiholi."
+      "english": ""
     },
     {
       "number": "1248",
       "hawaiian": "Li‘ilili‘ili -- Nanaahu",
-      "english": "Genealogical pairing: Li‘ilili‘ili and Nanaahu."
+      "english": ""
     },
     {
       "number": "1249",
       "hawaiian": "Li‘ilihalula -- Hole",
-      "english": "Genealogical pairing: Li‘ilihalula and Hole."
+      "english": ""
     },
     {
       "number": "1250",
       "hawaiian": "Li‘ilimama -- Holehole",
-      "english": "Genealogical pairing: Li‘ilimama and Holehole."
+      "english": ""
     },
     {
       "number": "1251",
       "hawaiian": "Li‘ilimanua -- Pilimau",
-      "english": "Genealogical pairing: Li‘ilimanua and Pilimau."
+      "english": ""
     },
     {
       "number": "1252",
       "hawaiian": "Li‘ilihakahaka -- Ho‘ohene",
-      "english": "Genealogical pairing: Li‘ilihakahaka and Ho‘ohene."
+      "english": ""
     },
     {
       "number": "1253",
       "hawaiian": "Li‘iliha -- Iwiaku",
-      "english": "Genealogical pairing: Li‘iliha and Iwiaku."
+      "english": ""
     },
     {
       "number": "1254",
       "hawaiian": "Li‘ilihemoaku -- Lanikama",
-      "english": "Genealogical pairing: Li‘ilihemoaku and Lanikama."
+      "english": ""
     },
     {
       "number": "1255",
       "hawaiian": "Li‘ilikaumai -- ‘lliuli",
-      "english": "Genealogical pairing: Li‘ilikaumai and ‘lliuli."
+      "english": ""
     },
     {
       "number": "1256",
       "hawaiian": "Li‘iliaolo -- ‘Olo‘olo",
-      "english": "Genealogical pairing: Li‘iliaolo and ‘Olo‘olo."
+      "english": ""
     },
     {
       "number": "1257",
       "hawaiian": "Li‘ilipihapiha -- Nu‘unu‘u",
-      "english": "Genealogical pairing: Li‘ilipihapiha and Nu‘unu‘u."
+      "english": ""
     },
     {
       "number": "1258",
       "hawaiian": "Li‘ilinu‘unu‘u -- Helelima",
-      "english": "Genealogical pairing: Li‘ilinu‘unu‘u and Helelima."
+      "english": ""
     },
     {
       "number": "1259",
       "hawaiian": "Li‘ilihelelima -- Auli",
-      "english": "Genealogical pairing: Li‘ilihelelima and Auli."
+      "english": ""
     },
     {
       "number": "1260",
       "hawaiian": "Li‘iliau -- Nolunolu",
-      "english": "Genealogical pairing: Li‘iliau and Nolunolu."
+      "english": ""
     },
     {
       "number": "1261",
       "hawaiian": "Li‘ilimiha -- Haleakeaka",
-      "english": "Genealogical pairing: Li‘ilimiha and Haleakeaka."
+      "english": ""
     },
     {
       "number": "1262",
       "hawaiian": "Li‘ilinania -- Puluka",
-      "english": "Genealogical pairing: Li‘ilinania and Puluka."
+      "english": ""
     },
     {
       "number": "1263",
       "hawaiian": "Li‘ilipelu‘a -- Maluli",
-      "english": "Genealogical pairing: Li‘ilipelu‘a and Maluli."
+      "english": ""
     },
     {
       "number": "1264",
       "hawaiian": "Li‘ilimahimahi -- Makauma",
-      "english": "Genealogical pairing: Li‘ilimahimahi and Makauma."
+      "english": ""
     },
     {
       "number": "1265",
       "hawaiian": "Li‘ilikaliaka -- Nahili",
-      "english": "Genealogical pairing: Li‘ilikaliaka and Nahili."
+      "english": ""
     },
     {
       "number": "1266",
       "hawaiian": "Li‘ilimeleau -- Poloa",
-      "english": "Genealogical pairing: Li‘ilimeleau and Poloa."
+      "english": ""
     },
     {
       "number": "1267",
       "hawaiian": "Li‘ilileoleo -- Popoko",
-      "english": "Genealogical pairing: Li‘ilileoleo and Popoko."
+      "english": ""
     },
     {
       "number": "1268",
       "hawaiian": "Li‘ililimanu -- Po‘imo‘imo",
-      "english": "Genealogical pairing: Li‘ililimanu and Po‘imo‘imo."
+      "english": ""
     },
     {
       "number": "1269",
       "hawaiian": "Li‘ilikapili -- Poiauwale",
-      "english": "Genealogical pairing: Li‘ilikapili and Poiauwale."
+      "english": ""
     },
     {
       "number": "1270",
       "hawaiian": "Li‘iliholowa‘a -- Poilumai",
-      "english": "Genealogical pairing: Li‘iliholowa‘a and Poilumai."
+      "english": ""
     },
     {
       "number": "1271",
       "hawaiian": "Li‘iliholomau -- Poinanaia",
-      "english": "Genealogical pairing: Li‘iliholomau and Poinanaia."
+      "english": ""
     },
     {
       "number": "1272",
       "hawaiian": "Li‘ilikalele -- Nanana",
-      "english": "Genealogical pairing: Li‘ilikalele and Nanana."
+      "english": ""
     },
     {
       "number": "1273",
       "hawaiian": "Li‘ilikaili -- Nanaue",
-      "english": "Genealogical pairing: Li‘ilikaili and Nanaue."
+      "english": ""
     },
     {
       "number": "1274",
       "hawaiian": "Li‘ilipoipo -- Nahuila",
-      "english": "Genealogical pairing: Li‘ilipoipo and Nahuila."
+      "english": ""
     },
     {
       "number": "1275",
       "hawaiian": "Li‘iliwalewale -- Meia",
-      "english": "Genealogical pairing: Li‘iliwalewale and Meia."
+      "english": ""
     },
     {
       "number": "1276",
       "hawaiian": "Li‘ilihanahana -- Kulaimoku",
-      "english": "Genealogical pairing: Li‘ilihanahana and Kulaimoku."
+      "english": ""
     },
     {
       "number": "1277",
       "hawaiian": "Li‘ilihuliana -- Pihi",
-      "english": "Genealogical pairing: Li‘ilihuliana and Pihi."
+      "english": ""
     },
     {
       "number": "1278",
       "hawaiian": "Li‘iliwahipali -- Pililau",
-      "english": "Genealogical pairing: Li‘iliwahipali and Pililau."
+      "english": ""
     },
     {
       "number": "1279",
       "hawaiian": "Li‘ilinohopali -- Ma‘ele‘ele",
-      "english": "Genealogical pairing: Li‘ilinohopali and Ma‘ele‘ele."
+      "english": ""
     },
     {
       "number": "1280",
       "hawaiian": "Li‘ilinohoana -- Kauhale",
-      "english": "Genealogical pairing: Li‘ilinohoana and Kauhale."
+      "english": ""
     },
     {
       "number": "1281",
       "hawaiian": "Li‘ilikauhale -- Palia",
-      "english": "Genealogical pairing: Li‘ilikauhale and Palia."
+      "english": ""
     },
     {
       "number": "1282",
       "hawaiian": "Li‘ilipulepule -- Pule",
-      "english": "Genealogical pairing: Li‘ilipulepule and Pule."
+      "english": ""
     },
     {
       "number": "1283",
       "hawaiian": "Li‘ili-la -- Halawai",
-      "english": "Genealogical pairing: Li‘ili-la and Halawai."
+      "english": ""
     },
     {
       "number": "1284",
       "hawaiian": "Li‘ili-hou -- Leleipaoa",
-      "english": "Genealogical pairing: Li‘ili-hou and Leleipaoa."
+      "english": ""
     },
     {
       "number": "1285",
       "hawaiian": "Li‘ili-kaki‘i -- Miliamau",
-      "english": "Genealogical pairing: Li‘ili-kaki‘i and Miliamau."
+      "english": ""
     },
     {
       "number": "1286",
       "hawaiian": "Li‘lli-kahuli -- Kulana",
-      "english": "Genealogical pairing: Li‘lli-kahuli and Kulana."
+      "english": ""
     },
     {
       "number": "1287",
       "hawaiian": "Li‘ili-homole -- ‘Iwa‘iwa",
-      "english": "Genealogical pairing: Li‘ili-homole and ‘Iwa‘iwa."
+      "english": ""
     },
     {
       "number": "1288",
       "hawaiian": "Li‘ili-pukaua -- Luna",
-      "english": "Genealogical pairing: Li‘ili-pukaua and Luna."
+      "english": ""
     },
     {
       "number": "1289",
       "hawaiian": "Li‘ilililolilo -- Kaua",
-      "english": "Genealogical pairing: Li‘ilililolilo and Kaua."
+      "english": ""
     },
     {
       "number": "1290",
       "hawaiian": "Li‘ililanalana -- Lilo",
-      "english": "Genealogical pairing: Li‘ililanalana and Lilo."
+      "english": ""
     },
     {
       "number": "1291",
       "hawaiian": "Li‘ililanakila -- Kila",
-      "english": "Genealogical pairing: Li‘ililanakila and Kila."
+      "english": ""
     },
     {
       "number": "1292",
       "hawaiian": "Li‘ililana-au -- Kilaua",
-      "english": "Genealogical pairing: Li‘ililana-au and Kilaua."
+      "english": ""
     },
     {
       "number": "1293",
       "hawaiian": "Li‘ilimalana -- Mana",
-      "english": "Genealogical pairing: Li‘ilimalana and Mana."
+      "english": ""
     },
     {
       "number": "1294",
       "hawaiian": "Li‘iliahula -- Lana",
-      "english": "Genealogical pairing: Li‘iliahula and Lana."
+      "english": ""
     },
     {
       "number": "1295",
       "hawaiian": "Li‘ilipukiu -- Piko",
-      "english": "Genealogical pairing: Li‘ilipukiu and Piko."
+      "english": ""
     },
     {
       "number": "1296",
       "hawaiian": "Li‘ilipaluku -- Hulikau",
-      "english": "Genealogical pairing: Li‘ilipaluku and Hulikau."
+      "english": ""
     },
     {
       "number": "1297",
       "hawaiian": "Li‘ilima‘ema‘e -- Pakapaka",
-      "english": "Genealogical pairing: Li‘ilima‘ema‘e and Pakapaka."
+      "english": ""
     },
     {
       "number": "1298",
       "hawaiian": "Li‘i‘oki‘oki -- Li‘ili‘i",
-      "english": "Genealogical pairing: Li‘i‘oki‘oki and Li‘ili‘i."
+      "english": ""
     },
     {
       "number": "1299",
       "hawaiian": "Li‘iali‘ili‘i -- Lilioma",
-      "english": "Genealogical pairing: Li‘iali‘ili‘i and Lilioma."
+      "english": ""
     },
     {
       "number": "1300",
       "hawaiian": "Li‘iakauli‘ili‘i -- Manukele",
-      "english": "Genealogical pairing: Li‘iakauli‘ili‘i and Manukele."
+      "english": ""
     },
     {
       "number": "1301",
       "hawaiian": "Li‘iakamama -- Mama",
-      "english": "Genealogical pairing: Li‘iakamama and Mama."
+      "english": ""
     },
     {
       "number": "1302",
       "hawaiian": "Li‘iamama -- Paepae",
-      "english": "Genealogical pairing: Li‘iamama and Paepae."
+      "english": ""
     },
     {
       "number": "1303",
       "hawaiian": "Li‘ipaepae -- Umu",
-      "english": "Genealogical pairing: Li‘ipaepae and Umu."
+      "english": ""
     },
     {
       "number": "1304",
       "hawaiian": "Li‘iumu -- Ki‘i",
-      "english": "Genealogical pairing: Li‘iumu and Ki‘i."
+      "english": ""
     },
     {
       "number": "1305",
       "hawaiian": "Li‘iluaki‘i -- Kini",
-      "english": "Genealogical pairing: Li‘iluaki‘i and Kini."
+      "english": ""
     },
     {
       "number": "1306",
       "hawaiian": "Li‘iluakini -- Lohi",
-      "english": "Genealogical pairing: Li‘iluakini and Lohi."
+      "english": ""
     },
     {
       "number": "1307",
       "hawaiian": "Li‘imolohi -- Nahele",
-      "english": "Genealogical pairing: Li‘imolohi and Nahele."
+      "english": ""
     },
     {
       "number": "1308",
       "hawaiian": "Li‘ikau‘unahele -- Upa",
-      "english": "Genealogical pairing: Li‘ikau‘unahele and Upa."
+      "english": ""
     },
     {
       "number": "1309",
       "hawaiian": "Li‘ia‘upa -- Li‘awa",
-      "english": "Genealogical pairing: Li‘ia‘upa and Li‘awa."
+      "english": ""
     },
     {
       "number": "1310",
       "hawaiian": "Li‘imuli‘awa -- Newaku",
-      "english": "Genealogical pairing: Li‘imuli‘awa and Newaku."
+      "english": ""
     },
     {
       "number": "1311",
       "hawaiian": "Li‘inewaku -- Mali",
-      "english": "Genealogical pairing: Li‘inewaku and Mali."
+      "english": ""
     },
     {
       "number": "1312",
       "hawaiian": "Li‘ihomali -- Pulama",
-      "english": "Genealogical pairing: Li‘ihomali and Pulama."
+      "english": ""
     },
     {
       "number": "1313",
       "hawaiian": "Li‘ipulama -- Palama",
-      "english": "Genealogical pairing: Li‘ipulama and Palama."
+      "english": ""
     },
     {
       "number": "1314",
       "hawaiian": "Li‘ipalama -- ‘Ohinu",
-      "english": "Genealogical pairing: Li‘ipalama and ‘Ohinu."
+      "english": ""
     },
     {
       "number": "1315",
       "hawaiian": "Li‘i‘ohinu -- ‘Omaka",
-      "english": "Genealogical pairing: Li‘i‘ohinu and ‘Omaka."
+      "english": ""
     },
     {
       "number": "1316",
       "hawaiian": "Li‘i‘omaka -- ‘Olua",
-      "english": "Genealogical pairing: Li‘i‘omaka and ‘Olua."
+      "english": ""
     },
     {
       "number": "1317",
       "hawaiian": "Li‘ipau -- Kaneiwa",
-      "english": "Genealogical pairing: Li‘ipau and Kaneiwa."
+      "english": ""
     },
     {
       "number": "1318",
       "hawaiian": "O ‘A -- O Li‘i",
-      "english": "Genealogical pairing: O ‘A and O Li‘i."
+      "english": ""
     },
     {
       "number": "1319",
       "hawaiian": "Ali‘i -- La‘a",
-      "english": "Genealogical pairing: Ali‘i and La‘a."
+      "english": ""
     },
     {
       "number": "1320",
       "hawaiian": "Ali‘ila‘a -- Aka",
-      "english": "Genealogical pairing: Ali‘ila‘a and Aka."
+      "english": ""
     },
     {
       "number": "1321",
       "hawaiian": "Ali‘iaka -- Mau",
-      "english": "Genealogical pairing: Ali‘iaka and Mau."
+      "english": ""
     },
     {
       "number": "1322",
       "hawaiian": "Ali‘imau -- Ali‘i",
-      "english": "Genealogical pairing: Ali‘imau and Ali‘i."
+      "english": ""
     },
     {
       "number": "1323",
       "hawaiian": "Ali‘iali‘i -- Pohea",
-      "english": "Genealogical pairing: Ali‘iali‘i and Pohea."
+      "english": ""
     },
     {
       "number": "1324",
       "hawaiian": "Ali‘ipo‘i -- Mi‘i",
-      "english": "Genealogical pairing: Ali‘ipo‘i and Mi‘i."
+      "english": ""
     },
     {
       "number": "1325",
       "hawaiian": "Ali‘ikono -- Pahu",
-      "english": "Genealogical pairing: Ali‘ikono and Pahu."
+      "english": ""
     },
     {
       "number": "1326",
       "hawaiian": "Ali‘ipahu -- ‘Ume",
-      "english": "Genealogical pairing: Ali‘ipahu and ‘Ume."
+      "english": ""
     },
     {
       "number": "1327",
       "hawaiian": "Ali‘i‘ume -- Hala",
-      "english": "Genealogical pairing: Ali‘i‘ume and Hala."
+      "english": ""
     },
     {
       "number": "1328",
       "hawaiian": "Ali‘ihala -- Poniponi",
-      "english": "Genealogical pairing: Ali‘ihala and Poniponi."
+      "english": ""
     },
     {
       "number": "1329",
       "hawaiian": "Ali‘iponi -- Kelenanahu",
-      "english": "Genealogical pairing: Ali‘iponi and Kelenanahu."
+      "english": ""
     },
     {
       "number": "1330",
       "hawaiian": "Ali‘ilanahu -- Ka‘eka‘ea",
-      "english": "Genealogical pairing: Ali‘ilanahu and Ka‘eka‘ea."
+      "english": ""
     },
     {
       "number": "1331",
       "hawaiian": "Ali‘ikaea -- Hohonupu‘u",
-      "english": "Genealogical pairing: Ali‘ikaea and Hohonupu‘u."
+      "english": ""
     },
     {
       "number": "1332",
       "hawaiian": "Ali‘ihonupu‘u -- Kaeahonu",
-      "english": "Genealogical pairing: Ali‘ihonupu‘u and Kaeahonu."
+      "english": ""
     },
     {
       "number": "1333",
       "hawaiian": "Opu‘upu‘u -- \"",
-      "english": "Genealogical pairing: Opu‘upu‘u and \"."
+      "english": ""
     },
     {
       "number": "1334",
       "hawaiian": "Ali‘ilehelehe -- Lehelehe",
-      "english": "Genealogical pairing: Ali‘ilehelehe and Lehelehe."
+      "english": ""
     },
     {
       "number": "1335",
       "hawaiian": "Ali‘imakolu -- Hinakolu",
-      "english": "Genealogical pairing: Ali‘imakolu and Hinakolu."
+      "english": ""
     },
     {
       "number": "1336",
       "hawaiian": "Ali‘inohouka -- Mauka",
-      "english": "Genealogical pairing: Ali‘inohouka and Mauka."
+      "english": ""
     },
     {
       "number": "1337",
       "hawaiian": "Ali‘ihimuhani -- Haui",
-      "english": "Genealogical pairing: Ali‘ihimuhani and Haui."
+      "english": ""
     },
     {
       "number": "1338",
       "hawaiian": "Ali‘ileleiona -- Lopiana",
-      "english": "Genealogical pairing: Ali‘ileleiona and Lopiana."
+      "english": ""
     },
     {
       "number": "1339",
       "hawaiian": "Ali‘iwala‘au -- Kukeleau",
-      "english": "Genealogical pairing: Ali‘iwala‘au and Kukeleau."
+      "english": ""
     },
     {
       "number": "1340",
       "hawaiian": "Ali‘ikuwala -- Mana‘a‘ala",
-      "english": "Genealogical pairing: Ali‘ikuwala and Mana‘a‘ala."
+      "english": ""
     },
     {
       "number": "1341",
       "hawaiian": "Ali‘ikomokomo -- Lupuhi",
-      "english": "Genealogical pairing: Ali‘ikomokomo and Lupuhi."
+      "english": ""
     },
     {
       "number": "1342",
       "hawaiian": "Ali‘iaku -- Ikuwa",
-      "english": "Genealogical pairing: Ali‘iaku and Ikuwa."
+      "english": ""
     },
     {
       "number": "1343",
       "hawaiian": "Ali‘inewa -- Mania",
-      "english": "Genealogical pairing: Ali‘inewa and Mania."
+      "english": ""
     },
     {
       "number": "1344",
       "hawaiian": "Ali‘ikuhikuhi -- Lahulahu",
-      "english": "Genealogical pairing: Ali‘ikuhikuhi and Lahulahu."
+      "english": ""
     },
     {
       "number": "1345",
       "hawaiian": "Ali‘ikilo -- Loa",
-      "english": "Genealogical pairing: Ali‘ikilo and Loa."
+      "english": ""
     },
     {
       "number": "1346",
       "hawaiian": "Ali‘ikiloloa -- Pokopoko",
-      "english": "Genealogical pairing: Ali‘ikiloloa and Pokopoko."
+      "english": ""
     },
     {
       "number": "1347",
       "hawaiian": "Ali‘ikilopoko -- Anana",
-      "english": "Genealogical pairing: Ali‘ikilopoko and Anana."
+      "english": ""
     },
     {
       "number": "1348",
       "hawaiian": "Ali‘iemi -- ‘Ami‘ami",
-      "english": "Genealogical pairing: Ali‘iemi and ‘Ami‘ami."
+      "english": ""
     },
     {
       "number": "1349",
       "hawaiian": "Ali‘ikolo -- Lepau",
-      "english": "Genealogical pairing: Ali‘ikolo and Lepau."
+      "english": ""
     },
     {
       "number": "1350",
       "hawaiian": "Ali‘ihelu -- Lepeake",
-      "english": "Genealogical pairing: Ali‘ihelu and Lepeake."
+      "english": ""
     },
     {
       "number": "1351",
       "hawaiian": "Ali‘iheluone -- Malamu",
-      "english": "Genealogical pairing: Ali‘iheluone and Malamu."
+      "english": ""
     },
     {
       "number": "1352",
       "hawaiian": "Ali‘ipu‘uone -- Nahakea",
-      "english": "Genealogical pairing: Ali‘ipu‘uone and Nahakea."
+      "english": ""
     },
     {
       "number": "1353",
       "hawaiian": "Ali‘ikamanomano -- Ho‘ouli",
-      "english": "Genealogical pairing: Ali‘ikamanomano and Ho‘ouli."
+      "english": ""
     },
     {
       "number": "1354",
       "hawaiian": "Ali‘ihukeakea -- Pololani",
-      "english": "Genealogical pairing: Ali‘ihukeakea and Pololani."
+      "english": ""
     },
     {
       "number": "1355",
       "hawaiian": "Ali‘ipauku -- Kalakala",
-      "english": "Genealogical pairing: Ali‘ipauku and Kalakala."
+      "english": ""
     },
     {
       "number": "1356",
       "hawaiian": "Ali‘inana -- Huli",
-      "english": "Genealogical pairing: Ali‘inana and Huli."
+      "english": ""
     },
     {
       "number": "1357",
       "hawaiian": "Ali‘ikilokilo -- Kelea",
-      "english": "Genealogical pairing: Ali‘ikilokilo and Kelea."
+      "english": ""
     },
     {
       "number": "1358",
       "hawaiian": "Ali‘ikuloluna -- Halululu",
-      "english": "Genealogical pairing: Ali‘ikuloluna and Halululu."
+      "english": ""
     },
     {
       "number": "1359",
       "hawaiian": "Ali‘ikilolono -- Kalahai",
-      "english": "Genealogical pairing: Ali‘ikilolono and Kalahai."
+      "english": ""
     },
     {
       "number": "1360",
       "hawaiian": "Ali‘ikiloau -- Kanamu",
-      "english": "Genealogical pairing: Ali‘ikiloau and Kanamu."
+      "english": ""
     },
     {
       "number": "1361",
       "hawaiian": "Ali‘ikilohonua -- Heanaipu",
-      "english": "Genealogical pairing: Ali‘ikilohonua and Heanaipu."
+      "english": ""
     },
     {
       "number": "1362",
       "hawaiian": "Ali‘ikilouli -- Ho‘owili",
-      "english": "Genealogical pairing: Ali‘ikilouli and Ho‘owili."
+      "english": ""
     },
     {
       "number": "1363",
       "hawaiian": "Ali‘ikilokai -- ‘Ume",
-      "english": "Genealogical pairing: Ali‘ikilokai and ‘Ume."
+      "english": ""
     },
     {
       "number": "1364",
       "hawaiian": "Ali‘ikilonalu -- ‘Ohi",
-      "english": "Genealogical pairing: Ali‘ikilonalu and ‘Ohi."
+      "english": ""
     },
     {
       "number": "1365",
       "hawaiian": "Ali‘ikilohulu -- Pelapela",
-      "english": "Genealogical pairing: Ali‘ikilohulu and Pelapela."
+      "english": ""
     },
     {
       "number": "1366",
       "hawaiian": "Ali‘ikiloahu -- Oheohe",
-      "english": "Genealogical pairing: Ali‘ikiloahu and Oheohe."
+      "english": ""
     },
     {
       "number": "1367",
       "hawaiian": "Ali‘ikilomakani -- Malumalu",
-      "english": "Genealogical pairing: Ali‘ikilomakani and Malumalu."
+      "english": ""
     },
     {
       "number": "1368",
       "hawaiian": "Ali‘ikilola -- Lipoa",
-      "english": "Genealogical pairing: Ali‘ikilola and Lipoa."
+      "english": ""
     },
     {
       "number": "1369",
       "hawaiian": "Ali‘ikilohoku -- Kanulau",
-      "english": "Genealogical pairing: Ali‘ikilohoku and Kanulau."
+      "english": ""
     },
     {
       "number": "1370",
       "hawaiian": "Ali‘ikilomalama -- Nahele",
-      "english": "Genealogical pairing: Ali‘ikilomalama and Nahele."
+      "english": ""
     },
     {
       "number": "1371",
       "hawaiian": "Ali‘ikilomakali‘i -- Ho‘opulu",
-      "english": "Genealogical pairing: Ali‘ikilomakali‘i and Ho‘opulu."
+      "english": ""
     },
     {
       "number": "1372",
       "hawaiian": "Ali‘ikilokau -- Kakeli‘i",
-      "english": "Genealogical pairing: Ali‘ikilokau and Kakeli‘i."
+      "english": ""
     },
     {
       "number": "1373",
       "hawaiian": "Ali‘ikiloho‘oilo -- Hulu",
-      "english": "Genealogical pairing: Ali‘ikiloho‘oilo and Hulu."
+      "english": ""
     },
     {
       "number": "1374",
       "hawaiian": "Ali‘ika‘ana‘au -- Lono",
-      "english": "Genealogical pairing: Ali‘ika‘ana‘au and Lono."
+      "english": ""
     },
     {
       "number": "1375",
       "hawaiian": "Ali‘ika‘anamalama -- Kea",
-      "english": "Genealogical pairing: Ali‘ika‘anamalama and Kea."
+      "english": ""
     },
     {
       "number": "1376",
       "hawaiian": "Ali‘ika‘anaua -- Papahuli",
-      "english": "Genealogical pairing: Ali‘ika‘anaua and Papahuli."
+      "english": ""
     },
     {
       "number": "1377",
       "hawaiian": "Ali‘ikilomo‘o -- Mo‘olio",
-      "english": "Genealogical pairing: Ali‘ikilomo‘o and Mo‘olio."
+      "english": ""
     },
     {
       "number": "1378",
       "hawaiian": "Ali‘ikilokua -- Kilohi",
-      "english": "Genealogical pairing: Ali‘ikilokua and Kilohi."
+      "english": ""
     },
     {
       "number": "1379",
       "hawaiian": "Ali‘ikiloalo -- Anapu",
-      "english": "Genealogical pairing: Ali‘ikiloalo and Anapu."
+      "english": ""
     },
     {
       "number": "1380",
       "hawaiian": "Ali‘ikilohope -- A-aa",
-      "english": "Genealogical pairing: Ali‘ikilohope and A-aa."
+      "english": ""
     },
     {
       "number": "1381",
       "hawaiian": "Ali‘ikilomua -- Pehe",
-      "english": "Genealogical pairing: Ali‘ikilomua and Pehe."
+      "english": ""
     },
     {
       "number": "1382",
       "hawaiian": "Mua -- Wanaku",
-      "english": "Genealogical pairing: Mua and Wanaku."
+      "english": ""
     },
     {
       "number": "1383",
       "hawaiian": "Muapo -- Haina",
-      "english": "Genealogical pairing: Muapo and Haina."
+      "english": ""
     },
     {
       "number": "1384",
       "hawaiian": "Muahaka -- Kulamau",
-      "english": "Genealogical pairing: Muahaka and Kulamau."
+      "english": ""
     },
     {
       "number": "1385",
       "hawaiian": "Mualele -- Hilipo",
-      "english": "Genealogical pairing: Mualele and Hilipo."
+      "english": ""
     },
     {
       "number": "1386",
       "hawaiian": "Muakaukeha -- Keanukapu",
-      "english": "Genealogical pairing: Muakaukeha and Keanukapu."
+      "english": ""
     },
     {
       "number": "1387",
       "hawaiian": "Muahale -- La‘apilo",
-      "english": "Genealogical pairing: Muahale and La‘apilo."
+      "english": ""
     },
     {
       "number": "1388",
       "hawaiian": "Muahalekapu -- Ho‘ohali",
-      "english": "Genealogical pairing: Muahalekapu and Ho‘ohali."
+      "english": ""
     },
     {
       "number": "1389",
       "hawaiian": "Muaanoano -- Nauia",
-      "english": "Genealogical pairing: Muaanoano and Nauia."
+      "english": ""
     },
     {
       "number": "1390",
       "hawaiian": "Muakekele -- Ipu",
-      "english": "Genealogical pairing: Muakekele and Ipu."
+      "english": ""
     },
     {
       "number": "1391",
       "hawaiian": "Muahaipu -- Kahiko",
-      "english": "Genealogical pairing: Muahaipu and Kahiko."
+      "english": ""
     },
     {
       "number": "1392",
       "hawaiian": "Muakahiko -- Wa‘awa‘a",
-      "english": "Genealogical pairing: Muakahiko and Wa‘awa‘a."
+      "english": ""
     },
     {
       "number": "1393",
       "hawaiian": "Muawa‘a -- Po‘i",
-      "english": "Genealogical pairing: Muawa‘a and Po‘i."
+      "english": ""
     },
     {
       "number": "1394",
       "hawaiian": "Muapo‘ipo‘i -- Helenaku",
-      "english": "Genealogical pairing: Muapo‘ipo‘i and Helenaku."
+      "english": ""
     },
     {
       "number": "1395",
       "hawaiian": "Muakamalulu -- Kaukahi",
-      "english": "Genealogical pairing: Muakamalulu and Kaukahi."
+      "english": ""
     },
     {
       "number": "1396",
       "hawaiian": "Muahele‘i -- Lulu",
-      "english": "Genealogical pairing: Muahele‘i and Lulu."
+      "english": ""
     },
     {
       "number": "1397",
       "hawaiian": "Muakohukohu -- Mo‘olelo",
-      "english": "Genealogical pairing: Muakohukohu and Mo‘olelo."
+      "english": ""
     },
     {
       "number": "1398",
       "hawaiian": "Muakahukahu -- Kapili",
-      "english": "Genealogical pairing: Muakahukahu and Kapili."
+      "english": ""
     },
     {
       "number": "1399",
       "hawaiian": "Muaoma -- Kahu",
-      "english": "Genealogical pairing: Muaoma and Kahu."
+      "english": ""
     },
     {
       "number": "1400",
       "hawaiian": "Muanalu -- Anoano",
-      "english": "Genealogical pairing: Muanalu and Anoano."
+      "english": ""
     },
     {
       "number": "1401",
       "hawaiian": "Muanaluhaki -- Nalu",
-      "english": "Genealogical pairing: Muanaluhaki and Nalu."
+      "english": ""
     },
     {
       "number": "1402",
       "hawaiian": "Muanalupopo‘i -- Poki‘i",
-      "english": "Genealogical pairing: Muanalupopo‘i and Poki‘i."
+      "english": ""
     },
     {
       "number": "1403",
       "hawaiian": "Muanalukalohe -- Nanaku",
-      "english": "Genealogical pairing: Muanalukalohe and Nanaku."
+      "english": ""
     },
     {
       "number": "1404",
       "hawaiian": "Muanaluha‘ikakala -- Moku",
-      "english": "Genealogical pairing: Muanaluha‘ikakala and Moku."
+      "english": ""
     },
     {
       "number": "1405",
       "hawaiian": "Mualala -- Ho‘onahu",
-      "english": "Genealogical pairing: Mualala and Ho‘onahu."
+      "english": ""
     },
     {
       "number": "1406",
       "hawaiian": "Muahaipu -- ‘Api‘api",
-      "english": "Genealogical pairing: Muahaipu and ‘Api‘api."
+      "english": ""
     },
     {
       "number": "1407",
       "hawaiian": "Muapule -- Mahoa",
-      "english": "Genealogical pairing: Muapule and Mahoa."
+      "english": ""
     },
     {
       "number": "1408",
       "hawaiian": "Muahanu‘ala -- Ahia",
-      "english": "Genealogical pairing: Muahanu‘ala and Ahia."
+      "english": ""
     },
     {
       "number": "1409",
       "hawaiian": "Muaikekele -- Mulemule",
-      "english": "Genealogical pairing: Muaikekele and Mulemule."
+      "english": ""
     },
     {
       "number": "1410",
       "hawaiian": "Muaipoipo -- ‘Akia",
-      "english": "Genealogical pairing: Muaipoipo and ‘Akia."
+      "english": ""
     },
     {
       "number": "1411",
       "hawaiian": "Muakalaiki‘i -- Lena",
-      "english": "Genealogical pairing: Muakalaiki‘i and Lena."
+      "english": ""
     },
     {
       "number": "1412",
       "hawaiian": "Muakawa‘a -- ‘Auhuhu",
-      "english": "Genealogical pairing: Muakawa‘a and ‘Auhuhu."
+      "english": ""
     },
     {
       "number": "1413",
       "hawaiian": "Muaiopele -- La‘aumele",
-      "english": "Genealogical pairing: Muaiopele and La‘aumele."
+      "english": ""
     },
     {
       "number": "1414",
       "hawaiian": "Muaiopola -- La‘ala‘au",
-      "english": "Genealogical pairing: Muaiopola and La‘ala‘au."
+      "english": ""
     },
     {
       "number": "1415",
       "hawaiian": "Muapali -- Wahine",
-      "english": "Genealogical pairing: Muapali and Wahine."
+      "english": ""
     },
     {
       "number": "1416",
       "hawaiian": "Muaho‘opo -- Kikana",
-      "english": "Genealogical pairing: Muaho‘opo and Kikana."
+      "english": ""
     },
     {
       "number": "1417",
       "hawaiian": "Muaunu -- Ui-a",
-      "english": "Genealogical pairing: Muaunu and Ui-a."
+      "english": ""
     },
     {
       "number": "1418",
       "hawaiian": "Muaha‘i -- Kahuli",
-      "english": "Genealogical pairing: Muaha‘i and Kahuli."
+      "english": ""
     },
     {
       "number": "1419",
       "hawaiian": "Mualupe -- ‘Eli‘eli",
-      "english": "Genealogical pairing: Mualupe and ‘Eli‘eli."
+      "english": ""
     },
     {
       "number": "1420",
       "hawaiian": "Muakala -- Mo‘omo‘o",
-      "english": "Genealogical pairing: Muakala and Mo‘omo‘o."
+      "english": ""
     },
     {
       "number": "1421",
       "hawaiian": "Muawekea -- Kapu",
-      "english": "Genealogical pairing: Muawekea and Kapu."
+      "english": ""
     },
     {
       "number": "1422",
       "hawaiian": "Muahilo -- Lau",
-      "english": "Genealogical pairing: Muahilo and Lau."
+      "english": ""
     },
     {
       "number": "1423",
       "hawaiian": "Muakahu -- Eiwa",
-      "english": "Genealogical pairing: Muakahu and Eiwa."
+      "english": ""
     },
     {
       "number": "1424",
       "hawaiian": "Muakahukahu -- Hiliahu",
-      "english": "Genealogical pairing: Muakahukahu and Hiliahu."
+      "english": ""
     },
     {
       "number": "1425",
       "hawaiian": "Mua‘ama‘ama -- Kaomi",
-      "english": "Genealogical pairing: Mua‘ama‘ama and Kaomi."
+      "english": ""
     },
     {
       "number": "1426",
       "hawaiian": "Muaahilo -- Auwe",
-      "english": "Genealogical pairing: Muaahilo and Auwe."
+      "english": ""
     },
     {
       "number": "1427",
       "hawaiian": "Muaanoa -- Olopule",
-      "english": "Genealogical pairing: Muaanoa and Olopule."
+      "english": ""
     },
     {
       "number": "1428",
       "hawaiian": "Muaale‘ale‘a -- Ka‘imai",
-      "english": "Genealogical pairing: Muaale‘ale‘a and Ka‘imai."
+      "english": ""
     },
     {
       "number": "1429",
       "hawaiian": "Muainakalo -- Kinika",
-      "english": "Genealogical pairing: Muainakalo and Kinika."
+      "english": ""
     },
     {
       "number": "1430",
       "hawaiian": "Muaohupu -- Niniha",
-      "english": "Genealogical pairing: Muaohupu and Niniha."
+      "english": ""
     },
     {
       "number": "1431",
       "hawaiian": "Muaikauka -- Niniahu",
-      "english": "Genealogical pairing: Muaikauka and Niniahu."
+      "english": ""
     },
     {
       "number": "1432",
       "hawaiian": "Muaikumuka -- Moemole",
-      "english": "Genealogical pairing: Muaikumuka and Moemole."
+      "english": ""
     },
     {
       "number": "1433",
       "hawaiian": "Muaikaunukukanaka -- Mokukaha",
-      "english": "Genealogical pairing: Muaikaunukukanaka and Mokukaha."
+      "english": ""
     },
     {
       "number": "1434",
       "hawaiian": "Muaokalele -- Opilopilo",
-      "english": "Genealogical pairing: Muaokalele and Opilopilo."
+      "english": ""
     },
     {
       "number": "1435",
       "hawaiian": "Muaokahaiku -- Meheia",
-      "english": "Genealogical pairing: Muaokahaiku and Meheia."
+      "english": ""
     },
     {
       "number": "1436",
       "hawaiian": "Muaokahanu‘u -- Kamanuha‘aha‘a",
-      "english": "Genealogical pairing: Muaokahanu‘u and Kamanuha‘aha‘a."
+      "english": ""
     },
     {
       "number": "1437",
       "hawaiian": "Muaokalani -- Lele‘amio",
-      "english": "Genealogical pairing: Muaokalani and Lele‘amio."
+      "english": ""
     },
     {
       "number": "1438",
       "hawaiian": "Muamamao -- Aumalani",
-      "english": "Genealogical pairing: Muamamao and Aumalani."
+      "english": ""
     },
     {
       "number": "1439",
       "hawaiian": "Muanu‘unu‘u -- Kahakaua",
-      "english": "Genealogical pairing: Muanu‘unu‘u and Kahakaua."
+      "english": ""
     },
     {
       "number": "1440",
       "hawaiian": "Muaokamoi -- Holi",
-      "english": "Genealogical pairing: Muaokamoi and Holi."
+      "english": ""
     },
     {
       "number": "1441",
       "hawaiian": "Muaokaha‘i -- Haehae",
-      "english": "Genealogical pairing: Muaokaha‘i and Haehae."
+      "english": ""
     },
     {
       "number": "1442",
       "hawaiian": "Muaokeoma -- Mano",
-      "english": "Genealogical pairing: Muaokeoma and Mano."
+      "english": ""
     },
     {
       "number": "1443",
       "hawaiian": "Muaokekahai -- Opelele",
-      "english": "Genealogical pairing: Muaokekahai and Opelele."
+      "english": ""
     },
     {
       "number": "1444",
       "hawaiian": "Muaoka‘oliko -- Ehu",
-      "english": "Genealogical pairing: Muaoka‘oliko and Ehu."
+      "english": ""
     },
     {
       "number": "1445",
       "hawaiian": "Muaokapahu -- Kapilipili",
-      "english": "Genealogical pairing: Muaokapahu and Kapilipili."
+      "english": ""
     },
     {
       "number": "1446",
       "hawaiian": "Muaokahana -- Hapoe",
-      "english": "Genealogical pairing: Muaokahana and Hapoe."
+      "english": ""
     },
     {
       "number": "1447",
       "hawaiian": "Muaokahanai -- Hunu",
-      "english": "Genealogical pairing: Muaokahanai and Hunu."
+      "english": ""
     },
     {
       "number": "1448",
       "hawaiian": "Muaokaipu -- Ohekele",
-      "english": "Genealogical pairing: Muaokaipu and Ohekele."
+      "english": ""
     },
     {
       "number": "1449",
       "hawaiian": "Mua‘ume‘umeke -- Pukapu",
-      "english": "Genealogical pairing: Mua‘ume‘umeke and Pukapu."
+      "english": ""
     },
     {
       "number": "1450",
       "hawaiian": "Muapo‘i -- Ponouli",
-      "english": "Genealogical pairing: Muapo‘i and Ponouli."
+      "english": ""
     },
     {
       "number": "1451",
       "hawaiian": "Muaahuliau -- Lehiwa",
-      "english": "Genealogical pairing: Muaahuliau and Lehiwa."
+      "english": ""
     },
     {
       "number": "1452",
       "hawaiian": "Muaipapio -- Keleauma",
-      "english": "Genealogical pairing: Muaipapio and Keleauma."
+      "english": ""
     },
     {
       "number": "1453",
       "hawaiian": "Muailoiloi -- Pohopoho",
-      "english": "Genealogical pairing: Muailoiloi and Pohopoho."
+      "english": ""
     },
     {
       "number": "1454",
       "hawaiian": "Lo‘imua -- Nanio",
-      "english": "Genealogical pairing: Lo‘imua and Nanio."
+      "english": ""
     },
     {
       "number": "1455",
       "hawaiian": "Lo‘ikahi -- Pae",
-      "english": "Genealogical pairing: Lo‘ikahi and Pae."
+      "english": ""
     },
     {
       "number": "1456",
       "hawaiian": "Lo‘ilua -- Pililauhea",
-      "english": "Genealogical pairing: Lo‘ilua and Pililauhea."
+      "english": ""
     },
     {
       "number": "1457",
       "hawaiian": "Lo‘ilo‘i -- Manukoha",
-      "english": "Genealogical pairing: Lo‘ilo‘i and Manukoha."
+      "english": ""
     },
     {
       "number": "1458",
       "hawaiian": "Lo‘ikalakala -- Kanaia",
-      "english": "Genealogical pairing: Lo‘ikalakala and Kanaia."
+      "english": ""
     },
     {
       "number": "1459",
       "hawaiian": "Lo‘iloloi -- Naio",
-      "english": "Genealogical pairing: Lo‘iloloi and Naio."
+      "english": ""
     },
     {
       "number": "1460",
       "hawaiian": "Lo‘ilolohi -- Puhimaka",
-      "english": "Genealogical pairing: Lo‘ilolohi and Puhimaka."
+      "english": ""
     },
     {
       "number": "1461",
       "hawaiian": "Lo‘inuilo‘i -- Kalino",
-      "english": "Genealogical pairing: Lo‘inuilo‘i and Kalino."
+      "english": ""
     },
     {
       "number": "1462",
       "hawaiian": "Lo‘ilo‘ikaka -- Kalaniahu",
-      "english": "Genealogical pairing: Lo‘ilo‘ikaka and Kalaniahu."
+      "english": ""
     },
     {
       "number": "1463",
       "hawaiian": "Lo‘iakama -- Poepoe",
-      "english": "Genealogical pairing: Lo‘iakama and Poepoe."
+      "english": ""
     },
     {
       "number": "1464",
       "hawaiian": "Lo‘iiopoe -- Hiloauama",
-      "english": "Genealogical pairing: Lo‘iiopoe and Hiloauama."
+      "english": ""
     },
     {
       "number": "1465",
       "hawaiian": "Lo‘ilo‘inui -- Uhuau",
-      "english": "Genealogical pairing: Lo‘ilo‘inui and Uhuau."
+      "english": ""
     },
     {
       "number": "1466",
       "hawaiian": "Lo‘ipouli -- Moku",
-      "english": "Genealogical pairing: Lo‘ipouli and Moku."
+      "english": ""
     },
     {
       "number": "1467",
       "hawaiian": "Lo‘imia -- Leleiona",
-      "english": "Genealogical pairing: Lo‘imia and Leleiona."
+      "english": ""
     },
     {
       "number": "1468",
       "hawaiian": "Lo‘iapele -- Haikala",
-      "english": "Genealogical pairing: Lo‘iapele and Haikala."
+      "english": ""
     },
     {
       "number": "1469",
       "hawaiian": "Lo‘iahemahema -- Nakulu",
-      "english": "Genealogical pairing: Lo‘iahemahema and Nakulu."
+      "english": ""
     },
     {
       "number": "1470",
       "hawaiian": "Lo‘iakio -- Kukala",
-      "english": "Genealogical pairing: Lo‘iakio and Kukala."
+      "english": ""
     },
     {
       "number": "1471",
       "hawaiian": "Lo‘ialuluka -- Hi‘ipoi",
-      "english": "Genealogical pairing: Lo‘ialuluka and Hi‘ipoi."
+      "english": ""
     },
     {
       "number": "1472",
       "hawaiian": "Lo‘iahamahamau -- Olo",
-      "english": "Genealogical pairing: Lo‘iahamahamau and Olo."
+      "english": ""
     },
     {
       "number": "1473",
       "hawaiian": "Lo‘i‘olo‘olo -- Papa‘a",
-      "english": "Genealogical pairing: Lo‘i‘olo‘olo and Papa‘a."
+      "english": ""
     },
     {
       "number": "1474",
       "hawaiian": "Lo‘ikolohonua -- Hano",
-      "english": "Genealogical pairing: Lo‘ikolohonua and Hano."
+      "english": ""
     },
     {
       "number": "1475",
       "hawaiian": "Lo‘iipulau -- Mahoe",
-      "english": "Genealogical pairing: Lo‘iipulau and Mahoe."
+      "english": ""
     },
     {
       "number": "1476",
       "hawaiian": "Lo‘ianomeha -- Kaloa",
-      "english": "Genealogical pairing: Lo‘ianomeha and Kaloa."
+      "english": ""
     },
     {
       "number": "1477",
       "hawaiian": "Lo‘ikinikini -- Pokipoki",
-      "english": "Genealogical pairing: Lo‘ikinikini and Pokipoki."
+      "english": ""
     },
     {
       "number": "1478",
       "hawaiian": "Lo‘imanomano -- Kinikahi",
-      "english": "Genealogical pairing: Lo‘imanomano and Kinikahi."
+      "english": ""
     },
     {
       "number": "1479",
       "hawaiian": "Lo‘ilo‘imai -- Holiolio",
-      "english": "Genealogical pairing: Lo‘ilo‘imai and Holiolio."
+      "english": ""
     },
     {
       "number": "1480",
       "hawaiian": "Lo‘ilo‘ikapu -- Alohi",
-      "english": "Genealogical pairing: Lo‘ilo‘ikapu and Alohi."
+      "english": ""
     },
     {
       "number": "1481",
       "hawaiian": "Lo‘ilo‘ikala -- Aheaka",
-      "english": "Genealogical pairing: Lo‘ilo‘ikala and Aheaka."
+      "english": ""
     },
     {
       "number": "1482",
       "hawaiian": "Lo‘ilo‘inahu -- Niao",
-      "english": "Genealogical pairing: Lo‘ilo‘inahu and Niao."
+      "english": ""
     },
     {
       "number": "1483",
       "hawaiian": "Lo‘ilo‘ipili -- Wali",
-      "english": "Genealogical pairing: Lo‘ilo‘ipili and Wali."
+      "english": ""
     },
     {
       "number": "1484",
       "hawaiian": "Lo‘iahuahu -- Waleho‘oke",
-      "english": "Genealogical pairing: Lo‘iahuahu and Waleho‘oke."
+      "english": ""
     },
     {
       "number": "1485",
       "hawaiian": "Lo‘ikulukulu -- Nohopali",
-      "english": "Genealogical pairing: Lo‘ikulukulu and Nohopali."
+      "english": ""
     },
     {
       "number": "1486",
       "hawaiian": "Lo‘ipilipa -- Nohinohi",
-      "english": "Genealogical pairing: Lo‘ipilipa and Nohinohi."
+      "english": ""
     },
     {
       "number": "1487",
       "hawaiian": "Lo‘ipilipili -- Mahealani",
-      "english": "Genealogical pairing: Lo‘ipilipili and Mahealani."
+      "english": ""
     },
     {
       "number": "1488",
       "hawaiian": "Lo‘ihalalu -- Palimu",
-      "english": "Genealogical pairing: Lo‘ihalalu and Palimu."
+      "english": ""
     },
     {
       "number": "1489",
       "hawaiian": "Lo‘ihalululu -- Kahiona",
-      "english": "Genealogical pairing: Lo‘ihalululu and Kahiona."
+      "english": ""
     },
     {
       "number": "1490",
       "hawaiian": "Lo‘ilo‘ilele -- Lukama",
-      "english": "Genealogical pairing: Lo‘ilo‘ilele and Lukama."
+      "english": ""
     },
     {
       "number": "1491",
       "hawaiian": "Lo‘ilo‘ipa -- Kahikahi",
-      "english": "Genealogical pairing: Lo‘ilo‘ipa and Kahikahi."
+      "english": ""
     },
     {
       "number": "1492",
       "hawaiian": "Lo‘ipakeke -- Waikeha",
-      "english": "Genealogical pairing: Lo‘ipakeke and Waikeha."
+      "english": ""
     },
     {
       "number": "1493",
       "hawaiian": "Lo‘iloipo -- Manini",
-      "english": "Genealogical pairing: Lo‘iloipo and Manini."
+      "english": ""
     },
     {
       "number": "1494",
       "hawaiian": "Lo‘ilo‘ipololo -- Hinalo",
-      "english": "Genealogical pairing: Lo‘ilo‘ipololo and Hinalo."
+      "english": ""
     },
     {
       "number": "1495",
       "hawaiian": "Lo‘iipololo -- Oamaamaku",
-      "english": "Genealogical pairing: Lo‘iipololo and Oamaamaku."
+      "english": ""
     },
     {
       "number": "1496",
       "hawaiian": "Lo‘ikamakele -- Lahi",
-      "english": "Genealogical pairing: Lo‘ikamakele and Lahi."
+      "english": ""
     },
     {
       "number": "1497",
       "hawaiian": "Lo‘ihi‘aloa -- Keleakaku",
-      "english": "Genealogical pairing: Lo‘ihi‘aloa and Keleakaku."
+      "english": ""
     },
     {
       "number": "1498",
       "hawaiian": "Lo‘imanuwa -- Lahipoko",
-      "english": "Genealogical pairing: Lo‘imanuwa and Lahipoko."
+      "english": ""
     },
     {
       "number": "1499",
       "hawaiian": "Lo‘ikalokalo -- Pauha",
-      "english": "Genealogical pairing: Lo‘ikalokalo and Pauha."
+      "english": ""
     },
     {
       "number": "1500",
       "hawaiian": "Lo‘i‘ihi‘ihi -- Kaheka",
-      "english": "Genealogical pairing: Lo‘i‘ihi‘ihi and Kaheka."
+      "english": ""
     },
     {
       "number": "1501",
       "hawaiian": "Lo‘ihilimau -- Pi‘opi‘o",
-      "english": "Genealogical pairing: Lo‘ihilimau and Pi‘opi‘o."
+      "english": ""
     },
     {
       "number": "1502",
       "hawaiian": "Lo‘imoemoe -- Ho‘okaukau",
-      "english": "Genealogical pairing: Lo‘imoemoe and Ho‘okaukau."
+      "english": ""
     },
     {
       "number": "1503",
       "hawaiian": "Lo‘ipilopilo -- Ho‘oiloli",
-      "english": "Genealogical pairing: Lo‘ipilopilo and Ho‘oiloli."
+      "english": ""
     },
     {
       "number": "1504",
       "hawaiian": "Lo‘iko‘iko‘i -- Puapua",
-      "english": "Genealogical pairing: Lo‘iko‘iko‘i and Puapua."
+      "english": ""
     },
     {
       "number": "1505",
       "hawaiian": "Lo‘iko‘i‘i‘i -- Mahiapo",
-      "english": "Genealogical pairing: Lo‘iko‘i‘i‘i and Mahiapo."
+      "english": ""
     },
     {
       "number": "1506",
       "hawaiian": "Lo‘iloloilo -- Kulukau",
-      "english": "Genealogical pairing: Lo‘iloloilo and Kulukau."
+      "english": ""
     },
     {
       "number": "1507",
       "hawaiian": "Lo‘iloloilo[?] -- Kupe‘e",
-      "english": "Genealogical pairing: Lo‘iloloilo[?] and Kupe‘e."
+      "english": ""
     },
     {
       "number": "1508",
       "hawaiian": "Lo‘iloloikapu -- Kealanu‘u",
-      "english": "Genealogical pairing: Lo‘iloloikapu and Kealanu‘u."
+      "english": ""
     },
     {
       "number": "1509",
       "hawaiian": "Lo‘ilalolo -- Kinana",
-      "english": "Genealogical pairing: Lo‘ilalolo and Kinana."
+      "english": ""
     },
     {
       "number": "1510",
       "hawaiian": "Lo‘ilo‘inaka -- Pulelehu",
-      "english": "Genealogical pairing: Lo‘ilo‘inaka and Pulelehu."
+      "english": ""
     },
     {
       "number": "1511",
       "hawaiian": "Lo‘ilo‘ila -- Milimili",
-      "english": "Genealogical pairing: Lo‘ilo‘ila and Milimili."
+      "english": ""
     },
     {
       "number": "1512",
       "hawaiian": "Lo‘ilo‘ikopea -- Apoapoahi",
-      "english": "Genealogical pairing: Lo‘ilo‘ikopea and Apoapoahi."
+      "english": ""
     },
     {
       "number": "1513",
       "hawaiian": "Lo‘iimauamaua -- Pola",
-      "english": "Genealogical pairing: Lo‘iimauamaua and Pola."
+      "english": ""
     },
     {
       "number": "1514",
       "hawaiian": "Lo‘iikuki‘i -- Houpo",
-      "english": "Genealogical pairing: Lo‘iikuki‘i and Houpo."
+      "english": ""
     },
     {
       "number": "1515",
       "hawaiian": "Lo‘iimanini -- Kakiwi",
-      "english": "Genealogical pairing: Lo‘iimanini and Kakiwi."
+      "english": ""
     },
     {
       "number": "1516",
       "hawaiian": "Lo‘iipukapuka -- Polinahe",
-      "english": "Genealogical pairing: Lo‘iipukapuka and Polinahe."
+      "english": ""
     },
     {
       "number": "1517",
       "hawaiian": "Lo‘iomilu -- Ipulau",
-      "english": "Genealogical pairing: Lo‘iomilu and Ipulau."
+      "english": ""
     },
     {
       "number": "1518",
       "hawaiian": "Lo‘iomiliapo -- Nahawiliea",
-      "english": "Genealogical pairing: Lo‘iomiliapo and Nahawiliea."
+      "english": ""
     },
     {
       "number": "1519",
       "hawaiian": "Lo‘iomakana -- Ho‘olaumiki",
-      "english": "Genealogical pairing: Lo‘iomakana and Ho‘olaumiki."
+      "english": ""
     },
     {
       "number": "1520",
       "hawaiian": "Lo‘iokanaloa -- Palahalaha",
-      "english": "Genealogical pairing: Lo‘iokanaloa and Palahalaha."
+      "english": ""
     },
     {
       "number": "1521",
       "hawaiian": "Lo‘ioki‘iki‘i -- Hulikahikeoma",
-      "english": "Genealogical pairing: Lo‘ioki‘iki‘i and Hulikahikeoma."
+      "english": ""
     },
     {
       "number": "1522",
       "hawaiian": "Lo‘iihi‘ikua -- Kahiliapoapo",
-      "english": "Genealogical pairing: Lo‘iihi‘ikua and Kahiliapoapo."
+      "english": ""
     },
     {
       "number": "1523",
       "hawaiian": "Lo‘iihi‘ialo -- Kaheihei",
-      "english": "Genealogical pairing: Lo‘iihi‘ialo and Kaheihei."
+      "english": ""
     },
     {
       "number": "1524",
       "hawaiian": "Lo‘iokanaha -- Hilipalahalaha",
-      "english": "Genealogical pairing: Lo‘iokanaha and Hilipalahalaha."
+      "english": ""
     },
     {
       "number": "1525",
       "hawaiian": "Lo‘iikeluea -- Apuwaiolika",
-      "english": "Genealogical pairing: Lo‘iikeluea and Apuwaiolika."
+      "english": ""
     },
     {
       "number": "1526",
       "hawaiian": "Lo‘iopilihala -- Ohiohikahanu",
-      "english": "Genealogical pairing: Lo‘iopilihala and Ohiohikahanu."
+      "english": ""
     },
     {
       "number": "1527",
       "hawaiian": "Lo‘iomalelewa‘a -- Palakeaka",
-      "english": "Genealogical pairing: Lo‘iomalelewa‘a and Palakeaka."
+      "english": ""
     },
     {
       "number": "1528",
       "hawaiian": "Lo‘ii‘ele‘ele -- Mimika",
-      "english": "Genealogical pairing: Lo‘ii‘ele‘ele and Mimika."
+      "english": ""
     },
     {
       "number": "1529",
       "hawaiian": "Lo‘ipo -- Kilika, hanau o",
-      "english": "Genealogical pairing: Lo‘ipo and Kilika, hanau o."
+      "english": ""
     },
     {
       "number": "1530",
@@ -7759,1074 +7765,1074 @@
     {
       "number": "1546",
       "hawaiian": "Opu‘upu‘u ke kane -- La‘aniha ka wahine",
-      "english": "Genealogical pairing: Opu‘upu‘u ke kane and La‘aniha ka wahine."
+      "english": ""
     },
     {
       "number": "1547",
       "hawaiian": "Opu‘upe -- Pepe",
-      "english": "Genealogical pairing: Opu‘upe and Pepe."
+      "english": ""
     },
     {
       "number": "1548",
       "hawaiian": "Opu‘umauna -- Kapu‘u",
-      "english": "Genealogical pairing: Opu‘umauna and Kapu‘u."
+      "english": ""
     },
     {
       "number": "1549",
       "hawaiian": "Opu‘uhaha -- Leleiao",
-      "english": "Genealogical pairing: Opu‘uhaha and Leleiao."
+      "english": ""
     },
     {
       "number": "1550",
       "hawaiian": "Opu‘ukalaua -- Mauka-o",
-      "english": "Genealogical pairing: Opu‘ukalaua and Mauka-o."
+      "english": ""
     },
     {
       "number": "1551",
       "hawaiian": "Opu‘uhanahana -- Kilokau",
-      "english": "Genealogical pairing: Opu‘uhanahana and Kilokau."
+      "english": ""
     },
     {
       "number": "1552",
       "hawaiian": "Opu‘uhamahamau -- Halalai",
-      "english": "Genealogical pairing: Opu‘uhamahamau and Halalai."
+      "english": ""
     },
     {
       "number": "1553",
       "hawaiian": "Opu‘ukalauli -- Makele",
-      "english": "Genealogical pairing: Opu‘ukalauli and Makele."
+      "english": ""
     },
     {
       "number": "1554",
       "hawaiian": "Opu‘ukalakea -- Opu‘u‘ele",
-      "english": "Genealogical pairing: Opu‘ukalakea and Opu‘u‘ele."
+      "english": ""
     },
     {
       "number": "1555",
       "hawaiian": "Opu‘ukalahiwa -- Opu‘umakaua",
-      "english": "Genealogical pairing: Opu‘ukalahiwa and Opu‘umakaua."
+      "english": ""
     },
     {
       "number": "1556",
       "hawaiian": "Opu‘ukalalele -- Lelepau",
-      "english": "Genealogical pairing: Opu‘ukalalele and Lelepau."
+      "english": ""
     },
     {
       "number": "1557",
       "hawaiian": "Maunanui -- Makelewa‘a",
-      "english": "Genealogical pairing: Maunanui and Makelewa‘a."
+      "english": ""
     },
     {
       "number": "1558",
       "hawaiian": "Maunane‘e -- Hulipu",
-      "english": "Genealogical pairing: Maunane‘e and Hulipu."
+      "english": ""
     },
     {
       "number": "1559",
       "hawaiian": "Maunapapapa -- Kanaua",
-      "english": "Genealogical pairing: Maunapapapa and Kanaua."
+      "english": ""
     },
     {
       "number": "1560",
       "hawaiian": "Maunaha‘aha‘a -- Ha‘alepo",
-      "english": "Genealogical pairing: Maunaha‘aha‘a and Ha‘alepo."
+      "english": ""
     },
     {
       "number": "1561",
       "hawaiian": "Maunahiolo -- Hane‘ene‘e",
-      "english": "Genealogical pairing: Maunahiolo and Hane‘ene‘e."
+      "english": ""
     },
     {
       "number": "1562",
       "hawaiian": "Pu‘ukahonua -- Lalohana",
-      "english": "Genealogical pairing: Pu‘ukahonua and Lalohana."
+      "english": ""
     },
     {
       "number": "1563",
       "hawaiian": "Ha‘akuku -- Wa‘awa‘a",
-      "english": "Genealogical pairing: Ha‘akuku and Wa‘awa‘a."
+      "english": ""
     },
     {
       "number": "1564",
       "hawaiian": "Ha‘apipili -- Ha‘amomoe",
-      "english": "Genealogical pairing: Ha‘apipili and Ha‘amomoe."
+      "english": ""
     },
     {
       "number": "1565",
       "hawaiian": "Kanioi -- Ha‘akauwila",
-      "english": "Genealogical pairing: Kanioi and Ha‘akauwila."
+      "english": ""
     },
     {
       "number": "1566",
       "hawaiian": "Puanue -- Lalomai",
-      "english": "Genealogical pairing: Puanue and Lalomai."
+      "english": ""
     },
     {
       "number": "1567",
       "hawaiian": "Kepo‘o -- Kau-a-wana",
-      "english": "Genealogical pairing: Kepo‘o and Kau-a-wana."
+      "english": ""
     },
     {
       "number": "1568",
       "hawaiian": "A-‘a‘a -- Ho‘oanu",
-      "english": "Genealogical pairing: A-‘a‘a and Ho‘oanu."
+      "english": ""
     },
     {
       "number": "1569",
       "hawaiian": "Piowai -- ‘A‘amoa",
-      "english": "Genealogical pairing: Piowai and ‘A‘amoa."
+      "english": ""
     },
     {
       "number": "1570",
       "hawaiian": "Nauanu‘u -- Makohilani",
-      "english": "Genealogical pairing: Nauanu‘u and Makohilani."
+      "english": ""
     },
     {
       "number": "1571",
       "hawaiian": "Ha‘ulanuiiakea -- Huku",
-      "english": "Genealogical pairing: Ha‘ulanuiiakea and Huku."
+      "english": ""
     },
     {
       "number": "1572",
       "hawaiian": "Mahikoha -- Hinaho‘oka‘ea",
-      "english": "Genealogical pairing: Mahikoha and Hinaho‘oka‘ea."
+      "english": ""
     },
     {
       "number": "1573",
       "hawaiian": "‘O‘opukoha -- Kumananaiea",
-      "english": "Genealogical pairing: ‘O‘opukoha and Kumananaiea."
+      "english": ""
     },
     {
       "number": "1574",
       "hawaiian": "Hawai‘i -- Ulunui",
-      "english": "Genealogical pairing: Hawai‘i and Ulunui."
+      "english": ""
     },
     {
       "number": "1575",
       "hawaiian": "Kekihe-i -- Kekila‘au",
-      "english": "Genealogical pairing: Kekihe-i and Kekila‘au."
+      "english": ""
     },
     {
       "number": "1576",
       "hawaiian": "Makuaikawaokapu -- Ikawaoelilo",
-      "english": "Genealogical pairing: Makuaikawaokapu and Ikawaoelilo."
+      "english": ""
     },
     {
       "number": "1577",
       "hawaiian": "Makaukau -- Hahalua",
-      "english": "Genealogical pairing: Makaukau and Hahalua."
+      "english": ""
     },
     {
       "number": "1578",
       "hawaiian": "Kalolomauna -- Kaloloamoana",
-      "english": "Genealogical pairing: Kalolomauna and Kaloloamoana."
+      "english": ""
     },
     {
       "number": "1579",
       "hawaiian": "Kalolopiko -- Kalolo‘a‘a",
-      "english": "Genealogical pairing: Kalolopiko and Kalolo‘a‘a."
+      "english": ""
     },
     {
       "number": "1580",
       "hawaiian": "‘A‘a -- Waka‘au",
-      "english": "Genealogical pairing: ‘A‘a and Waka‘au."
+      "english": ""
     },
     {
       "number": "1581",
       "hawaiian": "Kauwila -- Uhiuhi",
-      "english": "Genealogical pairing: Kauwila and Uhiuhi."
+      "english": ""
     },
     {
       "number": "1582",
       "hawaiian": "Palipali -- Palimoe",
-      "english": "Genealogical pairing: Palipali and Palimoe."
+      "english": ""
     },
     {
       "number": "1583",
       "hawaiian": "Punalauka -- Punalakai",
-      "english": "Genealogical pairing: Punalauka and Punalakai."
+      "english": ""
     },
     {
       "number": "1584",
       "hawaiian": "Pihe‘eluna -- Pihe‘elalo",
-      "english": "Genealogical pairing: Pihe‘eluna and Pihe‘elalo."
+      "english": ""
     },
     {
       "number": "1585",
       "hawaiian": "Malana‘opi‘opi -- Hika‘ulunui",
-      "english": "Genealogical pairing: Malana‘opi‘opi and Hika‘ulunui."
+      "english": ""
     },
     {
       "number": "1586",
       "hawaiian": "Malanaopiha-e -- Pihaehae / Hanau Kihala‘aupoe he Wauke / Hanau o ‘Ulu he ‘Ulu / Hanau ko laua muli o",
-      "english": "Genealogical pairing: Malanaopiha-e and Pihaehae / Hanau Kihala‘aupoe he Wauke / Hanau o ‘Ulu he ‘Ulu / Hanau ko laua muli o."
+      "english": ""
     },
     {
       "number": "1587",
       "hawaiian": "Kepo‘o -- Halulu",
-      "english": "Genealogical pairing: Kepo‘o and Halulu."
+      "english": ""
     },
     {
       "number": "1588",
       "hawaiian": "Oliua -- Kauikau",
-      "english": "Genealogical pairing: Oliua and Kauikau."
+      "english": ""
     },
     {
       "number": "1589",
       "hawaiian": "Kikona -- Ka‘imai",
-      "english": "Genealogical pairing: Kikona and Ka‘imai."
+      "english": ""
     },
     {
       "number": "1590",
       "hawaiian": "Ho‘opulupulu -- Auna",
-      "english": "Genealogical pairing: Ho‘opulupulu and Auna."
+      "english": ""
     },
     {
       "number": "1591",
       "hawaiian": "Ho‘olehu -- Lapa‘i",
-      "english": "Genealogical pairing: Ho‘olehu and Lapa‘i."
+      "english": ""
     },
     {
       "number": "1592",
       "hawaiian": "Ka‘ulunokalani -- Kahele",
-      "english": "Genealogical pairing: Ka‘ulunokalani and Kahele."
+      "english": ""
     },
     {
       "number": "1593",
       "hawaiian": "Ho‘ouka -- ‘Aluka",
-      "english": "Genealogical pairing: Ho‘ouka and ‘Aluka."
+      "english": ""
     },
     {
       "number": "1594",
       "hawaiian": "Kanalu -- Hakihua",
-      "english": "Genealogical pairing: Kanalu and Hakihua."
+      "english": ""
     },
     {
       "number": "1595",
       "hawaiian": "Po‘i -- Lenawale",
-      "english": "Genealogical pairing: Po‘i and Lenawale."
+      "english": ""
     },
     {
       "number": "1596",
       "hawaiian": "Paepaemalama -- Kaumai",
-      "english": "Genealogical pairing: Paepaemalama and Kaumai."
+      "english": ""
     },
     {
       "number": "1597",
       "hawaiian": "Kaulana -- Kaulalo",
-      "english": "Genealogical pairing: Kaulana and Kaulalo."
+      "english": ""
     },
     {
       "number": "1598",
       "hawaiian": "Pala‘au -- Paweo",
-      "english": "Genealogical pairing: Pala‘au and Paweo."
+      "english": ""
     },
     {
       "number": "1599",
       "hawaiian": "Nuku‘ono -- Hopulani",
-      "english": "Genealogical pairing: Nuku‘ono and Hopulani."
+      "english": ""
     },
     {
       "number": "1600",
       "hawaiian": "Pouhana -- Hanaku",
-      "english": "Genealogical pairing: Pouhana and Hanaku."
+      "english": ""
     },
     {
       "number": "1601",
       "hawaiian": "Kaiwiloko -- Kamaka",
-      "english": "Genealogical pairing: Kaiwiloko and Kamaka."
+      "english": ""
     },
     {
       "number": "1602",
       "hawaiian": "Leua -- Ka‘oiwi",
-      "english": "Genealogical pairing: Leua and Ka‘oiwi."
+      "english": ""
     },
     {
       "number": "1603",
       "hawaiian": "Ho‘okahua -- Ho‘omalae",
-      "english": "Genealogical pairing: Ho‘okahua and Ho‘omalae."
+      "english": ""
     },
     {
       "number": "1604",
       "hawaiian": "Kuiau -- Ku‘iaeonaka",
-      "english": "Genealogical pairing: Kuiau and Ku‘iaeonaka."
+      "english": ""
     },
     {
       "number": "1605",
       "hawaiian": "Kapawaolani -- Kaini‘o",
-      "english": "Genealogical pairing: Kapawaolani and Kaini‘o."
+      "english": ""
     },
     {
       "number": "1606",
       "hawaiian": "Manamanaokalea -- Kaukaha",
-      "english": "Genealogical pairing: Manamanaokalea and Kaukaha."
+      "english": ""
     },
     {
       "number": "1607",
       "hawaiian": "‘Auku‘u -- Koha",
-      "english": "Genealogical pairing: ‘Auku‘u and Koha."
+      "english": ""
     },
     {
       "number": "1608",
       "hawaiian": "Kakahiaka -- Ku‘ua",
-      "english": "Genealogical pairing: Kakahiaka and Ku‘ua."
+      "english": ""
     },
     {
       "number": "1609",
       "hawaiian": "Kapoli -- Ho‘opumehana",
-      "english": "Genealogical pairing: Kapoli and Ho‘opumehana."
+      "english": ""
     },
     {
       "number": "1610",
       "hawaiian": "Kimana -- Kalimalimalimalau",
-      "english": "Genealogical pairing: Kimana and Kalimalimalimalau."
+      "english": ""
     },
     {
       "number": "1611",
       "hawaiian": "Polohilani -- Kalanimakuaka‘apu",
-      "english": "Genealogical pairing: Polohilani and Kalanimakuaka‘apu."
+      "english": ""
     },
     {
       "number": "1612",
       "hawaiian": "Kahilinaokalani -- Hemua",
-      "english": "Genealogical pairing: Kahilinaokalani and Hemua."
+      "english": ""
     },
     {
       "number": "1613",
       "hawaiian": "Kapaia -- Ho‘olawakua",
-      "english": "Genealogical pairing: Kapaia and Ho‘olawakua."
+      "english": ""
     },
     {
       "number": "1614",
       "hawaiian": "Kakai -- Manawahua",
-      "english": "Genealogical pairing: Kakai and Manawahua."
+      "english": ""
     },
     {
       "number": "1615",
       "hawaiian": "‘O‘ili -- Mohala",
-      "english": "Genealogical pairing: ‘O‘ili and Mohala."
+      "english": ""
     },
     {
       "number": "1616",
       "hawaiian": "Kapaeniho -- ‘Oke‘a",
-      "english": "Genealogical pairing: Kapaeniho and ‘Oke‘a."
+      "english": ""
     },
     {
       "number": "1617",
       "hawaiian": "Kaupeku -- Kapua",
-      "english": "Genealogical pairing: Kaupeku and Kapua."
+      "english": ""
     },
     {
       "number": "1618",
       "hawaiian": "Ka‘ope‘ope -- Kuka‘ailani",
-      "english": "Genealogical pairing: Ka‘ope‘ope and Kuka‘ailani."
+      "english": ""
     },
     {
       "number": "1619",
       "hawaiian": "Nakia -- Ho‘omaua",
-      "english": "Genealogical pairing: Nakia and Ho‘omaua."
+      "english": ""
     },
     {
       "number": "1620",
       "hawaiian": "Ko‘ele -- Lohelau",
-      "english": "Genealogical pairing: Ko‘ele and Lohelau."
+      "english": ""
     },
     {
       "number": "1621",
       "hawaiian": "Huakalani -- Kaunu‘u‘ula",
-      "english": "Genealogical pairing: Huakalani and Kaunu‘u‘ula."
+      "english": ""
     },
     {
       "number": "1622",
       "hawaiian": "Nu‘uko‘i‘ula -- Meheaka",
-      "english": "Genealogical pairing: Nu‘uko‘i‘ula and Meheaka."
+      "english": ""
     },
     {
       "number": "1623",
       "hawaiian": "Kaioia -- Meheau",
-      "english": "Genealogical pairing: Kaioia and Meheau."
+      "english": ""
     },
     {
       "number": "1624",
       "hawaiian": "Kalalomaiao -- Ho‘oliu",
-      "english": "Genealogical pairing: Kalalomaiao and Ho‘oliu."
+      "english": ""
     },
     {
       "number": "1625",
       "hawaiian": "Hakalaoa -- Kulukau",
-      "english": "Genealogical pairing: Hakalaoa and Kulukau."
+      "english": ""
     },
     {
       "number": "1626",
       "hawaiian": "Kekoha -- Mahikona",
-      "english": "Genealogical pairing: Kekoha and Mahikona."
+      "english": ""
     },
     {
       "number": "1627",
       "hawaiian": "Pipili -- Ulukau‘u",
-      "english": "Genealogical pairing: Pipili and Ulukau‘u."
+      "english": ""
     },
     {
       "number": "1628",
       "hawaiian": "Ka‘ulamaokoke -- Kapiko",
-      "english": "Genealogical pairing: Ka‘ulamaokoke and Kapiko."
+      "english": ""
     },
     {
       "number": "1629",
       "hawaiian": "Ka‘ulakelemoana -- Ho‘omau",
-      "english": "Genealogical pairing: Ka‘ulakelemoana and Ho‘omau."
+      "english": ""
     },
     {
       "number": "1630",
       "hawaiian": "Hi‘ikalaulau -- Hamaku",
-      "english": "Genealogical pairing: Hi‘ikalaulau and Hamaku."
+      "english": ""
     },
     {
       "number": "1631",
       "hawaiian": "Hainu‘awa -- ‘Ulahuanu",
-      "english": "Genealogical pairing: Hainu‘awa and ‘Ulahuanu."
+      "english": ""
     },
     {
       "number": "1632",
       "hawaiian": "Laukohakohai -- Ho‘olilihia",
-      "english": "Genealogical pairing: Laukohakohai and Ho‘olilihia."
+      "english": ""
     },
     {
       "number": "1633",
       "hawaiian": "Opa‘iakalani -- Kumukanikeka‘a",
-      "english": "Genealogical pairing: Opa‘iakalani and Kumukanikeka‘a."
+      "english": ""
     },
     {
       "number": "1634",
       "hawaiian": "Opa‘ikumulani -- Kauikaiakea",
-      "english": "Genealogical pairing: Opa‘ikumulani and Kauikaiakea."
+      "english": ""
     },
     {
       "number": "1635",
       "hawaiian": "Liahu -- Kapohele-i",
-      "english": "Genealogical pairing: Liahu and Kapohele-i."
+      "english": ""
     },
     {
       "number": "1636",
       "hawaiian": "Kanikumuhele -- Ho‘omauolani",
-      "english": "Genealogical pairing: Kanikumuhele and Ho‘omauolani."
+      "english": ""
     },
     {
       "number": "1637",
       "hawaiian": "Ho‘opililani -- Nawihio‘ililani",
-      "english": "Genealogical pairing: Ho‘opililani and Nawihio‘ililani."
+      "english": ""
     },
     {
       "number": "1638",
       "hawaiian": "Ohemokukalani -- Kauhoaka",
-      "english": "Genealogical pairing: Ohemokukalani and Kauhoaka."
+      "english": ""
     },
     {
       "number": "1639",
       "hawaiian": "Pilihona -- Mahinakea",
-      "english": "Genealogical pairing: Pilihona and Mahinakea."
+      "english": ""
     },
     {
       "number": "1640",
       "hawaiian": "Ho‘omahinukala -- Paliho‘omoe",
-      "english": "Genealogical pairing: Ho‘omahinukala and Paliho‘omoe."
+      "english": ""
     },
     {
       "number": "1641",
       "hawaiian": "La‘iohopawa -- Kuaiwalono",
-      "english": "Genealogical pairing: La‘iohopawa and Kuaiwalono."
+      "english": ""
     },
     {
       "number": "1642",
       "hawaiian": "Kuliaimua -- Ho‘opi‘alu",
-      "english": "Genealogical pairing: Kuliaimua and Ho‘opi‘alu."
+      "english": ""
     },
     {
       "number": "1643",
       "hawaiian": "La‘aumenea -- Mahiliaka",
-      "english": "Genealogical pairing: La‘aumenea and Mahiliaka."
+      "english": ""
     },
     {
       "number": "1644",
       "hawaiian": "Ho‘opiliha‘i -- Holiliakea",
-      "english": "Genealogical pairing: Ho‘opiliha‘i and Holiliakea."
+      "english": ""
     },
     {
       "number": "1645",
       "hawaiian": "Kiamanu -- Pu‘unaueakea",
-      "english": "Genealogical pairing: Kiamanu and Pu‘unaueakea."
+      "english": ""
     },
     {
       "number": "1646",
       "hawaiian": "Ho‘opa‘ilimua -- Ho‘opi‘imoana",
-      "english": "Genealogical pairing: Ho‘opa‘ilimua and Ho‘opi‘imoana."
+      "english": ""
     },
     {
       "number": "1647",
       "hawaiian": "Nakukalani -- Kaukealani",
-      "english": "Genealogical pairing: Nakukalani and Kaukealani."
+      "english": ""
     },
     {
       "number": "1648",
       "hawaiian": "Naholokauihiku -- ‘Apo‘apoakea",
-      "english": "Genealogical pairing: Naholokauihiku and ‘Apo‘apoakea."
+      "english": ""
     },
     {
       "number": "1649",
       "hawaiian": "Pepepekaua -- Puhiliakea",
-      "english": "Genealogical pairing: Pepepekaua and Puhiliakea."
+      "english": ""
     },
     {
       "number": "1650",
       "hawaiian": "Ho‘omaopulani -- Ahuahuakea",
-      "english": "Genealogical pairing: Ho‘omaopulani and Ahuahuakea."
+      "english": ""
     },
     {
       "number": "1651",
       "hawaiian": "Kukulani -- Awekeau",
-      "english": "Genealogical pairing: Kukulani and Awekeau."
+      "english": ""
     },
     {
       "number": "1652",
       "hawaiian": "Kukauhalela‘a -- Waka‘aumai",
-      "english": "Genealogical pairing: Kukauhalela‘a and Waka‘aumai."
+      "english": ""
     },
     {
       "number": "1653",
       "hawaiian": "Kukaimukanaka -- Hiliapale",
-      "english": "Genealogical pairing: Kukaimukanaka and Hiliapale."
+      "english": ""
     },
     {
       "number": "1654",
       "hawaiian": "Kukamokia -- Hauli",
-      "english": "Genealogical pairing: Kukamokia and Hauli."
+      "english": ""
     },
     {
       "number": "1655",
       "hawaiian": "Kukahauli -- Lele‘imo‘imo",
-      "english": "Genealogical pairing: Kukahauli and Lele‘imo‘imo."
+      "english": ""
     },
     {
       "number": "1656",
       "hawaiian": "Kukamoi -- Ho‘oahu",
-      "english": "Genealogical pairing: Kukamoi and Ho‘oahu."
+      "english": ""
     },
     {
       "number": "1657",
       "hawaiian": "Kukaluakini -- Pu‘epu‘e",
-      "english": "Genealogical pairing: Kukaluakini and Pu‘epu‘e."
+      "english": ""
     },
     {
       "number": "1658",
       "hawaiian": "Ho‘opilimoena -- Kahiolo",
-      "english": "Genealogical pairing: Ho‘opilimoena and Kahiolo."
+      "english": ""
     },
     {
       "number": "1659",
       "hawaiian": "Ho‘opailani -- Mahikona",
-      "english": "Genealogical pairing: Ho‘opailani and Mahikona."
+      "english": ""
     },
     {
       "number": "1660",
       "hawaiian": "Lohalohai -- Lauhohola",
-      "english": "Genealogical pairing: Lohalohai and Lauhohola."
+      "english": ""
     },
     {
       "number": "1661",
       "hawaiian": "Kelekauikaui -- Mokumokalani",
-      "english": "Genealogical pairing: Kelekauikaui and Mokumokalani."
+      "english": ""
     },
     {
       "number": "1662",
       "hawaiian": "Kanikania‘ula -- Meimeikalani",
-      "english": "Genealogical pairing: Kanikania‘ula and Meimeikalani."
+      "english": ""
     },
     {
       "number": "1663",
       "hawaiian": "Keleikanu‘ulani -- Palimaka",
-      "english": "Genealogical pairing: Keleikanu‘ulani and Palimaka."
+      "english": ""
     },
     {
       "number": "1664",
       "hawaiian": "Keleikanu‘upia -- Pihana",
-      "english": "Genealogical pairing: Keleikanu‘upia and Pihana."
+      "english": ""
     },
     {
       "number": "1665",
       "hawaiian": "Keleikapouli -- Opi‘opuaka",
-      "english": "Genealogical pairing: Keleikapouli and Opi‘opuaka."
+      "english": ""
     },
     {
       "number": "1666",
       "hawaiian": "Kelemalamahiku -- Ku‘uku‘u",
-      "english": "Genealogical pairing: Kelemalamahiku and Ku‘uku‘u."
+      "english": ""
     },
     {
       "number": "1667",
       "hawaiian": "Ho‘ohiolokalani -- Ho‘opalaha",
-      "english": "Genealogical pairing: Ho‘ohiolokalani and Ho‘opalaha."
+      "english": ""
     },
     {
       "number": "1668",
       "hawaiian": "Ho‘opihapiha -- Ho‘onu‘anu‘a",
-      "english": "Genealogical pairing: Ho‘opihapiha and Ho‘onu‘anu‘a."
+      "english": ""
     },
     {
       "number": "1669",
       "hawaiian": "Ho‘opalipali -- Kuka‘alani",
-      "english": "Genealogical pairing: Ho‘opalipali and Kuka‘alani."
+      "english": ""
     },
     {
       "number": "1670",
       "hawaiian": "Mihikulani -- Poupehiwa",
-      "english": "Genealogical pairing: Mihikulani and Poupehiwa."
+      "english": ""
     },
     {
       "number": "1671",
       "hawaiian": "Maunaku -- Kalelewa‘a",
-      "english": "Genealogical pairing: Maunaku and Kalelewa‘a."
+      "english": ""
     },
     {
       "number": "1672",
       "hawaiian": "Ho‘oholihae -- Hinapahilani",
-      "english": "Genealogical pairing: Ho‘oholihae and Hinapahilani."
+      "english": ""
     },
     {
       "number": "1673",
       "hawaiian": "Pi‘ipi‘iwa‘a -- Naukelemauna",
-      "english": "Genealogical pairing: Pi‘ipi‘iwa‘a and Naukelemauna."
+      "english": ""
     },
     {
       "number": "1674",
       "hawaiian": "Kakelekaipu -- Laulaulani",
-      "english": "Genealogical pairing: Kakelekaipu and Laulaulani."
+      "english": ""
     },
     {
       "number": "1675",
       "hawaiian": "Nakiau‘a‘awa -- Po‘iao",
-      "english": "Genealogical pairing: Nakiau‘a‘awa and Po‘iao."
+      "english": ""
     },
     {
       "number": "1676",
       "hawaiian": "Nanue -- Kuhimakani",
-      "english": "Genealogical pairing: Nanue and Kuhimakani."
+      "english": ""
     },
     {
       "number": "1677",
       "hawaiian": "Napolohi -- Lonoaakaikai",
-      "english": "Genealogical pairing: Napolohi and Lonoaakaikai."
+      "english": ""
     },
     {
       "number": "1678",
       "hawaiian": "Ho‘ohewahewa -- Ho‘opalepale",
-      "english": "Genealogical pairing: Ho‘ohewahewa and Ho‘opalepale."
+      "english": ""
     },
     {
       "number": "1679",
       "hawaiian": "Milimilipo -- Miliho‘opo",
-      "english": "Genealogical pairing: Milimilipo and Miliho‘opo."
+      "english": ""
     },
     {
       "number": "1680",
       "hawaiian": "Ku‘emakaokalani -- ‘Ohuku",
-      "english": "Genealogical pairing: Ku‘emakaokalani and ‘Ohuku."
+      "english": ""
     },
     {
       "number": "1681",
       "hawaiian": "Po‘opo‘olani -- Heanalani",
-      "english": "Genealogical pairing: Po‘opo‘olani and Heanalani."
+      "english": ""
     },
     {
       "number": "1682",
       "hawaiian": "Ka‘iliokalani -- Kiloahipe‘a",
-      "english": "Genealogical pairing: Ka‘iliokalani and Kiloahipe‘a."
+      "english": ""
     },
     {
       "number": "1683",
       "hawaiian": "Ho‘oipomalama -- Kaikainakea",
-      "english": "Genealogical pairing: Ho‘oipomalama and Kaikainakea."
+      "english": ""
     },
     {
       "number": "1684",
       "hawaiian": "Kunikunihia -- Mali‘iluna",
-      "english": "Genealogical pairing: Kunikunihia and Mali‘iluna."
+      "english": ""
     },
     {
       "number": "1685",
       "hawaiian": "Paniokaukea -- Pokaukahi",
-      "english": "Genealogical pairing: Paniokaukea and Pokaukahi."
+      "english": ""
     },
     {
       "number": "1686",
       "hawaiian": "Polomailani -- Nakao",
-      "english": "Genealogical pairing: Polomailani and Nakao."
+      "english": ""
     },
     {
       "number": "1687",
       "hawaiian": "Polohiua -- Heiheiao,",
-      "english": "Genealogical pairing: Polohiua and Heiheiao."
+      "english": ""
     },
     {
       "number": "1688",
       "hawaiian": "Kukukalani -- Pani‘oni‘o",
-      "english": "Genealogical pairing: Kukukalani and Pani‘oni‘o."
+      "english": ""
     },
     {
       "number": "1689",
       "hawaiian": "Ho‘olepau -- Holoalani",
-      "english": "Genealogical pairing: Ho‘olepau and Holoalani."
+      "english": ""
     },
     {
       "number": "1690",
       "hawaiian": "Nu‘ualani -- Pahiolo",
-      "english": "Genealogical pairing: Nu‘ualani and Pahiolo."
+      "english": ""
     },
     {
       "number": "1691",
       "hawaiian": "Lanipahiolo -- Mukumulani",
-      "english": "Genealogical pairing: Lanipahiolo and Mukumulani."
+      "english": ""
     },
     {
       "number": "1692",
       "hawaiian": "Ho‘omukulani -- Newa‘a",
-      "english": "Genealogical pairing: Ho‘omukulani and Newa‘a."
+      "english": ""
     },
     {
       "number": "1693",
       "hawaiian": "Ho‘onewa -- Kua‘a‘ala",
-      "english": "Genealogical pairing: Ho‘onewa and Kua‘a‘ala."
+      "english": ""
     },
     {
       "number": "1694",
       "hawaiian": "Lanuku‘a‘a‘ala -- Pilimeha-e",
-      "english": "Genealogical pairing: Lanuku‘a‘a‘ala and Pilimeha-e."
+      "english": ""
     },
     {
       "number": "1695",
       "hawaiian": "Ho‘opilimeha-e -- Niniaulani",
-      "english": "Genealogical pairing: Ho‘opilimeha-e and Niniaulani."
+      "english": ""
     },
     {
       "number": "1696",
       "hawaiian": "Maninikalani -- Kalaniku",
-      "english": "Genealogical pairing: Maninikalani and Kalaniku."
+      "english": ""
     },
     {
       "number": "1697",
       "hawaiian": "Ho‘onakuku -- Nahunahupuakea",
-      "english": "Genealogical pairing: Ho‘onakuku and Nahunahupuakea."
+      "english": ""
     },
     {
       "number": "1698",
       "hawaiian": "Lanipuke -- Kalolo",
-      "english": "Genealogical pairing: Lanipuke and Kalolo."
+      "english": ""
     },
     {
       "number": "1699",
       "hawaiian": "Ahukele -- ‘O‘ilialolo",
-      "english": "Genealogical pairing: Ahukele and ‘O‘ilialolo."
+      "english": ""
     },
     {
       "number": "1700",
       "hawaiian": "Pi‘oalani -- Pi‘oalewa",
-      "english": "Genealogical pairing: Pi‘oalani and Pi‘oalewa."
+      "english": ""
     },
     {
       "number": "1701",
       "hawaiian": "Miahulu -- Pahulu",
-      "english": "Genealogical pairing: Miahulu and Pahulu."
+      "english": ""
     },
     {
       "number": "1702",
       "hawaiian": "Minialani -- Ki‘ihalani",
-      "english": "Genealogical pairing: Minialani and Ki‘ihalani."
+      "english": ""
     },
     {
       "number": "1703",
       "hawaiian": "Kumakumalani -- Ho‘ouna",
-      "english": "Genealogical pairing: Kumakumalani and Ho‘ouna."
+      "english": ""
     },
     {
       "number": "1704",
       "hawaiian": "Ho‘opilipilikane -- Pilikana",
-      "english": "Genealogical pairing: Ho‘opilipilikane and Pilikana."
+      "english": ""
     },
     {
       "number": "1705",
       "hawaiian": "Nu‘akeapaka -- Holiakea",
-      "english": "Genealogical pairing: Nu‘akeapaka and Holiakea."
+      "english": ""
     },
     {
       "number": "1706",
       "hawaiian": "Palela‘a -- Palikomokomo",
-      "english": "Genealogical pairing: Palela‘a and Palikomokomo."
+      "english": ""
     },
     {
       "number": "1707",
       "hawaiian": "Palimoe -- Palialiku",
-      "english": "Genealogical pairing: Palimoe and Palialiku."
+      "english": ""
     },
     {
       "number": "1708",
       "hawaiian": "Paliho‘olapa -- Palimau‘ua",
-      "english": "Genealogical pairing: Paliho‘olapa and Palimau‘ua."
+      "english": ""
     },
     {
       "number": "1709",
       "hawaiian": "Palipalihia -- Paliomahilo",
-      "english": "Genealogical pairing: Palipalihia and Paliomahilo."
+      "english": ""
     },
     {
       "number": "1710",
       "hawaiian": "Hanau Paliku",
-      "english": "Born was Paliku."
+      "english": ""
     },
     {
       "number": "1711",
       "hawaiian": "Hanau Ololo -- Ololonu‘u",
-      "english": "Genealogical pairing: Hanau Ololo and Ololonu‘u."
+      "english": ""
     },
     {
       "number": "1712",
       "hawaiian": "Hanau Ololohonua -- Olalohana",
-      "english": "Genealogical pairing: Hanau Ololohonua and Olalohana."
+      "english": ""
     },
     {
       "number": "1713",
       "hawaiian": "Hanau Kumuhonua -- Haloiho",
-      "english": "Genealogical pairing: Hanau Kumuhonua and Haloiho."
+      "english": ""
     },
     {
       "number": "1714",
       "hawaiian": "O Kane [k] he mau mahoe / O Kanaloa he mau mahoe",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": ""
     },
     {
       "number": "1715",
       "hawaiian": "O Ahukai [ka muli loa] -- Holehana",
-      "english": "Genealogical pairing: O Ahukai [ka muli loa] and Holehana."
+      "english": ""
     },
     {
       "number": "1716",
       "hawaiian": "Kapili -- Kealona‘ina‘i",
-      "english": "Genealogical pairing: Kapili and Kealona‘ina‘i."
+      "english": ""
     },
     {
       "number": "1717",
       "hawaiian": "Kawakupua -- Helea‘eìluna",
-      "english": "Genealogical pairing: Kawakupua and Helea‘eìluna."
+      "english": ""
     },
     {
       "number": "1718",
       "hawaiian": "Kawakahiko -- Kaha‘ulaia",
-      "english": "Genealogical pairing: Kawakahiko and Kaha‘ulaia."
+      "english": ""
     },
     {
       "number": "1719",
       "hawaiian": "Kahikolupa -- Lukaua",
-      "english": "Genealogical pairing: Kahikolupa and Lukaua."
+      "english": ""
     },
     {
       "number": "1720",
       "hawaiian": "Kahikoleikau -- Kupomaka‘ika‘eleue",
-      "english": "Genealogical pairing: Kahikoleikau and Kupomaka‘ika‘eleue."
+      "english": ""
     },
     {
       "number": "1721",
       "hawaiian": "Kahikoleiulu -- Kanemakaika‘eleue",
-      "english": "Genealogical pairing: Kahikoleiulu and Kanemakaika‘eleue."
+      "english": ""
     },
     {
       "number": "1722",
       "hawaiian": "Kahikoleihonua -- Ha‘ako‘ako‘aikeaukahonua",
-      "english": "Genealogical pairing: Kahikoleihonua and Ha‘ako‘ako‘aikeaukahonua."
+      "english": ""
     },
     {
       "number": "1723",
       "hawaiian": "Ha‘ako‘ako‘alauleia -- Kaneiako‘akahonua",
-      "english": "Genealogical pairing: Ha‘ako‘ako‘alauleia and Kaneiako‘akahonua."
+      "english": ""
     },
     {
       "number": "1724",
       "hawaiian": "Kupo -- Lanikupo",
-      "english": "Genealogical pairing: Kupo and Lanikupo."
+      "english": ""
     },
     {
       "number": "1725",
       "hawaiian": "Nahaeikekaua -- Hane‘eiluna",
-      "english": "Genealogical pairing: Nahaeikekaua and Hane‘eiluna."
+      "english": ""
     },
     {
       "number": "1726",
       "hawaiian": "Keakenui -- Laheamanu",
-      "english": "Genealogical pairing: Keakenui and Laheamanu."
+      "english": ""
     },
     {
       "number": "1727",
       "hawaiian": "Kahianaki‘iakea -- Luaanahinaki‘ipapa",
-      "english": "Genealogical pairing: Kahianaki‘iakea and Luaanahinaki‘ipapa."
+      "english": ""
     },
     {
       "number": "1728",
       "hawaiian": "Koluanahinaki‘iakea -- Ha‘anahinaki‘ipapa",
-      "english": "Genealogical pairing: Koluanahinaki‘iakea and Ha‘anahinaki‘ipapa."
+      "english": ""
     },
     {
       "number": "1729",
       "hawaiian": "Limaanahinaki‘iakea -- Onoanahinaki‘ipapa",
-      "english": "Genealogical pairing: Limaanahinaki‘iakea and Onoanahinaki‘ipapa."
+      "english": ""
     },
     {
       "number": "1730",
       "hawaiian": "Hikuanahinaki‘iakea -- Waluanahinaki‘ipapa",
-      "english": "Genealogical pairing: Hikuanahinaki‘iakea and Waluanahinaki‘ipapa."
+      "english": ""
     },
     {
       "number": "1731",
       "hawaiian": "Iwaanahinaki‘iakea -- Lohanahanahinaki‘ipapa",
-      "english": "Genealogical pairing: Iwaanahinaki‘iakea and Lohanahanahinaki‘ipapa."
+      "english": ""
     },
     {
       "number": "1732",
       "hawaiian": "Welaahilaninui -- Owe",
-      "english": "Genealogical pairing: Welaahilaninui and Owe."
+      "english": ""
     },
     {
       "number": "1733",
       "hawaiian": "Kahikoluamea -- Kupulanakehau",
-      "english": "Genealogical pairing: Kahikoluamea and Kupulanakehau."
+      "english": ""
     },
     {
       "number": "1734",
       "hawaiian": "Wakea i noho ia Haumea, ia Papa, ia Haohokakalani, hanau o Haloa / O Haloa--no",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": ""
     }
   ],
   "13": [
     {
       "number": "1735",
       "hawaiian": "Paliku ke kane -- Paliha‘i ka wahine",
-      "english": "Genealogical pairing: Paliku ke kane and Paliha‘i ka wahine."
+      "english": ""
     },
     {
       "number": "1736",
       "hawaiian": "Palika‘a -- Palihiolo",
-      "english": "Genealogical pairing: Palika‘a and Palihiolo."
+      "english": ""
     },
     {
       "number": "1737",
       "hawaiian": "Lakaunihau -- Keaona",
-      "english": "Genealogical pairing: Lakaunihau and Keaona."
+      "english": ""
     },
     {
       "number": "1738",
       "hawaiian": "Nalaunu‘u -- Pu‘ukahalelo",
-      "english": "Genealogical pairing: Nalaunu‘u and Pu‘ukahalelo."
+      "english": ""
     },
     {
       "number": "1739",
       "hawaiian": "Kapapanuinuiauakea -- Ka‘ina‘inakea",
-      "english": "Genealogical pairing: Kapapanuinuiauakea and Ka‘ina‘inakea."
+      "english": ""
     },
     {
       "number": "1740",
       "hawaiian": "Kapapaku -- Kapapamoe",
-      "english": "Genealogical pairing: Kapapaku and Kapapamoe."
+      "english": ""
     },
     {
       "number": "1741",
       "hawaiian": "Kapapaluna -- Kapapailalo",
-      "english": "Genealogical pairing: Kapapaluna and Kapapailalo."
+      "english": ""
     },
     {
       "number": "1742",
       "hawaiian": "‘Olekailuna -- Kapapapa‘a",
-      "english": "Genealogical pairing: ‘Olekailuna and Kapapapa‘a."
+      "english": ""
     },
     {
       "number": "1743",
       "hawaiian": "Kapapanuialeka -- Kapapahanauua",
-      "english": "Genealogical pairing: Kapapanuialeka and Kapapahanauua."
+      "english": ""
     },
     {
       "number": "1744",
       "hawaiian": "Kapapanuikahulipali -- Kapapai‘anapa",
-      "english": "Genealogical pairing: Kapapanuikahulipali and Kapapai‘anapa."
+      "english": ""
     },
     {
       "number": "1745",
       "hawaiian": "Kapapanuiakalaula -- Kapapaholahola",
-      "english": "Genealogical pairing: Kapapanuiakalaula and Kapapaholahola."
+      "english": ""
     },
     {
       "number": "1746",
       "hawaiian": "Kapapaki‘ilaula -- Kapapaiakea",
-      "english": "Genealogical pairing: Kapapaki‘ilaula and Kapapaiakea."
+      "english": ""
     },
     {
       "number": "1747",
       "hawaiian": "Kapapai‘aoa -- Kapapapoukahi",
-      "english": "Genealogical pairing: Kapapai‘aoa and Kapapapoukahi."
+      "english": ""
     },
     {
       "number": "1748",
       "hawaiian": "Kapapauli -- Kapapapoha",
-      "english": "Genealogical pairing: Kapapauli and Kapapapoha."
+      "english": ""
     },
     {
       "number": "1749",
       "hawaiian": "[Hanau] o Kapapa-pahu ka mua, Ka-po-he‘enalu mai kona hope noho",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": ""
     },
     {
       "number": "1750",
       "hawaiian": "Ka-po-he‘enalu ke kane -- Kamaulika‘ina‘ina ka wahine",
-      "english": "Genealogical pairing: Ka-po-he‘enalu ke kane and Kamaulika‘ina‘ina ka wahine."
+      "english": ""
     },
     {
       "number": "1751",
       "hawaiian": "Kaho‘okokohipapa -- Mehakuakoko",
-      "english": "Genealogical pairing: Kaho‘okokohipapa and Mehakuakoko."
+      "english": ""
     },
     {
       "number": "1752",
       "hawaiian": "Papa‘iao -- Mauluikonanui",
-      "english": "Genealogical pairing: Papa‘iao and Mauluikonanui."
+      "english": ""
     },
     {
       "number": "1753",
       "hawaiian": "Papahe‘enalu -- Hanauna",
-      "english": "Genealogical pairing: Papahe‘enalu and Hanauna."
+      "english": ""
     },
     {
       "number": "1754",
       "hawaiian": "Hanau a iloko o Pu‘ukahonualani o Li‘aikuhonua, o kona muli mai, o Ohomaila",
-      "english": "Born was a iloko o Pu‘ukahonualani o Li‘aikuhonua, o kona muli mai, o Ohomaila."
+      "english": ""
     },
     {
       "number": "1755",
       "hawaiian": "Ohomaili ke kane -- Honuakau ka wahine",
-      "english": "Genealogical pairing: Ohomaili ke kane and Honuakau ka wahine."
+      "english": ""
     },
     {
       "number": "1756",
       "hawaiian": "Kehaukea -- Kualeikahu",
-      "english": "Genealogical pairing: Kehaukea and Kualeikahu."
+      "english": ""
     },
     {
       "number": "1757",
       "hawaiian": "Mohala -- Lu‘ukaualani",
-      "english": "Genealogical pairing: Mohala and Lu‘ukaualani."
+      "english": ""
     },
     {
       "number": "1758",
       "hawaiian": "Kahakuiaweaukelekele -- Hinawainonolo",
-      "english": "Genealogical pairing: Kahakuiaweaukelekele and Hinawainonolo."
+      "english": ""
     },
     {
       "number": "1759",
       "hawaiian": "Kahokukelemoana -- Hinawai‘oki",
-      "english": "Genealogical pairing: Kahokukelemoana and Hinawai‘oki."
+      "english": ""
     },
     {
       "number": "1760",
@@ -9103,162 +9109,162 @@
     {
       "number": "1814",
       "hawaiian": "Li‘aikuhonua ke kane -- Ke‘akahulihonua ka wahine",
-      "english": "Genealogical pairing: Li‘aikuhonua ke kane and Ke‘akahulihonua ka wahine."
+      "english": ""
     },
     {
       "number": "1815",
       "hawaiian": "Laka -- Kapapaialaka",
-      "english": "Genealogical pairing: Laka and Kapapaialaka."
+      "english": ""
     },
     {
       "number": "1816",
       "hawaiian": "Kamo‘oalewa -- Lepu‘ukahonua",
-      "english": "Genealogical pairing: Kamo‘oalewa and Lepu‘ukahonua."
+      "english": ""
     },
     {
       "number": "1817",
       "hawaiian": "Maluapo -- Laweakeao",
-      "english": "Genealogical pairing: Maluapo and Laweakeao."
+      "english": ""
     },
     {
       "number": "1818",
       "hawaiian": "Kinilauemano -- Upalu",
-      "english": "Genealogical pairing: Kinilauemano and Upalu."
+      "english": ""
     },
     {
       "number": "1819",
       "hawaiian": "Halo -- Kinilauewalu",
-      "english": "Genealogical pairing: Halo and Kinilauewalu."
+      "english": ""
     },
     {
       "number": "1820",
       "hawaiian": "Kamanookalani -- Kalanianoho",
-      "english": "Genealogical pairing: Kamanookalani and Kalanianoho."
+      "english": ""
     },
     {
       "number": "1821",
       "hawaiian": "Kamakaokalani -- Kahuaokalani",
-      "english": "Genealogical pairing: Kamakaokalani and Kahuaokalani."
+      "english": ""
     },
     {
       "number": "1822",
       "hawaiian": "Keohookalani -- Kamaookalani",
-      "english": "Genealogical pairing: Keohookalani and Kamaookalani."
+      "english": ""
     },
     {
       "number": "1823",
       "hawaiian": "Kaleiokalani -- Kapu‘ohiki",
-      "english": "Genealogical pairing: Kaleiokalani and Kapu‘ohiki."
+      "english": ""
     },
     {
       "number": "1824",
       "hawaiian": "Kalali‘i -- Keaomele",
-      "english": "Genealogical pairing: Kalali‘i and Keaomele."
+      "english": ""
     },
     {
       "number": "1825",
       "hawaiian": "Malakupua -- Ke‘ao‘aoalani",
-      "english": "Genealogical pairing: Malakupua and Ke‘ao‘aoalani."
+      "english": ""
     },
     {
       "number": "1826",
       "hawaiian": "Ha‘ule -- Loa‘a",
-      "english": "Genealogical pairing: Ha‘ule and Loa‘a."
+      "english": ""
     },
     {
       "number": "1827",
       "hawaiian": "Namea -- Walea",
-      "english": "Genealogical pairing: Namea and Walea."
+      "english": ""
     },
     {
       "number": "1828",
       "hawaiian": "Nananu‘u -- Lalohana",
-      "english": "Genealogical pairing: Nananu‘u and Lalohana."
+      "english": ""
     },
     {
       "number": "1829",
       "hawaiian": "Lalokona -- Laloho‘onniani",
-      "english": "Genealogical pairing: Lalokona and Laloho‘onniani."
+      "english": ""
     },
     {
       "number": "1830",
       "hawaiian": "Honuapoiluna -- Honuailalo",
-      "english": "Genealogical pairing: Honuapoiluna and Honuailalo."
+      "english": ""
     },
     {
       "number": "1831",
       "hawaiian": "Pokinikini -- Polelehu",
-      "english": "Genealogical pairing: Pokinikini and Polelehu."
+      "english": ""
     },
     {
       "number": "1832",
       "hawaiian": "Pomanomano -- Pohako‘iko‘i",
-      "english": "Genealogical pairing: Pomanomano and Pohako‘iko‘i."
+      "english": ""
     },
     {
       "number": "1833",
       "hawaiian": "Kupukupuanu‘u -- Kupukupualani",
-      "english": "Genealogical pairing: Kupukupuanu‘u and Kupukupualani."
+      "english": ""
     },
     {
       "number": "1834",
       "hawaiian": "Kamoleokahonua -- Ke‘a‘aokahonua",
-      "english": "Genealogical pairing: Kamoleokahonua and Ke‘a‘aokahonua."
+      "english": ""
     },
     {
       "number": "1835",
       "hawaiian": "Paiaalani -- Kanikekoa",
-      "english": "Genealogical pairing: Paiaalani and Kanikekoa."
+      "english": ""
     },
     {
       "number": "1836",
       "hawaiian": "Hemoku -- Pana‘ina‘i",
-      "english": "Genealogical pairing: Hemoku and Pana‘ina‘i."
+      "english": ""
     },
     {
       "number": "1837",
       "hawaiian": "Makulu -- Hi‘ona",
-      "english": "Genealogical pairing: Makulu and Hi‘ona."
+      "english": ""
     },
     {
       "number": "1838",
       "hawaiian": "Milipomea -- Hanahanaiau",
-      "english": "Genealogical pairing: Milipomea and Hanahanaiau."
+      "english": ""
     },
     {
       "number": "1839",
       "hawaiian": "Ho‘okumukapo -- Ho‘ao",
-      "english": "Genealogical pairing: Ho‘okumukapo and Ho‘ao."
+      "english": ""
     },
     {
       "number": "1840",
       "hawaiian": "Lukahakona -- Niaulani",
-      "english": "Genealogical pairing: Lukahakona and Niaulani."
+      "english": ""
     },
     {
       "number": "1841",
       "hawaiian": "Hanau o Kupulanakehau he wahine",
-      "english": "Born was o Kupulanakehau he wahine."
+      "english": ""
     },
     {
       "number": "1842",
       "hawaiian": "Hanau o Kulani‘ehu he kane",
-      "english": "Born was o Kulani‘ehu he kane."
+      "english": ""
     },
     {
       "number": "1843",
       "hawaiian": "Hanau o Koi‘aakalani",
-      "english": "Born was o Koi‘aakalani."
+      "english": ""
     },
     {
       "number": "1844",
       "hawaiian": "O Kupulanakehau wahine",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": ""
     },
     {
       "number": "1845",
       "hawaiian": "I noho ia Kahiko, o Kahiko-luamea",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": ""
     },
     {
       "number": "1846",
@@ -9288,7 +9294,7 @@
     {
       "number": "1851",
       "hawaiian": "Lewa Ka‘awela, lewa Kupoilaniua",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": "[There] swings Ka‘awela [Mercury], swings Kupoilaniua"
     },
     {
       "number": "1852",
@@ -9312,13 +9318,13 @@
     },
     {
       "number": "1856",
-      "hawaiian": "Lewa Puanene, ka hoku ha‘i haku / Puanene swings, the star that reveals a lord",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Puanene, ka hoku ha‘i haku",
+      "english": "Puanene swings, the star that reveals a lord"
     },
     {
       "number": "1857",
-      "hawaiian": "Lewa Nu‘u, lewa Kaha‘ilono / Nu‘u swings, Kaha‘ilono swings",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Nu‘u, lewa Kaha‘ilono",
+      "english": "Nu‘u swings, Kaha‘ilono swings"
     },
     {
       "number": "1858",
@@ -9362,8 +9368,8 @@
     },
     {
       "number": "1866",
-      "hawaiian": "Lewa Kanikania‘ula, lewa Kauamea / Kanikania‘ula swings, Kauamea swings",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Kanikania‘ula, lewa Kauamea",
+      "english": "Kanikania‘ula swings, Kauamea swings"
     },
     {
       "number": "1867",
@@ -9377,13 +9383,13 @@
     },
     {
       "number": "1869",
-      "hawaiian": "Lewa Hua, lewa ‘Au‘a / Hua swings, ‘Au‘a [Betelgeuse] swings",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Hua, lewa ‘Au‘a",
+      "english": "Hua swings, ‘Au‘a [Betelgeuse] swings"
     },
     {
       "number": "1870",
-      "hawaiian": "Lewa Lena, lewa Lanikuhana / Lena swings, swings Lanikuhana",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Lena, lewa Lanikuhana",
+      "english": "Lena swings, swings Lanikuhana"
     },
     {
       "number": "1871",
@@ -9402,8 +9408,8 @@
     },
     {
       "number": "1874",
-      "hawaiian": "Lewa Kamaio, lewa Kaulu[a]lena / Kamaio swings, swings Kaulu[a]lena",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Kamaio, lewa Kaulu[a]lena",
+      "english": "Kamaio swings, swings Kaulu[a]lena"
     },
     {
       "number": "1875",
@@ -9427,23 +9433,23 @@
     },
     {
       "number": "1879",
-      "hawaiian": "Lewa Lanakamalama, lewa Naua / Lanakamalama swings, Naua swings",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Lanakamalama, lewa Naua",
+      "english": "Lanakamalama swings, Naua swings"
     },
     {
       "number": "1880",
-      "hawaiian": "Lewa Welo, lewa Ikiiki / Welo swings, swings Ikiiki",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Welo, lewa Ikiiki",
+      "english": "Welo swings, swings Ikiiki"
     },
     {
       "number": "1881",
-      "hawaiian": "Lewa Ka‘aona, lewa Hinaia‘ele‘ele / Ka‘aona swings, swings Hinaia‘ele‘ele",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Ka‘aona, lewa Hinaia‘ele‘ele",
+      "english": "Ka‘aona swings, swings Hinaia‘ele‘ele"
     },
     {
       "number": "1882",
-      "hawaiian": "Lewa Puanakau, lewa Le‘ale‘a / Puanakau [Rigel] swings, swings Le‘ale‘a",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Puanakau, lewa Le‘ale‘a",
+      "english": "Puanakau [Rigel] swings, swings Le‘ale‘a"
     },
     {
       "number": "1883",
@@ -9482,13 +9488,13 @@
     },
     {
       "number": "1890",
-      "hawaiian": "Lewa Moha‘i, lewa Kauluokaoka / Moha‘i swings, swings Kaulu[a]okaoka",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Moha‘i, lewa Kauluokaoka",
+      "english": "Moha‘i swings, swings Kaulu[a]okaoka"
     },
     {
       "number": "1891",
-      "hawaiian": "Lewa Kukui, lewa Konamaukuku / Kukui swings, swings Konamaukuku",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lewa Kukui, lewa Konamaukuku",
+      "english": "Kukui swings, swings Konamaukuku"
     },
     {
       "number": "1892",
@@ -9608,7 +9614,7 @@
     {
       "number": "1915",
       "hawaiian": "Kukulu i ki‘i a paepae",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "english": "[He] set up images on the platform"
     },
     {
       "number": "1916",
@@ -9849,8 +9855,8 @@
     },
     {
       "number": "1963",
-      "hawaiian": "Ua pi‘alu ke kua, pi‘alu ke alo / Wrinkled behind, wrinkled before",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Ua pi‘alu ke kua, pi‘alu ke alo",
+      "english": "Wrinkled behind, wrinkled before"
     },
     {
       "number": "1964",
@@ -9880,72 +9886,72 @@
     {
       "number": "1969",
       "hawaiian": "Pupue ke kane -- Kamahele ka wahine",
-      "english": "Genealogical pairing: Pupue ke kane and Kamahele ka wahine."
+      "english": ""
     },
     {
       "number": "1970",
       "hawaiian": "Manaku -- Hikoho‘ale",
-      "english": "Genealogical pairing: Manaku and Hikoho‘ale."
+      "english": ""
     },
     {
       "number": "1971",
       "hawaiian": "Kahiko -- Kaea",
-      "english": "Genealogical pairing: Kahiko and Kaea."
+      "english": ""
     },
     {
       "number": "1972",
       "hawaiian": "Lukahakona -- Ko‘ulamaikalani",
-      "english": "Genealogical pairing: Lukahakona and Ko‘ulamaikalani."
+      "english": ""
     },
     {
       "number": "1973",
       "hawaiian": "Luanu‘u -- Kawaoma‘aukele",
-      "english": "Genealogical pairing: Luanu‘u and Kawaoma‘aukele."
+      "english": ""
     },
     {
       "number": "1974",
       "hawaiian": "Ki‘i -- Hinako‘ula",
-      "english": "Genealogical pairing: Ki‘i and Hinako‘ula."
+      "english": ""
     },
     {
       "number": "1975",
       "hawaiian": "Hanau o ‘Ulu, hanau O Nana‘ulu",
-      "english": "Born was o ‘Ulu, hanau O Nana‘ulu."
+      "english": ""
     },
     {
       "number": "1976",
       "hawaiian": "‘Ulu ke kane -- Kapunu‘u ka wahine",
-      "english": "Genealogical pairing: ‘Ulu ke kane and Kapunu‘u ka wahine."
+      "english": ""
     },
     {
       "number": "1977",
       "hawaiian": "Nana -- Kapulani",
-      "english": "Genealogical pairing: Nana and Kapulani."
+      "english": ""
     },
     {
       "number": "1978",
       "hawaiian": "Nanaie -- Kahaumokuleia",
-      "english": "Genealogical pairing: Nanaie and Kahaumokuleia."
+      "english": ""
     },
     {
       "number": "1979",
       "hawaiian": "Nanaielani -- Hinakina‘u",
-      "english": "Genealogical pairing: Nanaielani and Hinakina‘u."
+      "english": ""
     },
     {
       "number": "1980",
       "hawaiian": "Waikalani -- Kekauilani",
-      "english": "Genealogical pairing: Waikalani and Kekauilani."
+      "english": ""
     },
     {
       "number": "1981",
       "hawaiian": "Kuheleimoana -- Mapu‘uaia‘a‘ala",
-      "english": "Genealogical pairing: Kuheleimoana and Mapu‘uaia‘a‘ala."
+      "english": ""
     },
     {
       "number": "1982",
       "hawaiian": "Konohiki -- Hakaululena",
-      "english": "Genealogical pairing: Konohiki and Hakaululena."
+      "english": ""
     },
     {
       "number": "1983",
@@ -10224,8 +10230,8 @@
     },
     {
       "number": "2038",
-      "hawaiian": "Lilo ke kau ia Maui / Summer became Maui’s",
-      "english": "Genealogical line in the Kumulipo sequence."
+      "hawaiian": "Lilo ke kau ia Maui",
+      "english": "Summer became Maui's"
     },
     {
       "number": "2039",
@@ -10287,27 +10293,27 @@
     {
       "number": "2050",
       "hawaiian": "Nanamaoa -- Hinakapa‘ikua",
-      "english": "Genealogical pairing: Nanamaoa and Hinakapa‘ikua."
+      "english": ""
     },
     {
       "number": "2051",
       "hawaiian": "Kula‘i -- Hinaho‘opa‘ia",
-      "english": "Genealogical pairing: Kula‘i and Hinaho‘opa‘ia."
+      "english": ""
     },
     {
       "number": "2052",
       "hawaiian": "Nanakua‘e -- Keaukuhonua",
-      "english": "Genealogical pairing: Nanakua‘e and Keaukuhonua."
+      "english": ""
     },
     {
       "number": "2053",
       "hawaiian": "Kapawa -- Kukuluhiokalani",
-      "english": "Genealogical pairing: Kapawa and Kukuluhiokalani."
+      "english": ""
     },
     {
       "number": "2054",
       "hawaiian": "Heleipawa -- Ko‘oko‘okumaikalani",
-      "english": "Genealogical pairing: Heleipawa and Ko‘oko‘okumaikalani."
+      "english": ""
     },
     {
       "number": "2055",
@@ -10347,42 +10353,42 @@
     {
       "number": "2062",
       "hawaiian": "Luanu‘u -- Kapokulei‘ula",
-      "english": "Genealogical pairing: Luanu‘u and Kapokulei‘ula."
+      "english": ""
     },
     {
       "number": "2063",
       "hawaiian": "Kamea -- Popomaile",
-      "english": "Genealogical pairing: Kamea and Popomaile."
+      "english": ""
     },
     {
       "number": "2064",
       "hawaiian": "Pohukaina -- Huahuakapolei",
-      "english": "Genealogical pairing: Pohukaina and Huahuakapolei."
+      "english": ""
     },
     {
       "number": "2065",
       "hawaiian": "Hua -- Hikiiluna",
-      "english": "Genealogical pairing: Hua and Hikiiluna."
+      "english": ""
     },
     {
       "number": "2066",
       "hawaiian": "Paunuikaikeanaina -- Manokalililani",
-      "english": "Genealogical pairing: Paunuikaikeanaina and Manokalililani."
+      "english": ""
     },
     {
       "number": "2067",
       "hawaiian": "Huanuiekalaia‘ila‘ikai -- Kapoea",
-      "english": "Genealogical pairing: Huanuiekalaia‘ila‘ikai and Kapoea."
+      "english": ""
     },
     {
       "number": "2068",
       "hawaiian": "Paunuikuakaolokea -- Kapuho‘okia",
-      "english": "Genealogical pairing: Paunuikuakaolokea and Kapuho‘okia."
+      "english": ""
     },
     {
       "number": "2069",
       "hawaiian": "Haho -- Kauwilai‘anapu",
-      "english": "Genealogical pairing: Haho and Kauwilai‘anapu."
+      "english": ""
     },
     {
       "number": "2070",
@@ -10402,82 +10408,82 @@
     {
       "number": "2073",
       "hawaiian": "Mauiloa -- Kauhua",
-      "english": "Genealogical pairing: Mauiloa and Kauhua."
+      "english": ""
     },
     {
       "number": "2074",
       "hawaiian": "Alau -- Moeikeana",
-      "english": "Genealogical pairing: Alau and Moeikeana."
+      "english": ""
     },
     {
       "number": "2075",
       "hawaiian": "Kanunokokuheli‘i -- Keikauhale",
-      "english": "Genealogical pairing: Kanunokokuheli‘i and Keikauhale."
+      "english": ""
     },
     {
       "number": "2076",
       "hawaiian": "Lonomai -- Kolu",
-      "english": "Genealogical pairing: Lonomai and Kolu."
+      "english": ""
     },
     {
       "number": "2077",
       "hawaiian": "Wakalana -- Kawai",
-      "english": "Genealogical pairing: Wakalana and Kawai."
+      "english": ""
     },
     {
       "number": "2078",
       "hawaiian": "‘Alo -- Puia",
-      "english": "Genealogical pairing: ‘Alo and Puia."
+      "english": ""
     },
     {
       "number": "2079",
       "hawaiian": "Kaheka -- Ma‘ilou",
-      "english": "Genealogical pairing: Kaheka and Ma‘ilou."
+      "english": ""
     },
     {
       "number": "2080",
       "hawaiian": "Mapuleo -- Kama‘eokalani",
-      "english": "Genealogical pairing: Mapuleo and Kama‘eokalani."
+      "english": ""
     },
     {
       "number": "2081",
       "hawaiian": "Paukei -- Pa‘inale‘a",
-      "english": "Genealogical pairing: Paukei and Pa‘inale‘a."
+      "english": ""
     },
     {
       "number": "2082",
       "hawaiian": "Luakoa ke kane -- Hina‘apo‘apo ka wahine",
-      "english": "Genealogical pairing: Luakoa ke kane and Hina‘apo‘apo ka wahine."
+      "english": ""
     },
     {
       "number": "2083",
       "hawaiian": "Kuhimau -- Kaumana",
-      "english": "Genealogical pairing: Kuhimau and Kaumana."
+      "english": ""
     },
     {
       "number": "2084",
       "hawaiian": "Kamaluohua -- Kapu",
-      "english": "Genealogical pairing: Kamaluohua and Kapu."
+      "english": ""
     },
     {
       "number": "2085",
       "hawaiian": "Lo‘e -- Waoha‘akuna",
-      "english": "Genealogical pairing: Lo‘e and Waoha‘akuna."
+      "english": ""
     },
     {
       "number": "2086",
       "hawaiian": "Kahokuohua -- Hikakauwila",
-      "english": "Genealogical pairing: Kahokuohua and Hikakauwila."
+      "english": ""
     },
     {
       "number": "2087",
       "hawaiian": "Kaka‘e -- Kapohanaupuni",
-      "english": "Genealogical pairing: Kaka‘e and Kapohanaupuni."
+      "english": ""
     },
     {
       "number": "2088",
       "hawaiian": "Kaulahea -- Kapohauola,",
-      "english": "Genealogical pairing: Kaulahea and Kapohauola."
+      "english": ""
     },
     {
       "number": "2089",
