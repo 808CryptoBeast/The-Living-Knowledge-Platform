@@ -3101,8 +3101,8 @@
     },
     {
       "number": "0615",
-      "hawaiian": "Hanau o Kanaloa, o ka he‘e-haunawela ia",
-      "english": "Born was Kanaloa the hot-striking octopus A--o"
+      "hawaiian": "Hanau o Kanaloa, o ka he‘e-haunawela ia / A--o",
+      "english": "Born was Kanaloa the hot-striking octopus"
     },
     {
       "number": "0616",
@@ -3241,8 +3241,8 @@
     },
     {
       "number": "0643",
-      "hawaiian": "O kanaka lele wale, o kanaka nei la",
-      "english": "Man spread abroad, man was here now Ua a--o--"
+      "hawaiian": "O kanaka lele wale, o kanaka nei la / Ua a--o--",
+      "english": "Man spread abroad, man was here now"
     }
   ],
   "9": [

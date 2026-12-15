@@ -2894,71 +2894,315 @@ One word, ʻolohe, carries the chant from a hairless dog to naked people. What d
               id:       'km-wa-08',
               num:      'KM·W08',
               title:    'Wā 8 — Wā o Laʻilaʻi: Human Emergence',
-              readTime: '7 min',
+              readTime: '15 min',
               image:    'assets/images/kumulipo/wa-8.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 8 — The Era of Human Emergence',
-                heroSubtitle: 'Wā o Laʻilaʻi · Born Was Laʻilaʻi, a Woman; Born Was Kiʻi, a Man',
-                heroLead: 'Wā 8 is the wā of human emergence. Through the same genealogical language used for coral, fish, and birds, the chant names the first humans: Laʻilaʻi, a woman, and Kiʻi, a man. Humanity arrives within creation, not above it.',
-                lines: KUMULIPO_WA_8_LINES,
-                lineTranslations: KUMULIPO_WA_8_TRANSLATIONS,
-                startLine: 595,
-                endLine: 643,
-                emergence: 'Humans are born — Laʻilaʻi and Kiʻi named as the foundational human pair — through the same birth-language used for every creature in the Kumulipo.',
-                relationships: 'This wā places human emergence inside the ongoing genealogy of coral, sea, insects, birds, crawlers, pigs, and dogs — humanity as kin, not crown.',
-                structureRole: 'Wā 8 completes the long arc of pō-born life by naming the first humans, setting the stage for the genealogical and chiefly lines that follow in Wā 9–16.',
-                deeper: 'Wā 8 is the Kumulipo\'s most powerful teaching against human exceptionalism. Laʻilaʻi and Kiʻi are born with the same "hanau" — the same birth-word — used for the coral polyp in Wā 1. This is deliberate. Humans are not a different kind of emergence; they are one more generation within the same ancestral continuum that began in the deep pō. The chant insists that to be human is to be late-born within a vast, already-meaningful creation — which means that human identity carries the weight of everything that came before.',
-                parallels: [
-                  {
-                    title: 'Human Origins and Kinship',
-                    body: 'This resonates with modern evolutionary biology\'s understanding that humans emerge within — not apart from — the long history of life on earth, sharing ancestry with all living things.'
-                  },
-                  {
-                    title: 'Relational Identity',
-                    body: 'This parallels contemporary relational and indigenous frameworks that ground human identity in ecological and ancestral belonging rather than individual autonomy.'
-                  },
-                  {
-                    title: 'Gender and Genealogy',
-                    body: 'The naming of Laʻilaʻi as female first, with Kiʻi as male, reflects a genealogical tradition in which the female ancestral line is foundational — consistent with Hawaiian moʻokūʻauhau practice.'
-                  }
-                ],
-                whyNow: 'Wā 8 matters today because the foundational questions of human identity — who are we, where do we come from, what do we owe? — are answered here not with dominion but with kinship. Laʻilaʻi and Kiʻi are born into a world already full of ancestors.'
-              })
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā Ewalu · Lines 595–643</p>
+  <h2 class="kumu-hero__title">Wā 8 — Born in the Day</h2>
+  <p class="kumu-hero__subtitle">Wā o Laʻilaʻi · the birth of people, and the first “Ua ao”</p>
+  <p class="kumu-hero__lead">People are born by the hundreds, in a time when men multiplied and men came from afar. A calm settles, and is named Laʻilaʻi. Laʻilaʻi a woman, Kiʻi a man, Kāne a god and Kanaloa are born. The names of the night turn into names of dawn, people spread abroad, and for the first time in the chant a wā closes not in night but in day.</p>
+</section>
+
+<facts>49::Lines in this wā|4::Born together: Laʻilaʻi, Kiʻi, Kāne, Kanaloa|“i ke ao”::Naked was man born in the day|Ua ao::Its last word: it is day</facts>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The chant</h4>
+  <p class="kumu-section__intro">The whole of Wā 8, Hawaiian with Beckwith’s English beneath each line. Where a line ends in a chanted cry, <em>A—o</em> or <em>Ua a—o—</em>, the cry is printed with the Hawaiian.</p>
+  <details class="kumu-wa-whole" open>
+  <summary>The whole of Wā 8 · lines 595–643 · Hawaiian with Beckwith’s English</summary>
+  <div class="kumu-wa-full-chant" data-kumulipo-wa-lines="8">
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0595</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kama auli[ʻi], auli[ʻi] anei</p><p class="kumu-wa-line-pair__english">Well-formed is the child, well-formed now</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0596</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kama i ke au o ka po kinikini</p><p class="kumu-wa-line-pair__english">Child in the time when men multiplied</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0597</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kama i ke au o ka po heʻenalu mamao</p><p class="kumu-wa-line-pair__english">Child in the time when men came from afar</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0598</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau kanaka o mehelau</p><p class="kumu-wa-line-pair__english">Born were men by the hundreds</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0599</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau kanaka ia Waiʻololi</p><p class="kumu-wa-line-pair__english">Born was man for the narrow stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0600</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Born was woman for the broad stream</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0601</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po Akua</p><p class="kumu-wa-line-pair__english">Born the night of the gods</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0602</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kanaka i kukuku</p><p class="kumu-wa-line-pair__english">Men stood together</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0603</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kanaka i momoe</p><p class="kumu-wa-line-pair__english">Men slept together</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0604</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Momoe laua i ka po mamao</p><p class="kumu-wa-line-pair__english">They two slept together in the time long ago</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0605</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ahinahina wale kanaka e kakaʻi nei</p><p class="kumu-wa-line-pair__english">Wave after wave of men moving in company</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0606</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Haʻulaʻula wale ka lae o ke akua</p><p class="kumu-wa-line-pair__english">Ruddy the forehead of the god</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0607</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Haʻeleʻele ko ke kanaka</p><p class="kumu-wa-line-pair__english">Dark that of man</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0608</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hakeakea wale ka ʻauwae</p><p class="kumu-wa-line-pair__english">White-[bearded] the chin</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0609</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hoʻomalino ke au ia ka po kinikini</p><p class="kumu-wa-line-pair__english">Tranquil was the time when men multiplied</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0610</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hoʻolaʻilaʻi mehe ka po heʻenalu mamao</p><p class="kumu-wa-line-pair__english">Calm like the time when men came from afar</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0611</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">I kapaia Laʻilaʻi ilaila</p><p class="kumu-wa-line-pair__english">It was called Calmness [Laʻilaʻi] then</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0612</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau Laʻilaʻi he wahine</p><p class="kumu-wa-line-pair__english">Born was Laʻilaʻi a woman</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0613</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau Kiʻi he kane</p><p class="kumu-wa-line-pair__english">Born was Kiʻi a man</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0614</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau Kane he akua</p><p class="kumu-wa-line-pair__english">Born was Kane a god</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0615</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau o Kanaloa, o ka heʻe-haunawela ia / A--o</p><p class="kumu-wa-line-pair__english">Born was Kanaloa the hot-striking octopus</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0616</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka pahu</p><p class="kumu-wa-line-pair__english">The wombs gave birth [?]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0617</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Moanaliha</p><p class="kumu-wa-line-pair__english">Ocean-edge</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0618</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kawaomaʻaukele ko laua hope mai</p><p class="kumu-wa-line-pair__english">The-damp-forest, latter of the two</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0619</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ku-polo-liʻili-aliʻi-mua-o-loʻi-po kona muli</p><p class="kumu-wa-line-pair__english">The first chief of the dim past dwelling in cold uplands, their younger</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0620</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke kanaka ola loa o lau a lau aliʻi</p><p class="kumu-wa-line-pair__english">The man of long life and hundreds upon hundreds of chiefs</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0621</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kupo, o kupo</p><p class="kumu-wa-line-pair__english">Scoop out, scoop out,</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0622</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kupa, o kupa, kupakupa, ku--pa</p><p class="kumu-wa-line-pair__english">Hollow out, hollow out, keep hollowing</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0623</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kupa kupa, kekeʻe ka noho a ka wahine</p><p class="kumu-wa-line-pair__english">Hollow out, hollow out, "the woman sat sideways"</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0624</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Laʻilaʻi wahine o ka po heʻe[nalu] mamao</p><p class="kumu-wa-line-pair__english">Laʻilaʻi, a woman in the time when men came from afar</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0625</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Laʻilaʻi wahine [o] ka po kinikini</p><p class="kumu-wa-line-pair__english">Laʻilaʻi, a woman in the time when men multiplied</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0626</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Noho i kanaka o ka po kinikini</p><p class="kumu-wa-line-pair__english">Lived as a woman of the time when men multiplied</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0627</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau o Hahapoʻele he wahine</p><p class="kumu-wa-line-pair__english">Born was Groping-one [Hahapoʻele], a girl</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0628</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau o Hapopo he wahine</p><p class="kumu-wa-line-pair__english">Born was Dim-sighted [Ha-popo], a girl</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0629</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau o Maila i kapa o Lopalapala</p><p class="kumu-wa-line-pair__english">Born was Beautiful [Maila] called Clothed-in-leaves [Lopalapala]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0630</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ʻOlohe kekahi inoa</p><p class="kumu-wa-line-pair__english">Naked [ʻOlohe] was another name</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0631</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Noho i ka ʻaina o Lua</p><p class="kumu-wa-line-pair__english">[She] lived in the land of Lua [pit]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0632</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kapa ai ia wahi o ʻOlohelohe Lua</p><p class="kumu-wa-line-pair__english">[At] that place called "pit of the ʻOlohe"</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0633</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">ʻOlohelohe kane hanau i ke ao</p><p class="kumu-wa-line-pair__english">Naked was man born in the day</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0634</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">ʻOlohelohe ka wahine hanau i ke au</p><p class="kumu-wa-line-pair__english">Naked the woman born in the upland</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0635</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Noho mai la ia kane</p><p class="kumu-wa-line-pair__english">[She] lived here with man [?]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0636</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau Laʻiʻolo ia kane</p><p class="kumu-wa-line-pair__english">Born was Creeping-ti-plant [Laʻiʻolo] to man</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0637</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau Kapopo he wahine</p><p class="kumu-wa-line-pair__english">Born was Expected-day [Kapopo], a female</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0638</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau Poʻele-i, hanau Po-ʻele-a</p><p class="kumu-wa-line-pair__english">Born was Midnight [Poʻele-i], born First-light [Poʻele-a]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0639</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ko laua hope mai o Wehiloa</p><p class="kumu-wa-line-pair__english">Opening-wide [Wehi-loa] was their youngest</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0640</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Na lakou nei i hanau mai</p><p class="kumu-wa-line-pair__english">These were those who gave birth</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0641</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ka kikiki, ka makakaka</p><p class="kumu-wa-line-pair__english">The little ones, the older ones</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0642</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ku nuʻu muiona ka muimui ana</p><p class="kumu-wa-line-pair__english">Ever increasing in number</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0643</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kanaka lele wale, o kanaka nei la / Ua a--o--</p><p class="kumu-wa-line-pair__english">Man spread abroad, man was here now</p></div></article>
+  </div>
+</details>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The refrain comes true</h4>
+  <p>Through the first four wā, after nearly every pair of sea being and land guardian, the chant sang the same line: <em>“O kane ia Waiʻololi, o ka wahine ia Waiʻolola,”</em> man for the narrow stream, woman for the broad stream (<src ref="beckwith-1951" at="line 40">line 40</src>). It was sung over seaweed and fish, over birds and crawlers, long before any person had been born. Now, in the eighth wā, it happens:</p>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 595–600">
+O kama auli[ʻi], auli[ʻi] anei
+O kama i ke au o ka po kinikini
+O kama i ke au o ka po heʻenalu mamao
+Hanau kanaka o mehelau
+Hanau kanaka ia Waiʻololi
+Hanau ka wahine ia Waiʻolola
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 595–600">
+Well-formed is the child, well-formed now
+Child in the time when men multiplied
+Child in the time when men came from afar
+Born were men by the hundreds
+Born was man for the narrow stream
+Born was woman for the broad stream
+  </primary-source>
+  <p>The line that ran through the whole genealogy of living things was waiting for people. Read backward from here, every repetition of it over the coral and the fish and the birds was a promise. Humans arrive not as strangers to the world but as the fulfilment of a line it had been singing all along.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Calm, and four born together</h4>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 609–615">
+Hoʻomalino ke au ia ka po kinikini
+Hoʻolaʻilaʻi mehe ka po heʻenalu mamao
+I kapaia Laʻilaʻi ilaila
+Hanau Laʻilaʻi he wahine
+Hanau Kiʻi he kane
+Hanau Kane he akua
+Hanau o Kanaloa, o ka heʻe-haunawela ia
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 609–615">
+Tranquil was the time when men multiplied
+Calm like the time when men came from afar
+It was called Calmness [Laʻilaʻi] then
+Born was Laʻilaʻi a woman
+Born was Kiʻi a man
+Born was Kane a god
+Born was Kanaloa the hot-striking octopus
+  </primary-source>
+  <p>The first named woman is called by the quality of her time: calm, <em>laʻilaʻi</em>. With her are born a man, a god and Kanaloa, named as an octopus. The chant does not separate people from gods at their birth. Woman, man, god and sea creature come in a single breath, and after Kanaloa’s line the chant cries out, <em>“A—o,”</em> the first sound of day (<src ref="beckwith-1951" at="after line 615">after line 615</src>).</p>
+  <p>Just before this, the chant describes the gathering people: <em>“Ruddy the forehead of the god, Dark that of man”</em> (<src ref="beckwith-1951" at="lines 606–607">lines 606–607</src>). Gods and people already stand side by side, distinguished by a colour, not by a wall.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Night names turn into dawn names</h4>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 633–643">
+ʻOlohelohe kane hanau i ke ao
+ʻOlohelohe ka wahine hanau i ke au
+Noho mai la ia kane
+Hanau Laʻiʻolo ia kane
+Hanau Kapopo he wahine
+Hanau Poʻele-i, hanau Po-ʻele-a
+Ko laua hope mai o Wehiloa
+Na lakou nei i hanau mai
+Ka kikiki, ka makakaka
+Ku nuʻu muiona ka muimui ana
+O kanaka lele wale, o kanaka nei la
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 633–643">
+Naked was man born in the day
+Naked the woman born in the upland
+[She] lived here with man [?]
+Born was Creeping-ti-plant [Laʻiʻolo] to man
+Born was Expected-day [Kapopo], a female
+Born was Midnight [Poʻele-i], born First-light [Poʻele-a]
+Opening-wide [Wehi-loa] was their youngest
+These were those who gave birth
+The little ones, the older ones
+Ever increasing in number
+Man spread abroad, man was here now
+  </primary-source>
+  <p>Read the names of these children as Beckwith translates them: Expected-day, Midnight, First-light, Opening-wide. In earlier wā the parents were nights: deep dark, black, groping, falling away, creeping away. Here the children are the hours of a dawn, from midnight through first light to the opening wide of the day. The genealogy itself becomes a sunrise.</p>
+  <p>And the first people are born naked, <em>ʻolohelohe</em>, from the same word family as <em>ʻolohe</em> and <em>lohelohe</em>, which the chant gave to the hairless dog and the naked ones of Wā 7 (<src ref="beckwith-1951" at="lines 578, 588">lines 578 and 588</src>). People are born of the same line as everything before them.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Ua ao</h4>
+  <p>Seven wā ended <em>“Po—no,”</em> still it is night. This one ends, after <em>“man spread abroad, man was here now,”</em> with <em>“Ua a—o—”</em>: it is day (<src ref="beckwith-1951" at="after line 643">after line 643</src>). The chant has waited more than six hundred lines to say it, and it says it only when people are present to be born into the day.</p>
+  <p>This is the turning point of the whole Kumulipo. It is not a division between nature and humanity, as if people stood apart from the reef, the birds and the pig. It is a division between night and day, and people are the ones born at the turning.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>From afar</h4>
+  <p>Twice in this wā people are placed <em>“i ke au o ka po heʻenalu mamao,”</em> in the time when men came from afar (<src ref="beckwith-1951" at="lines 597, 610">lines 597 and 610</src>). The chant remembers human beginnings as both a birth and an arrival.</p>
+  <p><span class="kumu-tier kumu-tier--established">Established</span> Modern humans arose in Africa, roughly three hundred thousand years ago, and spread across the world over tens of thousands of years. Hawaiʻi was among the last places on Earth to be reached by people.</p>
+  <p><span class="kumu-tier kumu-tier--leading">Leading estimate, contested</span> Radiocarbon studies place the first settlement of Hawaiʻi, by Polynesian voyagers, within a few centuries around AD 1000–1300; one widely cited study gives about AD 1190–1290, and others argue for earlier dates (<src ref="wilmshurst-2011">Wilmshurst et al., 2011</src>).</p>
+  <p><span class="kumu-tier kumu-tier--comparison">Comparison</span> The chant holds together what science separates: people born from the night of the world, and people who came from afar over the ocean. Each is true in its own register. A genealogy that begins in Pō and a people who arrived by canoe are not in contradiction; the chant simply refuses to tell one without the other.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Where this leads</h4>
+  <p>Before this wā is <a href="#km-wa-07">Wā 7</a>, the last wā of night. After it, in <a href="#km-wa-09">Wā 9</a>, Laʻilaʻi moves between earth and heaven, and the day continues. For the whole chant, return to <a href="#km-kumulipo">the Kumulipo</a>.</p>
+  <p class="cv-source-note">Hawaiian text and English from <src ref="beckwith-1951" at="lines 595–643">Beckwith’s 1951 edition</src>, read through David Stampe’s interlinear. The cries <em>A—o</em> and <em>Ua a—o—</em> stand unnumbered after lines 615 and 643 in the interlinear and are printed here with the Hawaiian.</p>
+</section>
+
+<reflect title="Questions to sit with">
+The line “man for the narrow stream, woman for the broad stream” was sung over every creature before people were born. What does it mean to arrive into a world that was already singing about you?
+The children of this wā are named Expected-day, Midnight, First-light and Opening-wide. If your own lineage were named as hours of a day, which hour would you be?
+The chant says people were born from the night and also came from afar. How do you hold a story of origin and a story of arrival together?
+</reflect>
+`
             },
             {
               id:       'km-wa-09',
               num:      'KM·W09',
               title:    'Wā 9 — Wā o ka Huli i ke Ao: Turning Toward Light',
-              readTime: '7 min',
+              readTime: '12 min',
               image:    'assets/images/kumulipo/wa-9.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 9 — The Turning Toward Ao',
-                heroSubtitle: 'Wā o ka Huli i ke Ao · Threshold of Visibility',
-                heroLead: 'Wā 9 marks a threshold movement toward ao. It is a transformation in state, not a rejection of pō.',
-                lines: KUMULIPO_WA_9_LINES,
-                lineTranslations: KUMULIPO_WA_9_TRANSLATIONS,
-                startLine: 644,
-                endLine: 672,
-                emergence: 'A visible phase of ordering unfolds from previously concealed generative depth.',
-                relationships: 'This wā binds pō and ao as continuous registers of one unfolding reality.',
-                structureRole: 'Wā 9 is the hinge between foundational life emergence and later genealogical ordering.',
-                deeper: 'Wā 9 teaches transitional intelligence: becoming is continuous, and source remains present in manifestation. The Kumulipo offers a model where transformation preserves ancestry rather than replacing it.',
-                parallels: [
-                  {
-                    title: 'Complex Systems',
-                    body: 'This can be compared to phase transitions where new order appears from prior conditions without severing continuity.'
-                  },
-                  {
-                    title: 'Pattern and Emergence',
-                    body: 'This parallels modern notions of emergence in which latent structures become observable through change in state.'
-                  },
-                  {
-                    title: 'Relational Ontology',
-                    body: 'This resonates with contemporary relational frameworks that interpret reality as layered and process-based.'
-                  }
-                ],
-                whyNow: 'Wā 9 matters today because social and ecological transitions require continuity-based thinking that honors source, memory, and responsibility during change.'
-              })
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā Eiwa · Lines 644–672</p>
+  <h2 class="kumu-hero__title">Wā 9 — The Woman Between Earth and Heaven</h2>
+  <p class="kumu-hero__subtitle">Wā o ka Huli i ke Ao · Laʻilaʻi, the earth trembling, and the day that stays</p>
+  <p class="kumu-hero__lead">The earth trembles and the heaven splits. Laʻilaʻi, the first woman, rises to the heavens and comes down to the forest, lives with Kiʻi and with Kāne, returns upward to the land of the gods, and there gives birth as the earth breaks open. Her children are the same as in Wā 8, told again from her side. The wā ends, as the eighth did, in day.</p>
+</section>
+
+<facts>29::Lines in this wā|2::Partners of Laʻilaʻi: Kiʻi and Kāne|“Nuʻumealani”::Land where the gods dwelt|Ua ao::Its last word: it is day</facts>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The chant</h4>
+  <p class="kumu-section__intro">The whole of Wā 9, Hawaiian with Beckwith’s English beneath each line.</p>
+  <details class="kumu-wa-whole" open>
+  <summary>The whole of Wā 9 · lines 644–672 · Hawaiian with Beckwith’s English</summary>
+  <div class="kumu-wa-full-chant" data-kumulipo-wa-lines="9">
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0644</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Laʻilaʻi, o Olaʻi-ku-honua</p><p class="kumu-wa-line-pair__english">Still, trembling stands earth</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0645</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Wela, o Owe, o owa ka lani</p><p class="kumu-wa-line-pair__english">Hot, rumbling, split is the heaven</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0646</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Oia wahine piʻilani a piʻilani no</p><p class="kumu-wa-line-pair__english">This woman ascends to heaven, ascends right up to heaven</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0647</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Piʻiaoa lani i ka nahelehele</p><p class="kumu-wa-line-pair__english">Ascends up toward the forest</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0648</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Onehenehe lele kulani ka honua</p><p class="kumu-wa-line-pair__english">Tries to touch the earth and the earth splits up</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0649</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kama hoʻi a Kiʻi i ʻoʻili ma ka lolo</p><p class="kumu-wa-line-pair__english">Children of Kiʻi sprung from the brain</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0650</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Puka lele, lele pu i ka lani</p><p class="kumu-wa-line-pair__english">Came out, flew, flew also to the heavens</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0651</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kau ka ʻomea ke aka ʻula haʻihaʻilona</p><p class="kumu-wa-line-pair__english">Showed the sign, the ruddy tint by which they were known</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0652</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kau i ka lae, he hua ulu ʻiʻi</p><p class="kumu-wa-line-pair__english">Showed the fine reddish hair at puberty [?]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0653</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kau i ka ʻauwae, he huluhulu ʻa</p><p class="kumu-wa-line-pair__english">Showed on the chin a reddish beard</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0654</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ka hanauna a ia wahine hoʻopahaʻohaʻo</p><p class="kumu-wa-line-pair__english">The offspring of that mysterious woman</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0655</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ka wahine no ʻIliponi, no loko o ʻIʻipakalani</p><p class="kumu-wa-line-pair__english">The woman of ʻIliponi, of within ʻIʻipakalani</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0656</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">No ka ʻaunaki kuku wela ahi kanaka</p><p class="kumu-wa-line-pair__english">"From the female firestick comes the fire that makes men"</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0657</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Oia wahine noho i Nuʻumealani</p><p class="kumu-wa-line-pair__english">That woman dwelt in Nuʻumealani</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0658</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">ʻAina a ka aoa i noho ai</p><p class="kumu-wa-line-pair__english">Land where the gods dwelt</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0659</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">I hohole pahiwa ka lau koa</p><p class="kumu-wa-line-pair__english">"She stripped the dark leaves of the koa tree"</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0660</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He wahine kino pahaʻohaʻo wale keia</p><p class="kumu-wa-line-pair__english">A woman of mysterious body was this</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0661</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Me ia ia Kiʻi, me ia ia Kane</p><p class="kumu-wa-line-pair__english">She lived with Kiʻi, she lived with Kane</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0662</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Me ia i Kane a ka po kinikini</p><p class="kumu-wa-line-pair__english">She lived with Kane of the time when men multiplied</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0663</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Moe wale ke au o ia kini</p><p class="kumu-wa-line-pair__english">Forgotten is the time of this multitude</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0664</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He kini ka mamo ka po inaina-u</p><p class="kumu-wa-line-pair__english">A multitude the posterity of the time of child-bearing</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0665</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Oia no ke hoʻi iluna</p><p class="kumu-wa-line-pair__english">She returned again upward</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0666</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka laʻa laʻau aoa o Nuʻumealani noho mai</p><p class="kumu-wa-line-pair__english">Dwelt in the sacred forest of the gods in Nuʻumealani</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0667</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hoʻokauhua ilaila, hoʻowa i ka honua</p><p class="kumu-wa-line-pair__english">Was pregnant there, the earth broke open</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0668</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau Hahapoʻele ka wahine</p><p class="kumu-wa-line-pair__english">Born was the woman Groping-one [Haha-poʻele]</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0669</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau Hapopo ilaila</p><p class="kumu-wa-line-pair__english">Born was Dim-sighted [Hapopo], a woman</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0670</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ʻOlohelohe i muli nei</p><p class="kumu-wa-line-pair__english">Last born was Naked-one, ʻOlohelohe</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0671</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka ʻapana hanauna ia wahine la</p><p class="kumu-wa-line-pair__english">Part of the posterity of that woman</p></div></article>
+    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0672</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ua--ao--</p></div></article>
+  </div>
+</details>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The earth trembles</h4>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 644–648">
+O Laʻilaʻi, o Olaʻi-ku-honua
+O Wela, o Owe, o owa ka lani
+Oia wahine piʻilani a piʻilani no
+Piʻiaoa lani i ka nahelehele
+Onehenehe lele kulani ka honua
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 644–648">
+Still, trembling stands earth
+Hot, rumbling, split is the heaven
+This woman ascends to heaven, ascends right up to heaven
+Ascends up toward the forest
+Tries to touch the earth and the earth splits up
+  </primary-source>
+  <p>Beckwith translates the opening names as what they describe. <em>Laʻilaʻi</em>, calm, and <em>Olaʻi-ku-honua</em> become “still, trembling stands earth.” <em>Wela</em> and <em>Owe</em> become “hot, rumbling.” The woman and the condition of the world share their names: in Wā 8 she was named for the calm of her time; here her names are a stillness and a trembling of the ground.</p>
+  <p>And she moves. She goes up to heaven, comes toward the forest, reaches for the earth, and the earth splits. No one before her in the chant has moved between the levels of the world like this.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The children of Kiʻi, and a mysterious woman</h4>
+  <p>The children of Kiʻi spring <em>“from the brain,”</em> fly up to the heavens, and are known by a sign: a ruddy tint, reddish hair and beard (<src ref="beckwith-1951" at="lines 649–653">lines 649–653</src>). Then the chant names Laʻilaʻi again, <em>“the offspring of that mysterious woman,”</em> and gives her a place: she dwelt in Nuʻumealani, <em>“land where the gods dwelt”</em> (<src ref="beckwith-1951" at="lines 654–658">lines 654–658</src>).</p>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 660–662">
+He wahine kino pahaʻohaʻo wale keia
+Me ia ia Kiʻi, me ia ia Kane
+Me ia i Kane a ka po kinikini
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 660–662">
+A woman of mysterious body was this
+She lived with Kiʻi, she lived with Kane
+She lived with Kane of the time when men multiplied
+  </primary-source>
+  <p>In Wā 8 Laʻilaʻi, Kiʻi and Kāne were born together, a woman, a man and a god. Here she lives with both the man and the god. The human genealogy that will run through the rest of the chant begins with a woman who belongs to both sides, earth and heaven, people and gods.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The same children, told from her side</h4>
+  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 665–672">
+Oia no ke hoʻi iluna
+O ka laʻa laʻau aoa o Nuʻumealani noho mai
+Hoʻokauhua ilaila, hoʻowa i ka honua
+Hanau Hahapoʻele ka wahine
+Hanau Hapopo ilaila
+Hanau ʻOlohelohe i muli nei
+O ka ʻapana hanauna ia wahine la
+Ua—ao—
+  </chant>
+  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 665–671">
+She returned again upward
+Dwelt in the sacred forest of the gods in Nuʻumealani
+Was pregnant there, the earth broke open
+Born was the woman Groping-one [Haha-poʻele]
+Born was Dim-sighted [Hapopo], a woman
+Last born was Naked-one, ʻOlohelohe
+Part of the posterity of that woman
+  </primary-source>
+  <p>These are the daughters Laʻilaʻi bore in Wā 8: Hahapoʻele, Hapopo, and the one called naked, ʻOlohelohe (<src ref="beckwith-1951" at="lines 627–630">lines 627–630</src>). Wā 9 tells their birth again, but now from the mother’s side, and now in the land of the gods, with the earth breaking open. The chant has begun to do what genealogical chants do: return to a line and tell it again with more depth.</p>
+  <p>Notice the daughters’ names, as Beckwith renders them: Groping-one and Dim-sighted. Even in the day, the first children carry the night in their names, the groping of Pōhaha in Wā 3 and the dimness before light. The chant does not let day erase where it came from. And it closes, <em>“Ua—ao—,”</em> it is day, for the second time.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>A note on reading names</h4>
+  <p>In this wā almost every name is also a description: calm, trembling, hot, rumbling, groping, dim-sighted, naked. Beckwith often translates the name as its meaning, which lets an English reader feel the world of the chant, but it also hides a choice. A Hawaiian listener hears a name and its meaning at once. An English reader sees either the name or a translation, rarely both. Where the full chant above prints a name in brackets, it is showing that choice: <em>Groping-one [Haha-poʻele]</em>.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Where this leads</h4>
+  <p>Before this wā is <a href="#km-wa-08">Wā 8</a>, where people are born in the day. After it, in <a href="#km-wa-10">Wā 10</a>, the chant turns to long lines of descent. For the whole chant, return to <a href="#km-kumulipo">the Kumulipo</a>.</p>
+  <p class="cv-source-note">Hawaiian text and English from <src ref="beckwith-1951" at="lines 644–672">Beckwith’s 1951 edition</src>, read through David Stampe’s interlinear. Two lines of this wā (656 and 659) are printed in quotation marks in Beckwith’s English; line 652 is queried by her and is not quoted here.</p>
+</section>
+
+<reflect title="Questions to sit with">
+Laʻilaʻi lives with a man and with a god, and moves between earth and heaven. What does it mean for a human genealogy to begin with someone who belongs to both?
+The chant tells the birth of the same daughters twice, once in Wā 8 and again in Wā 9. What is gained when a story is told again from another side?
+The first children of the day are named Groping-one and Dim-sighted. What of your own beginnings do you still carry in your name or your nature?
+</reflect>
+`
             },
             {
               id:       'km-wa-10',
