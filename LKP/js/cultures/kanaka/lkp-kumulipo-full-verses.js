@@ -1437,7 +1437,7 @@
     {
       "number": "0284",
       "hawaiian": "Hanau ka pua a ka Haha",
-      "english": "The rootstalk sprouted Hanau ka Haha"
+      "english": "The rootstalk sprouted"
     },
     {
       "number": "0285",
