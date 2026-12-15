@@ -848,28 +848,6 @@
   };
 
   const CREATION_ARCS = {
-    kanaka: {
-      title: 'Kumulipo Creation Arc',
-      subtitle: 'Sixteen Wā as one living genealogy from Pō into kuleana.',
-      note: 'This arc is an orientation map. The chant and Wā pages remain the primary pathway.',
-      items: [
-        ['Pō', 'Deep generative darkness'],
-        ['Kumulipo', 'Source genealogy begins'],
-        ['Koʻa', 'Coral and first sea forms'],
-        ['Kai', 'Marine multiplicity'],
-        ['Manu', 'Flight and boundary crossing'],
-        ['Kānaka', 'Human lines emerge'],
-        ['Hāloa', 'Land, kalo, and people bound together'],
-        ['Kuleana', 'Genealogy becomes responsibility']
-      ],
-      bridgesTitle: 'Polynesian Resonance Cards',
-      bridges: [
-        ['Kumulipo Pō', 'Māori Te Pō', 'Both hold darkness as generative depth, not emptiness. Keep each chant genealogy distinct.'],
-        ['Hāloa', 'Hineahuone / whenua', 'Both ground human life in land-body relation. They are resonant, not interchangeable.'],
-        ['Māui in Hawaiʻi', 'Māui in Aotearoa', 'A shared Polynesian figure appears through different place names, deeds, and local meanings.'],
-        ['Kuleana', 'Kaitiakitanga', 'Both move knowledge into obligation and care, each through its own language and protocol.']
-      ]
-    },
     maori: {
       title: 'Māori Creation Arc',
       subtitle: 'Te Kore, Te Pō, Te Ao Mārama, and responsibility as one unfolding sequence.',
@@ -956,6 +934,9 @@
   }
 
   function buildCreationArcView(lesson) {
+    // The Kumulipo draws its own map of the sixteen wā from the chant
+    // (LKPKumulipoReader, "From Pō to Ao"), placed in the writing, never above it.
+    if (lesson.cultureId === 'kanaka') return '';
     const arc = CREATION_ARCS[lesson.cultureId];
     if (!arc) return '';
     if (lesson.cultureId === 'kanaka' && lesson.id !== 'km-kumulipo' && !lesson.id.startsWith('km-wa-')) return '';

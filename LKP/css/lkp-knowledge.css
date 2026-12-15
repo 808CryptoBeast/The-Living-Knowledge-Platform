@@ -344,11 +344,6 @@ body[data-theme="light"] .cv-thread { background: rgba(255, 255, 255, .9); color
 
 /* ===== Kumulipo reader: three views, passages, chant, connections ===== */
 .kumu-views { position: relative; }
-.kumu-views__tabs { position: sticky; top: 0; z-index: 5; display: grid; grid-template-columns: repeat(3, 1fr); gap: .25rem; margin: 0 0 2.2rem; padding: .5rem 0; background: linear-gradient(to bottom, rgba(8, 10, 22, .96) 70%, rgba(8, 10, 22, 0)); }
-.kumu-views__tabs button { appearance: none; background: none; border: 0; border-bottom: 2px solid rgba(255, 255, 255, .12); color: inherit; padding: .7rem .4rem .6rem; text-align: left; font: inherit; font-size: .95rem; letter-spacing: .02em; cursor: pointer; opacity: .62; transition: opacity .2s, border-color .2s; }
-.kumu-views__tabs button small { display: block; font-size: .72rem; opacity: .75; margin-top: .15rem; letter-spacing: .03em; }
-.kumu-views__tabs button[aria-selected="true"] { opacity: 1; border-bottom-color: #f0c96a; }
-.kumu-views__tabs button:hover, .kumu-views__tabs button:focus-visible { opacity: 1; }
 .kumu-view { max-width: 46rem; margin: 0 auto; }
 .kumu-view[data-kumu-panel="writing"] p { line-height: 1.85; }
 .kumu-views__back { position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 20; padding: .6rem 1rem; border-radius: 999px; border: 1px solid rgba(240, 201, 106, .5); background: rgba(12, 14, 28, .94); color: #f0c96a; font: inherit; font-size: .85rem; cursor: pointer; box-shadow: 0 6px 24px rgba(0, 0, 0, .4); }
@@ -398,9 +393,84 @@ body[data-theme="light"] .cv-thread { background: rgba(255, 255, 255, .9); color
 .kumu-conn__status--not-consulted, .kumu-conn__status--secondary { color: #f0b37a; }
 
 @media (max-width: 640px) {
-  .kumu-views__tabs button { font-size: .82rem; padding: .6rem .2rem .5rem; }
-  .kumu-views__tabs button small { display: none; }
   .kumu-passage { padding: 1rem .9rem .9rem; }
   .kumu-line { grid-template-columns: 2rem 1fr; gap: .1rem .5rem; }
 }
 @media (prefers-reduced-motion: reduce) { .kumu-passage { transition: none; } }
+
+/* ===== From Po to Ao: the sixteen wa, drawn from the chant ===== */
+.kumu-arc { margin: 1.2rem 0 2rem; }
+.kumu-arc__eyebrow { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; opacity: .6; margin: 0 0 .3rem; }
+.kumu-arc__head h4 { margin: 0 0 .6rem; }
+.kumu-arc__head p { line-height: 1.75; }
+.kumu-arc__line { list-style: none; margin: 0; padding: 0; position: relative; }
+.kumu-arc__wa a { color: inherit; text-decoration: none; }
+.kumu-arc__dot { display: block; width: .8rem; height: .8rem; border-radius: 50%; }
+.kumu-arc__wa--po .kumu-arc__dot { background: #1b2340; border: 2px solid #5a6a9a; }
+.kumu-arc__wa--ao .kumu-arc__dot { background: #f0c96a; border: 2px solid #ffe3a3; box-shadow: 0 0 10px rgba(240, 201, 106, .45); }
+.kumu-arc__wa.is-current .kumu-arc__dot { transform: scale(1.45); box-shadow: 0 0 0 4px rgba(240, 201, 106, .25), 0 0 14px rgba(240, 201, 106, .5); }
+.kumu-arc__close { font-family: var(--font-display, serif); font-style: italic; }
+.kumu-arc__key { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: .9rem 0 0; font-size: .75rem; opacity: .7; }
+.kumu-arc__key span::before { content: ""; display: inline-block; width: .6rem; height: .6rem; border-radius: 50%; margin-right: .45rem; vertical-align: -.05rem; }
+.kumu-arc__key-po::before { background: #1b2340; border: 2px solid #5a6a9a; }
+.kumu-arc__key-ao::before { background: #f0c96a; }
+
+/* Full: a vertical line from night into day */
+.kumu-arc--full .kumu-arc__line { padding-left: 1.6rem; }
+.kumu-arc--full .kumu-arc__line::before { content: ""; position: absolute; left: .55rem; top: .5rem; bottom: .5rem; width: 2px; background: linear-gradient(to bottom, #2a3456 0%, #2a3456 42%, #f0c96a 46%, #f0c96a 100%); }
+.kumu-arc--full .kumu-arc__wa a { display: grid; grid-template-columns: 4.2rem 1fr; gap: .1rem 1rem; padding: .7rem .6rem .7rem 0; border-bottom: 1px solid rgba(255, 255, 255, .06); position: relative; }
+.kumu-arc--full .kumu-arc__dot { position: absolute; left: -1.38rem; top: .95rem; }
+.kumu-arc--full .kumu-arc__num { grid-row: 1 / span 3; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; opacity: .7; padding-top: .2rem; }
+.kumu-arc--full .kumu-arc__close { font-size: 1.1rem; }
+.kumu-arc--full .kumu-arc__en { font-size: .82rem; opacity: .7; }
+.kumu-arc--full .kumu-arc__gist { grid-column: 2; font-size: .92rem; line-height: 1.5; }
+.kumu-arc--full .kumu-arc__lines { grid-column: 2; font-size: .72rem; opacity: .5; }
+.kumu-arc--full .kumu-arc__close + .kumu-arc__en::before { content: " \00b7  "; }
+.kumu-arc--full .kumu-arc__wa a:hover .kumu-arc__gist, .kumu-arc--full .kumu-arc__wa a:focus-visible .kumu-arc__gist { color: #f0c96a; }
+
+/* Compact: sixteen points in a row, the current wa described beneath */
+.kumu-arc--compact .kumu-arc__line { display: grid; grid-template-columns: repeat(16, 1fr); align-items: start; }
+.kumu-arc--compact .kumu-arc__line::before { content: ""; position: absolute; left: 3%; right: 3%; top: .38rem; height: 2px; background: linear-gradient(to right, #2a3456 0%, #2a3456 43%, #f0c96a 46%, #f0c96a 100%); }
+.kumu-arc--compact .kumu-arc__wa a { display: flex; flex-direction: column; align-items: center; gap: .35rem; position: relative; padding: 0 0 .2rem; }
+.kumu-arc--compact .kumu-arc__num { font-size: .62rem; opacity: .6; white-space: nowrap; }
+.kumu-arc--compact .kumu-arc__wa.is-current .kumu-arc__num { opacity: 1; color: #f0c96a; }
+.kumu-arc--compact .kumu-arc__close, .kumu-arc--compact .kumu-arc__en, .kumu-arc--compact .kumu-arc__gist, .kumu-arc--compact .kumu-arc__lines { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.kumu-arc__here { margin: 1rem 0 0; font-size: .92rem; line-height: 1.6; }
+.kumu-arc__here span { font-family: var(--font-display, serif); font-style: italic; color: #f0c96a; }
+@media (max-width: 640px) {
+  .kumu-arc--compact .kumu-arc__num { font-size: 0; }
+  .kumu-arc--compact .kumu-arc__wa.is-current .kumu-arc__num { font-size: .6rem; }
+}
+
+/* ===== Kumulipo reader: the place marker and the three views (refined) ===== */
+.kumu-where { margin: .4rem 0 1.1rem; padding: 1rem 1.3rem 1.05rem; border-radius: 16px; background: linear-gradient(135deg, rgba(12, 28, 34, .72), rgba(10, 14, 26, .72)); border: 1px solid rgba(240, 201, 106, .14); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .03); }
+.kumu-where__label { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 .85rem; font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; }
+.kumu-where__label span:first-child { color: #f0c96a; opacity: .9; }
+.kumu-where__count { opacity: .5; letter-spacing: .1em; }
+.kumu-where .kumu-arc { margin: 0; }
+.kumu-where .kumu-arc__key { display: none; }
+.kumu-where .kumu-arc__here { margin: .85rem 0 0; padding-top: .75rem; border-top: 1px solid rgba(255, 255, 255, .06); font-size: .88rem; opacity: .9; }
+.kumu-arc--compact .kumu-arc__wa a { transition: transform .2s; }
+.kumu-arc--compact .kumu-arc__wa a:hover, .kumu-arc--compact .kumu-arc__wa a:focus-visible { transform: translateY(-2px); }
+.kumu-arc--compact .kumu-arc__wa a:hover .kumu-arc__num, .kumu-arc--compact .kumu-arc__wa a:focus-visible .kumu-arc__num { opacity: 1; }
+
+.kumu-views__tabs { position: sticky; top: .5rem; z-index: 6; display: grid; grid-template-columns: repeat(3, 1fr); gap: .3rem; margin: 0 0 2.4rem; padding: .3rem; border-radius: 14px; background: rgba(8, 20, 24, .78); border: 1px solid rgba(255, 255, 255, .07); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); box-shadow: 0 8px 28px rgba(0, 0, 0, .28); }
+.kumu-views__tabs button { appearance: none; position: relative; background: transparent; border: 1px solid transparent; border-radius: 10px; color: inherit; padding: .65rem .9rem .6rem; text-align: left; font: inherit; cursor: pointer; opacity: .62; transition: opacity .2s, background-color .2s, border-color .2s; }
+.kumu-views__tab-title { display: block; font-family: var(--font-display, serif); font-size: 1.02rem; letter-spacing: .01em; }
+.kumu-views__tabs button small { display: block; margin-top: .12rem; font-size: .7rem; letter-spacing: .04em; opacity: .7; }
+.kumu-views__tabs button:hover { opacity: .9; background: rgba(255, 255, 255, .03); }
+.kumu-views__tabs button:focus-visible { opacity: 1; outline: 2px solid rgba(240, 201, 106, .6); outline-offset: 1px; }
+.kumu-views__tabs button[aria-selected="true"] { opacity: 1; background: rgba(240, 201, 106, .09); border-color: rgba(240, 201, 106, .28); }
+.kumu-views__tabs button[aria-selected="true"] .kumu-views__tab-title { color: #f0c96a; }
+.kumu-views__tabs button[aria-selected="true"]::after { content: ""; position: absolute; left: .9rem; right: .9rem; bottom: .3rem; height: 2px; border-radius: 2px; background: linear-gradient(to right, #f0c96a, rgba(240, 201, 106, 0)); }
+
+@media (max-width: 640px) {
+  .kumu-where { padding: .85rem .9rem .9rem; border-radius: 12px; }
+  .kumu-where__count { display: none; }
+  .kumu-views__tabs { top: .3rem; gap: .15rem; padding: .2rem; border-radius: 12px; }
+  .kumu-views__tabs button { padding: .55rem .4rem .5rem; text-align: center; }
+  .kumu-views__tab-title { font-size: .86rem; }
+  .kumu-views__tabs button small { display: none; }
+  .kumu-views__tabs button[aria-selected="true"]::after { left: 25%; right: 25%; bottom: .2rem; }
+}
+@media (prefers-reduced-motion: reduce) { .kumu-arc--compact .kumu-arc__wa a, .kumu-views__tabs button { transition: none; } }

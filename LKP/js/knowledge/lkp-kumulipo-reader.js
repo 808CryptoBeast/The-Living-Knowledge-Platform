@@ -42,6 +42,54 @@
     history: 'History'
   };
 
+
+  // From Pō to Ao: the sixteen wā, drawn from the chant itself. Each closing
+  // is the wā's own last words (Beckwith/Stampe); no stage is a modern label.
+  var WA_MAP = [
+    { n: 1,  lines: '1–122',     close: 'Po—no',   en: 'Still it is night', gist: 'Pō gives birth; the coral polyp; sea and land as guardians' },
+    { n: 2,  lines: '123–272',   close: 'Po—no',   en: 'Still it is night', gist: 'Two nights become the parents of the fish' },
+    { n: 3,  lines: '273–377',   close: 'Po—no',   en: 'Still it is night', gist: 'Crawling parents, flying children; the birds; dawn begins' },
+    { n: 4,  lines: '378–480',   close: 'Po—no',   en: 'Still it is night', gist: 'The sea creeps onto the land; turtles, geckos, crawlers' },
+    { n: 5,  lines: '481–538',   close: 'Po—no',   en: 'Still it is night', gist: 'The Night-digger; the pig; the many kinds' },
+    { n: 6,  lines: '539–565',   close: 'Po—no',   en: 'Still it is night', gist: 'The rats; the night falling away' },
+    { n: 7,  lines: '566–594',   close: 'Po—no',   en: 'Still it is night', gist: 'Fear on the mountain top; the dog; the last night' },
+    { n: 8,  lines: '595–643',   close: 'Ua a—o—', en: 'It is day',         gist: 'People are born: Laʻilaʻi, Kiʻi, Kāne, Kanaloa' },
+    { n: 9,  lines: '644–672',   close: 'Ua—ao—',  en: 'It is day',         gist: 'Laʻilaʻi between earth and heaven' },
+    { n: 10, lines: '673–707',   close: 'Puka—',   en: 'Came forth',        gist: 'The first descendants of Laʻilaʻi’s line' },
+    { n: 11, lines: '708–1545',  close: 'Nalo i ka po liolio', en: 'Lost in the passing night', gist: 'The longest wā: hundreds of names in descent' },
+    { n: 12, lines: '1546–1734', close: 'O Haloa—no', en: '', gist: 'Paired names, to Wākea and the birth of Hāloa' },
+    { n: 13, lines: '1735–1813', close: 'Pu—ka—',  en: 'Came forth',        gist: 'Paired names, to Hāloa’s offspring born into the day' },
+    { n: 14, lines: '1814–1929', close: 'I ka Nuʻu no', en: 'Even to the sacred places', gist: 'Paired names, and the swinging stars' },
+    { n: 15, lines: '1930–2048', close: 'He moku—no', en: 'A chief indeed', gist: 'Haumea of Nuʻumea; the time of Māui' },
+    { n: 16, lines: '2049–2102', close: 'Ia Lono-i-ka-makahiki hoʻi', en: 'To Lono-i-ka-makahiki', gist: 'From Māui and Hina to the chiefs of Hawaiʻi Island' }
+  ];
+
+  function arcHTML(current, full) {
+    var items = WA_MAP.map(function (w) {
+      var id = 'km-wa-' + String(w.n).padStart(2, '0');
+      var phase = w.n <= 7 ? 'po' : 'ao';
+      var here = w.n === current;
+      return '<li class="kumu-arc__wa kumu-arc__wa--' + phase + (here ? ' is-current' : '') + '">' +
+        '<a href="#' + id + '"' + (here ? ' aria-current="page"' : '') + ' title="Wā ' + w.n + ' · lines ' + w.lines + ' · ' + esc(w.gist) + '">' +
+          '<span class="kumu-arc__dot" aria-hidden="true"></span>' +
+          '<span class="kumu-arc__num">Wā ' + w.n + '</span>' +
+          '<span class="kumu-arc__close" lang="haw">' + esc(w.close) + '</span>' +
+          (w.en ? '<span class="kumu-arc__en">' + esc(w.en) + '</span>' : '') +
+          '<span class="kumu-arc__gist">' + esc(w.gist) + '</span>' +
+          '<span class="kumu-arc__lines">Lines ' + w.lines + '</span>' +
+        '</a></li>';
+    }).join('');
+    var head = full
+      ? '<header class="kumu-arc__head"><p class="kumu-arc__eyebrow">From Pō to Ao</p><h4>The sixteen wā</h4>' +
+        '<p>Each point below carries the last words of its wā, as the chant gives them. Seven wā close <em>“Po—no,”</em> still it is night. With the birth of people in the eighth the closing turns: <em>“Ua ao,”</em> it is day. Each wā has its own writing; begin wherever you like.</p></header>'
+      : '';
+    return '<nav class="kumu-arc' + (full ? ' kumu-arc--full' : ' kumu-arc--compact') + '" aria-label="From Pō to Ao: the sixteen wā">' + head +
+      '<ol class="kumu-arc__line">' + items + '</ol>' +
+      (!full && current ? (function (w) { return '<p class="kumu-arc__here"><span lang="haw">' + esc(w.close) + '</span>' + (w.en ? ' · ' + esc(w.en) : '') + ' — Wā ' + w.n + ', lines ' + w.lines + ': ' + esc(w.gist) + '.</p>'; })(WA_MAP[current - 1]) : '') +
+      '<p class="kumu-arc__key"><span class="kumu-arc__key-po">Closes in night</span><span class="kumu-arc__key-ao">Closes in day, or in the names that follow it</span></p>' +
+      '</nav>';
+  }
+
   var INDEX = null;
 
   function esc(t) {
@@ -147,6 +195,7 @@
   }
 
   function connectionsHTML(wa, writing, data, lesson) {
+    writing = writing.replace(/<nav class="kumu-arc[\s\S]*?<\/nav>/g, '');
     var out = '<div class="kumu-conn">';
 
     var passages = [];
@@ -225,13 +274,15 @@
       return '';
     });
 
-    if (!wa || html.indexOf('data-kumu-views="off"') !== -1) return html;
+    if (!wa) return html.replace('<!-- CV_CREATION_ARC -->', arcHTML(0, true));
+    if (html.indexOf('data-kumu-views="off"') !== -1) return html;
 
     return '<div class="kumu-views" data-kumu-wa="' + wa + '">' +
+      '<div class="kumu-where"><p class="kumu-where__label"><span>Where this wā sits</span><span class="kumu-where__count">Wā ' + wa + ' of 16</span></p>' + arcHTML(wa, false) + '</div>' +
       '<nav class="kumu-views__tabs" role="tablist" aria-label="Ways to read Wā ' + wa + '">' +
-        '<button type="button" role="tab" data-kumu-view="writing" aria-selected="true">The Writing<small>Thought and interpretation</small></button>' +
-        '<button type="button" role="tab" data-kumu-view="chant" aria-selected="false">The Chant<small>Original source</small></button>' +
-        '<button type="button" role="tab" data-kumu-view="connections" aria-selected="false">Connections<small>Research and relationships</small></button>' +
+        '<button type="button" role="tab" data-kumu-view="writing" aria-selected="true"><span class="kumu-views__tab-title">The Writing</span><small>Thought and interpretation</small></button>' +
+        '<button type="button" role="tab" data-kumu-view="chant" aria-selected="false"><span class="kumu-views__tab-title">The Chant</span><small>Original source</small></button>' +
+        '<button type="button" role="tab" data-kumu-view="connections" aria-selected="false"><span class="kumu-views__tab-title">Connections</span><small>Research and relationships</small></button>' +
       '</nav>' +
       '<section class="kumu-view" role="tabpanel" data-kumu-panel="writing">' + html + '</section>' +
       '<section class="kumu-view" role="tabpanel" data-kumu-panel="chant" hidden>' + chantViewHTML(wa) + '</section>' +
@@ -339,6 +390,8 @@
     EDITION: EDITION,
     SUPPLIED: SUPPLIED,
     transform: transform,
+    arcHTML: arcHTML,
+    WA_MAP: WA_MAP,
     bind: bind,
     passageHTML: passageHTML,
     linesFor: linesFor
