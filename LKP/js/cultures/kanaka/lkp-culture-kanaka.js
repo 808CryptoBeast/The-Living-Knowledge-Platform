@@ -1710,414 +1710,140 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             {
               id:       'km-wa-04',
               num:      'KM·W04',
-              title:    'Wā 4 — Wā o nā Mea Kolo: Small and Transitional Forms',
-              readTime: '20 min',
+              title:    'Wā ʻEhā — The Sea Creeps Onto the Land',
+              readTime: '25 min',
               image:    'assets/images/kumulipo/wa-4.png',
               content: `
 <section class="kumu-hero kumu-reveal">
-  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā Ehā · Lines 378–480</p>
-  <h2 class="kumu-hero__title">Wā 4 — The Sea Creeps Onto the Land</h2>
-  <p class="kumu-hero__subtitle">Wā o nā Mea Kolo · the crawlers, the egg-layers, and the turtles</p>
-  <p class="kumu-hero__lead">The sea creeps up to the land, backward and forward, and from that movement comes the family of crawlers. Two nights give birth to those who lay eggs; their children roll about in the sand. Turtles, geckos and clinging things are born, each sea creature is guarded by a namesake on land, and it is still night.</p>
-</section>
-
-<facts>103::Lines in this wā|9::Sea creatures, each guarded by a namesake on land|“ka ʻai a kolo”::The refrain now feeds the crawlers|Po—no::Its last word: still it is night</facts>
-
-<section class="kumu-section kumu-reveal">
-  <h4>The chant</h4>
-  <p class="kumu-section__intro">The whole of Wā 4, Hawaiian with Beckwith’s English beneath each line.</p>
-  <details class="kumu-wa-whole" open>
-  <summary>The whole of Wā 4 · lines 378–480 · Hawaiian with Beckwith’s English</summary>
-  <div class="kumu-wa-full-chant" data-kumulipo-wa-lines="4">
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0378</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">E kukulu i ke ʻahiʻa a laʻa la</p><p class="kumu-wa-line-pair__english">Plant the ʻahiʻa and cause it to propagate</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0379</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka ʻape aumoa ka hiwa uli</p><p class="kumu-wa-line-pair__english">The dusky black ʻape plant</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0380</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O hoʻokaha ke kai i ka ʻaina</p><p class="kumu-wa-line-pair__english">The sea creeps up to the land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0381</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kolo aku, o kolo mai</p><p class="kumu-wa-line-pair__english">Creeps backward, creeps forward</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0382</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O hoʻohua ka ohana o kolo</p><p class="kumu-wa-line-pair__english">Producing the family of crawlers</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0383</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kolo kua, o kolo alo</p><p class="kumu-wa-line-pair__english">Crawling behind, crawling in front</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0384</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O pane[ʻe] ke alo, o hoʻohonua ke kua</p><p class="kumu-wa-line-pair__english">Advancing the front, settling down at the back</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0385</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke alo o kuʻu milimili nanea</p><p class="kumu-wa-line-pair__english">The front of my cherished one [?]</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0386</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O panoia, o panopano</p><p class="kumu-wa-line-pair__english">He is dark, splendid,</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0387</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane o ka Popanopano i hanau</p><p class="kumu-wa-line-pair__english">Popanopano is born as a male [?]</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0388</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka Popanopano ke kane</p><p class="kumu-wa-line-pair__english">Popanopano, the male</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0389</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O Polalowehi ka wahine</p><p class="kumu-wa-line-pair__english">Po-lalo-wehi, the female</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0390</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau kanaka hoʻoluʻa hua</p><p class="kumu-wa-line-pair__english">Gave birth to those who produce eggs</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0391</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hoʻohua a lau i ka po aʻe nei</p><p class="kumu-wa-line-pair__english">Produce and multiply in the passing night</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0392</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">la nei la hoʻokuʻukuʻu</p><p class="kumu-wa-line-pair__english">Here they are laid</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0393</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ia nei la hoʻokaʻakaʻa</p><p class="kumu-wa-line-pair__english">Here they roll about</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0394</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kakaʻa kamaliʻi heʻe puʻeone</p><p class="kumu-wa-line-pair__english">The children roll about, play in the sand</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0395</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kama a ka Popanopano i hanau</p><p class="kumu-wa-line-pair__english">Child of the night of black darkness is born</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0396</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po</p><p class="kumu-wa-line-pair__english">The night gives birth</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0397</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po ia milinanea</p><p class="kumu-wa-line-pair__english">The night gives birth to prolific ones</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0398</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kukaʻa ka po ia kiʻi nanaʻa</p><p class="kumu-wa-line-pair__english">The night is swollen with plump creatures</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0399</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po ia honu kua nanaka</p><p class="kumu-wa-line-pair__english">The night gives birth to rough-backed turtles</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0400</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kulia ka po ia ʻea kua neneke</p><p class="kumu-wa-line-pair__english">The night produces horn-billed turtles</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0401</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po ia ka ʻula makuʻe</p><p class="kumu-wa-line-pair__english">The night gives birth to dark-red turtles</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0402</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kulaʻa ka po ia ka ʻula liʻi</p><p class="kumu-wa-line-pair__english">The night is pregnant with the small lobster</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0403</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po ia moʻonanea</p><p class="kumu-wa-line-pair__english">The night gives birth to sluggish-moving geckos</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0404</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kukele ka po ia moʻoni[a]nia</p><p class="kumu-wa-line-pair__english">Slippery is the night with sleek-skinned geckos</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0405</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po ia pilipili</p><p class="kumu-wa-line-pair__english">The night gives birth to clinging creatures</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0406</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kukala ka po ia kalakala</p><p class="kumu-wa-line-pair__english">The night proclaims rough ones</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0407</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po ia kaʻukaʻu</p><p class="kumu-wa-line-pair__english">The night gives birth to deliberate creatures</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0408</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kuemi ka po ia palaka</p><p class="kumu-wa-line-pair__english">The night shrinks from the ineffective</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0409</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po ia ka ihu kunini</p><p class="kumu-wa-line-pair__english">The night gives birth to sharp-nosed creatures</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0410</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kueli ka po ia kupelepele</p><p class="kumu-wa-line-pair__english">Hollowed is the night for great fat ones</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0411</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po ia kele</p><p class="kumu-wa-line-pair__english">The night gives birth to mud dwellers</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0412</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kali ka po ia mehe[u]he[u]</p><p class="kumu-wa-line-pair__english">The night lingers for track leavers</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0413</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Born is the male for the narrow stream, the female for the broad stream</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0414</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Honua noho i kai</p><p class="kumu-wa-line-pair__english">Born is the turtle [Honu] living in the sea</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0415</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ke Kuhonua noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Maile seedling [Kuhonua] living on land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0416</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0417</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he laʻi ka ʻai a kolo</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0418</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0419</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0420</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Wili noho i kai</p><p class="kumu-wa-line-pair__english">Born is the sea-borer [Wili] living in the sea</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0421</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Wiliwili noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Wiliwili tree living on land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0422</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0423</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he laʻi ka ʻai a kolo</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0424</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0425</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0426</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Aio noho i kai</p><p class="kumu-wa-line-pair__english">Born is the sea-worm living in the sea</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0427</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Naio noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the bastard-sandalwood living on land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0428</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0429</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he laʻi ka ʻai a kolo</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0430</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0431</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0432</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Okea noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Okea living in the sea</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0433</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Ahakea noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Ahakea tree living on land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0434</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0435</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he laʻi ka ʻai a kolo</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0436</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0437</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia, Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0438</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Wana noho i kai</p><p class="kumu-wa-line-pair__english">Born is the sea-urchin [Wana] living in the sea</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0439</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Wanawana noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the thorny Wanawana plant living on land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0440</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0441</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he laʻi ka ʻai a kolo</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0442</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0443</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0444</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Nene noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Nene shellfish living in the sea</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0445</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Manene noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Manene grass living on land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0446</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0447</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he laʻi ka ʻai a kolo</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0448</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0449</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0450</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Liko noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Liko living in the sea</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0451</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Piko noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Piko tree living on land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0452</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0453</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he laʻi ka ʻai a kolo</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0454</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0455</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0456</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Opeope noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Opeope jellyfish living in the sea</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0457</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia e ka Oheohe noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Oheohe [bamboo] living on land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0458</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0459</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he laʻi ka ʻai a kolo</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0460</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0461</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kane ia Waiʻololi, o ka wahine ia Waiʻolola</p><p class="kumu-wa-line-pair__english">Man for the narrow stream, woman for the broad stream</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0462</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Nananana noho i kai</p><p class="kumu-wa-line-pair__english">Born is the Nanana [sea spider] living in the sea</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0463</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Kiaʻi ia, e ka Nonanona noho i uka</p><p class="kumu-wa-line-pair__english">Guarded by the Nonanona living on land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0464</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He po uheʻe i ka wawa</p><p class="kumu-wa-line-pair__english">Darkness slips into light</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0465</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">He nuku, he laʻi ka ʻai a kolo</p><p class="kumu-wa-line-pair__english">Earth and water are the food of the plant</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0466</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke Akua ke komo, ʻaʻoe komo kanaka</p><p class="kumu-wa-line-pair__english">The god enters, man can not enter</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0467</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O hulahula wale ka neʻe [a]na a kolo</p><p class="kumu-wa-line-pair__english">With a dancing motion they go creeping and crawling</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0468</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka maewa huelo ka loloa</p><p class="kumu-wa-line-pair__english">The tail swinging its length</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0469</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kukonakona o kukonakona</p><p class="kumu-wa-line-pair__english">Sullenly, sullenly</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0470</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hele lu wale i kiʻo [a]na</p><p class="kumu-wa-line-pair__english">They go poking about the dunghill</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0471</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka lepo hune ka ʻai, ʻai--a</p><p class="kumu-wa-line-pair__english">Filth is their food, they devour it</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0472</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">ʻAi a kau, ʻai a mu-a</p><p class="kumu-wa-line-pair__english">Eat and rest, eat and belch it up</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0473</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ka ʻai [a] na a kauwa hewahewa</p><p class="kumu-wa-line-pair__english">Eating like common people</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0474</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">A pilihua wale ka ʻai [a]na</p><p class="kumu-wa-line-pair__english">Distressful is their eating</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0475</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kele a hana ha-ná</p><p class="kumu-wa-line-pair__english">They move about and become heated</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0476</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O hana mai ulu kunewanewa</p><p class="kumu-wa-line-pair__english">Act as if exhausted</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0477</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ke newa nei ka hele</p><p class="kumu-wa-line-pair__english">They stagger as they go</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0478</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O hele i ka ʻaina o Kolo</p><p class="kumu-wa-line-pair__english">Go in the land of crawlers</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0479</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka ohana o Kolo i ka po</p><p class="kumu-wa-line-pair__english">The family of crawlers born in the night</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0480</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Po--no</p><p class="kumu-wa-line-pair__english">Still it is night</p></div></article>
-  </div>
-</details>
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā ʻEhā · Lines 378–480</p>
+  <h2 class="kumu-hero__title">Wā ʻEhā — The Sea Creeps Onto the Land</h2>
+  <p class="kumu-hero__subtitle">Kolo: the shoreline, the egg-layers, and the family of crawlers</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
-  <h4>The sea creeps up to the land</h4>
-  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 380–384">
-O hoʻokaha ke kai i ka ʻaina
-O kolo aku, o kolo mai
-O hoʻohua ka ohana o kolo
-O kolo kua, o kolo alo
-O pane[ʻe] ke alo, o hoʻohonua ke kua
-  </chant>
-  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 380–384">
-The sea creeps up to the land
-Creeps backward, creeps forward
-Producing the family of crawlers
-Crawling behind, crawling in front
-Advancing the front, settling down at the back
-  </primary-source>
-  <p>The verb of this wā is <em>kolo</em>, to creep or crawl, and the chant gives it first to the sea itself. The tide creeps backward and forward over the shore, and out of that motion comes <em>“ka ohana o kolo,”</em> the family of crawlers. The movement of the water and the movement of the creatures are named with the same word. The shoreline, the place where sea and land meet, is where this wā is born.</p>
+  <p class="lead">The first three wā filled the reef, the open sea and the air. The fourth goes to the place between them, the shoreline, and it begins with a movement rather than a creature: the sea creeping up onto the land, backward and forward. From that movement comes the family of crawlers. Two nights give birth to beings named for the way they reproduce, those who lay eggs, and their children roll about in the sand. Turtles, geckos and clinging things are born, every sea creature is guarded by a namesake on land, and the wā ends in a land of crawlers, still in night.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Kolo: one word for the tide and the creature</h4>
+  <kumu-passage wa="4" lines="378-384" title="The sea creeps up to the land"></kumu-passage>
+  <p>The verb of this wā is <em>kolo</em>, to creep or crawl, and the chant gives it first not to an animal but to the sea. <em>“O hoʻokaha ke kai i ka ʻaina,”</em> the sea creeps up to the land; <em>“O kolo aku, o kolo mai,”</em> creeps backward, creeps forward. Anyone who has watched a tide come in over a reef flat knows the motion exactly. And out of that motion comes <em>“ka ohana o kolo,”</em> the family of crawlers. The movement of the water and the movement of the creatures born at its edge are named with the same word.</p>
+  <p>That is a remarkable way to begin. The chant does not say that creatures crawled out of the sea. It says the sea itself crawled, and that crawling produced a family. The shoreline is not a border between two worlds but a moving place where one becomes the other, and this wā is born there.</p>
+  <p>Science tells a story of its own about that edge. Some 375 million years ago, in shallow streams and coastal waters, fish with sturdy fins began to support their bodies against the bottom and to lift their heads. In 2006 Edward Daeschler, Neil Shubin and Farish Jenkins described one of them, <em>Tiktaalik</em>, a fish with a neck, a flattened head and fins with wrist-like bones, caught between water and land (<src ref="daeschler-2006">Daeschler et al. 2006</src>). From animals like it came the four-limbed creatures that would eventually walk, and among their descendants, everything in this wā that crawls on land. The chant’s image and the fossil record meet at the same place: the shallow margin where the sea and the land overlap.</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
   <h4>Those who produce eggs</h4>
-  <p>Again two nights are the parents: Pō-panopano, the male, and Pō-lalo-wehi, the female (<src ref="beckwith-1951" at="lines 388–389">lines 388–389</src>). What they bring forth is named by how it reproduces:</p>
-  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 390–394">
-Hanau kanaka hoʻoluʻa hua
-Hoʻohua a lau i ka po aʻe nei
-la nei la hoʻokuʻukuʻu
-Ia nei la hoʻokaʻakaʻa
-Kakaʻa kamaliʻi heʻe puʻeone
-  </chant>
-  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 390–394">
-Gave birth to those who produce eggs
-Produce and multiply in the passing night
-Here they are laid
-Here they roll about
-The children roll about, play in the sand
-  </primary-source>
-  <p>Then the night gives birth again and again: to rough-backed turtles, horn-billed turtles, dark-red turtles; to the small lobster; to sluggish geckos and sleek-skinned geckos; to clinging creatures, rough ones, sharp-nosed ones, mud dwellers and track leavers (<src ref="beckwith-1951" at="lines 396–412">lines 396–412</src>). Each line begins with the night: <em>“Hanau ka po ia…,”</em> the night gives birth to.</p>
-  <p><span class="kumu-tier kumu-tier--established">Established</span> Sea turtles live in the ocean but come ashore to lay their eggs in sand, and the hatchlings make their way down the beach to the water. Geckos too lay eggs.</p>
-  <p><span class="kumu-tier kumu-tier--comparison">Comparison</span> The chant’s picture, eggs laid on the shore and children rolling about in the sand, reads like close observation of a nesting beach. It also sits beside one of the great themes of evolutionary biology: animals with eggs that could be laid on land, rather than in water, were able to leave the water entirely. The chant does not say that. But its own order is telling: the sea creeps onto the land, and the first beings born there are named as egg-layers.</p>
-  <p>One difference is worth keeping in view. In the chant the birds of Wā 3 come before the turtles and geckos of Wā 4. In the evolutionary record, birds descend from reptiles, and turtles are far older than birds. The chant’s order follows its own logic, from the air in Wā 3 down to the ground in Wā 4, not the order of the fossil record.</p>
+  <kumu-passage wa="4" lines="385-395" title="Here they are laid, here they roll about"></kumu-passage>
+  <p>Again two nights are the parents, and again their names have moved: <em>Pō-panopano</em>, the male, dark and deep, and <em>Pō-lalo-wehi</em>, the female. What they bring forth is named not by its body but by how it reproduces: <em>“Hanau kanaka hoʻoluʻa hua,”</em> those who produce eggs. The next lines watch the eggs closely, <em>“here they are laid, here they roll about,”</em> and then the young: <em>“Kakaʻa kamaliʻi heʻe puʻeone,”</em> the children roll about, play in the sand.</p>
+  <p>It is hard to read that line without seeing a nesting beach. Sea turtles spend their lives in the ocean but return to sandy beaches to lay their eggs, and the hatchlings scramble down the sand to the water. Geckos, too, lay eggs, tucked into crevices. The chant names the egg-layers as a family before naming any of them individually, and it places their children in the sand, which is precisely where a turtle’s children begin.</p>
+  <p>There is a deeper resonance in the naming. One of the great transitions in the history of animals was the egg that could be laid on land. Amphibians, like the earliest four-limbed animals, must return to water to breed. Reptiles, and the birds and mammals that descended from the same lineage, evolved an egg with its own protective membranes and shell, a private pond carried inside a shell, which freed them from the water entirely. The chant does not say this. But its own sequence is telling: the sea creeps onto the land, and the first beings born there are named as layers of eggs.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The night gives birth</h4>
+  <kumu-passage wa="4" lines="396-412" title="Hanau ka po ia…"></kumu-passage>
+  <p>Then comes one of the most rhythmic passages in the chant. Line after line begins with the night: <em>Hanau ka po</em>, the night gives birth; <em>Kukaʻa ka po</em>, the night is swollen; <em>Kulia ka po</em>, the night produces; <em>Kulaʻa ka po</em>, the night is pregnant. The verbs change, but the night is always the parent, and its children are described by their bodies and their ways of moving: rough-backed turtles, horn-billed turtles, dark-red turtles; the small lobster; sluggish geckos and sleek-skinned geckos; clinging creatures, rough ones, sharp-nosed ones, great fat ones, mud dwellers, track leavers.</p>
+  <p>This is description from life. The rough back of one turtle and the beak of another; the slowness of one gecko and the sleek skin of another; the creatures that cling, and the ones known only by the tracks they leave in mud. The list moves between sea and land without marking the boundary, because these are shoreline beings: turtles that live at sea and nest on land, lobsters among the rocks, geckos on the walls of the land, crabs and their tracks across the flats.</p>
+  <p>The order is the chant’s own, and it is worth comparing honestly with the order of the fossil record. In the chant the birds of the third wā come before the turtles and geckos of this one. In evolutionary history it is the other way around. Turtles are among the oldest living reptile lineages; Rainer Schoch and Hans-Dieter Sues described in 2015 a stem-turtle from about 240 million years ago, <em>Pappochelys</em>, that shows the shell beginning to form (<src ref="schoch-sues-2015">Schoch & Sues 2015</src>). Birds came much later, descending from a lineage of dinosaurs, which is to say from reptiles. The chant’s sequence follows a different logic, from the air of the third wā down to the ground of the fourth, and from the sea onto the shore. It is not a chronology of species. It is a genealogy of places and ways of living.</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
   <h4>Nine namesakes</h4>
-  <p>From line 413 the guardian pattern returns for the fourth time. In this wā every pair echoes. The land guardian’s name repeats or rhymes with the sea creature’s, all nine times:</p>
-  <ul>
-    <li>the <em>honu</em>, the turtle, guarded by the <em>kuhonua</em>, a maile seedling (<src ref="beckwith-1951" at="lines 414–415">lines 414–415</src>)</li>
-    <li>the <em>wili</em>, a sea-borer, guarded by the <em>wiliwili</em> tree (<src ref="beckwith-1951" at="lines 420–421">lines 420–421</src>)</li>
-    <li>the <em>aio</em>, a sea-worm, guarded by the <em>naio</em>, bastard sandalwood (<src ref="beckwith-1951" at="lines 426–427">lines 426–427</src>)</li>
-    <li>the <em>okea</em> and the <em>ahakea</em> tree (<src ref="beckwith-1951" at="lines 432–433">lines 432–433</src>)</li>
-    <li>the <em>wana</em>, the sea urchin, guarded by the thorny <em>wanawana</em> plant (<src ref="beckwith-1951" at="lines 438–439">lines 438–439</src>)</li>
-    <li>the <em>nene</em> shellfish and the <em>manene</em> grass (<src ref="beckwith-1951" at="lines 444–445">lines 444–445</src>)</li>
-    <li>the <em>liko</em> and the <em>piko</em> tree (<src ref="beckwith-1951" at="lines 450–451">lines 450–451</src>)</li>
-    <li>the <em>opeope</em> jellyfish and the <em>oheohe</em> bamboo (<src ref="beckwith-1951" at="lines 456–457">lines 456–457</src>)</li>
-    <li>the <em>nananana</em>, a sea spider, and the <em>nonanona</em> (<src ref="beckwith-1951" at="lines 462–463">lines 462–463</src>)</li>
-  </ul>
-  <p>Some echoes also carry a likeness: the spiny sea urchin is guarded by a thorny plant. Others are carried only in sound. Either way the shore is stitched together, one name on each side.</p>
-</section>
-
-<section class="kumu-section kumu-reveal">
-  <h4>The refrain, a fourth time</h4>
-  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 38, 170, 339 and 417">
-He nuku, he wai ka ʻai a ka laʻau
-He nuku, he kai ka ʻai a ka iʻa
-He hua, he ʻiʻo ka ʻai a ka manu
-He nuku, he laʻi ka ʻai a kolo
-  </chant>
-  <p>Plants, fish, birds, and now <em>kolo</em>, the crawlers, the word this wā has used from its first lines (<src ref="beckwith-1951" at="lines 381–382, 417">lines 381–382 and 417</src>). The food has changed again: <em>laʻi</em> stands where fresh water, sea, and fruit and flesh stood before. This writing does not guess at that word’s sense here; it is one to read with a Hawaiian dictionary and with Hawaiian scholars. As in Wā 2 and 3, the interlinear repeats the Wā 1 English beneath it.</p>
-  <p>Across four wā the refrain has become a small, careful survey of who eats what. Whoever shaped it kept the frame and changed the one line that had to change.</p>
+  <kumu-passage wa="4" lines="413-418" title="The honu and the kuhonua"></kumu-passage>
+  <p>The guardian pattern of the first three wā returns for the fourth time, and here every pair echoes. The <em>honu</em>, the turtle, is guarded by the <em>kuhonua</em>, a maile seedling. The <em>wili</em>, a sea-borer, is guarded by the <em>wiliwili</em> tree; the <em>aio</em>, a sea-worm, by the <em>naio</em>; the <em>okea</em> by the <em>ahakea</em>; the <em>wana</em> by the <em>wanawana</em>; the <em>nene</em> shellfish by the <em>manene</em> grass; the <em>liko</em> by the <em>piko</em>; the <em>opeope</em> jellyfish by the <em>oheohe</em> bamboo; the <em>nananana</em>, a sea spider, by the <em>nonanona</em> (<src ref="beckwith-1951" at="lines 414–463">lines 414–463</src>). Nine pairs, nine echoes.</p>
+  <kumu-passage wa="4" lines="438-441" title="The wana and the wanawana"></kumu-passage>
+  <p>In one pair the echo is also a likeness. The <em>wana</em> is the long-spined sea urchin, and the guardian Beckwith names is the thorny <em>wanawana</em> plant. The spines of the sea are matched by the thorns of the land. In others the likeness lives only in sound. Either way the shoreline is sewn together, one name on each side, until it is impossible to hear the sea without hearing the land.</p>
+  <p>The refrain has changed for the fourth time. Plants were fed by fresh water, fish by the sea, birds by fruit and flesh. Now the one who eats is <em>kolo</em>, the crawler, the word this wā has used since its first lines: <em>“He nuku, he laʻi ka ʻai a kolo”</em> (<src ref="beckwith-1951" at="line 417">line 417</src>). The food has changed too, to <em>laʻi</em>, and the sense of that word here is one to read with Hawaiian scholars and dictionaries before saying more. As in the earlier wā, the interlinear repeats Beckwith’s English from the first wā beneath this line. What is clear is that the refrain, across four wā, has become a careful account of who is fed by what.</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
   <h4>The land of crawlers</h4>
-  <p>The wā ends with the crawlers in motion, <em>“with a dancing motion they go creeping and crawling,”</em> tails swinging, poking about, eating what is low, staggering as they go (<src ref="beckwith-1951" at="lines 467–477">lines 467–477</src>). The chant does not admire them. Their eating is <em>“like common people,”</em> Beckwith’s English for <em>kauwā hewahewa</em>, a phrase that brings the ranks of human society into a description of animals (<src ref="beckwith-1951" at="line 473">line 473</src>). The <em>“leaves of high chiefs”</em> of Wā 3 and the low eating of Wā 4 show that the chant’s genealogy of creatures is already being told by people who lived in a ranked world.</p>
-  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 478–480">
-O hele i ka ʻaina o Kolo
-Hanau ka ohana o Kolo i ka po
-Po—no
-  </chant>
-  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 478–480">
-Go in the land of crawlers
-The family of crawlers born in the night
-Still it is night
-  </primary-source>
+  <kumu-passage wa="4" lines="467-480" title="Go in the land of crawlers"></kumu-passage>
+  <p>The wā ends with the crawlers in motion, and the chant does not admire them. They go creeping and crawling with a dancing motion, tails swinging; sullen, they poke about the dunghill; filth is their food, they devour it, eat and rest, eat and belch it up. Then a striking comparison: <em>“Ka ʻai [a]na a kauwa hewahewa,”</em> eating like common people, in Beckwith’s English. <em>Kauwā</em> named the lowest and most despised rank in old Hawaiian society, and the chant uses it to describe the eating of animals that live low to the ground. The leaves of high chiefs in the third wā and the low eating of the fourth show that this genealogy of creatures is being told by people who lived in a ranked world, and who saw that world reflected even in the beings of the shore.</p>
+  <p>Then the close: they move about and become heated, stagger as they go, go in the land of crawlers, <em>“Hanau ka ohana o Kolo i ka po,”</em> the family of crawlers born in the night. <em>“Po—no.”</em> Four wā have now ended in night. The sea, the air and the shore are full. The next wā will bring a creature that does not merely live on the land but changes it.</p>
+  <p>The crawlers lead into <a href="#km-wa-05">Wā ʻElima</a>, the Night-digger and the pig. Before them is <a href="#km-wa-03">Wā ʻEkolu</a>, the ones that flew.</p>
 </section>
 
-<section class="kumu-section kumu-reveal">
-  <h4>Where this leads</h4>
-  <p>Before this wā is <a href="#km-wa-03">Wā 3</a>, the ones that flew. After it, in <a href="#km-wa-05">Wā 5</a>, the pig is born, and the chant moves closer to the world of people. For the whole chant, return to <a href="#km-kumulipo">the Kumulipo</a>.</p>
-  <p class="cv-source-note">Hawaiian text and English from <src ref="beckwith-1951" at="lines 378–480">Beckwith’s 1951 edition</src>, read through David Stampe’s interlinear. Where the interlinear repeats an English line that no longer matches the Hawaiian, as in the refrain, this writing says so rather than quoting it as a translation.</p>
-</section>
-
-<reflect title="Questions to sit with">
-The chant uses one word, kolo, for the tide creeping over the shore and for the creatures born there. What do you notice when a movement of the land and a movement of life share a name?
-All nine guardian pairs in this wā echo each other’s names. What relationships in your own place are carried in names?
-The chant describes the crawlers in the language of human rank. Where does the way we describe other beings reveal more about us than about them?
-</reflect>
+<kumu-connections>{"concepts":[
+ {"kind":"hawaiian","name":"Kolo: the tide and the creature share a word","passage":"378-384","refs":["beckwith-1951"]},
+ {"kind":"biology","name":"From water to land: Tiktaalik","passage":"378-384","note":"A fish with a neck and wrist-like fin bones, about 375 million years old.","refs":["daeschler-2006"]},
+ {"kind":"hawaiian","name":"Hoʻoluʻa hua: those who produce eggs","passage":"385-395","note":"Children rolling in the sand; a nesting beach.","refs":["beckwith-1951"]},
+ {"kind":"biology","name":"Turtles older than birds","passage":"396-412","note":"A 240-million-year-old stem-turtle; the chant orders by place, not by date.","refs":["schoch-sues-2015"],"links":["km-wa-03"]},
+ {"kind":"hawaiian","name":"Nine echoing pairs","passage":"413-418","note":"Honu and kuhonua, wana and wanawana, liko and piko.","refs":["beckwith-1951"],"links":["km-wa-01","km-wa-02"]},
+ {"kind":"hawaiian","name":"The refrain changes: the food of the crawlers","passage":"413-418","refs":["beckwith-1951"]},
+ {"kind":"history","name":"Rank in the language of animals","passage":"467-480","note":"Kauwā hewahewa: eating like the lowest rank.","refs":["beckwith-1951"],"links":["km-wa-05"]}
+]}</kumu-connections>
 `
             },
             {
               id:       'km-wa-05',
               num:      'KM·W05',
-              title:    'Wā 5 — Wā o ka Puaʻa: Pigs and Human Social Diversity',
-              readTime: '15 min',
+              title:    'Wā ʻElima — The Night-Digger',
+              readTime: '25 min',
               image:    'assets/images/kumulipo/wa-5.png',
               content: `
 <section class="kumu-hero kumu-reveal">
-  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā Elima · Lines 481–538</p>
-  <h2 class="kumu-hero__title">Wā 5 — The Night-Digger</h2>
-  <p class="kumu-hero__subtitle">Wā o ka Puaʻa · the pig, the land it heaps up, and the many kinds who follow</p>
-  <p class="kumu-hero__lead">A night called Kapokanokano, the Night-digger, takes Pō-lalo-uli as his wife. With a beaked nose that digs the earth he heaps up the land and works the taro patches, and the land increases tenfold. Then the night gives birth to a long line of kinds, named by their heads, their bodies and their natures. The world of people is coming close. It is still night.</p>
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā ʻElima · Lines 481–538</p>
+  <h2 class="kumu-hero__title">Wā ʻElima — The Night-Digger</h2>
+  <p class="kumu-hero__subtitle">The pig, the land it heaps up, and the many kinds who follow</p>
 </section>
 
-<facts>58::Lines in this wā|28::Kinds born in one long list|“ʻumi he au”::Tenfold, the increase of the land|Po—no::Its last word: still it is night</facts>
-
 <section class="kumu-section kumu-reveal">
-  <h4>The chant</h4>
-  <p class="kumu-section__intro">The whole of Wā 5, Hawaiian with Beckwith’s English beneath each line.</p>
-  <details class="kumu-wa-whole" open>
-  <summary>The whole of Wā 5 · lines 481–538 · Hawaiian with Beckwith’s English</summary>
-  <div class="kumu-wa-full-chant" data-kumulipo-wa-lines="5">
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0481</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kuhele ke au ia Kapokanokano</p><p class="kumu-wa-line-pair__english">The time arrives for Po-kanokano</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0482</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O hoʻomau i ke ahu o Polalouli</p><p class="kumu-wa-line-pair__english">To increase the progeny of Po-lalo-uli</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0483</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka uli ʻiliuli makamaka hou</p><p class="kumu-wa-line-pair__english">Dark is the skin of the new generation</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0484</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">ʻIliuli o ka hiwahiwa Polalouli</p><p class="kumu-wa-line-pair__english">Black is the skin of the beloved Po-lalo-uli</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0485</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Moe a wahine ia Kapokanokano</p><p class="kumu-wa-line-pair__english">Who sleeps as a wife to the Night-digger</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0486</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke kanokano o ka ihu nuku ʻeli honua</p><p class="kumu-wa-line-pair__english">The beaked nose that digs the earth is erected</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0487</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Eʻeku i ka moku e kupu a puʻu</p><p class="kumu-wa-line-pair__english">Let it dig at the land, increase it, heap it up</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0488</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">E hoʻopalipali [a]na ke kua</p><p class="kumu-wa-line-pair__english">Walling it up at the back</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0489</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hoʻopalipali ke alo</p><p class="kumu-wa-line-pair__english">Walling it up in front</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0490</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ke kama a puaʻa i hanau</p><p class="kumu-wa-line-pair__english">The pig child is born</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0491</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hoʻohale uka i ka nahelehele</p><p class="kumu-wa-line-pair__english">Lodges inland in the bush</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0492</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hoʻomaha i ka loʻiloʻi o Loʻiloa</p><p class="kumu-wa-line-pair__english">Cultivates the water taro patches of Loʻiloa</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0493</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ʻumi he au ka moku</p><p class="kumu-wa-line-pair__english">Tenfold is the increase of the island</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0494</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ʻumi he au ka ʻaina</p><p class="kumu-wa-line-pair__english">Tenfold the increase of the land</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0495</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ka ʻaina a Kapokanokano i noho ai</p><p class="kumu-wa-line-pair__english">The land where the Night-digger dwelt</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0496</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Oliuliu ke ala i maʻawe nei</p><p class="kumu-wa-line-pair__english">Long is the line of his ancestry</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0497</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ka maʻawe hulu hiwa o ka puaʻa</p><p class="kumu-wa-line-pair__english">The ancient line of the pig of chief blood</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0498</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka puaʻa hiwahiwa i ke au</p><p class="kumu-wa-line-pair__english">The pig of highest rank born in the time</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0499</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Ke au a Kapokanokano i noho ai</p><p class="kumu-wa-line-pair__english">The time when the Night-digger lived</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0500</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Moe a po ia Polalouli</p><p class="kumu-wa-line-pair__english">And slept with Po-lalo-uli</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0501</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka po</p><p class="kumu-wa-line-pair__english">The night gave birth</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0502</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Poʻowaʻawaʻa, he waʻawaʻa kona</p><p class="kumu-wa-line-pair__english">Born were the peaked-heads, they were clumsy ones</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0503</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Poʻopahapaha, he pahapaha laha</p><p class="kumu-wa-line-pair__english">Born were the flat-heads, they were braggarts</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0504</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Poʻohiwahiwa, he hiwahiwa luna</p><p class="kumu-wa-line-pair__english">Born were the angular-heads, they were esteemed</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0505</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Poʻohaole, he haole kela</p><p class="kumu-wa-line-pair__english">Born were the fair-haired, they were strangers</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0506</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Poʻomahakea, he keakea ka ʻili</p><p class="kumu-wa-line-pair__english">Born were the blonds, their skin was white</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0507</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Poʻoapahu, he huluhulu kala</p><p class="kumu-wa-line-pair__english">Born were those with retreating foreheads, they were bushy haired</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0508</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Poʻomeumeu, he meumeu kona</p><p class="kumu-wa-line-pair__english">Born were the blunt-heads, their heads were round</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0509</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Poʻoauli, he uliuli kona</p><p class="kumu-wa-line-pair__english">Born were the dark-heads, they were dark</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0510</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Hewahewa, he hewahewa kona</p><p class="kumu-wa-line-pair__english">Born were the common class, they were unsettled</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0511</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Lawalawa, he lawalawa kela</p><p class="kumu-wa-line-pair__english">Born were the working class, they were workers</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0512</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Hoʻoipo, he hoʻoipoipo kona</p><p class="kumu-wa-line-pair__english">Born were the favorites, they were courted</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0513</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Hulu, a he ʻaʻaia kona</p><p class="kumu-wa-line-pair__english">Born were the slave class, and wild was their nature</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0514</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Hulupiʻi, he piʻipiʻi kona</p><p class="kumu-wa-line-pair__english">Born were the cropped-haired, they were the picked men</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0515</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Meleoli, he melamela kona</p><p class="kumu-wa-line-pair__english">Born were the song chanters, they were indolent [?]</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0516</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Haʻupa, he haʻupa nuinui</p><p class="kumu-wa-line-pair__english">Born were the big bellies, big eaters were they</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0517</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Hilahila, he hilahila kona</p><p class="kumu-wa-line-pair__english">Born were the timid ones, bashful were they</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0518</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ke Kenakena, he kenakena ia</p><p class="kumu-wa-line-pair__english">Born were the messengers, they were sent here and there</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0519</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Luheluhe, he luheluhe kona</p><p class="kumu-wa-line-pair__english">Born were the slothful, they were lazy</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0520</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Piʻiʻawaʻawa, he ʻawaʻawa kona</p><p class="kumu-wa-line-pair__english">Born were the stingy, they were sour</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0521</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Liʻiliʻi, he liʻiliʻi kona</p><p class="kumu-wa-line-pair__english">Born were the puny, they were feeble ones</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0522</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Makuakua, he kuakua kona</p><p class="kumu-wa-line-pair__english">Born were the thickset, they were stalwart</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0523</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Halahala, he lei hala kona</p><p class="kumu-wa-line-pair__english">Born were the broad-chested, broad was their badge in battle</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0524</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Eweewe, he eweewe kona</p><p class="kumu-wa-line-pair__english">Born were the family men, they were home lovers</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0525</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Huelo-maewa, he aewe kona</p><p class="kumu-wa-line-pair__english">Born were the mixed breeds, they had no fixed line of descent</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0526</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Hululiha, he lihelihe kona</p><p class="kumu-wa-line-pair__english">Born were the lousy-headed, they were lice infested</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0527</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Pukaua, he kaua hope kona</p><p class="kumu-wa-line-pair__english">Born were the war leaders, men followed after them</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0528</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Meheʻula, he ʻulaʻula ia</p><p class="kumu-wa-line-pair__english">Born were the high chiefs, they were ruddy</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0529</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Hanau ka Puʻuwelu, he weluwelu kona</p><p class="kumu-wa-line-pair__english">Born were the stragglers, they were dispersed</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0530</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O kana ia welu keia</p><p class="kumu-wa-line-pair__english">Scattered here and there</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0531</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Laha ai kama o Loʻiloa</p><p class="kumu-wa-line-pair__english">The children of Loʻiloa multiplied</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0532</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O ululoa ka ʻaina o Mohala</p><p class="kumu-wa-line-pair__english">The virgin land sprang into bloom</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0533</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">E kuʻu mai ana i ka ipu makemake</p><p class="kumu-wa-line-pair__english">The gourd of desire was loosened</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0534</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O makemake kini peleleu</p><p class="kumu-wa-line-pair__english">With desire to extend the family line</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0535</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">O mele ke amo a Oma kini</p><p class="kumu-wa-line-pair__english">To carry on the fruit of Oma’s descendants,</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0536</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">A pili ka hanauna a Kapokanokano</p><p class="kumu-wa-line-pair__english">The generations from the Night-digger</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0537</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">I ka po nei la--</p><p class="kumu-wa-line-pair__english">In that period of the past</p></div></article>
-    <article class="kumu-wa-line-pair"><div class="kumu-wa-line-pair__num">0538</div><div class="kumu-wa-line-pair__body"><p class="kumu-wa-line-pair__hawaiian">Po--no</p><p class="kumu-wa-line-pair__english">Still it is night</p></div></article>
-  </div>
-</details>
+  <p class="lead">Every being born so far has lived in the world as it found it. The fifth wā brings a being that changes the world. A night called Kapokanokano, the Night-digger, takes a dark night as his wife, and with a beaked nose that digs the earth he heaps up the land, walls it in front and behind, and works the water taro patches. The land increases tenfold. Then the night gives birth to a long rush of kinds, named by their heads, their bodies, their roles and their natures, a whole society before any single ancestor. The genealogy is turning toward people.</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
   <h4>The nose that digs the earth</h4>
-  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 485–494">
-Moe a wahine ia Kapokanokano
-O ke kanokano o ka ihu nuku ʻeli honua
-Eʻeku i ka moku e kupu a puʻu
-E hoʻopalipali [a]na ke kua
-Hoʻopalipali ke alo
-O ke kama a puaʻa i hanau
-Hoʻohale uka i ka nahelehele
-Hoʻomaha i ka loʻiloʻi o Loʻiloa
-O ʻumi he au ka moku
-O ʻumi he au ka ʻaina
-  </chant>
-  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 485–494">
-Who sleeps as a wife to the Night-digger
-The beaked nose that digs the earth is erected
-Let it dig at the land, increase it, heap it up
-Walling it up at the back
-Walling it up in front
-The pig child is born
-Lodges inland in the bush
-Cultivates the water taro patches of Loʻiloa
-Tenfold is the increase of the island
-Tenfold the increase of the land
-  </primary-source>
-  <p>The pig enters the chant as a worker of the land. Its snout digs, heaps up, walls in front and behind, and its work is the work of a farmer: <em>“cultivates the water taro patches.”</em> The result is not damage but increase: <em>“ʻumi he au ka moku,”</em> tenfold the island, tenfold the land. The pig has a long ancestry of its own, <em>“the ancient line of the pig of chief blood,”</em> and <em>“the pig of highest rank”</em> is born in its time (<src ref="beckwith-1951" at="lines 496–498">lines 496–498</src>).</p>
-  <p>Wā 4 ended with the crawlers eating low. Wā 5 begins with a being whose digging makes the land fruitful. The chant has moved from creatures that live on the land to a creature that changes it.</p>
+  <kumu-passage wa="5" lines="481-490" title="The pig child is born"></kumu-passage>
+  <p>The parents of this wā are again two nights, but the male is now named for what he does. <em>Kapokanokano</em> is the Night-digger, and his work is described with the precision of someone who has watched it: <em>“O ke kanokano o ka ihu nuku ʻeli honua,”</em> the beaked nose that digs the earth; <em>“Eʻeku i ka moku e kupu a puʻu,”</em> let it dig at the land, increase it, heap it up; walling it up at the back, walling it up in front. The female is Pō-lalo-uli, and her descendants are dark-skinned, <em>ʻiliuli</em>, a new generation.</p>
+  <p>The child is named only after the work has been described: <em>“O ke kama a puaʻa i hanau,”</em> the pig child is born. The pig enters the Kumulipo as a digger before it enters as an animal.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Tenfold the land</h4>
+  <kumu-passage wa="5" lines="491-499" title="The pig of highest rank"></kumu-passage>
+  <p>What the digging produces is not damage but cultivation. The pig child lodges inland in the bush and <em>“hoʻomaha i ka loʻiloʻi o Loʻiloa,”</em> cultivates the water taro patches of Loʻiloa. And the result is increase: <em>“O ʻumi he au ka moku, O ʻumi he au ka ʻaina,”</em> tenfold is the increase of the island, tenfold the increase of the land. The rooting that turns soil becomes, in the chant’s language, the work that makes a <em>loʻi</em> and multiplies the land.</p>
+  <p>The pig also has rank. <em>“O ka maʻawe hulu hiwa o ka puaʻa,”</em> the ancient line of the pig of chief blood; <em>“Hanau ka puaʻa hiwahiwa i ke au,”</em> the pig of highest rank born in the time. <em>Hiwa</em>, black, was the colour of the most sacred offerings, and a pig of chief blood belongs to the world of the aliʻi and the gods. The genealogy of creatures and the genealogy of rank are now running side by side.</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
   <h4>A relative who came by canoe</h4>
-  <p><span class="kumu-tier kumu-tier--established">Established</span> Pigs are not native to Hawaiʻi. They came with the voyaging ancestors of Kānaka Maoli, carried across the ocean with dogs, chickens and the plants people needed. The pig of this wā, like the rat and dog of the next two, is a companion of people, and its arrival is bound to theirs.</p>
-  <p><span class="kumu-tier kumu-tier--established">Established</span> Today, feral pigs, descended from both Polynesian and later European pigs, are among the most serious threats to Hawaiʻi’s native forests. Their rooting tears up the forest floor, spreads invasive plants and leaves wallows where mosquitoes breed, and mosquitoes carry the avian malaria that has driven many native birds toward extinction.</p>
-  <p><span class="kumu-tier kumu-tier--comparison">Comparison</span> The chant’s pig and the forest’s pig are the same animal seen in two relationships. In the chant the digging is held inside cultivation, inside the loʻi, inside a genealogy with obligations. In the forest it has no such place, and the same rooting that once heaped up taro land now undoes a forest. Read alongside the birds lost from Wā 3, this wā asks what happens to a relative when the relationship that held it is broken.</p>
+  <p>The pig is not native to Hawaiʻi. It arrived with the voyaging ancestors of Kānaka Maoli, carried across thousands of kilometres of ocean together with dogs, chickens and the plants people needed to live. Ancient DNA has traced the pigs of the Pacific back through Island Southeast Asia; a large study led by Greger Larson in 2007 showed that the pigs carried into Oceania belong to a distinctive lineage that travelled with the expansion of people through the islands (<src ref="larson-2007">Larson et al. 2007</src>). The pig of this wā is, in that sense, a voyager. Its arrival is bound to the arrival of the people who would compose this chant.</p>
+  <p>The pig of today’s Hawaiian forests is a harder story. Feral pigs, descended from both Polynesian pigs and the larger European pigs introduced after 1778, are now among the most destructive animals in the native forest. Their rooting tears up the forest floor and the plants that grow there, spreads the seeds of invasive species, and leaves wallows where mosquitoes breed; a review by Sérgio Nogueira-Filho and colleagues in 2009 gathered the evidence for these effects across the islands (<src ref="nogueira-filho-2009">Nogueira-Filho et al. 2009</src>). The mosquitoes carry the avian malaria that has pushed many native forest birds, the relatives named in the third wā, toward extinction.</p>
+  <p>The chant’s pig and the forest’s pig are the same animal held in two different relationships. In the Kumulipo the digging is held inside cultivation, inside the <em>loʻi</em>, inside a genealogy of rank and obligation, and its result is a land increased tenfold. In the forest it has no such place, and the same rooting that once heaped up taro land now undoes a forest that evolved for millions of years without any digging animal at all. The difference is not in the pig. It is in whether the relationship that held it is still intact. That may be one of the most direct lessons the Kumulipo offers to the present: a powerful relative is a blessing inside right relationship and a danger outside it.</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
   <h4>The many kinds</h4>
-  <p>Then the night gives birth, and the chant names twenty-eight kinds in a single rush, each with a phrase about its nature (<src ref="beckwith-1951" at="lines 501–529">lines 501–529</src>). The first are named by their heads, <em>poʻo</em>: peaked, flat, angular, round, dark. Then by role and temperament: workers, favourites, messengers, war leaders, high chiefs; the timid, the stingy, the lazy, the stalwart, the home lovers, the stragglers.</p>
-  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 511, 518, 524, 527–528">
-Hanau ka Lawalawa, he lawalawa kela
-Hanau ke Kenakena, he kenakena ia
-Hanau ka Eweewe, he eweewe kona
-Hanau ka Pukaua, he kaua hope kona
-Hanau ka Meheʻula, he ʻulaʻula ia
-  </chant>
-  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 511, 518, 524, 527–528">
-Born were the working class, they were workers
-Born were the messengers, they were sent here and there
-Born were the family men, they were home lovers
-Born were the war leaders, men followed after them
-Born were the high chiefs, they were ruddy
-  </primary-source>
-  <p>The pattern of each line is the same: a name is born, and then the name is explained by doubling it, <em>he lawalawa kela</em>, <em>he eweewe kona</em>. The list reads like a survey of a whole society, its ranks and its characters, before any single human ancestor has been named. It is as if the chant must first make room for every kind of person before it can begin the human genealogy.</p>
+  <kumu-passage wa="5" lines="500-511" title="Born were the peaked-heads…"></kumu-passage>
+  <p>Then the night gives birth, and the chant names twenty-eight kinds in a single rush. The first are named by their heads, <em>poʻo</em>: the peaked-heads, the flat-heads, the angular-heads, the round-heads, the dark-heads. Then by roles and temperaments. Every line follows the same form: a name is born, and then the name is explained by doubling it, <em>he lawalawa kela</em>, they were workers; <em>he hilahila kona</em>, bashful were they; <em>he eweewe kona</em>, they were home lovers.</p>
+  <kumu-passage wa="5" lines="518-529" title="…the messengers, the war leaders, the high chiefs"></kumu-passage>
+  <p>Read as a whole, the list is a survey of a society: its labourers and favourites, its messengers and war leaders, its high chiefs, its timid and its stalwart, its stingy and its generous, its home lovers and its stragglers. It is placed here, before Laʻilaʻi and Kiʻi are born in the eighth wā, before any single human ancestor has a name. It is as if the genealogy must first make room for every kind of person, every body and every temperament and every role, before it can begin to trace any one line through them.</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
   <h4>Reading a 1951 translation</h4>
-  <p>This is the wā where Beckwith’s English most needs care. Several of her renderings carry the assumptions of her own time: she gives <em>“the slave class”</em> for <em>Hulu</em> (line 513), <em>“the mixed breeds, they had no fixed line of descent”</em> for <em>Huelo-maewa</em> (line 525), and <em>“the fair-haired, they were strangers”</em> for <em>Poʻohaole</em> (line 505). These are her readings of short, doubled Hawaiian names, some marked with her own question marks elsewhere in the list. They are quoted here in the full chant because they are what her edition says, and because a reader deserves to see them.</p>
-  <p>They should not be taken as the last word on what the Hawaiian lines mean. The names are built from words that carry many senses, and Hawaiian scholars have read this passage in their own ways. This is one of the places where Queen Liliʻuokalani’s translation (<src ref="liliuokalani-1897">Liliʻuokalani, 1897</src>) and Hawaiian scholarship (<src ref="johnson-1981">Johnson, 1981</src>) most need to be read beside Beckwith before anything firm is said. Neither has yet been read for this page.</p>
+  <p>This is the passage where Beckwith’s English most needs care. Several of her renderings carry the assumptions of her own time. For <em>Poʻohaole</em> she gives <em>“the fair-haired, they were strangers”</em> (line 505); for <em>Hulu</em>, <em>“the slave class, and wild was their nature”</em> (line 513); for <em>Huelo-maewa</em>, <em>“the mixed breeds, they had no fixed line of descent”</em> (line 525). These are one scholar’s readings of short, doubled Hawaiian names, and she marks her own uncertainty elsewhere in the same list. They remain visible in the full chant, because they are what her edition says and a reader deserves to see them.</p>
+  <p>They are not the last word on what these lines mean. The names are built from words that carry many senses, and the passage has been read in other ways by Hawaiian scholars. This is one of the places where Queen Liliʻuokalani’s translation (<src ref="liliuokalani-1897">Liliʻuokalani 1897</src>) and Rubellite Kawena Johnson’s study of the chant (<src ref="johnson-1981">Johnson 1981</src>) most need to be read beside Beckwith before anything firm is said. Neither has yet been read for this platform, and so neither is quoted.</p>
 </section>
 
 <section class="kumu-section kumu-reveal">
   <h4>The gourd of desire</h4>
-  <chant lang="ʻŌlelo Hawaiʻi" title="Lines 531–538">
-Laha ai kama o Loʻiloa
-O ululoa ka ʻaina o Mohala
-E kuʻu mai ana i ka ipu makemake
-O makemake kini peleleu
-O mele ke amo a Oma kini
-A pili ka hanauna a Kapokanokano
-I ka po nei la--
-Po—no
-  </chant>
-  <primary-source cite="Martha Warren Beckwith, translation, The Kumulipo (1951), lines 531–538">
-The children of Loʻiloa multiplied
-The virgin land sprang into bloom
-The gourd of desire was loosened
-With desire to extend the family line
-To carry on the fruit of Oma’s descendants,
-The generations from the Night-digger
-In that period of the past
-Still it is night
-  </primary-source>
-  <p>The wā closes on increase: children multiply, the land blooms, and <em>“the gourd of desire was loosened, with desire to extend the family line.”</em> The language of genealogy is now the language of human longing. The digging of the pig, the blooming of the land and the desire for descendants are one movement. And still it is night.</p>
+  <kumu-passage wa="5" lines="530-538" title="With desire to extend the family line"></kumu-passage>
+  <p>The wā closes on increase. The children of Loʻiloa multiply; the virgin land springs into bloom; <em>“E kuʻu mai ana i ka ipu makemake,”</em> the gourd of desire is loosened, <em>“with desire to extend the family line,”</em> to carry on the fruit of Oma’s descendants, the generations from the Night-digger. The language of genealogy has become the language of human longing. The digging of the pig, the blooming of the land and the desire for descendants are one movement.</p>
+  <p>And still it is night, <em>“Po—no,”</em> for the fifth time. But the night is no longer what it was. The next two wā will give the parent nights new names, the night falling away and the night creeping away, as the darkness begins to leave.</p>
+  <p>The Night-digger leads into <a href="#km-wa-06">Wā ʻEono</a>, where the rats take their little tolls from the harvest. Before it is <a href="#km-wa-04">Wā ʻEhā</a>, the sea creeping onto the land.</p>
 </section>
 
-<section class="kumu-section kumu-reveal">
-  <h4>Where this leads</h4>
-  <p>Before this wā is <a href="#km-wa-04">Wā 4</a>, the sea creeping onto the land. After it, in <a href="#km-wa-06">Wā 6</a>, the rats are born, another companion of people. For the whole chant, return to <a href="#km-kumulipo">the Kumulipo</a>.</p>
-  <p class="cv-source-note">Hawaiian text and English from <src ref="beckwith-1951" at="lines 481–538">Beckwith’s 1951 edition</src>, read through David Stampe’s interlinear. Beckwith’s English is hers, and is labelled as hers, including where it reflects the views of her time.</p>
-</section>
-
-<reflect title="Questions to sit with">
-In the chant the pig’s digging increases the land tenfold; in today’s forests the same digging destroys. What holds a powerful relative in right relationship, and what happens when that is lost?
-The chant names twenty-eight kinds of people, by body, role and temperament, before naming any single ancestor. What does it mean that a genealogy makes room for every kind?
-Beckwith’s 1951 English carries the assumptions of her time. How do you read an old translation honestly, neither discarding it nor letting it have the last word?
-</reflect>
+<kumu-connections>{"concepts":[
+ {"kind":"hawaiian","name":"Kapokanokano, the Night-digger","passage":"481-490","note":"The pig named for its work before its body.","refs":["beckwith-1951"]},
+ {"kind":"hawaiian","name":"Tenfold the land: digging as cultivation","passage":"491-499","note":"The loʻi of Loʻiloa; the pig of chief blood.","refs":["beckwith-1951"],"links":["km-malamaina"]},
+ {"kind":"history","name":"The pig as voyager","note":"Ancient DNA traces Pacific pigs through Island Southeast Asia.","refs":["larson-2007"],"links":["km-wa-06","km-wa-07"]},
+ {"kind":"ecology","name":"The feral pig and the native forest","note":"Rooting, invasive seeds, mosquito wallows and avian malaria.","refs":["nogueira-filho-2009","vanriper-1986"],"links":["km-wa-03"]},
+ {"kind":"hawaiian","name":"Twenty-eight kinds of people","passage":"500-529","refs":["beckwith-1951"],"links":["km-wa-08"]},
+ {"kind":"history","name":"Reading a 1951 translation","passage":"500-529","note":"Beckwith's renderings of lines 505, 513 and 525, and the readings still needed.","refs":["liliuokalani-1897","johnson-1981"]}
+]}</kumu-connections>
 `
             },
             {
