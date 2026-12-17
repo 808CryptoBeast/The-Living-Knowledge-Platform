@@ -482,3 +482,13 @@ body[data-theme="light"] .cv-thread { background: rgba(255, 255, 255, .9); color
 .kumu-glance a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(240, 201, 106, .35); }
 .kumu-glance a:hover, .kumu-glance a:focus-visible { border-bottom-color: #f0c96a; }
 .kumu-glance__lines { margin-left: .5rem; font-size: .8rem; letter-spacing: .04em; opacity: .65; }
+
+/* Research notes: evidence and sourcing, kept out of the reading flow */
+.kumu-research { margin: 2.5rem 0 1.5rem; border-top: 1px solid rgba(255, 255, 255, .08); padding-top: 1rem; }
+.kumu-research > summary { cursor: pointer; list-style: none; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; opacity: .6; }
+.kumu-research > summary::-webkit-details-marker { display: none; }
+.kumu-research > summary::before { content: '+'; display: inline-block; width: 1.1rem; color: #f0c96a; }
+.kumu-research[open] > summary::before { content: '-'; }
+.kumu-research > summary:hover, .kumu-research > summary:focus-visible { opacity: .9; }
+.kumu-research__body { margin-top: .9rem; font-size: .9rem; line-height: 1.65; opacity: .85; }
+.kumu-research__body p { margin: 0 0 .8rem; }
