@@ -2073,72 +2073,109 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             {
               id:       'km-wa-10',
               num:      'KM·W10',
-              title:    'Wā 10 — Wā o nā Kūpuna Akua: Ancestral Divine Genealogies',
-              readTime: '7 min',
+              title:    'Wā ʻUmi — The Elder and the Younger Line',
+              readTime: '20 min',
               image:    'assets/images/kumulipo/wa-10.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 10 — The Era of Divine Ancestral Genealogies',
-                heroSubtitle: 'Wā o nā Kūpuna Akua · Sacred Lineal Ordering',
-                heroLead: 'Wā 10 names sacred ancestral lines, making cosmic order legible through genealogy.',
-                lines: KUMULIPO_WA_10_LINES,
-                lineTranslations: KUMULIPO_WA_10_TRANSLATIONS,
-                startLine: 673,
-                endLine: 707,
-                emergence: 'Divine ancestral relationships are articulated with greater structure and sequence.',
-                relationships: 'This wā links cosmos, ancestry, naming, and sacred continuity in one framework.',
-                structureRole: 'Wā 10 introduces explicit genealogical architecture that shapes later human and chiefly lines.',
-                deeper: 'Wā 10 shows that knowledge is relational placement. To name is to situate within sacred continuity. The Kumulipo therefore preserves cosmology through genealogy, and genealogy through disciplined memory.',
-                parallels: [
-                  {
-                    title: 'Systems Mapping',
-                    body: 'This reflects modern systems mapping where meaning and function arise from relational position.'
-                  },
-                  {
-                    title: 'Pattern Languages',
-                    body: 'This resembles structured pattern languages that encode complex order through linked naming.'
-                  },
-                  {
-                    title: 'Consciousness and Memory',
-                    body: 'As a metaphor, this can be placed beside consciousness studies that emphasize memory and relation as world-making processes.'
-                  }
-                ],
-                whyNow: 'Wā 10 matters today because cultural memory and naming practices remain crucial for identity, continuity, and respectful stewardship.'
-              })
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā ʻUmi · Lines 673–707</p>
+  <h2 class="kumu-hero__title">Wā ʻUmi — The Elder and the Younger Line</h2>
+  <p class="kumu-hero__subtitle">Laʻilaʻi, Kiʻi and Kāne, and the quarrel that decided rank</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <p class="lead">With the tenth wā the Kumulipo becomes the genealogy of a chiefly house, and the first thing it records is a dispute. Laʻilaʻi has children with Kiʻi and with Kāne. There is whispering and sulking. Kāne falls silent, then grows jealous, suspects a secret union, and is driven off with stones. And out of the quarrel comes a ruling that would matter for every generation after: the children of the elder line will be lords, and the line runs first through Laʻilaʻi and first through Kiʻi. A human ancestor, not a god, stands at the head of the senior line.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The wall and the post</h4>
+  <kumu-passage wa="10" lines="673-681" title="Come hither, Laʻilaʻi"></kumu-passage>
+  <p>The wā opens on an image Beckwith marks as uncertain: <em>“O mai la, o Laʻilaʻi ka paia,”</em> come hither, Laʻilaʻi, the wall; <em>“O Kane a Kapokinikini ka pou, o Kiʻi ka mahu,”</em> Kāne of Kapokinikini the post, Kiʻi the quiet one. Whatever the lines mean exactly, they place three figures in the frame of a house: a wall, a post, and one who is still. Then the children: Laʻiʻoloʻolo, Kamahaʻina the first-born, Kamamule, Kamakalua the second child, a girl; and then, again, <em>Poʻele-i</em>, Midnight, <em>Poʻele-a</em>, First-light, and <em>Wehi-wela-wehi-loa</em>, opening to the heat, opening wide. The names of waking from the eighth wā return, now as the children of a household.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Whispering, sulking, silence</h4>
+  <kumu-passage wa="10" lines="682-696" title="Kāne kept silence, refused to speak"></kumu-passage>
+  <p><em>“Hoʻi hou Laʻilaʻi noho ia Kane,”</em> Laʻilaʻi returned and lived with Kāne, and three children are born: Haʻi, Haliʻa, and Hakea, Fair-haired. Then the chant does something it has not done before. It records a mood, and it does it in sound. <em>“Hanau ka muki, muka, mukekeke,”</em> there was whispering, lip-smacking and clucking; <em>mulea, kukuku, kunenewa</em>, smacking, tut-tutting, head-shaking; <em>moku, monu, mumule ana</em>, sulking, sullenness, silence. The words click and murmur like the gossip they describe.</p>
+  <p><em>“Mumule wale ana Kane i ka mule,”</em> Kāne kept silence, refused to speak. He is sullen, angry, resentful. Lines 692 and 693 are obscure, and Beckwith marks them with a question; they seem to speak of a hidden father. What is clear is the choice that follows: <em>“Hoʻole ka lani iaia muli wale,”</em> the chiefess refused him the youngest, and gave the sacred <em>ʻape</em> to Kiʻi; and she slept with Kiʻi.</p>
+  <p>This is the first time the Kumulipo tells a story with feeling in it, rather than a sequence of births. It is worth noticing what that story is about. Not the creation of the world, not a battle between gods, but jealousy in a household over who fathered which child, and therefore over who comes first. In a genealogy whose purpose was to establish the rank of a chief, this is the question that matters most.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The children of the elder would be lord</h4>
+  <kumu-passage wa="10" lines="697-707" title="First through Laʻilaʻi, first through Kiʻi"></kumu-passage>
+  <p>Kāne suspects the first-born, suspects Kiʻi and Laʻilaʻi of a secret union. They pelt him with stones. A spear is hurled; he shouts aloud: <em>“O kaʻu hoʻailona ia, ka ka muli,”</em> this is fallen to my lot, for the younger line. And the ruling follows: <em>“O ka ewe o kana muli i muli ai,”</em> his descendants would belong to the younger line; <em>“Haku ai kama hanau mua,”</em> the children of the elder would be lord; <em>“Imua ia Laʻilaʻi, imua ia Kiʻi,”</em> first through Laʻilaʻi, first through Kiʻi.</p>
+  <p>Hawaiian has distinct words for this relationship: the <em>kaikuaʻana</em>, the elder sibling or the senior line, and the <em>kaikaina</em>, the younger. Rank, inheritance and the right to lead followed seniority of descent, and a chief’s genealogy was the proof of where they stood. The tenth wā gives that order its origin. Kāne, a god, is placed in the younger line. Kiʻi and Laʻilaʻi, the human ancestors, are placed first. The chiefs who trace descent from them stand in the senior line, ahead even of the descendants of a god.</p>
+  <p>Polynesian societies across the Pacific shared this concern with seniority, and scholars who reconstruct ancestral Polynesian social life from shared vocabulary and archaeology, such as Patrick Kirch and Roger Green, treat it as part of an inheritance older than any single island (<src ref="kirch-green-2001">Kirch &amp; Green 2001</src>). The Kumulipo’s version is its own. It does not simply assert that the elder line rules. It tells how the order was decided, through jealousy and stones and a shouted claim, and so it admits that rank has a history, and that the history was contested.</p>
+  <p><em>“Ka laua kama hanau lani la,”</em> the child of the two, born in the heavens. <em>“Puka—,”</em> came forth. The wā closes not on night or day but on emergence, and from here the names begin to pour out.</p>
+  <p>The senior line leads into <a href="#km-wa-11">Wā ʻUmikūmākahi</a>, the longest wā, hundreds of names in descent. Before it is <a href="#km-wa-09">Wā ʻEiwa</a>, Laʻilaʻi between earth and heaven.</p>
+</section>
+
+<kumu-connections>{"concepts":[
+ {"kind":"hawaiian","name":"Sound as mood: muki, muka, mukekeke","passage":"686-691","refs":["beckwith-1951"]},
+ {"kind":"tradition","name":"Kaikuaʻana and kaikaina: the elder and younger line","passage":"697-707","note":"Kāne placed in the younger line; first through Laʻilaʻi and Kiʻi.","refs":["beckwith-1951","kirch-green-2001"],"links":["km-wa-11","km-wa-12"]},
+ {"kind":"history","name":"Rank that has a history","note":"The chant tells how the order of seniority was contested and decided.","refs":["beckwith-1951"],"links":["km-wa-08","km-wa-09"]}
+]}</kumu-connections>
+`
             },
             {
               id:       'km-wa-11',
               num:      'KM·W11',
-              title:    'Wā 11 — Wā o nā Hanauna Kiʻekiʻe: High Genealogical Lines',
-              readTime: '7 min',
+              title:    'Wā ʻUmikūmākahi — Eight Hundred Pairs',
+              readTime: '20 min',
               image:    'assets/images/kumulipo/wa-11.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 11 — The Era of High Genealogical Lines',
-                heroSubtitle: 'Wā o nā Hanauna Kiʻekiʻe · Layered Lineage Structure',
-                heroLead: 'Wā 11 intensifies lineal ordering and inherited placement within sacred continuity.',
-                lines: KUMULIPO_WA_11_LINES,
-                lineTranslations: KUMULIPO_WA_11_TRANSLATIONS,
-                startLine: 708,
-                endLine: 1545,
-                emergence: 'Higher genealogical lines and layered ancestral sequencing are clarified.',
-                relationships: 'This wā links rank with obligation, showing lineal position as ethical responsibility.',
-                structureRole: 'Wā 11 refines the social-cosmic architecture that informs later chiefly and human duties.',
-                deeper: 'Wā 11 resists status-only readings of lineage. In Kumulipo logic, elevated position means increased kuleana. Leadership and memory are inseparable; authority is accountable to genealogy, land, and future generations.',
-                parallels: [
-                  {
-                    title: 'Nested Systems',
-                    body: 'This can be compared to nested systems where levels of organization carry differentiated function and responsibility.'
-                  },
-                  {
-                    title: 'Governance Theory',
-                    body: 'This parallels contemporary stewardship models that tie legitimacy to accountability and continuity.'
-                  },
-                  {
-                    title: 'Complex Social Fields',
-                    body: 'This resembles relational field models where identity and duty emerge through networked placement.'
-                  }
-                ],
-                whyNow: 'Wā 11 matters today because it reframes leadership away from extraction and toward intergenerational accountability.'
-              })
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā ʻUmikūmākahi · Lines 708–1545</p>
+  <h2 class="kumu-hero__title">Wā ʻUmikūmākahi — Eight Hundred Pairs</h2>
+  <p class="kumu-hero__subtitle">The longest wā: a genealogy held in memory, and the flood that ends it</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <p class="lead">The eleventh wā is longer than the first ten together. After a short opening about Laʻilaʻi and her children, it becomes a single list: some eight hundred lines, each holding a husband’s name and a wife’s, generation after generation. Beckwith gives almost no English for them. Then, at the very end, the sea rises, the earth shakes, Wākea is named for the first time, and the whole multitude is lost in the passing night. This writing does not walk through every pair. The full list is in the chant view. What follows looks at how such a list is built, why it was kept, and what happens when it ends.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>She came bending down over Kiʻi</h4>
+  <kumu-passage wa="11" lines="708-718" title="The earth swarmed with her offspring"></kumu-passage>
+  <p>The wā begins with Laʻilaʻi once more, as a woman living among chiefs, <em>“a piʻo lani no,”</em> which Beckwith renders as married to her brother. <em>Piʻo</em> is the arch, the bending of a rainbow back to the ground it rose from, and in Hawaiian it named the highest rank of chiefly marriage, a union within the same senior line. <em>“Noho no iluna a iho piʻo ia Kiʻi,”</em> she lived above and came bending down over Kiʻi; <em>“Weli ai ka honua i na keiki,”</em> the earth swarmed with her offspring.</p>
+  <p>Kamahaʻina the first-born, Kamamule the younger, Kamamainau the middle, Kamakulua the little one; Kamahaʻina lives as husband to Haliʻa; and then <em>“Hanau o Loaʻa ke kane,”</em> born was Loaʻa, the husband. From line 718 the form changes and does not change back for eight hundred lines: <em>Loaʻa ke kane — Nakelea ka wahine</em>, Loaʻa the man, Nakelea the woman. After that, only the names remain, joined by a dash.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>How a list of names is built</h4>
+  <p>A list of eight hundred pairs sounds like something no one could hold in mind. Read closely, it turns out not to be a flat list at all. The names come in families, and the families have patterns that a chanter could follow.</p>
+  <kumu-passage wa="11" lines="741-750" title="Pulu, Puluka, Pulukene…"></kumu-passage>
+  <p>Some runs are built on a shared stem. Here the husbands are <em>Pulu, Puluka, Pulukene, Pulumakau, Pulukea</em>, and the wives <em>Lepea, Lelepe, Lelekau, Lelemau</em>: one root, varied line by line, so that each name leads to the next.</p>
+  <kumu-passage wa="11" lines="1089-1112" title="Akahi, palua, puʻukolu…"></kumu-passage>
+  <p>Other runs count. In lines 1089 to 1093 the husbands are <em>Akahi</em>-, <em>Palua</em>-, <em>Puʻukolu</em>-, <em>Puʻuhā</em>-, <em>Puʻulima</em>-, one, two, three, four, five, each followed by the same ending. Lines 1094 to 1098 count again, <em>Akahi, Palua, Paukolu, Puʻuhā, Pulima</em>; lines 1104 to 1108 count a third time, <em>Panakahi-, Panalua-, Panakolu-, Panahā-, Lewelima-</em>. And in each of the longer series, the sixth to ninth places are filled by the same four elements, <em>-akae-, -mauli-, -koʻiele-, -kuaiwa-</em>, in the same order. Whether these four were themselves counting words is not something this platform has confirmed; what is plain is that they work as a fixed sequence the chanter could rely on.</p>
+  <p>Psychologists who study long oral traditions, such as ballads, epics and counting-out rhymes, have described how rhythm, sound, repetition and fixed structure work together to make very long texts memorable, each cue narrowing what can come next (<src ref="rubin-1995">Rubin 1995</src>). The eleventh wā shows those tools at work in Hawaiian form: names paired by gender, built on shared stems, counted in series, ending in shared suffixes. It is a genealogy, and it is also an instrument for remembering one.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Why keep eight hundred names</h4>
+  <p>The Kumulipo was composed for a chief, and its genealogy is the proof of that chief’s place. A line that reached back through hundreds of generations to Laʻilaʻi and Kiʻi, and through them to the first night, was a line no rival could easily match. The eleventh wā is where that depth is built. Its length is not padding. It is the measure of how far back the line could be followed, and the chanter who could recite it without faltering was demonstrating, aloud and in public, that the line was unbroken.</p>
+  <p>That gives the list a different kind of meaning from the earlier wā. The first wā asked to be read slowly, line by line. The eleventh asks to be heard as a whole, the way one hears the length of a voyage in the number of days it took. Each pair is a generation; each generation is a marriage; the unbroken run of marriages is the claim. Most of the names may never have belonged to remembered individuals with their own stories. Their work is to fill the distance between the age of the first people and the age of chiefs.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The sea rises</h4>
+  <kumu-passage wa="11" lines="1529-1545" title="The sea rages, rises over the beach"></kumu-passage>
+  <p>The last pair, Loʻipo and Kilika, gives birth, and the list breaks open. <em>“Hanau ka ʻino, hanau ke au,”</em> born was rough weather, born the current; the booming of the sea, the breaking of foam; the roaring, advancing and receding of waves, the rumbling sound, <em>ka honua naueue</em>, the earthquake. <em>“Hoʻiloli ke kai, piʻi ka mauna,”</em> the sea rages and, in the Hawaiian, rises to the mountain; Beckwith softens it to <em>“rises over the beach.”</em> It rises silently to the inhabited places, rises gradually up over the land. Beckwith gives no English for lines 1537 and 1538 and prints only dots.</p>
+  <p>A great wave that follows an earthquake and climbs toward the mountain is something the islands know. The Hawaiian Ridge has repeatedly shed enormous parts of its volcanoes into the sea; in 1989 James Moore, David Clague and Robin Holcomb mapped giant submarine landslides on its flanks, some among the largest on Earth (<src ref="moore-1989">Moore et al. 1989</src>). Such collapses, like large earthquakes, can drive waves far up a coast. The Kumulipo does not describe a particular event, and it would be wrong to make it into a geological record. But the chant’s sequence, earthquake, booming sea, a wave that rises silently toward the houses and the mountain, is the sequence of a tsunami, told by people who lived on islands that knew them.</p>
+  <p>In the middle of the flood the chant names a new figure: <em>“Hanau o Poelua i ke alo o Wakea,”</em> born is Second-night on the lineage of Wākea. It is the first time Wākea appears in the Kumulipo. The stormy night is born, the night of plenty, the cock on the back of Wākea. Then the ending: the line of Kupolo-liʻili-aliʻi-mua-o-loʻipo, the first chief of the dim past, is ended. He was named long before, in the eighth wā, as the younger child at the first dawn (line 619); now his line closes; dead is the current sweeping in from the navel of the earth, a warrior wave. <em>“Hua na lau la nalo, nalo i ka po liolio,”</em> many who came vanished, lost in the passing night.</p>
+  <p>Eight hundred generations end in a flood, and out of it the chant brings Wākea, whose line leads to Hāloa and to people as Hawaiians know them. The flood is a boundary between one age of the genealogy and the next.</p>
+  <p>The flood leads into <a href="#km-wa-12">Wā ʻUmikūmālua</a>, Wākea, Papa and the birth of Hāloa. Before it is <a href="#km-wa-10">Wā ʻUmi</a>, the elder and the younger line.</p>
+</section>
+
+<kumu-connections>{"concepts":[
+ {"kind":"hawaiian","name":"Piʻo: the arch of the highest marriage","passage":"708-718","refs":["beckwith-1951"],"links":["km-wa-10"]},
+ {"kind":"philosophy","name":"An instrument for remembering","passage":"1089-1112","note":"Shared stems, counted series and fixed endings as aids to memory.","refs":["rubin-1995"]},
+ {"kind":"tradition","name":"Depth of descent as proof of rank","refs":["beckwith-1951"],"links":["km-wa-10","km-wa-12"]},
+ {"kind":"ecology","name":"Earthquake, wave, and the Hawaiian Ridge","passage":"1530-1538","note":"Giant submarine landslides; the sequence of a tsunami.","refs":["moore-1989"]},
+ {"kind":"tradition","name":"Wākea first named","passage":"1539-1545","refs":["beckwith-1951"],"links":["km-wa-12","km-wa-13"]}
+]}</kumu-connections>
+`
             },
             {
               id:       'km-wa-12',

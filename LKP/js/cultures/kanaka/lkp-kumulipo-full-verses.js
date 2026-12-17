@@ -7,8 +7,9 @@
  * Checked against the Beckwith/Stampe text (Dec 2026): English appears only where Beckwith gives it.
  * Most genealogical name lines (roughly 717-2088) have no English in her edition and are left empty;
  * generated filler such as "Genealogical pairing: ..." was removed, and English that had been pasted
- * into Hawaiian lines was taken out. Known open issue: numbering around lines 741-749 and 1110
- * does not yet match the PDF.
+ * into Hawaiian lines was taken out. Line numbers here run in sequence. The edition itself misprints
+ * a few numbers: lines 746-749 are printed as 0741-0744, and line 1114 as 1110; the text of those
+ * lines matches the edition, only the printed numbers differ.
  */
 (function () {
   'use strict';
