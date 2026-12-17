@@ -2180,72 +2180,127 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             {
               id:       'km-wa-12',
               num:      'KM·W12',
-              title:    'Wā 12 — Wā o nā Pili Aliʻi: Chiefly Relational Lines',
-              readTime: '7 min',
+              title:    'Wā ʻUmikūmālua — Toward Wākea and Papa',
+              readTime: '20 min',
               image:    'assets/images/kumulipo/wa-12.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 12 — The Era of Chiefly Relational Lines',
-                heroSubtitle: 'Wā o nā Pili Aliʻi · Governance Through Genealogy',
-                heroLead: 'Wā 12 ties chiefly lines directly to ancestral source, centering authority as relational kuleana.',
-                lines: KUMULIPO_WA_12_LINES,
-                lineTranslations: KUMULIPO_WA_12_TRANSLATIONS,
-                startLine: 1546,
-                endLine: 1734,
-                emergence: 'Chiefly relational lines and governance obligations rooted in genealogy.',
-                relationships: 'This wā binds leadership to sacred continuity, land relationship, and social responsibility.',
-                structureRole: 'Wā 12 translates genealogical architecture into political and ethical practice.',
-                deeper: 'Wā 12 teaches that governance is never separate from ancestry. The Kumulipo frames political order as a sacred trust: to lead is to maintain balance among people, place, and genealogy.',
-                parallels: [
-                  {
-                    title: 'Stewardship Governance',
-                    body: 'This can be compared to modern stewardship-based governance models over extractive command structures.'
-                  },
-                  {
-                    title: 'Relational Ethics',
-                    body: 'This parallels ethics frameworks where duty arises from relationship, not individual assertion alone.'
-                  },
-                  {
-                    title: 'Systems Responsibility',
-                    body: 'This resembles systems governance ideas in which decision-makers are accountable to whole-network outcomes.'
-                  }
-                ],
-                whyNow: 'Wā 12 matters today because sustainable governance depends on relational legitimacy, cultural memory, and responsibility to land and community.'
-              })
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā ʻUmikūmālua · Lines 1546–1734</p>
+  <h2 class="kumu-hero__title">Wā ʻUmikūmālua — Toward Wākea and Papa</h2>
+  <p class="kumu-hero__subtitle">Mountain and ocean, upland and sea, and the birth of Hāloa</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <p class="lead">After the flood, the genealogy begins again. The twelfth wā is another long run of paired names, close to two hundred, and like the eleventh it gives almost no English. But its names are different. They are full of landscape: buds and hillocks, mountains, cliffs, uplands and seas. Husbands and wives are paired as opposites that complete each other. Near the end, Kāne and Kanaloa appear as twins, the counting returns with the names of Wākea and Papa hidden inside it, and the wā closes on one line that carries the whole weight of the genealogy: Wākea lived with Haumea, with Papa, with Haohokakalani, and Hāloa was born.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>From hillock to mountain</h4>
+  <kumu-passage wa="12" lines="1546-1562" title="Opuʻupuʻu the man, Laʻaniha the woman"></kumu-passage>
+  <p>The first husband is <em>Opuʻupuʻu</em>, and the eleven that follow share his stem: <em>Opuʻupe, Opuʻumauna, Opuʻuhaha</em>, through to <em>Opuʻukalalele</em>. An <em>opuʻu</em> is a bud, and the swelling of a hill. Then the stem changes to <em>Mauna</em>: <em>Maunanui</em>, great mountain; <em>Maunaneʻe</em>; <em>Maunapapapa</em>; <em>Maunahaʻahaʻa</em>, low mountain; <em>Maunahiolo</em>, the mountain falling away. And then <em>Puʻukahonua</em>, hill of the earth. The genealogy that the flood had ended begins again as a landscape rising out of the water: bud, swelling, mountain.</p>
+  <p>It would be easy to make too much of this; these are names of people in a genealogy, not a description of geology. But the order is suggestive. The eleventh wā ended with the sea rising to the mountain. The twelfth begins by naming mountains, as if the land were being called back up.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Mountain and ocean</h4>
+  <kumu-passage wa="12" lines="1574-1586" title="Kalolomauna and Kaloloamoana"></kumu-passage>
+  <p>In the middle of the wā a husband is named <em>Hawaiʻi</em> (line 1574), and around him the pairs begin to mirror each other. <em>Kalolomauna — Kaloloamoana</em>, of the mountain and of the ocean. <em>Punalauka — Punalakai</em>, the spring of the upland and the spring of the sea. <em>Piheʻeluna — Piheʻelalo</em>, above and below. <em>Palipali — Palimoe</em>, the steep cliff and the cliff lying down.</p>
+  <p>These are not random names. They are the great complementary pairs of Hawaiian thought, <em>uka</em> and <em>kai</em>, upland and sea; <em>luna</em> and <em>lalo</em>, above and below; <em>mauna</em> and <em>moana</em>, mountain and ocean. The same pairing ran through the first wā, where every creature of the sea was guarded by a plant of the land. Here it becomes marriage. Each couple is a whole made of two halves, and each generation is a joining of the two sides of the world.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>One name seeds the next</h4>
+  <kumu-passage wa="12" lines="1690-1696" title="Pahiolo, Lanipahiolo…"></kumu-passage>
+  <p>Late in the wā the list does something else that helps it hold together. In line 1690 the wife is <em>Pahiolo</em>; in line 1691 the husband is <em>Lanipahiolo</em>. His wife is <em>Mukumulani</em>; the next husband is <em>Hoʻomukulani</em>. His wife is <em>Newaʻa</em>; the next husband is <em>Hoʻonewa</em>. Then <em>Kuaʻaʻala</em> and <em>Lanukuʻaʻaʻala</em>; then <em>Pilimeha-e</em> and <em>Hoʻopilimeha-e</em>. Each mother’s name is carried into the name of the next generation’s father, and the chanter moving down the list hears the next name already sounding in the last one. It is a genealogy in which the generations are linked in sound as well as in descent.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Twins, and a count toward Wākea</h4>
+  <kumu-passage wa="12" lines="1710-1734" title="O Kāne he mau māhoe, o Kanaloa he mau māhoe"></kumu-passage>
+  <p>Near the end the pattern breaks. <em>“Hanau Paliku,”</em> Paliku is born, alone. Then <em>Ololo</em>, <em>Ololohonua</em>, and <em>Kumuhonua</em>, a name that means the foundation or source of the earth. And then a line unlike any other in the list: <em>“O Kane he mau mahoe, o Kanaloa he mau mahoe,”</em> Kāne a twin, Kanaloa a twin. The two akua who were born as siblings of the first people in the eighth wā appear again, deep in the genealogy, as twins.</p>
+  <p>Then the counting comes back, and this time it is shared between husband and wife. <em>Kahi</em>anahinakiʻiakea and <em>Lua</em>anahinakiʻipapa, one and two; <em>Kolu</em>- and <em>Haʻa</em>-, three and four; <em>Lima</em>- and <em>Ono</em>-, five and six; <em>Hiku</em>- and <em>Walu</em>-, seven and eight; <em>Iwa</em>- and <em>Lohanahana</em>-, nine and a closing name. The husbands’ names all end in <em>-kiʻiakea</em> and the wives’ in <em>-kiʻipapa</em>. Inside those endings are <em>akea</em>, the wide expanse, which echoes the name Wākea, and <em>papa</em>, the foundation, which is the name Papa. The genealogy is counting down toward them, couple by couple, before it names them.</p>
+  <p>And then it does: <em>“Wakea i noho ia Haumea, ia Papa, ia Haohokakalani, hanau o Haloa,”</em> Wākea lived with Haumea, with Papa, with Haohokakalani, and Hāloa was born. Beckwith gives no English for the line (<src ref="beckwith-1951">Beckwith 1951</src>), and the chant gives no more. One woman under three names, or three women; the line does not say. In the thirteenth wā Haumea will be recognised again and again under different names, which suggests that, for this chant, a single woman can be known by many. <em>“O Haloa—no,”</em> it is Hāloa.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Hāloa</h4>
+  <p>Here the Kumulipo only names Hāloa. It will return to him at the end of the next wā, in two lines that tell his story in the briefest form: <em>“Kanu ia Haloa ulu hahaloa,”</em> Hāloa was buried, and a long taro stalk grew (line 1811, in <a href="#km-wa-13">Wā ʻUmikūmākolu</a>). Other moʻolelo tell it more fully: a first child of Wākea’s line born without life and buried, from whose body grew the kalo, and a second child, also named Hāloa, from whom Hawaiian people descend. In that telling the kalo is the elder sibling and people the younger, and the elder feeds the younger while the younger cares for the elder. Those fuller moʻolelo have not yet been read for this platform from a named source, so they are given here only in outline.</p>
+  <p>What the Kumulipo itself does is set Hāloa at the end of a wā in which every couple joined upland and sea, mountain and ocean. After more than seventeen hundred lines, the genealogy arrives at a name that, for many Hawaiians, means the relationship between people and the land that feeds them. The tenth wā settled who is elder and who is younger. Here, at the close of the twelfth, the chant reaches the ancestor through whom that question becomes a question about land and food.</p>
+  <p>Hāloa leads into <a href="#km-wa-13">Wā ʻUmikūmākolu</a>, where Haumea is born again and again. Before it is <a href="#km-wa-11">Wā ʻUmikūmākahi</a>, the eight hundred pairs and the flood.</p>
+</section>
+
+<kumu-connections>{"concepts":[
+ {"kind":"hawaiian","name":"Opuʻu to Mauna: names that rise","passage":"1546-1562","refs":["beckwith-1951"],"links":["km-wa-11"]},
+ {"kind":"philosophy","name":"Uka and kai, luna and lalo: marriage as a whole of two halves","passage":"1574-1586","refs":["beckwith-1951"],"links":["km-wa-01"]},
+ {"kind":"philosophy","name":"Names linked in sound across generations","passage":"1690-1696","refs":["rubin-1995"],"links":["km-wa-11"]},
+ {"kind":"tradition","name":"Kāne and Kanaloa as twins","passage":"1714","refs":["beckwith-1951"],"links":["km-wa-08"]},
+ {"kind":"hawaiian","name":"Counting toward Ākea and Papa","passage":"1727-1731","refs":["beckwith-1951"]},
+ {"kind":"tradition","name":"Wākea, Haumea, Papa and Hāloa","passage":"1734","note":"The line that closes the wā; Hāloa and the kalo return at line 1811.","refs":["beckwith-1951"],"links":["km-wa-13","km-wa-15"]}
+]}</kumu-connections>
+`
             },
             {
               id:       'km-wa-13',
               num:      'KM·W13',
-              title:    'Wā 13 — Wā o ka Hānau Moʻokūʻauhau: Human Genealogical Emergence',
-              readTime: '7 min',
+              title:    'Wā ʻUmikūmākolu — Haumea of Many Forms',
+              readTime: '20 min',
               image:    'assets/images/kumulipo/wa-13.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 13 — The Era of Human Genealogical Emergence',
-                heroSubtitle: 'Wā o ka Hānau Moʻokūʻauhau · Humans Within Continuity',
-                heroLead: 'Wā 13 introduces human genealogical lines within the same sacred continuity as earlier life forms.',
-                lines: KUMULIPO_WA_13_LINES,
-                lineTranslations: KUMULIPO_WA_13_TRANSLATIONS,
-                startLine: 1735,
-                endLine: 1813,
-                emergence: 'Human lineages emerge as continuation, not interruption, of creation.',
-                relationships: 'This wā places humans in kinship with ocean, land, plants, animals, and ancestors.',
-                structureRole: 'Wā 13 marks the transition from cosmic and chiefly structures into human genealogical identity.',
-                deeper: 'Wā 13 is a corrective to human exceptionalism. The Kumulipo teaches personhood as relational belonging. Human identity inherits responsibility precisely because it is embedded in pre-existing ancestral and ecological networks.',
-                parallels: [
-                  {
-                    title: 'Evolution and Continuity',
-                    body: 'This resonates with modern understandings that humans emerge within broader biological continuity.'
-                  },
-                  {
-                    title: 'Ecological Identity',
-                    body: 'This can be compared to ecological identity frameworks where selfhood is constituted through relations.'
-                  },
-                  {
-                    title: 'Consciousness Studies',
-                    body: 'As a metaphor, this can be placed beside inquiries into consciousness as relationally situated, not isolated.'
-                  }
-                ],
-                whyNow: 'Wā 13 matters today because identity crises, ecological crises, and social fragmentation all call for kinship-based understandings of humanity.'
-              })
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā ʻUmikūmākolu · Lines 1735–1813</p>
+  <h2 class="kumu-hero__title">Wā ʻUmikūmākolu — Haumea of Many Forms</h2>
+  <p class="kumu-hero__subtitle">Papa who gives birth to islands, the first kapu, and the taro that grew from Hāloa</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <p class="lead">The thirteenth wā is short, and it is one of the densest in the chant. It begins with another run of paired names, many of them built on <em>papa</em>, the foundation. Then the pairs give way to a story. Haumea is born, and then born again under other names, and recognised each time: Haumea of mysterious forms, of eightfold forms, of thousands upon thousands of forms. Her children come from the brain. Papa appears as the one who gives birth to islands, lives with Wākea, and is deceived. Out of that deception come the kapu, the rules of the house and the food. And the wā ends where the last one began: Hāloa is buried, and a long taro stalk grows.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Layers of Papa</h4>
+  <kumu-passage wa="13" lines="1735-1754" title="Kapapaluna and Kapapailalo"></kumu-passage>
+  <p>The pairs at the opening are built on one word. <em>Kapapanuinuiauakea</em>; <em>Kapapaku — Kapapamoe</em>, the standing layer and the lying layer; <em>Kapapaluna — Kapapailalo</em>, the upper layer and the lower; <em>Kapapauli — Kapapapoha</em>. A <em>papa</em> is a flat stratum, a foundation, a layer of rock or reef. The list stacks one on another, upper and lower, standing and lying, the way the earth is laid down. And among them the far wave-riding of the seventh and eighth wā returns as a name, <em>Ka-pō-heʻenalu</em>, and then <em>Papaheʻenalu</em>. The genealogy is gathering the layers on which the next figures will stand.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Haumea was recognised, this was Haumea</h4>
+  <kumu-passage wa="13" lines="1760-1778" title="Haumea of mysterious forms"></kumu-passage>
+  <p>Four daughters are born, each living with a husband: Laumiha with Kū-the-lord-of-heaven, Kahaʻula with Kū-overturning-earth, Kahakauakoko with Kū-the-brown-haired-chief, and <em>“Hanau o Haumea he wahine, i noho ia Kanaloa-akua,”</em> Haumea, who lived with the god Kanaloa. Then more women are born, Hina-of-abundant-food-plants, Huhune, Haunuʻu, Haulani, and at the last of them the chant stops: <em>“Hanau o Hikapuanaiea he wahine, ike [i]a Haumea, o Haumea no ia,”</em> born was Hikapuanaiea, a woman; Haumea was recognised, this was Haumea.</p>
+  <p>The woman born under a new name turns out to be Haumea again. And the chant breaks into praise: <em>“O Haumea kino pahaʻohaʻo, o Haumea kino papawalu,”</em> Haumea of mysterious forms, Haumea of eightfold forms; of four-hundred-thousand-fold forms, of four-thousand-fold forms; <em>“I manomano i ka lehulehu o na kino,”</em> with thousands upon thousands of forms. <em>“Laha Haumea i na moʻopuna,”</em> Haumea spread through her grandchildren.</p>
+  <p>This is a different idea of a person from the one the genealogy has used so far. In the long lists each name was one generation. Haumea is not held by a single place in the line. She is born, and born again among her own descendants, recognised in a woman of a later generation, so that the genealogy loops back through her. The words used for her, <em>kino pahaʻohaʻo</em>, are the words the ninth wā used for Laʻilaʻi, the first woman (line 660). The chant does not say they are one. It describes them in the same terms, and it leaves the reader to notice.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Born from the brain</h4>
+  <kumu-passage wa="13" lines="1779-1791" title="Her children came out from the brain"></kumu-passage>
+  <p>Haumea’s children are not born in the ordinary way. <em>“Oia wahine hanau manawa i na keiki,”</em> this woman bore children through the <em>manawa</em>, the soft place on a newborn’s head; <em>“Hanau keiki puka ma ka lolo,”</em> her children came out from the brain. Laumiha, Kahaʻula, Kahakauakoko, the daughters named at the start of the story, are named again, each <em>hanau ma ka lolo</em>, born from the brain. The ninth wā already said this of the children of Kiʻi (line 649). It marks the descendants of these women as born of the head, the most sacred part of the body, and so as different in kind from the lines around them.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Papa who gives birth to islands</h4>
+  <kumu-passage wa="13" lines="1792-1801" title="Great-Papa-giving-birth-to-islands"></kumu-passage>
+  <p>Then three names in three lines: <em>Papa-huli-honua</em>, Papa who turns to the earth; <em>Papa-huli-lani</em>, Papa who turns to the heavens; <em>Papa-nui-hanau-moku</em>, great Papa who gives birth to islands. <em>“O Papa i noho ia Wakea,”</em> Papa lived with Wākea. The foundation layers that opened the wā have become a woman, and the woman gives birth to land.</p>
+  <p>Islands that are born one after another are what the Hawaiian chain is. The islands are the summits of volcanoes formed as the Pacific plate moves over a source of heat deep in the mantle; each island is carried away from the source as a new one forms behind it, so that the chain runs from old, worn islands in the northwest to young, active ones in the southeast. The line of islands and seamounts continues far beyond Hawaiʻi into the Emperor Seamounts, and the sharp bend between the two chains was dated by Warren Sharp and David Clague in 2006 to about fifty million years ago, recording a change in the plate’s motion (<src ref="sharp-clague-2006">Sharp &amp; Clague 2006</src>). The chant knows none of this, and it should not be read as if it did. But <em>hānau moku</em>, giving birth to islands, is an apt name for a process in which one source brings forth island after island, each a child of the same mother.</p>
+  <p>The story turns at once. <em>“Hanau inaina ke keʻu,”</em> born was jealousy, anger; <em>“Hoʻopunini ia Papa e Wakea,”</em> Papa was deceived by Wākea. Wākea orders the sun and the moon; he assigns the night to Kāne for the younger, and the night to Hilo for the first-born. The genealogy of the gods becomes the ordering of time.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Kapu, and the taro that grew</h4>
+  <kumu-passage wa="13" lines="1802-1813" title="Hāloa was buried, a long taro stalk grew"></kumu-passage>
+  <p>Out of the deception come the kapu. <em>“Kapu kipaepae ka hanuʻu,”</em> kapu the house platform, the place of sitting; kapu the house where Wākea lived; and then, in Beckwith’s English, a run of kapu on plants: the acrid <em>ʻape</em>, the bitter <em>ʻākia</em>, the narcotic <em>ʻauhuhu</em>, the <em>ʻuhaloa</em> for long life, the bitter part of the taro leaf, and <em>“ka haloa ku ma ka peʻa,”</em> the taro stalk that stood by the woman’s kapu house. The Kumulipo places the origin of these kapu here, in the house of Wākea and Papa, at the moment of a broken trust. The rules that ordered daily life begin, in the chant, as a response to a wrong.</p>
+  <p>And then: <em>“Kanu ia Haloa ulu hahaloa,”</em> Hāloa was buried, a long taro stalk grew; <em>“O ka lau o Haloa i ke ao la,”</em> the offspring of Hāloa into the day. The name that closed the twelfth wā is planted in the thirteenth. In two lines the chant tells what other moʻolelo tell at length: the kalo grows from the buried Hāloa, and the descendants of Hāloa come into the light. The elder sibling is the plant; the younger are the people. <em>“Pu—ka—,”</em> came forth.</p>
+  <p>The descendants of Hāloa lead into <a href="#km-wa-14">Wā ʻUmikūmāhā</a>. Before it is <a href="#km-wa-12">Wā ʻUmikūmālua</a>, the count toward Wākea and Papa.</p>
+</section>
+
+<kumu-connections>{"concepts":[
+ {"kind":"hawaiian","name":"Papa: layer, foundation, woman","passage":"1735-1754","refs":["beckwith-1951"],"links":["km-wa-12"]},
+ {"kind":"tradition","name":"Haumea recognised again and again","passage":"1760-1778","note":"Kino pahaʻohaʻo at lines 660 and 1772.","refs":["beckwith-1951"],"links":["km-wa-09","km-wa-15"]},
+ {"kind":"hawaiian","name":"Born from the brain","passage":"1779-1791","refs":["beckwith-1951"],"links":["km-wa-09"]},
+ {"kind":"ecology","name":"Hānau moku: islands born from one source","passage":"1792-1795","note":"The Hawaiian-Emperor chain and its bend.","refs":["sharp-clague-2006"]},
+ {"kind":"tradition","name":"The origin of kapu in the house of Wākea","passage":"1796-1810","refs":["beckwith-1951"]},
+ {"kind":"tradition","name":"Hāloa and the kalo","passage":"1810-1813","note":"The elder sibling as plant, the younger as people.","refs":["beckwith-1951"],"links":["km-wa-12"]}
+]}</kumu-connections>
+`
             },
             {
               id:       'km-wa-14',
