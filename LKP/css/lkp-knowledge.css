@@ -474,3 +474,11 @@ body[data-theme="light"] .cv-thread { background: rgba(255, 255, 255, .9); color
   .kumu-views__tabs button[aria-selected="true"]::after { left: 25%; right: 25%; bottom: .2rem; }
 }
 @media (prefers-reduced-motion: reduce) { .kumu-arc--compact .kumu-arc__wa a, .kumu-views__tabs button { transition: none; } }
+
+/* Sixteen wa at a glance */
+.kumu-glance { list-style: decimal-leading-zero; margin: 1.25rem 0 0; padding-left: 2.4rem; }
+.kumu-glance li { margin: 0 0 1rem; padding-left: .35rem; line-height: 1.55; }
+.kumu-glance li::marker { color: #f0c96a; font-size: .85rem; }
+.kumu-glance a { color: inherit; text-decoration: none; border-bottom: 1px solid rgba(240, 201, 106, .35); }
+.kumu-glance a:hover, .kumu-glance a:focus-visible { border-bottom-color: #f0c96a; }
+.kumu-glance__lines { margin-left: .5rem; font-size: .8rem; letter-spacing: .04em; opacity: .65; }
