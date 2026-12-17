@@ -2305,72 +2305,136 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             {
               id:       'km-wa-14',
               num:      'KM·W14',
-              title:    'Wā 14 — Wā o ka Hoʻonui Hanauna: Expansion of Descendant Lines',
-              readTime: '7 min',
+              title:    'Wā ʻUmikūmāhā — The Swinging Stars',
+              readTime: '20 min',
               image:    'assets/images/kumulipo/wa-14.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 14 — The Era of Expanding Descendant Lines',
-                heroSubtitle: 'Wā o ka Hoʻonui Hanauna · Widening Relational Communities',
-                heroLead: 'Wā 14 expands descendant lines into wider social worlds while maintaining genealogical continuity.',
-                lines: KUMULIPO_WA_14_LINES,
-                lineTranslations: KUMULIPO_WA_14_TRANSLATIONS,
-                startLine: 1814,
-                endLine: 1929,
-                emergence: 'Branching descendant relations and expanded peoplehood through continuity of lineage.',
-                relationships: 'This wā connects family, community, and ecology as one widening field of relation.',
-                structureRole: 'Wā 14 scales genealogy outward into social organization and collective identity.',
-                deeper: 'Wā 14 frames expansion as responsibility, not separation. Growth in descendants increases relational obligations to place, memory, and future life. The Kumulipo presents belonging as active practice across generations.',
-                parallels: [
-                  {
-                    title: 'Network Theory',
-                    body: 'This can be compared to branching network models where growth increases relational density and interdependence.'
-                  },
-                  {
-                    title: 'Complex Social Systems',
-                    body: 'This parallels complexity perspectives in which community resilience depends on connected lineage pathways.'
-                  },
-                  {
-                    title: 'Relational Fields',
-                    body: 'As a metaphor, this resembles relational field concepts where identity expands through patterned connection.'
-                  }
-                ],
-                whyNow: 'Wā 14 matters today because sustainable futures require renewed kinship, community memory, and intergenerational cooperation.'
-              })
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā ʻUmikūmāhā · Lines 1814–1929</p>
+  <h2 class="kumu-hero__title">Wā ʻUmikūmāhā — The Swinging Stars</h2>
+  <p class="kumu-hero__subtitle">Fixed stars, Hina who floated in the sea, and the cock on the ridgepole</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <p class="lead">The fourteenth wā begins as another list of couples and then lifts its eyes. Wākea is named again, a man of great bundles is born, and everything is gathered and set fast with Makaliʻi, the Pleiades. Then, for some fifty lines, the chant names the stars: <em>lewa</em>, it swings, this one; <em>lewa</em>, that one. After the stars comes Hina, found floating in the sea as a bailing gourd, from whose body come corals, eels, sea urchins and stone. The wā ends with a cock scratching Wākea’s back, flying to the ridgepole, and becoming lord, while heaven and earth shake.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Fixed fast with Makaliʻi</h4>
+  <kumu-passage wa="14" lines="1841-1850" title="Fixed are the stars suspended in the sky"></kumu-passage>
+  <p>After some twenty-seven pairs of names, the list opens into sentences again. Kupulanakehau lives with Kahiko-luamea, and a child is born: <em>“O Wakea no ia,”</em> this was Wākea. The ancestor whose name the twelfth wā counted toward and whose house the thirteenth filled with kapu is given his own parents here, as the genealogy circles back to place him. His youngest sibling is <em>“kanaka ʻopeʻope nui,”</em> a man of great bundles. And then: <em>“Huihui a kau io Makaliʻi, pa—ʻa,”</em> collected and placed with Makaliʻi, fixed fast; <em>“Paʻa na hoku kau i ka lewa,”</em> fixed are the stars suspended in the sky.</p>
+  <p>Makaliʻi is the Pleiades, and in the Hawaiian year its rising in the evening sky marked the season of Makahiki. The first line of the Kumulipo already named it: <em>“O ke au o Makaliʻi ka po,”</em> the time of the rise of the Pleiades (line 5). Near the end of the chant the same cluster returns, now as the fastening point of all the stars. The cosmos that began in the time of Makaliʻi is, in the fourteenth wā, held in place by it.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Lewa: a sky that moves</h4>
+  <kumu-passage wa="14" lines="1851-1888" title="There swings Kaʻawela…"></kumu-passage>
+  <p>Then the stars, two to a line, each with the same verb: <em>“Lewa Kaʻawela, lewa Kupoilaniua,”</em> Kaʻawela swings, Kupoilaniua swings. <em>Lewa</em> is to float, to hang, to swing. The stars are fixed, <em>paʻa</em>, and they swing. Both are true of the night sky: the stars keep their places relative to one another, and the whole sky turns, each star rising in the east, swinging overhead and setting in the west. A list that says <em>paʻa</em> and then <em>lewa</em> fifty times is describing the sky as a navigator sees it.</p>
+  <p>Some of the names are given places: Wainaku, Beckwith notes, was the patron star of Hilo; Wailea of Maui; Poloʻula of Oʻahu; Kalalani of Lānaʻi; Kaʻalolo of Niʻihau. Others she ties to stars in European astronomy, and here her notes need care. She identifies <em>ʻAʻa</em> as Sirius (line 1873), <em>Hikikauelia</em> as the Sirius of navigators (line 1883), and <em>Hikikaulonomeha</em> as the Sirius of astrologers (line 1884): three Hawaiian names for one star. That may reflect different traditions of naming, or it may show how uncertain the identifications are. Star names were held by specialists and differed between islands and schools, and many of Beckwith’s brackets should be read as suggestions, not settled facts.</p>
+  <p>Knowing the stars, where each rises and sets, was the knowledge on which voyaging across the Pacific depended. In the 1970s the anthropologist Ben Finney and others argued, against those who believed the islands had been settled by drift, that Polynesian voyaging canoes could be sailed and navigated deliberately over long distances, and the voyages of the canoe Hōkūleʻa were undertaken partly to test it (<src ref="finney-1977">Finney 1977</src>). The swinging stars of the fourteenth wā are a catalogue of the sky that such voyaging needed, set inside a genealogy of chiefs.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The Seven, counted</h4>
+  <kumu-passage wa="14" lines="1895-1902" title="Swing the Seven, na Hiku"></kumu-passage>
+  <p>One cluster is counted star by star: <em>“Lewa na Hiku, lewa Hiku-kahi,”</em> the Seven swing, the first of the Seven swings; <em>Hiku-alua, Hiku-kolu, Hiku-ahā, Hiku-lima, Hiku-ono, Hiku-pau</em>, the second to the sixth, and the last. Beckwith takes <em>na Hiku</em> as the Big Dipper. The same counting that held the long genealogies together in the eleventh and twelfth wā is used here to hold a constellation. Then the stars become seed: <em>“Lu ka ʻanoʻano Makaliʻi, ʻanoʻano ka lani,”</em> sown was the seed of Makaliʻi, seed of the heavens; <em>“Lu ka ʻanoʻano akua, he akua ka la,”</em> sown was the seed of the gods, the sun is a god.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Hina who floated in the sea</h4>
+  <kumu-passage wa="14" lines="1903-1913" title="Hina-ia-ka-malama floated as a bailing gourd"></kumu-passage>
+  <p>Among the seeds is <em>“ka ʻanoʻano a Hina,”</em> the seed of Hina, and the chant turns to her story. Hina-ia-ka-malama, Hina-in-the-moon, is found by Wākea in the deep sea, in a sea of coral, a turbulent sea. She floats as a bailing gourd, <em>he ka</em>, and is hung up in the canoes, and so is called Hina-the-bailer. Taken ashore and set by the fire, she gives birth: <em>“Hanau koʻakoʻa, hanau ka puhi,”</em> born were corals, born the eels; the small and large sea urchins; <em>“Hanau ka ʻeleku, hanau ke ʻa,”</em> the black stone, the volcanic stone. And so she is called <em>Hina-halakoʻa</em>, the woman from whose womb come various forms.</p>
+  <p>The chant began, in the first wā, with the birth of the coral polyp out of the slime of the night. Here, near its end, coral is born again, this time from a woman found floating in the sea, a moon goddess who becomes a bailer in a voyaging canoe. The reef, the eel and the urchin of the first wā are given a second mother within the genealogy of chiefs. Like Haumea in the thirteenth wā, Hina is a woman of many forms, and through her the oldest creatures of the chant are drawn into the family of Wākea.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The cock on the ridgepole</h4>
+  <kumu-passage wa="14" lines="1914-1929" title="The cock was lord"></kumu-passage>
+  <p>Hina craves food, and Wākea goes to fetch it. He sets up images, <em>kiʻi</em>, on a platform, in a neat row; and, <em>“Kiʻi Wakea moe ia Hina-kaweoʻa,”</em> Wākea as an image sleeps with Hina-kaweʻoa. Born is the cock, and it perches on Wākea’s back. It scratches his back. Wākea is jealous, vexed, annoyed; he thrusts it away and it flies to the ridgepole. <em>“O ka moa i kaupaku, o ka moa i ka haku,”</em> the cock was on the ridgepole, the cock was lord. The eleventh wā had already named <em>“ka moa i ke kua o Wakea,”</em> the cock on the back of Wākea (line 1542). Now the chant tells what happened to it.</p>
+  <p>What the episode means is not settled here. What can be seen is its shape. A child born of Wākea’s disguise sits on his back, scratches him, is pushed away, and rises above him to the highest point of the house. The one who was thrust off becomes lord. The tenth wā turned on the same reversal, a god placed in the younger line and the human children made first. The chant keeps returning to the idea that rank is not simply given. It is contested, displaced, and claimed.</p>
+  <p><em>“O ka ʻanoʻano ia a Kaʻeoʻeo, e halakau nei i ka lewa,”</em> this was the seed of the high one, begotten in the heavens. <em>“Ua lewa ka lani, ua lewa ka honua,”</em> the heavens shook, the earth shook; the same word that made the stars swing now moves heaven and earth. <em>“I ka Nuʻu no,”</em> even to the sacred places.</p>
+  <p>The shaking of heaven and earth leads into <a href="#km-wa-15">Wā ʻUmikūmālima</a>, Haumea of Nuʻumea and the time of Māui. Before it is <a href="#km-wa-13">Wā ʻUmikūmākolu</a>, Haumea of many forms.</p>
+</section>
+
+<kumu-connections>{"concepts":[
+ {"kind":"cosmology","name":"Makaliʻi at the beginning and near the end","passage":"1849-1850","note":"Line 5 and line 1849.","refs":["beckwith-1951"],"links":["km-wa-01"]},
+ {"kind":"cosmology","name":"Paʻa and lewa: a sky fixed and turning","passage":"1851-1888","refs":["beckwith-1951"]},
+ {"kind":"history","name":"Reading Beckwith’s star identifications","passage":"1873-1884","note":"Three names identified as Sirius.","refs":["beckwith-1951"]},
+ {"kind":"history","name":"Stars and voyaging","refs":["finney-1977"],"links":["km-wa-07","km-wa-08"]},
+ {"kind":"tradition","name":"Hina-halakoʻa: the coral born again","passage":"1903-1913","refs":["beckwith-1951"],"links":["km-wa-01","km-wa-13"]},
+ {"kind":"tradition","name":"The cock that became lord","passage":"1914-1929","refs":["beckwith-1951"],"links":["km-wa-10","km-wa-11"]}
+]}</kumu-connections>
+`
             },
             {
               id:       'km-wa-15',
               num:      'KM·W15',
-              title:    'Wā 15 — Wā o ke Kauoha a me ke Kuleana: Charge and Responsibility',
-              readTime: '7 min',
+              title:    'Wā ʻUmikūmālima — Haumea of Nuʻumea, and Māui',
+              readTime: '20 min',
               image:    'assets/images/kumulipo/wa-15.png',
-              content: buildKumulipoWaContent({
-                waLabel: 'Wā 15 — The Era of Charge and Kuleana',
-                heroSubtitle: 'Wā o ke Kauoha a me ke Kuleana · Ethics of Inherited Duty',
-                heroLead: 'Wā 15 makes explicit that genealogy carries ethical charge: inheritance is obligation, not entitlement.',
-                lines: KUMULIPO_WA_15_LINES,
-                lineTranslations: KUMULIPO_WA_15_TRANSLATIONS,
-                startLine: 1930,
-                endLine: 2048,
-                emergence: 'Kuleana appears as integral feature of lineage and memory.',
-                relationships: 'This wā links ancestry, conduct, stewardship, and intergenerational responsibility.',
-                structureRole: 'Wā 15 converts genealogical knowledge into ethical instruction for lived practice.',
-                deeper: 'Wā 15 is the ethical pivot of the sequence. The Kumulipo teaches that knowing one\'s place in creation must become action that protects balance. Knowledge without responsibility is incomplete.',
-                parallels: [
-                  {
-                    title: 'Sustainability Ethics',
-                    body: 'This reflects modern sustainability ethics where current decisions are evaluated by intergenerational impact.'
-                  },
-                  {
-                    title: 'Systems Stewardship',
-                    body: 'This can be compared to stewardship models that prioritize long-term system health over short-term extraction.'
-                  },
-                  {
-                    title: 'Moral Ecology',
-                    body: 'This resonates with emerging frameworks that connect ecological integrity and ethical responsibility.'
-                  }
-                ],
-                whyNow: 'Wā 15 matters today because climate, resource, and social crises demand cultures of responsibility rooted in ancestry and care for future generations.'
-              })
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Ka Wā ʻUmikūmālima · Lines 1930–2048</p>
+  <h2 class="kumu-hero__title">Wā ʻUmikūmālima — Haumea of Nuʻumea, and Māui</h2>
+  <p class="kumu-hero__subtitle">A woman of many bodies grows old; a trickster hooks the islands and snares the sun</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <p class="lead">The fifteenth wā tells two stories that bracket a short run of names. The first is Haumea’s, the woman of many forms from the thirteenth wā. She leaves her land in jealousy, crosses to Kalihi, enters a breadfruit tree and becomes it, lives with her children and grandchildren generation after generation, and at last is seen for what time has made her: wrinkled, shrivelled, cast off. The second is Māui’s. Born of Hina-of-the-fire, he fights his nine strifes, fishes with the hook Manaiakalani to draw the islands together, snares the sun, and dies on the windward coast of Oʻahu. Between them the line of chiefs passes through ʻUlu and Nanaʻulu.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Haumea becomes a breadfruit tree</h4>
+  <kumu-passage wa="15" lines="1930-1945" title="She became a breadfruit tree"></kumu-passage>
+  <p><em>“O Haumea wahine o Nuʻumea i Kukuihaʻa,”</em> Haumea, woman of Nuʻumea. She comes from Paliuli and Kuaihealani, lands of the far and the sacred, and at the parting of earth and heaven she leaves, <em>“jealous of her husband’s second mate.”</em> She comes to the land of Lua, becomes the wife of Makea, and then <em>“O Haumea wahine o Kalihi o Koʻolau,”</em> a woman of Kalihi in Koʻolau, on the edge of the cliff. There she enters a growing tree: <em>“Komo i ka ʻulu, he ʻulu ia,”</em> she entered a breadfruit and became breadfruit; <em>“O kino ʻulu, o pahu ʻulu, o lau ʻulu ia nei,”</em> a breadfruit body, trunk and leaves. <em>“He lau kino o ia wahine o Haumea,”</em> many forms had this woman.</p>
+  <p>The breadfruit, like the pig, the rat and the dog, came to Hawaiʻi in voyaging canoes. It is grown from cuttings and root shoots, and many of its varieties in the eastern Pacific produce few or no seeds, so it could only spread where people carried it. A genetic study by Nyree Zerega, Diane Ragone and Timothy Motley in 2004 traced the complex origins of breadfruit from New Guinea and the islands to its east, and used its spread as evidence for the movements of people across Oceania (<src ref="zerega-2004">Zerega et al. 2004</src>). In the Kumulipo, the ancestor of many forms takes one of her bodies as the tree that came with the voyagers and fed them.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Mysterious in the way she lived</h4>
+  <kumu-passage wa="15" lines="1946-1966" title="Haumea was seen to be shrivelled"></kumu-passage>
+  <p><em>“O Haumea nui aiwaiwa,”</em> great Haumea was mysterious, and mysterious in the way she lived: <em>“Nonoho i na moʻopuna, i ka moemoe i na keiki,”</em> she lived with her grandchildren, she slept with her children. The chant names them one by one, Kauakahi, Kauahulihonua, Hāloa, Waia, Hinanalo, Nanakahili, Wailoa, most with a wife whose name is one of the women born in the thirteenth wā. Beckwith marks the relationship in each line with a question. It is the same pattern the thirteenth wā described as rebirth, Haumea recognised again in a woman of a later generation, now told from the other side: the ancestor returning as the partner of her own descendants.</p>
+  <p>Then the recognition becomes harsh. <em>“Hanau o Kiʻo, ike [i]a Haumea,”</em> Kiʻo was born, Haumea was recognised; <em>“Ike [i]a o Haumea he piʻaluʻalu,”</em> Haumea was seen to be shrivelled. Cold, sour, wrinkled behind and before, a woman generations old. The chant that praised her thousands of forms now describes her age without softening it. A being who renews herself through her descendants is, at last, seen; and once seen, she is let go. <em>“Ia Kiʻo laha na liʻi,”</em> with Kiʻo came forth the chiefs.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>ʻUlu and Nanaʻulu</h4>
+  <kumu-passage wa="15" lines="1967-1984" title="Born was ʻUlu, born Nanaʻulu"></kumu-passage>
+  <p>A short line of couples follows Kiʻo, and in it a pair of brothers: <em>“Hanau o ʻUlu, hanau o Nanaʻulu.”</em> Later Hawaiian genealogies often treat ʻUlu and Nanaʻulu as the heads of two great chiefly lines; the Kumulipo follows ʻUlu’s line, couple by couple, down to Akalana and Hina-a-ke-ahi, Hina-of-the-fire. Their sons are the Māui: Māui the first, Māui the middle, Māui-kiʻikiʻi, and Māui-a-ka-malo, Māui-of-the-loincloth.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>The strifes of Māui</h4>
+  <kumu-passage wa="15" lines="1985-2009" title="That was Māui’s first strife"></kumu-passage>
+  <p>Māui’s birth is strange. Hina-of-the-fire conceives, and <em>“He huamoa ke keiki a Hina,”</em> the child of Hina was delivered in the shape of an egg; she had not slept with a fowl, yet a fowl was born; the child chirped, and Hina was puzzled. The same line about Hina’s egg appeared, without explanation, in the middle of the star list of the fourteenth wā (line 1889). Here it finds its story.</p>
+  <p>Then Māui’s life is told as a series of <em>ua</em>, which Beckwith renders as strifes, and they are counted: <em>“O ka ua mua ia a Maui,”</em> that was Māui’s first strife, against the two guards of the cave, Hina’s brothers; the second, fetching the black ʻawa of Kāne and Kanaloa; the third, the quarrel over the ʻawa strainer; the fourth, the bamboo of Kāne and Kanaloa; the fifth and sixth at the enclosure and tower of the heiau. The counting that held the genealogies together now holds together a hero’s deeds. And between them Māui asks who his father is, and Hina answers that the loincloth of Kalana is his father.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Drawing the lands of old ocean together</h4>
+  <kumu-passage wa="15" lines="2010-2034" title="Manaiakalani, that is the hook"></kumu-passage>
+  <p>Hina longs for fish, and sends Māui to his father for the line and hook: <em>“O Manai-a-ka-lani o ka makau ia, o ka lou [a]na o na moku e hui ka moana kahiko,”</em> Manaiakalani, that is the hook, for drawing together the lands of old ocean. Māui seizes Hina’s great mudhen, the sister bird, for bait, and hooks Pimoe, the lordly fish that shouts over the ocean; Kāne and Kanaloa are shaken from their foundation. Pimoe lives only through the tailfin. Then Hina-the-bailer is carried off by Peʻapeʻa, the eight-eyed, and Māui’s last strife is to rescue her.</p>
+  <p>In the thirteenth wā Papa gave birth to islands. Here Māui pulls them up and draws them together. The chant holds both: islands born from a mother, and islands hauled from the sea by a hero with a hook. Neither replaces the other. They are two relationships to the same land, one of descent and one of deed.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <h4>Summer became Māui’s</h4>
+  <kumu-passage wa="15" lines="2035-2048" title="The battle of Māui with the sun"></kumu-passage>
+  <p><em>“Kilika ke kaua a Maui i ka La,”</em> Beckwith’s <em>“everyone knows about the battle of Maui with the sun.”</em> The chant does not retell it; it assumes the listener knows. With the loop of his snaring rope, <em>“Lilo makaliʻi i ka La, lilo ke kau ia Maui,”</em> makaliʻi became the sun’s, <em>kau</em> became Māui’s. Beckwith reads these as winter and summer and marks the first with a question. The two Hawaiian seasons, <em>hoʻoilo</em> and <em>kau</em>, are divided here between the sun and Māui: the long days of the warm season are what Māui won. The name Makaliʻi, which opened the chant and fastened the stars in the fourteenth wā, returns as the name of the season the sun kept.</p>
+  <p>Then Māui goes around Hawaiʻi, around Maui, around Kauaʻi, around Oʻahu, and the chant ends his life in a precise place: his afterbirth at Kahuluʻu, his navel cord at Waikāne, and his death at Hakipuʻu in Kualoa, places on the windward coast of Oʻahu. A shape-shifter who belonged to every island is given a birthplace and a grave. <em>“He moku—no,”</em> a chief indeed.</p>
+  <p>Māui leads into <a href="#km-wa-16">Wā ʻUmikūmāono</a>, the last wā, down to Lono-i-ka-makahiki. Before it is <a href="#km-wa-14">Wā ʻUmikūmāhā</a>, the swinging stars.</p>
+</section>
+
+<kumu-connections>{"concepts":[
+ {"kind":"tradition","name":"Haumea’s breadfruit body","passage":"1930-1945","refs":["beckwith-1951"],"links":["km-wa-13"]},
+ {"kind":"ecology","name":"Breadfruit as a voyager","note":"Origins of breadfruit and human migration in Oceania.","refs":["zerega-2004"],"links":["km-wa-05","km-wa-06","km-wa-07"]},
+ {"kind":"tradition","name":"Haumea seen at last","passage":"1946-1966","refs":["beckwith-1951"],"links":["km-wa-09","km-wa-13"]},
+ {"kind":"tradition","name":"The counted strifes of Māui","passage":"1985-2034","refs":["beckwith-1951"],"links":["km-wa-11"]},
+ {"kind":"cosmology","name":"Islands born and islands drawn up","passage":"2010-2034","refs":["beckwith-1951"],"links":["km-wa-13"]},
+ {"kind":"cosmology","name":"Makaliʻi and kau: the seasons divided","passage":"2035-2038","refs":["beckwith-1951"],"links":["km-wa-01","km-wa-14"]},
+ {"kind":"hawaiian","name":"Kahuluʻu, Waikāne, Kualoa","passage":"2044-2048","refs":["beckwith-1951"]}
+]}</kumu-connections>
+`
             },
             {
               id:       'km-wa-16',
