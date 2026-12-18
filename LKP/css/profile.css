@@ -3579,3 +3579,70 @@ body.profile-is-guest .profile-guest-cta {
 .profile-rewards-details > summary::after { content: ' \25BE'; opacity: 0.7; }
 .profile-rewards-details[open] > summary { margin-bottom: 16px; }
 .profile-rewards-details[open] > summary::after { content: ' \25B4'; }
+
+/* Passport identity details and saved writings */
+.profile-passport-copy .profile-meta-line {
+  margin-top: 6px;
+  color: var(--profile-cyan);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+
+.profile-passport-copy .profile-bio {
+  max-width: 52ch;
+  margin-top: 10px;
+  color: rgba(255, 239, 198, 0.86);
+  font-size: 14px;
+  line-height: 1.55;
+  white-space: pre-line;
+}
+
+body.profile-theme-light .profile-passport-copy .profile-bio {
+  color: rgba(20, 24, 40, 0.86);
+}
+
+.profile-saved-list {
+  display: grid;
+  gap: 10px;
+}
+
+.profile-saved-item {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(240, 201, 106, 0.16);
+  background: rgba(1, 3, 10, 0.36);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.profile-saved-item:hover,
+.profile-saved-item:focus-visible {
+  border-color: rgba(240, 201, 106, 0.42);
+  background: rgba(240, 201, 106, 0.06);
+}
+
+.profile-saved-item span {
+  display: block;
+  color: var(--profile-cyan);
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.profile-saved-item strong {
+  display: block;
+  margin-top: 3px;
+  color: rgba(255, 239, 198, 0.96);
+  font-size: 0.98rem;
+  line-height: 1.25;
+}
+
+body.profile-theme-light .profile-saved-item {
+  background: rgba(255, 255, 255, 0.6);
+}
+
+body.profile-theme-light .profile-saved-item strong {
+  color: rgba(20, 24, 40, 0.92);
+}

@@ -30,7 +30,7 @@
 
   <link rel="stylesheet" href="LKP/css/lkp-brand.css" />
   <link rel="stylesheet" href="LKP/css/lkp-cursor.css?v=cursor-2" />
-  <link rel="stylesheet" href="LKP/css/profile.css?v=user-profile-5" />
+  <link rel="stylesheet" href="LKP/css/profile.css?v=user-profile-6" />
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
@@ -77,7 +77,7 @@
   <!-- Sign out helper and main profile renderer -->
   <script defer src="LKP/js/lkp-signout.js?v=signout-2"></script>
   <script defer src="LKP/js/lkp-cursor.js?v=cursor-2"></script>
-  <script defer src="LKP/js/profile.js?v=galaxy-explore-3"></script>
+  <script defer src="LKP/js/profile.js?v=galaxy-explore-4"></script>
 </head>
 
 <body class="profile-page profile-theme-dark profile-is-guest" data-time-phase="night" data-bg-variant="0">
@@ -304,7 +304,7 @@
     <a href="#passport">Passport</a>
     <a href="#profileGalaxyPanel">Galaxy</a>
     <a href="#continuePath">Continue</a>
-    <a href="#rewards">Rewards</a>
+    <a href="#saved">Saved</a>
     <a href="#path">Cultures</a>
     <a href="#authPanel">Sign In</a>
   </nav>
@@ -315,8 +315,8 @@
         <span class="profile-eyebrow">Ka Paepae 'Ike Ola</span>
         <h1>The Wayfinder Passport</h1>
         <p>
-          One living profile for The Living Knowledge Platform, lessons, rewards,
-          badges, future XRPL-ready records, and the wider Ikeverse ecosystem.
+          Your place in Ka Paepae ʻIke Ola: the writings you have opened and saved,
+          the thoughts you kept while reading, and the galaxy your explorations draw.
         </p>
       </div>
 
@@ -449,6 +449,8 @@
                 <h2 id="profileDisplayName">Guest Wayfinder</h2>
                 <p id="profileHandleLine">@guest</p>
                 <p id="profileRoleLine">Guest/local profile mode</p>
+                <p id="profileMetaLine" class="profile-meta-line" hidden></p>
+                <p id="profileBio" class="profile-bio" hidden></p>
 
                 <div id="profileBadgeRow" class="profile-badge-row"></div>
               </div>
@@ -658,6 +660,20 @@
             </details>
           </section>
 
+          <section class="profile-card profile-saved-card" id="saved">
+            <div class="profile-card-head">
+              <span class="profile-card-icon"><i class="fas fa-bookmark"></i></span>
+              <div>
+                <h2>Saved Writings</h2>
+                <p>Writings you bookmarked to return to.</p>
+              </div>
+            </div>
+
+            <div id="savedWritingsList" class="profile-saved-list">
+              <div class="profile-note">Use the bookmark on any writing and it will be kept here.</div>
+            </div>
+          </section>
+
           <section class="profile-card profile-reflections-card" id="reflections">
             <div class="profile-card-head">
               <span class="profile-card-icon"><i class="fas fa-feather"></i></span>
@@ -708,50 +724,6 @@
               The Living Knowledge Platform turns lessons into constellations, using star maps,
               galaxies, and shared learning paths.
             </p>
-          </section>
-
-          <section class="profile-card is-hidden" id="editLegacy" aria-hidden="true" hidden>
-            <div class="profile-card-head">
-              <span class="profile-card-icon">✎</span>
-              <div>
-                <h2>Edit Profile</h2>
-                <p>Update your public Wayfinder identity.</p>
-              </div>
-            </div>
-
-            <form id="profileEditFormLegacy" class="profile-edit-form">
-              <label for="editDisplayNameLegacy">Display Name</label>
-              <input id="editDisplayNameLegacy" name="editDisplayNameLegacy" type="text" maxlength="80" placeholder="Your display name" />
-
-              <label for="editHandleLegacy">Handle</label>
-              <input id="editHandleLegacy" name="editHandleLegacy" type="text" maxlength="40" placeholder="your-handle" />
-
-              <label for="editHomeRealmLegacy">Home Realm</label>
-              <select id="editHomeRealmLegacy" name="editHomeRealmLegacy">
-                <option value="lkp">The Living Knowledge Platform</option>
-                <option value="ikeverse">Ikeverse</option>
-                <option value="digitalverse">Digitalverse</option>
-                <option value="culturalverse">Culturalverse</option>
-                <option value="ikestar">IkeStar</option>
-                <option value="pikoverse">Pikoverse</option>
-              </select>
-
-              <label for="editAvatarUrlLegacy">Avatar URL</label>
-              <input id="editAvatarUrlLegacy" name="editAvatarUrlLegacy" type="url" placeholder="https://..." />
-
-              <label for="editBioLegacy">Bio / Moʻolelo</label>
-              <textarea
-                id="editBioLegacy"
-                name="editBioLegacy"
-                rows="4"
-                maxlength="500"
-                placeholder="Tell the story of your learning path..."
-              ></textarea>
-
-              <button class="profile-main-btn" type="submit">
-                <i class="fas fa-floppy-disk"></i> Save Profile
-              </button>
-            </form>
           </section>
 
           <section class="profile-card profile-admin-panel is-hidden" id="adminPanel">

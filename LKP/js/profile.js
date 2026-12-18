@@ -2207,7 +2207,7 @@
       profile.display_name ||
       profile.name ||
       profile.handle ||
-      state.user?.email ||
+      (state.user?.email ? String(state.user.email).split('@')[0] : '') ||
       'Guest Wayfinder';
 
     const handle = profile.handle || normalizeHandle(displayName) || 'guest';
@@ -2231,6 +2231,8 @@
           ? 'Signed-in wayfinder profile'
           : 'Guest/local profile mode'
     );
+
+    renderIdentityDetails(profile);
 
     setText('#passportRoleChip', isAdmin ? role.toUpperCase() : state.user ? 'USER' : 'GUEST');
     setText('#profileSettingsAdminRole', `${role.toUpperCase()} role active`);
@@ -2327,7 +2329,69 @@
     renderContinueCard();
     renderEvolutionLog();
     renderReflectionPreview();
+    renderSavedWritings();
     resizeProfileGalaxy();
+  }
+
+  const REALM_LABELS = {
+    lkp: 'The Living Knowledge Platform',
+    ikeverse: 'Ikeverse',
+    digitalverse: 'Digitalverse',
+    culturalverse: 'Culturalverse',
+    ikestar: 'IkeStar',
+    pikoverse: 'Pikoverse'
+  };
+
+  // Home realm, member-since date and bio on the passport card.
+  function renderIdentityDetails(profile = {}) {
+    const metaEl = $('#profileMetaLine');
+    const bioEl = $('#profileBio');
+    const parts = [];
+
+    if (state.user) {
+      const realm = REALM_LABELS[profile.home_realm] || REALM_LABELS.lkp;
+      parts.push(`Home realm: ${realm}`);
+      const joined = profile.created_at || state.user.created_at;
+      const joinedDate = joined ? new Date(joined) : null;
+      if (joinedDate && !Number.isNaN(joinedDate.getTime())) {
+        parts.push(`Joined ${joinedDate.toLocaleDateString(undefined, { year: 'numeric', month: 'long' })}`);
+      }
+    }
+
+    if (metaEl) {
+      metaEl.textContent = parts.join(' \u00b7 ');
+      metaEl.hidden = !parts.length;
+    }
+
+    const bio = String(profile.bio || '').trim();
+    if (bioEl) {
+      bioEl.textContent = bio;
+      bioEl.hidden = !bio;
+    }
+  }
+
+  // Bookmarked writings, newest first, linked back to the reading space.
+  function renderSavedWritings() {
+    const list = $('#savedWritingsList');
+    if (!list) return;
+
+    const savedIds = readJSON('lkp_bookmarks_v1', []);
+    const lessonById = new Map((state.lessons || []).map(lesson => [lesson.id, lesson]));
+    const items = (Array.isArray(savedIds) ? savedIds : [])
+      .map(id => lessonById.get(id))
+      .filter(Boolean);
+
+    if (!items.length) {
+      list.innerHTML = '<div class="profile-note">Use the bookmark on any writing and it will be kept here.</div>';
+      return;
+    }
+
+    list.innerHTML = items.map(lesson => `
+      <a class="profile-saved-item" href="${escapeHTML(lesson.lessonUrl || buildLessonUrl(lesson))}">
+        <span>${escapeHTML(lesson.cultureName || 'Writing')}</span>
+        <strong>${escapeHTML(lesson.title || lesson.id)}</strong>
+      </a>
+    `).join('');
   }
 
   function renderRewardsPanel() {
@@ -2641,7 +2705,7 @@
           <span>${escapeHTML(entry.cultureName)}</span>
           <strong>${escapeHTML(entry.lessonTitle)}</strong>
           <p>${escapeHTML(entry.text.length > 180 ? `${entry.text.slice(0, 177)}...` : entry.text)}</p>
-          <a href="${escapeHTML(entry.lessonUrl)}">Return to lesson</a>
+          <a href="${escapeHTML(entry.lessonUrl)}">Return to the writing</a>
         </article>
       `).join('')
     );
