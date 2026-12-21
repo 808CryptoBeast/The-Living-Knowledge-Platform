@@ -750,8 +750,8 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
 </section>
 
 <section class="kumu-section kumu-reveal mk-navigator" aria-labelledby="mkNavTitle">
-  <h3 class="mk-navigator__title" id="mkNavTitle">The nine wā of Ao</h3>
-  <p class="mk-navigator__hint">Open a wā to read it. The arrows in the window move to the wā before or after.</p>
+  <h3 class="mk-navigator__title" id="mkNavTitle">The family tree of Ao</h3>
+  <p class="mk-navigator__hint">It starts with the first people of Wā ʻEwalu and comes down branch by branch, one wā at a time, to Lono-i-ka-makahiki. Open a branch to see its family. Tap a name to light it up everywhere it appears, tap the lines to go straight to them in the chant, or read the whole wā.</p>
   <div data-mookuauhau-nav></div>
 </section>
 

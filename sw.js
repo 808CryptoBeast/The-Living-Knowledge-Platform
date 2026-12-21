@@ -8,7 +8,7 @@
      • Everything else              — Network with cache fallback
 ═══════════════════════════════════════════════════════════════════════════ */
 
-const CACHE_VERSION = 'lkp-v55';
+const CACHE_VERSION = 'lkp-v56';
 const SHELL_CACHE   = CACHE_VERSION + '-shell';
 const DATA_CACHE    = CACHE_VERSION + '-data';
 const IMAGE_CACHE   = CACHE_VERSION + '-images';
@@ -80,6 +80,7 @@ const DATA_URLS = [
   '/LKP/js/knowledge/lkp-source-weave.js',
   '/LKP/js/knowledge/lkp-threads.js',
   '/LKP/js/knowledge/lkp-kumulipo-reader.js',
+  '/LKP/js/knowledge/lkp-mookuauhau-tree.js',
   '/LKP/js/knowledge/lkp-mookuauhau-page.js',
   '/LKP/js/knowledge/lkp-evidence-claims.js',
   '/LKP/js/knowledge/lkp-evidence-claims-2.js',
