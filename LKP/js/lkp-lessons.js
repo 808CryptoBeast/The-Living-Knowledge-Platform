@@ -1792,6 +1792,7 @@
                   connections: normalizeConnections(lesson.connections || lesson.bridges || []),
                   kidVersion: normalizeKidVersion(lesson),
                   sharedPortal: Boolean(lesson.sharedPortal),
+                  partOf: lesson.partOf || '',
                   canonicalCultureId: lesson.canonicalCultureId || '',
                   evidenceClaims: Array.isArray(lesson.evidenceClaims) ? lesson.evidenceClaims : [],
                   cultureId: culture.id || '',
@@ -2140,6 +2141,7 @@
       const filteredModules = culture.modules.map(module => ({
         ...module,
         lessons: module.lessons.filter(lesson => {
+          if (lesson.partOf) return false; // reached through its page
           if (!query) return true;
 
           return [
@@ -2272,6 +2274,23 @@
 
   function getLessonIndex(id) {
     return state.lessons.findIndex(lesson => lesson.id === id);
+  }
+
+  // Writings gathered into another page (partOf, e.g. Wā 8–16 inside the
+  // moʻokūʻauhau) are reached through that page, not stepped through singly.
+  function lessonNeighbours(id) {
+    const list = state.lessons.filter(lesson => !lesson.partOf || lesson.id === id);
+    const index = list.findIndex(lesson => lesson.id === id);
+    return {
+      index,
+      total: list.length,
+      previous: index > 0 ? list[index - 1] : null,
+      next: index >= 0 && index < list.length - 1 ? list[index + 1] : null
+    };
+  }
+
+  function mookuauhauPopupOpen() {
+    return document.documentElement.classList.contains('mk-dialog-open');
   }
 
   function inferObjectives(lesson) {
@@ -3295,9 +3314,7 @@
     const nav = document.getElementById('lessonNav');
     if (!nav || !state.activeLessonId) return;
 
-    const index = getLessonIndex(state.activeLessonId);
-    const previous = index > 0 ? state.lessons[index - 1] : null;
-    const next = index < state.lessons.length - 1 ? state.lessons[index + 1] : null;
+    const { index, total: navTotal, previous, next } = lessonNeighbours(state.activeLessonId);
 
     nav.innerHTML = `
       <button
@@ -3334,9 +3351,7 @@
     const scrubber = document.getElementById('lessonMobileScrubber');
     if (!scrubber || !state.activeLessonId) return;
 
-    const index = getLessonIndex(state.activeLessonId);
-    const previous = index > 0 ? state.lessons[index - 1] : null;
-    const next = index < state.lessons.length - 1 ? state.lessons[index + 1] : null;
+    const { index, total: navTotal, previous, next } = lessonNeighbours(state.activeLessonId);
     const current = findLesson(state.activeLessonId);
 
     const completedCount = state.completed.length;
@@ -3356,7 +3371,7 @@
       </button>
 
       <div class="cv-mobile-scrubber__center">
-        <small>Writing ${index + 1} of ${totalCount}</small>
+        <small>Writing ${index + 1} of ${navTotal}</small>
         <strong>${escapeHTML(current?.title || '')}</strong>
         <div class="cv-mobile-scrubber__bar" aria-hidden="true" title="${pct}% read">
           <span style="width:${pct}%"></span>
@@ -3376,6 +3391,24 @@
   }
 
   function renderLesson(id, options = {}) {
+    // Wā 8–16 live inside the moʻokūʻauhau page: an old link or bookmark to
+    // km-wa-08 … km-wa-16 opens that page with the wā's popup.
+    const MK = window.LKPMookuauhau;
+    let openWa = 0;
+    if (MK) {
+      const wa = MK.waOf(id);
+      if (wa && findLesson(MK.PAGE_ID)) {
+        if (state.activeLessonId === MK.PAGE_ID && MK.isActive()) {
+          MK.open(wa);
+          return;
+        }
+        openWa = wa;
+        id = MK.PAGE_ID;
+      } else if (id === MK.PAGE_ID && state.activeLessonId === MK.PAGE_ID && MK.isActive()) {
+        openWa = MK.currentWa() || 0; // re-render (mode change) keeps the open wā
+      }
+    }
+
     const lesson = findLesson(id);
 
     if (!lesson) {
@@ -3458,7 +3491,22 @@
         body.insertAdjacentHTML('beforeend', renderReflectionAccordion(DEFAULT_REFLECTIONS, lesson, 'Your earlier thoughts'));
       }
 
-      if (lesson.id === 'km-kumulipo' || lesson.id.startsWith('km-wa-')) {
+      if (MK && lesson.id === MK.PAGE_ID) {
+        MK.bind(body, {
+          lesson: findLesson,
+          isCompleted,
+          render: waId => {
+            const waLesson = findLesson(waId);
+            return waLesson ? transformContent(waLesson.content, waLesson) : '';
+          },
+          afterRender: el => {
+            initKumulipoExperience(el);
+            if (window.LKPGlossary && typeof window.LKPGlossary.apply === 'function') window.LKPGlossary.apply(el);
+          }
+        });
+      }
+
+      if (lesson.id === 'km-kumulipo' || lesson.id.startsWith('km-wa-') || lesson.id === 'km-mookuauhau') {
         initKumulipoExperience(body);
         if (window.LKPKumulipoReader) window.LKPKumulipoReader.bind(body);
         if (lesson.id === 'km-kumulipo' && window.KUMULIPO_WA_UI && typeof window.KUMULIPO_WA_UI.insert === 'function') {
@@ -3494,6 +3542,7 @@
     updateCompleteButton(lesson);
     updateLessonReadProgress({ write: false });
     updateUrlHash(lesson.id);
+    if (MK && openWa && lesson.id === MK.PAGE_ID) MK.open(openWa);
     bindReflectionTextareas(lesson);
     initStickyStrip();
 
@@ -4040,13 +4089,14 @@
       if (Math.abs(dy) > 76) return;
       if (Math.abs(dx) < Math.abs(dy) * 1.2) return;
 
-      const index = getLessonIndex(state.activeLessonId);
+      if (mookuauhauPopupOpen()) return;
+      const { index, previous, next } = lessonNeighbours(state.activeLessonId);
       if (index < 0) return;
 
-      if (dx < 0 && index < state.lessons.length - 1) {
-        renderLesson(state.lessons[index + 1].id);
-      } else if (dx > 0 && index > 0) {
-        renderLesson(state.lessons[index - 1].id);
+      if (dx < 0 && next) {
+        renderLesson(next.id);
+      } else if (dx > 0 && previous) {
+        renderLesson(previous.id);
       }
     }
 
@@ -4326,15 +4376,16 @@
       }
 
       if (!state.activeLessonId) return;
+      if (mookuauhauPopupOpen()) return; // the popup handles its own keys
 
-      const index = getLessonIndex(state.activeLessonId);
+      const { previous, next } = lessonNeighbours(state.activeLessonId);
 
-      if (event.key === 'ArrowLeft' && index > 0) {
-        renderLesson(state.lessons[index - 1].id);
+      if (event.key === 'ArrowLeft' && previous) {
+        renderLesson(previous.id);
       }
 
-      if (event.key === 'ArrowRight' && index < state.lessons.length - 1) {
-        renderLesson(state.lessons[index + 1].id);
+      if (event.key === 'ArrowRight' && next) {
+        renderLesson(next.id);
       }
 
       if (event.key === 'Escape') {

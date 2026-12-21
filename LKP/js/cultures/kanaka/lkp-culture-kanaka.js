@@ -730,7 +730,44 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
 `
             },
             {
+              id:       'km-mookuauhau',
+              num:      'KM·AO',
+              title:    'Ao — Ka Moʻokūʻauhau',
+              readTime: '10 min',
+              image:    'assets/images/kumulipo/wa-8.png',
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Kumulipo · Wā 8–16 · Lines 595–2102</p>
+  <h2 class="kumu-hero__title">Ao — Ka Moʻokūʻauhau</h2>
+  <p class="kumu-hero__subtitle">The living genealogy, from the first day to Lono-i-ka-makahiki</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+  <p>Seven times the chant closes with <em>“Po—no,”</em> still it is night. Then Wā ʻEwalu closes with <em>“Ua a—o—,”</em> it is day, and the Kumulipo changes how it speaks. It stops counting the births of the night and starts naming people.</p>
+  <p>Laʻilaʻi is born a woman, Kiʻi a man, Kāne a god, and Kanaloa the hot-striking octopus, one line after another (612–615). From there it is family: the children of Laʻilaʻi’s line, the long lists of husbands and wives that run for hundreds of lines through Wā ʻUmikūmākahi, Wākea living with Haumea, with Papa, with Hoʻohōkūkalani, and the birth of Hāloa (1734). Haumea comes back generation after generation. Māui is born and goes around the islands. And the chiefs of Maui and Hawaiʻi come down to the very last line, <em>“Ia Lono-i-ka-makahiki hoʻi”</em> (2102).</p>
+  <p>Nine wā, 1,508 lines, and one family the whole way through. That’s why they sit together here. Each wā still opens on its own, with its writing, its chant and its connections, so you can step from one into the next without losing the thread that runs through all of them.</p>
+  <p>The chant gives a relationship in different ways, and I try to keep them apart. Sometimes it says it plainly, <em>“Hanau…”</em>, born was. Sometimes two names simply stand on one line as husband and wife. And in the long lists one couple follows another without saying which partner is the child of the couple before. Where I’m reading the lines, or bringing in what is known from tradition, I say so.</p>
+</section>
+
+<section class="kumu-section kumu-reveal mk-navigator" aria-labelledby="mkNavTitle">
+  <h3 class="mk-navigator__title" id="mkNavTitle">The nine wā of Ao</h3>
+  <p class="mk-navigator__hint">Open a wā to read it. The arrows in the window move to the wā before or after.</p>
+  <div data-mookuauhau-nav></div>
+</section>
+
+<details class="kumu-research">
+  <summary>About this page and its sources</summary>
+  <div class="kumu-research__body">
+    <p>The Hawaiian text and English are Martha Warren Beckwith’s (1951), read through David Stampe’s line-by-line interlinear, as everywhere else in this Kumulipo.</p>
+    <p>Wā 8–16 were nine separate writings. They keep their own addresses (km-wa-08 to km-wa-16), so older links and bookmarks open this page with the right wā.</p>
+    <p>The genealogy behind this page is read from the chant line by line: 1,102 couple lines across Wā 8–16, plus the narrative lines where the chant tells who was born to whom. Every relationship carries the lines it comes from, and is marked as stated in the chant, given by the form of the lists, a reading, or tradition not yet sourced.</p>
+  </div>
+</details>
+`
+            },
+            {
               id:       'km-wa-08',
+              partOf:   'km-mookuauhau',
               num:      'KM·W08',
               title:    'Wā ʻEwalu — It Is Day',
               readTime: '25 min',
@@ -786,6 +823,7 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             },
             {
               id:       'km-wa-09',
+              partOf:   'km-mookuauhau',
               num:      'KM·W09',
               title:    'Wā ʻEiwa — The Woman of Mysterious Body',
               readTime: '25 min',
@@ -843,6 +881,7 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             },
             {
               id:       'km-wa-10',
+              partOf:   'km-mookuauhau',
               num:      'KM·W10',
               title:    'Wā ʻUmi — The Elder and the Younger Line',
               readTime: '20 min',
@@ -891,6 +930,7 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             },
             {
               id:       'km-wa-11',
+              partOf:   'km-mookuauhau',
               num:      'KM·W11',
               title:    'Wā ʻUmikūmākahi — Eight Hundred Pairs',
               readTime: '20 min',
@@ -950,6 +990,7 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             },
             {
               id:       'km-wa-12',
+              partOf:   'km-mookuauhau',
               num:      'KM·W12',
               title:    'Wā ʻUmikūmālua — Toward Wākea and Papa',
               readTime: '20 min',
@@ -1012,6 +1053,7 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             },
             {
               id:       'km-wa-13',
+              partOf:   'km-mookuauhau',
               num:      'KM·W13',
               title:    'Wā ʻUmikūmākolu — Haumea of Many Forms',
               readTime: '20 min',
@@ -1075,6 +1117,7 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             },
             {
               id:       'km-wa-14',
+              partOf:   'km-mookuauhau',
               num:      'KM·W14',
               title:    'Wā ʻUmikūmāhā — The Swinging Stars',
               readTime: '20 min',
@@ -1139,6 +1182,7 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             },
             {
               id:       'km-wa-15',
+              partOf:   'km-mookuauhau',
               num:      'KM·W15',
               title:    'Wā ʻUmikūmālima — Haumea of Nuʻumea, and Māui',
               readTime: '20 min',
@@ -1209,6 +1253,7 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
             },
             {
               id:       'km-wa-16',
+              partOf:   'km-mookuauhau',
               num:      'KM·W16',
               title:    'Wā ʻUmikūmāono — To Lono-i-ka-makahiki',
               readTime: '20 min',

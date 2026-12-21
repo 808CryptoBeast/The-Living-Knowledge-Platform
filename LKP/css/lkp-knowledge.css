@@ -492,3 +492,47 @@ body[data-theme="light"] .cv-thread { background: rgba(255, 255, 255, .9); color
 .kumu-research > summary:hover, .kumu-research > summary:focus-visible { opacity: .9; }
 .kumu-research__body { margin-top: .9rem; font-size: .9rem; line-height: 1.65; opacity: .85; }
 .kumu-research__body p { margin: 0 0 .8rem; }
+
+/* ---- Ao: Ka Mookuauhau (Wa 8-16 on one page, each wa in a popup) ---- */
+.mk-navigator { margin-top: 2.2rem; }
+.mk-navigator__title { font-size: 1.05rem; letter-spacing: .06em; color: #f0c96a; margin: 0 0 .35rem; }
+.mk-navigator__hint { font-size: .85rem; opacity: .65; margin: 0 0 1rem; }
+.mk-nav__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .8rem; }
+.mk-nav__card { width: 100%; height: 100%; text-align: left; display: flex; flex-direction: column; gap: .3rem; padding: 1rem 1.05rem; border-radius: 14px; cursor: pointer; color: inherit; font: inherit;
+  background: radial-gradient(120% 90% at 0% 0%, rgba(240, 201, 106, .10), transparent 60%), radial-gradient(120% 90% at 100% 100%, rgba(95, 212, 207, .08), transparent 60%), rgba(8, 12, 24, .72);
+  border: 1px solid rgba(240, 201, 106, .18); transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease; }
+.mk-nav__card:hover, .mk-nav__card:focus-visible { border-color: rgba(240, 201, 106, .55); transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0, 0, 0, .35), 0 0 0 1px rgba(95, 212, 207, .15); outline: none; }
+.mk-nav__card.is-read { border-color: rgba(95, 212, 207, .35); }
+.mk-nav__num { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: #5fd4cf; }
+.mk-nav__name { font-size: 1.15rem; font-weight: 600; color: #f6e3b4; }
+.mk-nav__en { font-size: .9rem; opacity: .8; }
+.mk-nav__gist { font-size: .86rem; line-height: 1.45; opacity: .72; }
+.mk-nav__meta { margin-top: auto; padding-top: .4rem; font-size: .76rem; opacity: .55; }
+.mk-nav__read { color: #5fd4cf; }
+
+html.mk-dialog-open, html.mk-dialog-open body { overflow: hidden; }
+.mk-dialog { padding: 0; border: 0; background: transparent; color: inherit; width: min(980px, 96vw); max-width: none; height: min(92vh, 1100px); max-height: none; }
+.mk-dialog::backdrop { background: radial-gradient(80% 60% at 50% 30%, rgba(14, 30, 48, .82), rgba(2, 4, 10, .94)); backdrop-filter: blur(4px); }
+.mk-dialog[open] { animation: mk-rise .28s ease-out; }
+@keyframes mk-rise { from { opacity: 0; transform: translateY(14px) scale(.985); } to { opacity: 1; transform: none; } }
+.mk-dialog__frame { display: flex; flex-direction: column; height: 100%; border-radius: 18px; overflow: hidden; background: #070b16; border: 1px solid rgba(240, 201, 106, .22); box-shadow: 0 30px 90px rgba(0, 0, 0, .6); }
+.mk-dialog__bar { display: flex; align-items: center; gap: .6rem; padding: .7rem .9rem; border-bottom: 1px solid rgba(255, 255, 255, .07); background: linear-gradient(90deg, rgba(240, 201, 106, .07), rgba(95, 212, 207, .05)); }
+.mk-dialog__heading { flex: 1; min-width: 0; text-align: center; }
+.mk-dialog__eyebrow { margin: 0; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: #5fd4cf; }
+.mk-dialog__title { margin: .1rem 0 0; font-size: 1.05rem; color: #f6e3b4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mk-dialog__step, .mk-dialog__close { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .12); background: rgba(255, 255, 255, .04); color: inherit; cursor: pointer; }
+.mk-dialog__step:hover:not(:disabled), .mk-dialog__close:hover, .mk-dialog__step:focus-visible, .mk-dialog__close:focus-visible { border-color: #f0c96a; color: #f0c96a; outline: none; }
+.mk-dialog__step:disabled { opacity: .3; cursor: default; }
+.mk-dialog__scroll { flex: 1; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.mk-dialog__content { padding: 1.2rem clamp(1rem, 4vw, 2.4rem) 2.5rem; }
+.mk-dialog__content .kumu-views__tabs { position: sticky; top: 0; z-index: 2; background: #070b16; }
+@media (max-width: 640px) {
+  .mk-dialog { width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; }
+  .mk-dialog__frame { border-radius: 0; border: 0; }
+  .mk-dialog__title { font-size: .95rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mk-dialog[open] { animation: none; }
+  .mk-nav__card { transition: none; }
+  .mk-nav__card:hover { transform: none; }
+}

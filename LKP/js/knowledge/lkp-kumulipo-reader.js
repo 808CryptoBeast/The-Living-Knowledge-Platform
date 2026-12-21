@@ -300,16 +300,23 @@
     var back = views.querySelector('[data-kumu-back]');
     var returnTo = null;
 
-    function top() { return views.getBoundingClientRect().top + window.scrollY - 80; }
+    // Inside a popup the view scrolls in its own container, not the window.
+    var scroller = views.closest('[data-kumu-scroller]');
+    function getY() { return scroller ? scroller.scrollTop : window.scrollY; }
+    function setY(y) { if (scroller) scroller.scrollTop = y; else window.scrollTo({ top: y, behavior: 'auto' }); }
+    function top() {
+      if (scroller) return views.getBoundingClientRect().top - scroller.getBoundingClientRect().top + scroller.scrollTop - 12;
+      return views.getBoundingClientRect().top + window.scrollY - 80;
+    }
 
     function show(name, opts) {
       opts = opts || {};
-      if (name !== current) saved[current] = window.scrollY;
+      if (name !== current) saved[current] = getY();
       views.querySelectorAll('[data-kumu-view]').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.kumuView === name)); });
       views.querySelectorAll('[data-kumu-panel]').forEach(function (p) { p.hidden = p.dataset.kumuPanel !== name; });
       var prev = current;
       current = name;
-      if (!opts.noScroll) window.scrollTo({ top: saved[name] && saved[name] > top() ? saved[name] : top(), behavior: 'auto' });
+      if (!opts.noScroll) setY(saved[name] && saved[name] > top() ? saved[name] : top());
       return prev;
     }
 
@@ -332,7 +339,7 @@
 
       var go = e.target.closest('button[data-kumu-goto]');
       if (go) {
-        returnTo = { view: current, y: window.scrollY };
+        returnTo = { view: current, y: getY() };
         show('chant', { noScroll: true });
         goLine(Number(go.dataset.kumuGoto));
         back.hidden = false;
@@ -341,7 +348,7 @@
 
       var gp = e.target.closest('button[data-kumu-goto-passage]');
       if (gp) {
-        returnTo = { view: current, y: window.scrollY };
+        returnTo = { view: current, y: getY() };
         show('writing', { noScroll: true });
         var fig = views.querySelector('#kumu-passage-' + gp.dataset.kumuGotoPassage);
         if (!fig) {
@@ -357,7 +364,7 @@
 
       if (e.target.closest('[data-kumu-back]') && returnTo) {
         show(returnTo.view, { noScroll: true });
-        window.scrollTo({ top: returnTo.y, behavior: 'auto' });
+        setY(returnTo.y);
         back.hidden = true;
         returnTo = null;
       }
