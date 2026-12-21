@@ -3624,7 +3624,9 @@
               revealObserver.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.15 });
+        // threshold 0: a section taller than the screen could never show 15%
+        // of itself at once and would stay invisible.
+        }, { threshold: 0, rootMargin: '0px 0px -8% 0px' });
 
         revealItems.forEach(item => revealObserver.observe(item));
       } else {

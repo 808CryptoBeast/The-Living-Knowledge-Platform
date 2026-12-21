@@ -88,7 +88,7 @@
       inner = '<div class="mk-sibs' + (r.p.length > 1 ? ' mk-sibs--many' : '') + '">' + r.p.map(function (x) { return person(x); }).join('') + '</div>';
     } else if (r.k === 'list') {
       inner = '<button type="button" class="mk-list" data-mk-list="' + r.from + '-' + r.to + '" aria-expanded="false">' +
-        '<span class="mk-list__count">' + r.n + ' generations of couples</span>' +
+        '<span class="mk-list__count">' + r.n + ' couples, one after another</span>' +
         '<span class="mk-list__ends">' + esc(r.first) + ' <span aria-hidden="true">…</span> ' + esc(r.last) + '</span>' +
         '<span class="mk-list__open">Show every name</span></button>' +
         '<div class="mk-list__names" hidden></div>';

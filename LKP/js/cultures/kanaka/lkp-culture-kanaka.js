@@ -1306,36 +1306,6 @@ How does the Wākea-Papahānaumoku story reframe the relationship between identi
  {"kind":"philosophy","name":"A chief related to everything","refs":["beckwith-1951"],"links":["km-wa-01","km-wa-08","km-wa-13"]}
 ]}</kumu-connections>
 `
-            },
-            {
-              id:       'km-threshold-summary-cards',
-              num:      'KM·SC1',
-              title:    'The Sixteen Wā at a Glance',
-              readTime: '3 min',
-              content: `
-<section class="kumu-section kumu-reveal">
-  <h4>The sixteen wā at a glance</h4>
-  <p>Each wā of the Kumulipo has its own writing. This page is only a way in: the name of each wā, the lines it covers, and a phrase for what happens in it. The full overview, with the movement from Pō to Ao, is in <a href="#km-kumulipo">the Kumulipo</a>, and the whole chant can be read in the chant view of any wā.</p>
-  <ol class="kumu-glance">
-    <li><a href="#km-wa-01"><strong>Wā ʻAkahi — Before the World Had Taken Form</strong></a> <span class="kumu-glance__lines">Lines 1–122</span><br>Pō, transformation, and the emergence of existence</li>
-    <li><a href="#km-wa-02"><strong>Wā ʻElua — Born of Two Nights</strong></a> <span class="kumu-glance__lines">Lines 123–272</span><br>The fish, the open sea, and the guardians of the shore</li>
-    <li><a href="#km-wa-03"><strong>Wā ʻEkolu — The Ones That Flew</strong></a> <span class="kumu-glance__lines">Lines 273–377</span><br>Flight, the birds of forest and shore, and the first breaking of dawn</li>
-    <li><a href="#km-wa-04"><strong>Wā ʻEhā — The Sea Creeps Onto the Land</strong></a> <span class="kumu-glance__lines">Lines 378–480</span><br>Kolo: the shoreline, the egg-layers, and the family of crawlers</li>
-    <li><a href="#km-wa-05"><strong>Wā ʻElima — The Night-Digger</strong></a> <span class="kumu-glance__lines">Lines 481–538</span><br>The pig, the land it heaps up, and the many kinds who follow</li>
-    <li><a href="#km-wa-06"><strong>Wā ʻEono — Little Tolls from the Land</strong></a> <span class="kumu-glance__lines">Lines 539–565</span><br>Cultivation, its keepers, and the small ones who take their share</li>
-    <li><a href="#km-wa-07"><strong>Wā ʻEhiku — Fear Falls on the Mountain Top</strong></a> <span class="kumu-glance__lines">Lines 566–594</span><br>The last night of Pō, the dog child, and the ones who came from afar</li>
-    <li><a href="#km-wa-08"><strong>Wā ʻEwalu — It Is Day</strong></a> <span class="kumu-glance__lines">Lines 595–643</span><br>People, gods and the first light, born in the same breath</li>
-    <li><a href="#km-wa-09"><strong>Wā ʻEiwa — The Woman of Mysterious Body</strong></a> <span class="kumu-glance__lines">Lines 644–672</span><br>Laʻilaʻi between earth and heaven, and the fire that makes people</li>
-    <li><a href="#km-wa-10"><strong>Wā ʻUmi — The Elder and the Younger Line</strong></a> <span class="kumu-glance__lines">Lines 673–707</span><br>Laʻilaʻi, Kiʻi and Kāne, and the quarrel that decided rank</li>
-    <li><a href="#km-wa-11"><strong>Wā ʻUmikūmākahi — Eight Hundred Pairs</strong></a> <span class="kumu-glance__lines">Lines 708–1545</span><br>The longest wā: a genealogy held in memory, and the flood that ends it</li>
-    <li><a href="#km-wa-12"><strong>Wā ʻUmikūmālua — Toward Wākea and Papa</strong></a> <span class="kumu-glance__lines">Lines 1546–1734</span><br>Mountain and ocean, upland and sea, and the birth of Hāloa</li>
-    <li><a href="#km-wa-13"><strong>Wā ʻUmikūmākolu — Haumea of Many Forms</strong></a> <span class="kumu-glance__lines">Lines 1735–1813</span><br>Papa who gives birth to islands, the first kapu, and the taro that grew from Hāloa</li>
-    <li><a href="#km-wa-14"><strong>Wā ʻUmikūmāhā — The Swinging Stars</strong></a> <span class="kumu-glance__lines">Lines 1814–1929</span><br>Fixed stars, Hina who floated in the sea, and the cock on the ridgepole</li>
-    <li><a href="#km-wa-15"><strong>Wā ʻUmikūmālima — Haumea of Nuʻumea, and Māui</strong></a> <span class="kumu-glance__lines">Lines 1930–2048</span><br>A woman of many bodies grows old; a trickster hooks the islands and snares the sun</li>
-    <li><a href="#km-wa-16"><strong>Wā ʻUmikūmāono — To Lono-i-ka-makahiki</strong></a> <span class="kumu-glance__lines">Lines 2049–2102</span><br>From Māui to the ruling chiefs of Hawaiʻi Island, and the name the whole chant was made to reach</li>
-  </ol>
-</section>
-`
             }
           ]
         },
