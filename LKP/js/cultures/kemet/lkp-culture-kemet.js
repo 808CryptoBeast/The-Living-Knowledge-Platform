@@ -128,37 +128,120 @@ I am Ra, who rose in primeval time, ruler of what he had made.
             {
               id:       'ke-ennead',
               num:      'KE·02',
-              title:    'The Heliopolitan Ennead — Nine Principles of Creation',
-              readTime: '12 min',
+              title:    'The Ennead — The Family Out of the Water',
+              readTime: '13 min',
               content: `
-<p class="lead">The most complete and well-known Kemetic creation tradition comes from <strong>Iunu (Heliopolis)</strong> — the great city of the sun. Its theology produced the Ennead: nine interconnected divine principles that describe the unfolding of creation from nothing to the full world. Each principle is not merely a god — it is a cosmic function, a stage in the emergence of reality.</p>
+<p class="lead">Once the creator stands up out of Nun, the next thing that happens is family. One becomes two, two become a pair who have children, and those children have children. The Egyptians had a word for this first household of gods: <em>pesedjet</em>, “the nine.” The Greeks turned it into Ennead.</p>
 
-<facts>Iunu::City of Origin (Heliopolis)|9::Principles of the Ennead|Atum::The Self-Created One|Ra-Atum::Sun as the Totality of Creation</facts>
+<p>The same papyrus that gave us Nun gives us the family, in the creator’s own voice. This is the Bremner-Rhind papyrus again, the “Book of knowing the evolutions of Ra,” and right after he finds no place to stand, he says he was alone:</p>
 
-<h4>Stage 1: Atum — The Self-Created</h4>
-<p><strong>Atum</strong> ("The Complete One" or "The One Who Becomes") arose from Nun through self-generation. He stood upon the first primordial mound (the <strong>benben</strong>). Atum is the totality of existence made conscious. He contains within himself the seeds of everything that will come into being.</p>
+<scripture title="The Book of knowing the evolutions of Ra" cite="Bremner-Rhind papyrus (BM 10188), version A · translated by E. A. Wallis Budge, Legends of the Gods (1912)">
+I was [then] one by myself, for I had not emitted from myself the god Shu,
+and I had not spit out from myself the goddess Tefnut;
+and there existed no other who could work with me.
+I laid the foundations [of things] in my own heart …
+and I sent forth from myself issue in the form of the gods Shu and Tefnut.
+</scripture>
 
-<h4>Stage 2: Shu & Tefnut — Air and Moisture</h4>
-<p><strong>Shu</strong> (air, space, light, the atmosphere) and <strong>Tefnut</strong> (moisture, rain, the wet element) are the first created pair — and already the pattern is established: creation proceeds through complementary pairs. Neither alone is sufficient. Air without moisture is desert. Moisture without air has no movement. Together they make life possible.</p>
+<p>“No other who could work with me.” That’s the problem the family solves. The creator can lay foundations in his heart, but one alone can’t make a world that goes on by itself. So the first thing he makes isn’t the sky or the land. It’s company. Shu and Tefnut come out of his own body, and the text doesn’t soften how: he emits Shu, he spits out Tefnut. Budge, in his introduction, notes that the older form of the story in the Pyramid Texts is blunter still. These are not polite origins. They are bodily ones, the way birth is.</p>
 
-<h4>Stage 3: Geb & Nut — Earth and Sky</h4>
-<p><strong>Geb</strong> (the earth) and <strong>Nut</strong> (the sky — the arching goddess whose body forms the vault of heaven) are the children of Shu and Tefnut. Shu separates them, holding Nut above and Geb below — and in this separation, the space for life is created. Nut swallows the sun each evening and gives birth to it each dawn: the original cycle of death and resurrection.</p>
+<p>Then a line worth reading twice:</p>
 
-<h4>Stage 4: Osiris, Isis, Set & Nephthys</h4>
-<ul>
-<li><strong>Osiris</strong> — divine order, resurrection, the agricultural cycle, the afterlife. The first king.</li>
-<li><strong>Isis</strong> — divine magic, the seat of power, motherhood, healing. She reassembles Osiris after his murder.</li>
-<li><strong>Set</strong> — the desert, storms, chaos, necessary disruption. Not evil — necessary. The force that keeps existence from stagnation.</li>
-<li><strong>Nephthys</strong> — the unseen, the margins, darkness, the protection of the dead.</li>
-</ul>
+<scripture title="The Book of knowing the evolutions of Ra" cite="Bremner-Rhind papyrus (BM 10188), version A · translated by E. A. Wallis Budge, Legends of the Gods (1912)">
+after two hen periods had passed from the time when they departed from me,
+from being one god I became three gods,
+and I came into being in the earth.
+</scripture>
 
-<callout>Notice the deep architecture: creation begins in darkness and water (Nun), a self-conscious principle arises (Atum), everything unfolds through paired complementary forces, and the final stage brings human experience — love, death, chaos, magic, and resurrection — into the cosmic order. This is not mythology. It is a complete cosmological model.</callout>
+<p>He doesn’t say he made two gods. He says he <em>became</em> three. The children don’t subtract from him or stand outside him; he is counted again with them, and only then does he come “into being in the earth.” It takes the family for the creator to arrive in the world he made. In the same breath Shu and Tefnut “rejoiced from out of the inert watery mass wherein they were,” and they bring back his Eye, the sun.</p>
 
-<reflect>
-How does the Ennead's paired structure — air and moisture, earth and sky — model a fundamentally relational understanding of creation rather than a solo creator?
-What does it mean that love, death, chaos, and restoration are built into the cosmic order from its earliest stages, not added later as human problems?
-How does this Heliopolitan sequence compare with other creation traditions you have encountered — what is shared, what is distinctive?
-</reflect>
+<p>Then the text goes on to the people, and it does it with tears:</p>
+
+<scripture title="The Book of knowing the evolutions of Ra" cite="Bremner-Rhind papyrus (BM 10188), version A · translated by E. A. Wallis Budge, Legends of the Gods (1912)">
+Now after these things I gathered together my members, and I wept over them,
+and men and women sprang into being
+from the tears which came forth from my Eye.
+</scripture>
+
+<p>People come out of the creator’s weeping. In Egyptian the two words sit close together, <em>remetj</em> for people and <em>remyt</em> for tears, and version B of the papyrus leans on the sound, naming the creator here as REM, the weeper. So human beings come into the family almost sideways, not planned out like Shu and Tefnut but falling from the Eye when the creator gathers himself and cries. I don’t want to make that sadder or sweeter than the text does. It just puts us there, early, in the middle of the gods’ own household, born of the same body.</p>
+
+<p>Right after, the Eye comes back and finds another Eye has been made in its place, and it rages. The creator settles it by giving the second Eye “some of the splendour which I had made for the first,” and setting it in his face. Budge reads the second Eye as the Moon. Even the sky has a family quarrel in it, and the way it’s settled is by sharing light.</p>
+
+<h4>Earth and sky</h4>
+
+<p>The next generation comes in one sentence:</p>
+
+<scripture title="The Book of knowing the evolutions of Ra" cite="Bremner-Rhind papyrus (BM 10188), version A · translated by E. A. Wallis Budge, Legends of the Gods (1912)">
+Shu and Tefnut brought forth [Seb and] Nut;
+and Seb and Nut brought forth Osiris, and Heru-khent-an-maati,
+and Set, and Isis, and Nephthys at one birth, one after the other,
+and they produced their multitudinous offspring in this earth.
+</scripture>
+
+<p>Seb is Budge’s spelling of Geb, the earth. Nut is the sky. And look at which is which: the earth is the father, lying below, and the sky is the mother, arched over him. Most of the world’s sky-and-earth pairs, our own included, go the other way. In the <a href="#km-wa-13">thirteenth wā of the Kumulipo</a>, <em>“O Papa i noho ia Wakea,”</em> Papa lived with Wākea: Papa is the earth and the woman, Papa-nui-hānau-moku, great Papa who gives birth to islands, and Wākea is the sky and the man. Kemet turns that over. The land of the Nile is a man lying on his back, and the sky bending over him is a woman whose body swallows the sun every evening and gives birth to it every morning.</p>
+
+<p>Something else in that sentence is easy to read past. “[Seb and]” is in square brackets. Budge put those words in; they aren’t in the line he was translating. And in version B, the same papyrus tells it this way: “Then Shu and Tefnut brought forth Osiris, and Heru-khenti-an-maa, and Set, and Isis, and Nephthys.” No Geb, no Nut. Two tellings on one scroll, in one priest’s copy, and one of them skips a whole generation. Nobody at the time seems to have thought that was a problem to be fixed. A genealogy can be recited long or short, depending on what the telling is for, and anyone who has heard a moʻokūʻauhau recited in more than one setting knows that already.</p>
+<h4>Five at one birth</h4>
+
+<p>The papyrus says the five children were born “at one birth, one after the other,” and Budge’s footnote says it plainly: these five gods were all born at one time. That’s Osiris, Heru-khent-an-maati, who is an elder Horus, Set, Isis and Nephthys. Five, not the four the usual lists give. The elder Horus is right there in both versions.</p>
+
+<p>Centuries later the Greek writer Plutarch, who wrote down what he was told about Egypt, tells how those five births happened, and it’s a story about the calendar. The sky goddess (he gives her a Greek name, Rhea, and Budge’s note says she is Nut) has been cursed by the sun so that she can’t give birth on any day of any month of the year. So the year has to be made bigger:</p>
+
+<scripture title="On Isis and Osiris, chapter 12" cite="Plutarch, De Iside et Osiride · translated in E. A. Wallis Budge, Legends of the Gods (1912)">
+Hermes … went and played at dice with Selene,
+and won from her the seventieth part of each day.
+These parts he joined together and made from them five complete days,
+and he added them to the three hundred and sixty days
+of which the year formerly consisted.
+These five days are to this day called the “Epagomenae,” that is, the superadded,
+and they are observed by them as the birthdays of their gods.
+</scripture>
+
+<p>Hermes is Plutarch’s name for Thoth, and Selene is the Moon. On the first of the extra days Osiris is born, then the elder Horus, then Set, then Isis, then Nephthys. Budge adds that the Egyptian texts list the days the same way, “Birthday of Osiris, Birthday of Horus, Birthday of Set, Birthday of Isis, Birthday of Nephthys,” and that the third day, Set’s, was counted unlucky.</p>
+
+<p>The real Egyptian civil year did work like that: twelve months of thirty days, which is 360, and then five days set apart at the end. And the sky is the reason the five had to be added. The sun takes about 365 and a quarter days to bring the seasons round again. Twelve months of thirty fall more than five days short, and a calendar that ignored it would drift away from the flood and the harvest in a few years. Five days put it right, nearly. The leftover quarter day stayed, so the civil year still slid against the seasons by one day every four years, all the way around in about fifteen hundred years. The Egyptians lived with that slow slide for most of their history. So the youngest gods of the Ennead are born in the gap between a tidy count and the real turning of the sky. Their birthdays are the days that make the year fit.</p>
+
+<h4>The one holding up the sky</h4>
+
+<p>Shu is the one between. The Ennead is often drawn with Shu standing on Geb with his arms up, holding Nut high so there is room underneath. The clearest text for it that I’ve read is another one Budge translated, from the tomb of Seti I, the story usually called the Destruction of Mankind. The old sun god is tired and Nut has taken him up into the sky, and she trembles. Ra makes props for her and then turns to his son:</p>
+
+<scripture title="The Legend of the Destruction of Mankind" cite="tomb of Seti I · translated by E. A. Wallis Budge, Legends of the Gods (1912)">
+O my son Shu, I pray thee to set thyself under [my] daughter Nut,
+and guard thou for me the supports (heh) of the millions (heh)
+which are there, and which live in darkness.
+Take thou the goddess upon thy head, and act thou as nurse for her.
+</scripture>
+
+<p>A son set to carry his daughter, and a grandfather asking it. The sky stays up because one member of the family holds another. Budge writes in his introduction that Shu was air and dryness, and that in early times the sun’s light itself was counted as a form of Shu. The space we live in, between ground and sky, is a god standing with his arms raised.</p>
+
+<p>There’s a real thing in that picture. The sky we see is made by the air. Sunlight coming through the atmosphere is scattered by the air itself, the short blue wavelengths much more than the long red ones, which is why the whole dome over us glows blue in daytime instead of sitting black around a bright sun. Lord Rayleigh worked out that the scattering goes very steeply with wavelength, which is why the blue wins (<src ref="rayleigh-1871">Rayleigh 1871</src>). Stand on the Moon, where there’s no air, and the daytime sky is black. No air, no sky to see. I’m not saying the priests knew about scattering. But Shu and the bright sky really are bound up together, and the Egyptians drew them that way.</p>
+
+<p>The Moon line from the papyrus sits next to something real too. The creator gives the second Eye “some of the splendour which I had made for the first.” The Moon has no light of its own. It shines by reflecting sunlight, and only a little: measurements from satellites put the share of sunlight it sends back at a little over a tenth (<src ref="matthews-2008">Matthews 2008</src>). Borrowed splendour, and only part of it. The text means a gift in a family quarrel, not optics, and I’d rather keep both readings side by side than fold one into the other.</p>
+
+<h4>Children of children</h4>
+
+<p>The line that ends the family sentence, “they produced their multitudinous offspring in this earth,” is the whole idea of a genealogy. Version A says it again in its long, looping way: things came into being “from the created things which were born from the created things which arose from what they brought forth.” Every generation is made out of what the one before it made.</p>
+
+<p>That turns out to be how the material of the world was made. The first stars were made almost entirely of hydrogen and helium. Nearly everything heavier, the carbon and oxygen in us, the iron in our blood, was built inside stars and thrown back out when they died, so the next stars and their planets formed from what the earlier ones made. That account of how the elements were built in stars was set out in 1957 by Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle (<src ref="burbidge-1957">Burbidge et al. 1957</src>). Our own sun is a later child in that line. The made things born from the made things that arose from what they brought forth. It isn’t a claim that the papyrus knew stars made iron. It’s that the shape of the sentence and the shape of the history are the same.</p>
+
+<h4>Nine as a name</h4>
+
+<p>One more thing the old texts show is that “the nine” wasn’t always nine. The tidy list, Atum, Shu, Tefnut, Geb, Nut, Osiris, Isis, Set and Nephthys, is old, and the Pyramid Texts call it the Great Ennead in Iunu. But when the Book of the Dead shows the Hall of judgment in the papyrus of Ani, the “Great Company of the Gods” of Iunu sitting as the jury is Harmachis, Tem, Shu, Tefnut, Geb, Nut, Isis and Nephthys, Horus, Hathor, Hu and Saa: twelve, with Osiris on the throne and Set not there at all. The word had become a name for the gods’ whole household, the way “the family” can mean whoever is at the table. That’s a good reason not to read the Ennead as a fixed chart of nine forces, each with one job. The texts keep it looser and more alive than that.</p>
+
+<p>Set is the clearest case. He’s in the family from the first birth, a brother born on his own day, and he goes on to kill Osiris, his brother. The rest of that story, Isis searching and Horus’s fight for the throne, belongs to <a href="#ke-duat">the Duat</a> and to <a href="#ke-maat">Maʻat</a>. What matters here is only that the trouble is born inside the family, on the same five days, of the same parents. Plutarch says the kings treated Set’s birthday as unlucky and did no business on it. They didn’t leave the day out of the year.</p>
+
+<p>Reading this next to the <a href="#km-kumulipo">Kumulipo</a>, what lines up is the method more than the names. Both tell creation as a genealogy, birth after birth, and both let the line of the gods run down into people: in the papyrus, men and women fall as tears from the creator’s Eye in the same breath as the gods; in the <a href="#km-mookuauhau">moʻokūʻauhau of Wā 8 to 16</a>, the gods’ line runs on into the chiefs, down to Lono-i-ka-makahiki. And both are told in more than one length. Where they part is just as clear. The Kumulipo’s first births are of the night and the coral, the sea and the land’s smallest life, long before any god-family; the Ennead starts with a creator and his children, and the plants and creeping things come out of his tears and his words. Earth is father in Kemet and mother in Hawaiʻi. Those differences are worth keeping as they are.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The creation lines are from both versions of the “Book of knowing the evolutions of Ra” in the Bremner-Rhind papyrus (British Museum EA 10188), Plutarch’s <em>De Iside et Osiride</em> chapter 12, and the Destruction of Mankind from the tomb of Seti I, all as translated or given in <src ref="budge-1912-legends">E. A. Wallis Budge, Legends of the Gods (1912)</src>, read in full in the Project Gutenberg text. Budge’s footnotes are used for Seb as Geb, Rhea as Nut, Heru-khent-an-maati as an elder Horus, the second Eye as the Moon, and the Egyptian list of the five birthdays. The Hall of judgment list is from the description of the papyrus of Ani in <src ref="budge-1920-bod">Budge, The Book of the Dead (1920)</src>. Budge’s readings are more than a century old; later translations (Faulkner 1938 for the papyrus; Allen 1988) have not yet been read for this platform.</p>
+    <p><strong>Not yet read here.</strong> The standard nine-member list of the Great Ennead of Iunu comes from the Pyramid Texts (Utterance 600 in <src ref="faulkner-1969-pt">Faulkner’s numbering</src>); it is referred to, not quoted, until a translation has been read. The closeness of <em>remetj</em> (people) and <em>remyt</em> (tears) is widely noted by Egyptologists and is supported by version B’s naming of the weeping creator as REM, but no dictionary has yet been checked for it here. The picture of Shu lifting Nut above Geb is common in later papyri and on coffins; no single object is cited for it yet.</p>
+    <p><strong>A correction.</strong> The earlier version of this writing gave the Ennead as four stages and called Set “not evil, necessary,” Shu and Tefnut “air and moisture” as settled fact, and the whole “a complete cosmological model.” Those were interpretations with no source behind them. The texts give five children, not four, sometimes skip Geb and Nut, and use “the nine” loosely. Budge reads Shu as air and dryness and Tefnut as liquids; that is his reading and is given as his.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: the solar year of about 365¼ days and the slow slide of a 365-day calendar against it; blue sky from scattering by air (<src ref="rayleigh-1871">Rayleigh 1871</src>); moonlight as reflected sunlight, with a reflectance a little over a tenth (<src ref="matthews-2008">Matthews 2008</src>); the heavier elements built in stars across generations (<src ref="burbidge-1957">Burbidge et al. 1957</src>). The science papers are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says the Egyptian texts knew about scattering, reflectance or the making of elements, and nothing says the science confirms them. The comparisons are about the shape of ideas both traditions hold.</p>
+  </div>
+</details>
 `
             },
             {

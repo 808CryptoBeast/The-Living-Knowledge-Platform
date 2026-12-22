@@ -121,7 +121,7 @@
     'ke-ennead': {
       url: 'assets/images/ke-ennead.png',
       pos: 'center center',
-      credit: 'The Heliopolitan Ennead — Nine Principles of Creation'
+      credit: 'The Ennead — The Family Out of the Water'
     },
     'ke-ptah': {
       url: 'assets/images/ke-ptah.png',
@@ -463,17 +463,6 @@
         'Apply multi-origin relational discernment by holding two valid origin accounts together without forcing one to erase the other.'
       ]
     },
-    'ke-ennead': {
-      movement: 'Differentiating Through Principle Pairs',
-      crisis: 'Treating the Ennead as a pantheon list instead of a process model hides the logic of complementary emergence.',
-      intelligence: 'paired-force discernment',
-      continuity: 'This stage translates primordial depth into patterned differentiation through interdependent principles.',
-      pathways: [
-        'Identify one policy, family, or organizational tension that needs complementary balancing rather than winner-take-all logic.',
-        'Use paired-force discernment to name what each side contributes to long-term order.',
-        'Trace how unresolved pairing tensions become structural instability over time.'
-      ]
-    },
     'ke-ptah': {
       movement: 'Bringing Thought into Form Through Word',
       crisis: 'If speech is treated as neutral, language can generate disorder rather than ordered reality.',
@@ -606,33 +595,6 @@
         'Do not treat Kemetic creation as a simple list of gods.',
         'Do not use Kumulipo parallels to claim sameness or replacement.',
         'Do not remove Maʻat from creation; order must be maintained after emergence.'
-      ]
-    },
-    'ke-ennead': {
-      title: 'Ennead Deep Study',
-      subtitle: 'Nine Principles of Differentiation and Relation',
-      sourceNote: 'The Heliopolitan Ennead is best read as a process model: reality differentiates through paired principles and relational tension.',
-      sources: [
-        {
-          label: 'Heliopolitan tradition · Atum and the nine',
-          body: 'Atum generates the first pair, Shu and Tefnut; from them come Geb and Nut; from earth and sky come Osiris, Isis, Set, and Nephthys.'
-        }
-      ],
-      sequence: [
-        ['Atum', 'Completeness becomes the source of differentiation.'],
-        ['Shu and Tefnut', 'Air/space and moisture make life possible.'],
-        ['Geb and Nut', 'Earth and sky are separated into a livable field.'],
-        ['Osiris and Isis', 'Regeneration, kingship, healing, and restoration enter the story.'],
-        ['Set and Nephthys', 'Disruption, edge, desert, hiddenness, and protection of the dead complete the field.']
-      ],
-      parallels: [
-        ['Genealogy and principle', 'The Kumulipo names births in chant sequence; the Ennead names divine principles in a creation genealogy.'],
-        ['Difference without separation', 'Both systems show many forms emerging without severing connection to source.']
-      ],
-      misreadings: [
-        'Do not treat the Ennead as a random pantheon list.',
-        'Do not make Set simply evil; disruption has a place in the ordered field.',
-        'Do not miss the paired-force logic.'
       ]
     },
     'ke-ptah': {
