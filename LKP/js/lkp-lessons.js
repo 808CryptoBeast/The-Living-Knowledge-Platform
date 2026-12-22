@@ -116,7 +116,7 @@
     'ke-creation-deep': {
       url: 'assets/images/ke-nun.png',
       pos: 'center center',
-      credit: 'Kemetic Creation Deep Study — Nun, Atum, Ogdoad, Ennead, and Ptah'
+      credit: 'Many Temples, One Beginning — How Kemet Told Creation'
     },
     'ke-ennead': {
       url: 'assets/images/ke-ennead.png',
@@ -452,17 +452,6 @@
   };
 
   const KEMET_DEEP_FRAMEWORK = {
-    'ke-creation-deep': {
-      movement: 'Ordering the Hidden Deep into Living Cosmos',
-      crisis: 'Flattening Kemetic creation into one simple myth erases the way multiple temple traditions preserve complementary creation logics.',
-      intelligence: 'multi-origin relational discernment',
-      continuity: 'Kemetic creation is not a single flat story; Nun, the Ogdoad, Atum, the Ennead, Ptah, Maʻat, and the Duat form a layered architecture of emergence, speech, order, renewal, and responsibility.',
-      pathways: [
-        'Trace one movement from hidden potential into named order without treating darkness as absence.',
-        'Compare Heliopolitan, Hermopolitan, and Memphite creation as complementary lenses rather than contradictions.',
-        'Apply multi-origin relational discernment by holding two valid origin accounts together without forcing one to erase the other.'
-      ]
-    },
     'ke-ptah': {
       movement: 'Bringing Thought into Form Through Word',
       crisis: 'If speech is treated as neutral, language can generate disorder rather than ordered reality.',
@@ -554,49 +543,6 @@
   };
 
   const KEMET_CREATION_DEEP_STUDIES = {
-    'ke-creation-deep': {
-      title: 'Kemetic Creation Deep Study',
-      subtitle: 'Nun, the First Mound, Atum, the Ogdoad, the Ennead, Ptah, and Maʻat',
-      sourceNote: 'Primary witnesses include the Pyramid Texts, Coffin Texts, Memphite Theology / Shabaka Stone tradition, and later temple cosmologies. The lesson reads these as related creation architectures, not as one flattened story.',
-      sources: [
-        {
-          label: 'Pyramid Texts · Atum emerging from Nun',
-          body: 'Atum comes into being upon Nun before sky, earth, and ordered ground have fully appeared. The source language frames creation as emergence from primordial waters, not creation from emptiness.'
-        },
-        {
-          label: 'Coffin Texts · self-creation and the first gods',
-          body: 'Atum is remembered as the one who brings forth Shu and Tefnut, the first differentiated pair. The creator is complete, but creation becomes visible through relation.'
-        },
-        {
-          label: 'Memphite Theology · heart and tongue',
-          body: 'Ptah creates through heart and tongue: conception, naming, and spoken articulation. Thought becomes world through disciplined speech.'
-        }
-      ],
-      sequence: [
-        ['Nun', 'The dark primordial waters, not empty but full of unformed potential.'],
-        ['Hidden conditions', 'The Ogdoad names pre-creation qualities: water, limitlessness, darkness, and hiddenness.'],
-        ['First mound', 'The benben or primeval mound rises as the first stable place where form can stand.'],
-        ['Atum', 'Self-conscious completeness emerges and begins differentiation.'],
-        ['Shu and Tefnut', 'Air/space and moisture appear as the first relational pair.'],
-        ['Geb and Nut', 'Earth and sky are separated so the living world can unfold between them.'],
-        ['Osiris, Isis, Set, Nephthys', 'Life, death, disruption, magic, restoration, and social drama enter the cosmic field.'],
-        ['Ptah', 'Creation is understood as thought shaped by speech, craft, and naming.'],
-        ['Maʻat', 'Creation must be maintained through truth, balance, justice, and right relation.']
-      ],
-      parallels: [
-        ['Pō / Nun', 'Both traditions refuse to treat darkness as mere absence. Darkness/depth is generative. Difference remains: Pō is embedded in Hawaiian genealogy and chant sequence; Nun is the primordial water condition in Kemetic cosmology.'],
-        ['Birth sequence / divine differentiation', 'The Kumulipo unfolds through birth lines; Kemet often unfolds through divine principles, paired forces, and temple-specific creation accounts.'],
-        ['Chant / word', 'The Kumulipo preserves creation through genealogical chant. Memphite theology emphasizes heart and tongue as creation through thought and speech. Both honor language as world-shaping, but through distinct protocols.'],
-        ['Kuleana / Maʻat', 'Both frameworks connect origin to responsibility. Kumulipo binds humans into genealogy and kuleana; Kemet binds creation into Maʻat and the ongoing maintenance of order.']
-      ],
-      misreadings: [
-        'Do not reduce Nun to empty nothingness.',
-        'Do not read the Ogdoad, Ennead, and Ptah traditions as contradictions that cancel each other.',
-        'Do not treat Kemetic creation as a simple list of gods.',
-        'Do not use Kumulipo parallels to claim sameness or replacement.',
-        'Do not remove Maʻat from creation; order must be maintained after emergence.'
-      ]
-    },
     'ke-ptah': {
       title: 'Ptah Deep Study',
       subtitle: 'Creation Through Heart, Tongue, Craft, and Name',
