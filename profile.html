@@ -30,14 +30,14 @@
 
   <link rel="stylesheet" href="LKP/css/lkp-brand.css" />
   <link rel="stylesheet" href="LKP/css/lkp-cursor.css?v=cursor-2" />
-  <link rel="stylesheet" href="LKP/css/profile.css?v=user-profile-6" />
+  <link rel="stylesheet" href="LKP/css/profile.css?v=user-profile-7" />
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
   />
 
   <!-- Supabase library -->
-  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js" integrity="sha384-8iyj9fdzaHyaEbnrpV+/XO7DfQDpyCLUCXjvf8ZUSCdo2V6Tl2aFEkgp+PKsaN+p" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
   <!-- Supabase browser config.
        Replace these with your real project values.
@@ -77,7 +77,7 @@
   <!-- Sign out helper and main profile renderer -->
   <script defer src="LKP/js/lkp-signout.js?v=signout-2"></script>
   <script defer src="LKP/js/lkp-cursor.js?v=cursor-2"></script>
-  <script defer src="LKP/js/profile.js?v=galaxy-explore-4"></script>
+  <script defer src="LKP/js/profile.js?v=auth-safety-1"></script>
 </head>
 
 <body class="profile-page profile-theme-dark profile-is-guest" data-time-phase="night" data-bg-variant="0">
@@ -377,7 +377,8 @@
             id="authDisplayName"
             name="authDisplayName"
             type="text"
-            autocomplete="name"
+            autocomplete="nickname"
+            maxlength="40"
             placeholder="Wayfinder name"
           />
 
@@ -387,6 +388,9 @@
             name="authEmail"
             type="email"
             autocomplete="email"
+            autocapitalize="off"
+            spellcheck="false"
+            maxlength="254"
             placeholder="you@email.com"
           />
 
@@ -397,7 +401,9 @@
               name="authPassword"
               type="password"
               autocomplete="current-password"
+              maxlength="72"
               placeholder="Your password"
+              aria-describedby="authPasswordHint"
             />
             <button
               id="authPasswordToggle"
@@ -414,8 +420,28 @@
             <i class="fas fa-user-astronaut"></i> Sign In
           </button>
 
+          <p id="authPasswordHint" class="profile-note">
+            New profiles need a password of at least 10 characters. Use one you don’t use anywhere else.
+          </p>
+
           <button id="signUpBtn" class="profile-main-btn profile-main-btn--ghost" type="button">
             <i class="fas fa-seedling"></i> Create Profile
+          </button>
+
+          <button id="forgotPasswordBtn" class="profile-link-btn" type="button">
+            Forgot password?
+          </button>
+        </form>
+
+        <form id="profileResetForm" class="profile-auth-form" hidden>
+          <p class="profile-note">You followed a password reset link. Choose a new password.</p>
+          <input type="text" name="username" autocomplete="username" hidden aria-hidden="true" tabindex="-1" />
+          <label for="resetNewPassword">New password</label>
+          <input id="resetNewPassword" name="resetNewPassword" type="password" autocomplete="new-password" minlength="10" maxlength="72" required />
+          <label for="resetConfirmPassword">Type it again</label>
+          <input id="resetConfirmPassword" name="resetConfirmPassword" type="password" autocomplete="new-password" minlength="10" maxlength="72" required />
+          <button class="profile-main-btn" type="submit">
+            <i class="fas fa-key"></i> Save new password
           </button>
         </form>
 

@@ -1410,6 +1410,29 @@ body.profile-theme-light strong {
   color: var(--profile-cyan);
 }
 
+.profile-auth-form[hidden] {
+  display: none !important;
+}
+
+.profile-link-btn {
+  justify-self: center;
+  margin-top: 2px;
+  padding: 4px 8px;
+  border: 0;
+  background: none;
+  color: var(--profile-cyan);
+  font: inherit;
+  font-size: 0.9em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.profile-link-btn:hover,
+.profile-link-btn:focus-visible {
+  opacity: 0.85;
+}
+
 .profile-main-btn.is-disabled,
 .profile-main-btn:disabled {
   opacity: 0.55;

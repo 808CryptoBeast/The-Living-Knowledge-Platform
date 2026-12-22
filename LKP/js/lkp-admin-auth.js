@@ -117,9 +117,12 @@
     var chip = document.createElement('span');
     chip.className = 'admin-user-chip';
     chip.setAttribute('title', user.email + ' · ' + profile.role);
-    chip.innerHTML =
-      '<i class="fas fa-user-check" aria-hidden="true"></i>' +
-      (profile.display_name || user.email.split('@')[0]).slice(0, 22);
+    var icon = document.createElement('i');
+    icon.className = 'fas fa-user-check';
+    icon.setAttribute('aria-hidden', 'true');
+    chip.appendChild(icon);
+    /* textContent, never innerHTML: display names are typed by users */
+    chip.appendChild(document.createTextNode((profile.display_name || user.email.split('@')[0]).slice(0, 22)));
 
     links.insertBefore(chip, links.firstChild);
   }
@@ -202,7 +205,9 @@
 
     } catch (err) {
       console.warn('[LKP Admin Auth] Session check failed:', err.message);
-      setStatus('Could not reach server. Check your connection.', 'error');
+      setStatus(navigator.onLine === false
+        ? 'You’re offline. Connect to the internet to sign in.'
+        : 'The account server can’t be reached right now. Your internet is fine; try again in a few minutes.', 'error');
       el('adminEmail')?.focus();
     }
   }
@@ -252,6 +257,12 @@
           msg = 'Please confirm your email before signing in.';
         } else if (/too many requests/i.test(msg)) {
           msg = 'Too many attempts. Wait a moment and try again.';
+        } else if (signInResult.error.name === 'AuthRetryableFetchError' || /failed to fetch|networkerror/i.test(msg)) {
+          msg = navigator.onLine === false
+            ? 'You’re offline. Connect to the internet to sign in.'
+            : 'The account server can’t be reached right now. Try again in a few minutes.';
+        } else {
+          msg = 'Sign in failed. Please try again.';
         }
         setStatus(msg, 'error');
         setFieldError('adminPasswordField', 'adminPasswordError', msg);
@@ -281,7 +292,10 @@
       grantAccess(user, profile);
 
     } catch (err) {
-      setStatus('Sign in failed: ' + (err.message || 'Unknown error'), 'error');
+      var down = /failed to fetch|networkerror|err_name_not_resolved/i.test(String(err && err.message));
+      setStatus(down
+        ? (navigator.onLine === false ? 'You’re offline. Connect to the internet to sign in.' : 'The account server can’t be reached right now. Try again in a few minutes.')
+        : 'Sign in failed. Please try again.', 'error');
       setBtnLoading(false);
     }
   }

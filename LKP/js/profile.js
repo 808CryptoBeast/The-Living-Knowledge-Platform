@@ -67,6 +67,65 @@
     );
   }
 
+  /* A failed request doesn't always mean the person is offline: the account
+     server itself can be down or paused. Only blame the connection when the
+     browser actually reports being offline. */
+  function connectionProblemMessage(action) {
+    if (navigator.onLine === false) {
+      return `You’re offline. ${action} needs an internet connection. Your local progress is saved.`;
+    }
+    return `The account server can’t be reached right now, so ${action.toLowerCase()} isn’t available. Your internet is fine. Please try again in a few minutes; your local progress is saved.`;
+  }
+
+  /* Turn Supabase auth errors into plain messages. Sign-in failures stay
+     generic so the page never reveals whether an email has an account. */
+  function friendlyAuthError(err, fallback) {
+    const msg = String(err?.message || '');
+    if (/invalid login credentials|invalid grant|user not found/i.test(msg)) return 'Incorrect email or password.';
+    if (/email not confirmed/i.test(msg)) return 'Please confirm your email first. Check your inbox (and spam) for the link, then sign in.';
+    if (/too many|rate limit|over_email_send_rate_limit|429/i.test(msg)) return 'Too many attempts. Please wait a few minutes and try again.';
+    if (/password should be|weak password|password is known|pwned/i.test(msg)) return 'That password isn’t strong enough. Use at least 10 characters, and not one used on other sites.';
+    if (/invalid email|unable to validate email/i.test(msg)) return 'That email address doesn’t look right.';
+    return fallback;
+  }
+
+  const MIN_PASSWORD_LENGTH = 10;
+  const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  /* Returns an error message, or '' when the password is acceptable. */
+  function checkNewPassword(password, email) {
+    if (!password || password.length < MIN_PASSWORD_LENGTH) {
+      return `Use a password of at least ${MIN_PASSWORD_LENGTH} characters.`;
+    }
+    if (password.length > 72) return 'Please use a password of 72 characters or fewer.';
+    const local = String(email || '').split('@')[0].toLowerCase();
+    if (local && local.length > 2 && password.toLowerCase().includes(local)) {
+      return 'Your password shouldn’t contain your email name.';
+    }
+    if (/^(.)\1+$/.test(password) || /^(?:0123456789|1234567890|password|qwerty)/i.test(password)) {
+      return 'That password is too easy to guess.';
+    }
+    return '';
+  }
+
+  function cleanDisplayName(value) {
+    return String(value || '')
+      .replace(/[\u0000-\u001f\u007f<>]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 40);
+  }
+
+  /* A password-reset link lands back here with type=recovery in the URL.
+     Read it before the Supabase client consumes the URL. */
+  const ARRIVED_FOR_PASSWORD_RECOVERY = /type=recovery/.test(location.hash + location.search);
+
+  function notReadyMessage() {
+    return navigator.onLine === false
+      ? connectionProblemMessage('Signing in')
+      : 'Sign-in couldn’t load. Please refresh the page and try again.';
+  }
+
   /* ─── Quick synchronous session check ──────────────────────────────────
      Supabase v2 persists the session in localStorage under the key
      'sb-{project-ref}-auth-token'.  Reading it is instant and requires no
@@ -1553,14 +1612,14 @@
         if (cachedProfile) {
           state.profile  = cachedProfile;
           state.user     = { id: cachedProfile.id, email: cachedProfile.email };
-          state.isAdmin  = ['admin', 'owner'].includes(cachedProfile.role);
+          state.isAdmin  = false; /* never grant admin from a local cache */
           localModeActive = true;
           renderDashboard();
-          setSessionState('Offline — showing your saved Passport. Sync when reconnected.', 'warning');
+          setSessionState(navigator.onLine === false ? 'Offline — showing your saved Passport. Sync when reconnected.' : 'The account server can’t be reached right now — showing your saved Passport. Your internet is fine; try again in a few minutes.', 'warning');
           showOfflineBanner(true);
         } else {
           renderDashboard();
-          setSessionState('Offline — no saved Passport found. Connect to sign in.', 'warning');
+          setSessionState(navigator.onLine === false ? 'Offline — no saved Passport found. Connect to sign in.' : 'The account server can’t be reached right now, so sign-in isn’t available. Your internet is fine; try again in a few minutes.', 'warning');
           showOfflineBanner(true);
         }
       } else {
@@ -1576,7 +1635,7 @@
   /* CHANGE 4: signIn shows loading spinner + fires welcome animation */
   async function signIn() {
     if (!supabaseClient) {
-      showToast('Supabase is not ready yet.');
+      showToast(notReadyMessage());
       return;
     }
 
@@ -1585,6 +1644,11 @@
 
     if (!email || !password) {
       showToast('Email and password are required.');
+      return;
+    }
+
+    if (!EMAIL_PATTERN.test(email)) {
+      showToast('That email address doesn’t look right.');
       return;
     }
 
@@ -1628,33 +1692,57 @@
       if (!state.three.initialized) await initProfileGalaxy();
       rebuildProfileGalaxyForRole();
 
+      clearPasswordField();
       showToast('Signed in successfully.');
     } catch (err) {
       if (window.LKPSignOut?.hideSignInLoading) window.LKPSignOut.hideSignInLoading(submitBtn);
       if (isNetworkError(err)) {
-        showToast('No internet connection. Sign-in requires the server.');
-        setSessionState('Offline — sign in unavailable. Your local progress is saved.', 'warning');
+        const message = connectionProblemMessage('Signing in');
+        showToast(message);
+        setSessionState(message, 'warning');
       } else {
-        console.error(err);
-        showToast(err.message || 'Sign-in failed.');
-        setSessionState('Sign-in failed. Check your email and password.', 'warning');
+        console.warn('[Profile] Sign-in failed:', err?.message);
+        const message = friendlyAuthError(err, 'Sign-in failed. Check your email and password.');
+        showToast(message);
+        setSessionState(message, 'warning');
       }
+    }
+  }
+
+  function clearPasswordField() {
+    const input = $('#authPassword');
+    if (input) {
+      input.value = '';
+      input.type = 'password';
     }
   }
 
   /* CHANGE 4: signUp shows loading spinner + fires welcome animation */
   async function signUp() {
     if (!supabaseClient) {
-      showToast('Supabase is not ready yet.');
+      showToast(notReadyMessage());
       return;
     }
 
     const email = $('#authEmail')?.value.trim();
     const password = $('#authPassword')?.value;
-    const displayName = $('#authDisplayName')?.value.trim();
+    const displayName = cleanDisplayName($('#authDisplayName')?.value);
 
     if (!email || !password) {
       showToast('Email and password are required.');
+      return;
+    }
+
+    if (!EMAIL_PATTERN.test(email)) {
+      showToast('That email address doesn’t look right.');
+      return;
+    }
+
+    const passwordProblem = checkNewPassword(password, email);
+    if (passwordProblem) {
+      showToast(passwordProblem);
+      setSessionState(passwordProblem, 'warning');
+      $('#authPassword')?.focus();
       return;
     }
 
@@ -1664,12 +1752,13 @@
     try {
       setSessionState('Creating profile\u2026');
 
-      const baseName = displayName || email.split('@')[0];
+      const baseName = displayName || cleanDisplayName(email.split('@')[0]) || 'Wayfinder';
 
       const { data, error } = await supabaseClient.auth.signUp({
         email,
         password,
         options: {
+          emailRedirectTo: location.origin + location.pathname,
           data: {
             display_name: baseName,
             handle: normalizeHandle(baseName),
@@ -1680,8 +1769,21 @@
 
       if (error) throw error;
 
+      clearPasswordField();
+      if (window.LKPSignOut?.hideSignInLoading) window.LKPSignOut.hideSignInLoading(signUpBtn);
+
+      /* When email confirmation is on, Supabase returns no session. The same
+         reply comes back when the email already has an account, so the
+         message stays the same either way and never reveals who is signed up. */
+      if (!data.session) {
+        const message = 'Almost there. If this email can be used, a confirmation link is on its way. Open it, then come back and sign in.';
+        showToast(message);
+        setSessionState(message, 'success');
+        return;
+      }
+
       state.user = data.user || null;
-      state.session = data.session || null;
+      state.session = data.session;
 
       if (state.user) {
         await loadOrCreateProfile();
@@ -1689,8 +1791,7 @@
         await loadRemoteProgress();
       }
 
-      if (window.LKPSignOut?.hideSignInLoading) window.LKPSignOut.hideSignInLoading(signUpBtn);
-      if (window.LKPSignOut?.showSignInSuccess) window.LKPSignOut.showSignInSuccess(displayName || baseName);
+      if (window.LKPSignOut?.showSignInSuccess) window.LKPSignOut.showSignInSuccess(baseName);
 
       renderDashboard();
       renderRewardsPanel();
@@ -1698,17 +1799,92 @@
       renderLessonPath();
       rebuildProfileGalaxyForRole();
 
-      showToast('Profile created. Check email confirmation if Supabase requires it.');
+      showToast('Profile created. Welcome!');
     } catch (err) {
       if (window.LKPSignOut?.hideSignInLoading) window.LKPSignOut.hideSignInLoading(signUpBtn);
       if (isNetworkError(err)) {
-        showToast('No internet connection. Creating a Passport requires the server.');
-        setSessionState('Offline — sign up unavailable. Connect to create your Passport.', 'warning');
+        const message = connectionProblemMessage('Creating a profile');
+        showToast(message);
+        setSessionState(message, 'warning');
       } else {
-        console.error(err);
-        showToast(err.message || 'Profile creation failed.');
-        setSessionState('Profile creation failed.', 'warning');
+        console.warn('[Profile] Sign-up failed:', err?.message);
+        const message = friendlyAuthError(err, 'Profile creation failed. Please try again.');
+        showToast(message);
+        setSessionState(message, 'warning');
       }
+    }
+  }
+
+  /* "Forgot password": always answers the same way, whether or not the email
+     has an account, so the form can't be used to look people up. */
+  async function requestPasswordReset() {
+    if (!supabaseClient) {
+      showToast(notReadyMessage());
+      return;
+    }
+
+    const email = $('#authEmail')?.value.trim();
+    if (!email || !EMAIL_PATTERN.test(email)) {
+      showToast('Type your email above first, then press Forgot password.');
+      $('#authEmail')?.focus();
+      return;
+    }
+
+    try {
+      const { error } = await supabaseClient.auth.resetPasswordForEmail(email, {
+        redirectTo: location.origin + location.pathname
+      });
+      if (error && isNetworkError(error)) throw error;
+      if (error) console.warn('[Profile] Reset request:', error.message);
+      const message = 'If that email has a profile, a reset link is on its way. Check your inbox and spam.';
+      showToast(message);
+      setSessionState(message, 'success');
+    } catch (err) {
+      const message = isNetworkError(err)
+        ? connectionProblemMessage('Resetting a password')
+        : 'Could not send the reset link. Please try again later.';
+      showToast(message);
+      setSessionState(message, 'warning');
+    }
+  }
+
+  function showPasswordRecoveryForm(visible) {
+    const form = $('#profileResetForm');
+    if (!form) return;
+    form.hidden = !visible;
+    if (visible) {
+      setSessionState('Choose a new password to finish resetting it.', 'warning');
+      setTimeout(() => $('#resetNewPassword')?.focus(), 60);
+    }
+  }
+
+  async function saveRecoveredPassword() {
+    if (!supabaseClient) {
+      showToast(notReadyMessage());
+      return;
+    }
+
+    const password = $('#resetNewPassword')?.value || '';
+    const confirm = $('#resetConfirmPassword')?.value || '';
+    const email = state.user?.email || '';
+
+    const problem = checkNewPassword(password, email);
+    if (problem) { showToast(problem); return; }
+    if (password !== confirm) { showToast('The two passwords don’t match.'); return; }
+
+    try {
+      const { error } = await supabaseClient.auth.updateUser({ password });
+      if (error) throw error;
+      ['#resetNewPassword', '#resetConfirmPassword'].forEach(sel => { const i = $(sel); if (i) i.value = ''; });
+      showPasswordRecoveryForm(false);
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      showToast('Password updated. You’re signed in.');
+      setSessionState('Password updated.', 'success');
+    } catch (err) {
+      const message = isNetworkError(err)
+        ? connectionProblemMessage('Saving a new password')
+        : friendlyAuthError(err, 'Could not update the password. The reset link may have expired; request a new one.');
+      showToast(message);
     }
   }
 
@@ -3404,6 +3580,15 @@
 
     $('#signUpBtn')?.addEventListener('click', async () => {
       await signUp();
+    });
+
+    $('#forgotPasswordBtn')?.addEventListener('click', async () => {
+      await requestPasswordReset();
+    });
+
+    $('#profileResetForm')?.addEventListener('submit', async event => {
+      event.preventDefault();
+      await saveRecoveredPassword();
     });
 
     /* CHANGE 5: #profileSignOutBtn listener removed — lkp-signout.js auto-wires
@@ -5200,7 +5385,7 @@
         if (cachedProfile) {
           state.profile = cachedProfile;
           state.user    = { id: cachedProfile.id, email: cachedProfile.email };
-          state.isAdmin = ['admin', 'owner'].includes(cachedProfile.role);
+          state.isAdmin = false; /* never grant admin from a local cache */
           renderDashboard();
           setSessionState('Offline — showing your saved Passport. Reconnect to sync.', 'warning');
         } else {
@@ -5209,7 +5394,7 @@
       } else {
         setSessionState(
           isSupabaseConfigured
-            ? 'Supabase library is not ready. Guest/local profile mode is active.'
+            ? 'Sign-in couldn’t load, so guest mode is active. Refresh the page to try again.'
             : 'Supabase is not configured yet. Guest/local profile mode is active.',
           'warning'
         );
@@ -5226,7 +5411,10 @@
 
     /* CHANGE 6: onAuthStateChange always calls bootRewards() with userId so
        every device signs in with full cross-device sync enabled */
+    if (ARRIVED_FOR_PASSWORD_RECOVERY) showPasswordRecoveryForm(true);
+
     supabaseClient.auth.onAuthStateChange(async (_event, session) => {
+      if (_event === 'PASSWORD_RECOVERY') showPasswordRecoveryForm(true);
       state.session = session || null;
       state.user = session?.user || null;
 
@@ -5262,6 +5450,12 @@
   function showOfflineBanner(visible) {
     const banner = document.getElementById('profileOfflineBanner');
     if (!banner) return;
+    const text = banner.querySelector('span');
+    if (text && visible) {
+      text.textContent = navigator.onLine === false
+        ? 'Offline — showing your saved Passport. Sign-in and sync need internet.'
+        : 'The account server is unreachable right now — showing your saved Passport. Sign-in and sync will return when it’s back.';
+    }
     banner.hidden = !visible;
     banner.setAttribute('aria-hidden', String(!visible));
   }
