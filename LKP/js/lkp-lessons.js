@@ -463,17 +463,6 @@
         'Apply multi-origin relational discernment by holding two valid origin accounts together without forcing one to erase the other.'
       ]
     },
-    'ke-nun': {
-      movement: 'Holding Primordial Potential',
-      crisis: 'Reducing Nun to emptiness erases the Kemetic understanding of fertile potential and cyclical renewal.',
-      intelligence: 'potential literacy',
-      continuity: 'This lesson grounds the sequence: before order, there is charged depth that remains active in every cycle.',
-      pathways: [
-        'Track how modern institutions confuse emptiness with potential and identify one area where fertile groundwork is being ignored.',
-        'Apply potential literacy to planning by naming what must be protected before visible outputs appear.',
-        'Map how flood, recession, and renewal cycles still shape contemporary ecological and social systems.'
-      ]
-    },
     'ke-ennead': {
       movement: 'Differentiating Through Principle Pairs',
       crisis: 'Treating the Ennead as a pantheon list instead of a process model hides the logic of complementary emergence.',
@@ -617,41 +606,6 @@
         'Do not treat Kemetic creation as a simple list of gods.',
         'Do not use Kumulipo parallels to claim sameness or replacement.',
         'Do not remove Maʻat from creation; order must be maintained after emergence.'
-      ]
-    },
-    'ke-nun': {
-      title: 'Nun Deep Study',
-      subtitle: 'Primordial Waters Before Ordered Form',
-      sourceNote: 'Read Nun as fertile depth, not as emptiness. The created world emerges from a charged condition that remains around and beneath creation.',
-      sources: [
-        {
-          label: 'Pyramid Texts · before sky and earth',
-          body: 'The source tradition places Atum/Re in a time before sky and earth were established, locating creation in a pre-ordered watery depth.'
-        },
-        {
-          label: 'Coffin Texts · boundless waters',
-          body: 'The creator identifies with the waters and with self-limitation. Creation begins when boundlessness takes form.'
-        }
-      ],
-      sequence: [
-        ['Dark water', 'The first condition is not a blank void but the deep medium of all possibility.'],
-        ['Undifferentiated stillness', 'No firm earth, no separated sky, no stable direction, no visible light; everything is latent.'],
-        ['Hidden qualities', 'The Ogdoad names water, limitlessness, darkness, and hiddenness as living preconditions.'],
-        ['Self-awareness', 'Atum becomes conscious within Nun.'],
-        ['First standing place', 'The mound gives creation a place to appear.'],
-        ['First pair', 'Shu and Tefnut begin the relational unfolding of world.'],
-        ['Continuing depth', 'Nun remains around and beneath creation, returning ritually in flood, night, death, and renewal.']
-      ],
-      parallels: [
-        ['Pō and Nun', 'Both are source-depths. Pō is Hawaiian generative darkness within genealogy; Nun is Kemetic primordial water before ordered creation.'],
-        ['Oceanic emergence', 'Both traditions use depth as a way to think origin, but each belongs to its own land, language, and ritual world.'],
-        ['Po / Pō / Nun', 'Dogon Po, Hawaiian Pō, and Kemetic Nun can be placed in careful dialogue as hidden generative conditions, while avoiding claims that they are the same term or tradition.']
-      ],
-      misreadings: [
-        'Do not translate Nun as nothing.',
-        'Do not make Atum an external maker standing outside creation.',
-        'Do not forget that Nun remains present after creation as surrounding depth and renewal.',
-        'Do not let Manly P. Hall or later esoteric summaries replace Egyptian primary witnesses; use them only as secondary interpretive lenses.'
       ]
     },
     'ke-ennead': {
@@ -2445,14 +2399,21 @@
     );
 
     html = html.replace(
-      /<scripture(?:\s+cite="([^"]*)")?(?:\s+title="([^"]*)")?>([\s\S]*?)<\/scripture>/gi,
-      (_match, cite, title, inner) => `
+      // Attributes in any order: <scripture title="…" cite="…"> was missed before
+      // and rendered as bare text.
+      /<scripture((?:\s+[a-z-]+="[^"]*")*)\s*>([\s\S]*?)<\/scripture>/gi,
+      (_match, attrs, inner) => {
+        const attr = name => ((attrs || '').match(new RegExp('\\s' + name + '="([^"]*)"')) || [])[1] || '';
+        const cite = attr('cite');
+        const title = attr('title');
+        return `
         <div class="cv-scripture">
           ${title ? `<div class="cv-scripture__title">${escapeHTML(title)}</div>` : ''}
           <div class="cv-scripture__text">${inner.trim()}</div>
           ${cite ? `<div class="cv-scripture__cite">— ${escapeHTML(cite)}</div>` : ''}
         </div>
-      `
+      `;
+      }
     );
 
     html = html.replace(

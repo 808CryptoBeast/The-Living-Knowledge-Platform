@@ -53,45 +53,76 @@ What changes when creation is read as responsibility rather than only origin?
               id:       'ke-nun',
               num:      'KE·01',
               title:    'Nun & the Primordial Waters — Before the Beginning',
-              readTime: '8 min',
+              readTime: '11 min',
               content: `
-<p class="lead"><strong>Nun</strong> — the infinite, dark, primordial waters — is one of the oldest concepts in all human religious thought. It predates the Egyptian written record, which itself is the oldest in the world. Nun is not a god with a face and a story. Nun is the condition that existed before all conditions. Pure potential. Infinite depth. Absolute darkness. From Nun, everything arose.</p>
+<p class="lead">Before there was any ground, there was water. Not a sea with a shore, because there was no shore yet. Water with no edge, no light on it and nothing standing in it. The Egyptians called it Nun.</p>
 
-<h4>What Nun Is</h4>
-<p>Nun is not nothingness. The Kemetic mind did not conceive of creation as something arising from nothing (ex nihilo) — that is a later Greek/Christian concept. For the ancient Egyptians, before creation there was <em>something</em>: dark, formless, infinite, and containing all potential. Nun is that something. It is not empty space — it is full of everything that has not yet become anything.</p>
+<p>The clearest place I’ve found to meet Nun is a papyrus in the British Museum, the Bremner-Rhind papyrus, copied for a priest named Nesmin around the end of the fourth century BCE. Budge called him Nesi-Amsu. Most of the scroll is ritual against Apep, the serpent of disorder, but in the middle of it sits a text the scribe titled “The Book of knowing the evolutions of Ra.” The creator speaks it himself, in the first person:</p>
 
-<callout>Nun was understood to still exist at the margins of the created world — the cosmic ocean that surrounded and underlaid the ordered creation. The annual Nile flood was Nun returning: the primordial waters briefly reclaiming the earth before receding and renewing it. Every flood was a mini-re-creation.</callout>
+<scripture title="The Book of knowing the evolutions of Ra" cite="Bremner-Rhind papyrus (BM 10188), version A · translated by E. A. Wallis Budge, Legends of the Gods (1912)">
+I am he who came into being in the form of the god Khepera,
+and I am the creator of that which came into being …
+The sky (or heaven) had not come into being, the earth did not exist,
+and the children of the earth, and the creeping things,
+had not been made at that time.
+I myself raised them up from out of Nu, from a state of helpless inertness.
+I found no place whereon I could stand.
+</scripture>
 
-<h4>The Conditions Within Nun — The Ogdoad</h4>
-<p>The Hermopolitan tradition identified the conditions within Nun as four paired forces — the Ogdoad (Eight). These were the qualities of the universe before it acted on itself:</p>
-<ul>
-<li><strong>Nun & Naunet</strong> — the primordial waters themselves, the medium of all potential</li>
-<li><strong>Heh & Hauhet</strong> — infinite space and infinite time; eternity in all directions</li>
-<li><strong>Kek & Kauket</strong> — primordial darkness; the absence of light before light existed</li>
-<li><strong>Amun & Amaunet</strong> — the hidden, invisible principle; the cause before the effect</li>
-</ul>
-<p>These eight existed in dynamic suspension within Nun until the moment of creation — when they collectively generated the Isle of Flame, the first mound of earth rising from the primordial waters, upon which the first sun rose. Creation was not an act of a single god imposing order on chaos — it was the natural unfolding of conditions that had always existed within the darkness.</p>
+<p>Read that slowly and it isn’t describing nothing. Nu is there. The creator is there, inside it. What’s missing is a place to stand. Everything that will be is already in the water, held in what Budge translates as “helpless inertness,” and the first problem of creation isn’t making something from nothing. It’s getting up out of the water.</p>
 
-<h4>Nun as Continuing Presence</h4>
-<p>Nun does not disappear once creation begins. Ordered world rises from Nun and remains surrounded by it, like land appearing after floodwater withdraws. This matters because Kemetic creation is not a one-time event locked in the past. Dawn, flood, temple ritual, royal renewal, burial, and rebirth all repeat the first emergence in smaller cycles. The world must keep being ordered.</p>
+<p>The name of the one speaking matters here. He comes into being “in the form of the god Khepera,” and <em>kheper</em> is the Egyptian verb for coming into being, becoming, taking form. Budge’s footnote says the word in the title, <em>kheperu</em>, means the things that come into being through that becoming. So the creator’s own name is the act of emerging. He doesn’t exist first and then create. He is what happens when something rises out of Nun.</p>
 
-<h4>The Story Flow</h4>
-<ol>
-<li><strong>Before solidity</strong> — no firm earth, no separated sky, no stable direction, no visible light.</li>
-<li><strong>Watery expanse</strong> — Nun holds potential before form, while paired forces name infinity, darkness, hiddenness, and lack of direction.</li>
-<li><strong>First emergence</strong> — the creator appears from the waters on the first mound, lotus, heron, or fiery island depending on the tradition.</li>
-<li><strong>Self-generation</strong> — Atum is complete within himself and brings forth Shu and Tefnut, the first differentiated pair.</li>
-<li><strong>World-space opens</strong> — Geb and Nut become earth and sky; Shu creates the breathing space between them.</li>
-<li><strong>Order must be maintained</strong> — Maʻat keeps creation from dissolving back into disorder.</li>
-</ol>
+<p>Further on, the same text gives Nun a voice. “Saith my father Nu,” the creator says, and Nun speaks a line about the creator’s Eye. That word, father, is worth holding onto. Nun had no great temple of its own and no story of its own. But it is old enough to be called father by the one who made everything else, and the gods who come out of it are still said to be raised up “from out of the inert watery mass wherein they were.” Nun is the eldest relative in the room, the one who was there before anyone could stand.</p>
 
-<callout type="bridge">Similarity note: Nun and Pō both teach that darkness/depth is generative rather than empty. But Nun is Kemetic primordial water and cosmic precondition; Pō is Kanaka Maoli generative night carried through genealogical chant. The resonance is real, but the traditions remain distinct.</callout>
+<p>The scroll gives the creation twice, and the second version says it more plainly still:</p>
 
-<reflect>
-How does treating darkness as full potential rather than empty void change how you understand beginnings — personal, creative, or cosmological?
-Where else do you see the principle that conditions for creation can be present and active before anything visible has formed?
-What does Nun's continued presence at the margins of the created world suggest about the relationship between origin and ongoing existence?
-</reflect>
+<scripture title="The Book of knowing the evolutions of Ra" cite="Bremner-Rhind papyrus (BM 10188), version B · translated by E. A. Wallis Budge, Legends of the Gods (1912)">
+I brought my own name into my mouth as a word of power,
+and I forthwith came into being under the form of things which are
+and under the form of Khepera …
+nothing whatsoever existed at that time in this earth,
+and it was I who made whatsoever was made.
+</scripture>
+
+<p>Here the first act is speech. He says his own name, and saying it is how he comes into being. A few lines later he “worked by the power of a spell by means of my heart” and “laid a foundation [for things] before me.” Heart and mouth, thought and word. That pairing becomes the whole theology at Memphis, where Ptah creates through the heart and the tongue, and I’ll come back to it in <a href="#ke-ptah">Ptah and the Memphite Theology</a>. Here it’s already present in a few lines, inside the water, before any land.</p>
+
+<p>The temples of Iunu, the city the Greeks called Heliopolis, told the same moment as Atum standing up out of Nun on the first mound. The old Book of the Dead keeps it in the opening of chapter 17, which Budge summarises as the Heliopolitan priests’ own statement of doctrine:</p>
+
+<scripture title="Book of the Dead, chapter 17" cite="opening lines, as given by E. A. Wallis Budge, The Book of the Dead (British Museum, 1920)">
+I am Tem in rising. I am the Only One.
+I came into being in Nu.
+I am Ra, who rose in primeval time, ruler of what he had made.
+</scripture>
+
+<p>What comes next in chapter 17 is worth slowing down for. The text stops and asks itself a question. “Who is this?” And then it answers, with a gloss: it is Ra who rose in the city of Hensu, in primeval time, crowned as king, before the pillars that support the sky were made. A sacred text carrying its own commentary inside it, line after line, “who is this?”, “what is that?”, the way a teacher stops in the middle of a chant to say what a word holds. It’s a reminder that these texts were studied and argued over by the people who used them, long before anyone outside Egypt was reading them.</p>
+
+<p>The Pyramid Texts, carved into royal burial chambers more than two thousand years before Nesmin’s papyrus, already know this ground. One spell speaks of a time when the sky had not yet come into being and the earth had not yet come into being (Utterance 571 in Faulkner’s numbering), and another calls on Atum as the one who rose up as the benben, the first standing stone, on the high hill at Iunu (Utterance 600). The benben is the answer to “I found no place whereon I could stand.” The first thing creation needs is somewhere to be.</p>
+
+<p>And Nun doesn’t go away once the land is up. In Egyptian thought the made world sits inside it, with Nun still around the edges and underneath, the deep water the sun passes through at night and the water that comes back every year. Each summer the river rose and covered the fields, and when it drew back the land came up out of it again, dark and new. The season was called <em>akhet</em>, inundation. It’s hard to live beside that and not see the first morning in it: a mound of black earth standing out of the water, the first place to stand, made again every year.</p>
+
+<p>The river itself has a history that fits this closely. The flood came from far upstream, from summer rains on the Ethiopian highlands carried down the Blue Nile and the Atbara, and it carried silt. Geologists who have studied the delta describe it as land built out of that silt, laid down over the last several thousand years as sea level settled, and they trace how the dams of the twentieth century, holding the silt back, have left parts of the delta coast wearing away (Stanley and Warne 1993). Work on early river civilizations makes the wider point that the first cities grew up on floodplains like this one, living by the rhythm of the water (Macklin and Lewin 2015). None of that explains Nun. But it does say the land of Kemet really was given by the water, year after year, which is what the creation texts keep saying in their own way.</p>
+
+<p>There’s a second place where modern science and this old water start talking to each other, and it’s further out. Physics no longer thinks of empty space as empty. Even with every particle taken out, the vacuum still has energy and fluctuations in it, and that isn’t only theory: in 1997 Steve Lamoreaux measured the small force those fluctuations push between two plates held close together, the Casimir effect (Lamoreaux 1997). The leading account of the very early universe, inflation, goes further and builds the whole start of our cosmos out of the energy of a field, a sea of it, before there were any particles at all (Guth 1981). That part is a framework most cosmologists work within, with its details still open. And one speculative proposal, from James Hartle and Stephen Hawking, suggests the universe may have no edge in time at all, no first moment to stand on (Hartle and Hawking 1983).</p>
+
+<p>I’m careful with this. The priests of Iunu weren’t doing quantum field theory, and the Casimir effect doesn’t prove anything about Nun. What’s worth noticing is the shape of the idea. Two traditions, thousands of years apart, both arrive at a beginning that isn’t a blank: a fullness with nothing yet standing in it, where the first event is something rising out of what was already there. One got there by watching a river and thinking hard about being. The other got there through equations and measurements. The questions rhyme even where the answers don’t.</p>
+
+<p>The text also has something to say about how one becomes many. “From being one god I became three gods,” the creator says, after Shu and Tefnut come out of him, air and moisture, the first pair. Then Shu and Tefnut bring forth Geb and Nut, earth and sky, and from them come Osiris, Horus, Set, Isis and Nephthys, “and they produced their multitudinous offspring in this earth.” Version A says it in one long, winding sentence: “there came into being multitudes of created things, which came into being from the created things which were born from the created things which arose from what they brought forth.” Order building on order, each layer coming out of the one before. Ilya Prigogine won his Nobel Prize for showing how open systems, with energy flowing through them, can organise themselves into new structure instead of running down (Prigogine 1978). Again, not the same claim. But the Egyptian picture is of a world that keeps generating itself once it starts, and that turns out to be a good picture of how a lot of the real world behaves.</p>
+
+<p>Reading this as a Kanaka Maoli, the comparison with Pō comes up on its own. The <a href="#km-kumulipo">Kumulipo</a> also begins in darkness that isn’t empty, and in <a href="#km-wa-01">Wā ʻAkahi</a> the night itself gives birth. But the two aren’t the same, and the differences are where the learning is. In the Kumulipo, Pō is the parent: <em>“Hanau ka po,”</em> the night gave birth, and the births come out of it one after another, Kumulipo and Poʻele, then the coral polyp. In this papyrus Nun is called father and has a voice, but it doesn’t give birth. It holds, inert, and the creator rises up out of it and does the making himself, by heart and word and his own body. Pō is a time, a long night that eventually ends in Ao. Nun is a place, and it never ends; the world stays inside it. Both are full darks. They are full in different ways.</p>
+
+<p>Maybe that’s why Nun keeps coming back in Egyptian life. Temples had sacred lakes inside their walls, a piece of Nun kept close. The sun went down into it every evening and came up out of it every morning. The flood brought it over the fields every year. The world was made once, at the beginning, and then it was kept being made, and the water it came from was always right there at the edge of it. <a href="#ke-ennead">The Ennead</a> follows the family that came out of it, and <a href="#ke-maat">Maʻat</a> is about what it takes to keep that made world from sliding back.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The Bremner-Rhind papyrus (British Museum EA 10188) is a Ptolemaic manuscript copied for the priest Nesmin (Budge: Nesi-Amsu) around 312 BCE; the ideas in it are older than the copy. Both of its creation versions are quoted from E. A. Wallis Budge, <em>Legends of the Gods</em> (1912), read in full in the Project Gutenberg text. That text has scanning slips (“my month” for “my mouth”); quotations here correct them. Budge’s translation is more than a century old. R. O. Faulkner’s edition and translation (1938) and James P. Allen’s <em>Genesis in Egypt</em> (1988) give later readings and have not yet been read for this platform. The Book of the Dead chapter 17 lines are Budge’s own summary in <em>The Book of the Dead</em> (British Museum, 1920); his parenthesis after Nu, “(the Sky)”, is left out here.</p>
+    <p><strong>A correction.</strong> Earlier versions of this writing opened with a passage cited as “Pyramid Texts, Utterance 527”. Those lines (“I am Atum… I am Re in his first appearance, when he began to rule what he had made”) are in fact from Book of the Dead chapter 17, blended with Pyramid Text wording about the time before sky and earth. They also closed with lines cited as “Coffin Texts, Spell 80” that could not be found in that spell. Both have been removed. The Pyramid Texts (Utterances 571 and 600) and the Coffin Texts are now referred to, not quoted, until a translation has been read for this platform.</p>
+    <p><strong>Not covered here yet.</strong> The Hermopolitan Ogdoad, the eight beings of the waters in four pairs (Nun and Naunet, Heh and Hauhet, Kek and Kauket, Amun and Amaunet), is named as a group mostly in later temple inscriptions. It deserves its own reading from those sources rather than a list here.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: the summer flood from the Ethiopian highlands; the delta built from Nile sediment and its retreat since the dams (Stanley and Warne 1993); river floodplains as the setting of early cities (Macklin and Lewin 2015); the Casimir effect (Lamoreaux 1997); self-organisation in open systems (Prigogine 1978). The working framework of most cosmologists, with open details: inflation (Guth 1981), and the age of the universe at about 13.8 billion years (Planck 2018). Speculative: the no-boundary proposal (Hartle and Hawking 1983). The science papers are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says the Egyptian texts predicted modern physics, and nothing says physics confirms them. The comparisons are about the shape of questions both traditions ask.</p>
+  </div>
+</details>
 `
             },
             {

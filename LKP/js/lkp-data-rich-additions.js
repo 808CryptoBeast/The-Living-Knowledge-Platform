@@ -825,18 +825,7 @@ The Kumulipo unfolds creation through Hawaiian genealogical chant, Pō, birth se
           'Why might water be a symbol for beginning?',
           'How is Nun similar to and different from Pō?'
         ]
-      },
-      additions: `
-<reflect>
-What does Nun teach about potential before visible form?
-How does the image of primordial water compare with Hawaiian Pō and deep ocean darkness?
-Why do many knowledge systems place creation in depth rather than empty space?
-</reflect>
-
-<compare left="Pō / Kumulipo" right="Nun / Kemet">
-Pō emphasizes generative darkness, unfolding life, genealogy, and deep oceanic source. || Nun emphasizes primordial waters, unformed potential, emergence, and the first acts of cosmic ordering.
-</compare>
-`
+      }
     },
 
     'ke-ennead': {

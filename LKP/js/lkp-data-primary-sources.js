@@ -148,40 +148,8 @@ The kalo is therefore the older sibling of all Hawaiians.
     ══════════════════════════════════════════════════════════════════ */
 
     'ke-nun': {
-      contentPrefix: `
-<scripture title="The Emergence of Atum from Nun" cite="Pyramid Texts, Utterance 527 — ca. 2400 BCE">
-I am Atum who came into being by himself upon Nun,
-the primordial waters.
-I am Re in his first appearance,
-when he began to rule what he had made.
-
-Who is this? It is Re, who began to rule
-what he had made when the sky had not yet come into being,
-when the earth had not yet come into being,
-when the ground had not yet been made firm,
-when that strife which arose subsequently had not yet come into being.
-</scripture>
-
-<callout type="gold">Nun is not empty nothingness. Nun is limitless potential — the waters that preexist all creation, containing everything that will ever be. In Kemetic thought, creation does not happen from nothing. Creation happens from the fullness of Nun.</callout>
-`,
-      contentSuffix: `
-<scripture title="The Self-Creation of Atum" cite="Coffin Texts, Spell 80 — Middle Kingdom, ca. 2000 BCE">
-I am Atum, the creator of the eldest gods,
-I am he who gave birth to Shu,
-I am that great He-She.
-
-I am he who did whatever he wished
-in this land of the Primordial Mound.
-I am the waters, boundless and infinite,
-I am those who set bounds to themselves.
-</scripture>
-
-<reflect title="Sitting with Nun">
-The Kemetic creation does not begin with a deity creating from nothing. It begins with a deity emerging from what already exists — the limitless waters of Nun. How does this compare to creation narratives you know?
-Atum is described as "He-She" — both male and female, or neither, or both. Why might the Kemetic thinkers describe the first being as beyond gender?
-If Nun represents limitless potential — the fullness before form — what in your own life is still "in Nun," waiting to emerge?
-</reflect>
-`,
+      // The writing quotes its own verified sources (Budge 1912, 1920); the earlier
+      // prefix/suffix quotes were misattributed and have been removed.
       kidVersion: {
         story: `Before there was anything — before land, sky, sun, or people — the ancient Egyptians said there was Nun.\n\nNun was a vast, dark, still ocean that stretched in every direction forever. It was not empty. It was actually completely FULL — full of everything that was about to exist, like seeds before they sprout. There was no sound, no movement, no light. Just Nun, holding all possibilities.\n\nThen, from the depths of Nun, something stirred. A consciousness — a god named Atum — became aware of itself. And from that awareness, the first thought: "I am." That "I am" was the beginning of everything. From Atum came the first air (Shu) and the first moisture (Tefnut). From them came the sky (Nut) and the earth (Geb). And from all of that, eventually, came life.`,
         bigIdeas: [

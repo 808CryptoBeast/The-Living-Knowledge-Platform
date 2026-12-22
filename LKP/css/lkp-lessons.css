@@ -2322,6 +2322,7 @@ body[data-culture="maori"] .cv-creation-arc::before {
   color:var(--active-color); opacity:0.75; margin-bottom:12px;
 }
 .cv-scripture__text {
+  white-space:pre-line; /* keep the line breaks of a quoted text */
   font-family:var(--font-serif);
   font-size:calc(1.14rem * var(--lesson-font-scale));
   line-height:1.88; color:rgba(235,245,255,0.90);
