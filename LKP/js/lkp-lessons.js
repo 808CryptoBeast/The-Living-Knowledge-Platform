@@ -126,7 +126,7 @@
     'ke-ptah': {
       url: 'assets/images/ke-ptah.png',
       pos: 'center center',
-      credit: 'Ptah & the Memphite Theology — Creation Through Word'
+      credit: 'Ptah, Thoth & the Memphite Theology — Heart, Tongue and Hand'
     },
     'ke-duat': {
       url: 'assets/images/ke-duat.png',
@@ -452,17 +452,6 @@
   };
 
   const KEMET_DEEP_FRAMEWORK = {
-    'ke-ptah': {
-      movement: 'Bringing Thought into Form Through Word',
-      crisis: 'If speech is treated as neutral, language can generate disorder rather than ordered reality.',
-      intelligence: 'speech-responsibility',
-      continuity: 'Memphite theology deepens the sequence by showing creation as intentional thought enacted through disciplined naming.',
-      pathways: [
-        'Audit one sphere of language in your context where naming is currently producing confusion or harm.',
-        'Apply speech-responsibility by defining one phrase or policy term with precision and ethical intent.',
-        'Track how language choices alter trust, coordination, and collective direction.'
-      ]
-    },
     'ke-duat': {
       movement: 'Crossing Night Toward Renewal',
       crisis: 'Treating the Duat as superstition hides its disciplined model of transformation through trial.',
@@ -542,35 +531,7 @@
     }
   };
 
-  const KEMET_CREATION_DEEP_STUDIES = {
-    'ke-ptah': {
-      title: 'Ptah Deep Study',
-      subtitle: 'Creation Through Heart, Tongue, Craft, and Name',
-      sourceNote: 'The Memphite Theology frames creation as intelligence articulated: heart conceives, tongue speaks, and form becomes established.',
-      sources: [
-        {
-          label: 'Memphite Theology / Shabaka Stone tradition',
-          body: 'Ptah is associated with heart and tongue. The names of things are pronounced, and through naming the ordered world becomes effective.'
-        }
-      ],
-      sequence: [
-        ['Heart', 'Conception, intention, and inner design.'],
-        ['Tongue', 'Speech, naming, and activation.'],
-        ['Craft', 'The world is shaped like a made and measured work.'],
-        ['Name', 'To name something is to stabilize its place in reality.'],
-        ['Maʻat', 'Speech must sustain order rather than disorder.']
-      ],
-      parallels: [
-        ['Chant and speech', 'The Kumulipo carries origin through chant; Ptah creates through articulated thought and word. Both honor language as generative.'],
-        ['Name and relation', 'Both systems treat naming as placement within a larger order, not as a decorative label.']
-      ],
-      misreadings: [
-        'Do not treat speech as neutral.',
-        'Do not reduce Ptah to a craftsman only; craft here is cosmological intelligence.',
-        'Do not separate word from ethical consequence.'
-      ]
-    }
-  };
+  const KEMET_CREATION_DEEP_STUDIES = {};
 
   function buildKemetCreationDeepStudy(lesson) {
     const study = KEMET_CREATION_DEEP_STUDIES[lesson.id];

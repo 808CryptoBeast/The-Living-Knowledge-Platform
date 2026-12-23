@@ -297,23 +297,115 @@ Take thou the goddess upon thy head, and act thou as nurse for her.
             {
               id:       'ke-ptah',
               num:      'KE·03',
-              title:    'Ptah & the Memphite Theology — Creation Through Word',
-              readTime: '8 min',
+              title:    'Ptah, Thoth & the Memphite Theology — Heart, Tongue and Hand',
+              readTime: '12 min',
               content: `
-<p class="lead">From <strong>Memphis (Mennefer)</strong>, the theology of <strong>Ptah</strong> offers a radically different and philosophically extraordinary account of creation: the universe was created through thought and speech. This theology — recorded on the Shabaka Stone (~700 BCE but copied from a much older text) — predates the Greek concept of the Logos by over 1,500 years, and the opening of the Gospel of John ("In the beginning was the Word") by approximately 2,700 years.</p>
+<p class="lead">Memphis was the old capital, the city at the point where the valley opens into the delta, and its god was Ptah, the craftsman. The temples of <a href="#ke-ennead">Iunu</a> told creation as a family coming out of the water. The priests of Ptah told it as something closer to how a maker works: first you think it, then you say it, then it is.</p>
 
-<h4>Ptah: The Divine Craftsman</h4>
-<p>Ptah is depicted as a mummiform figure holding a combined was scepter (power), djed pillar (stability), and ankh (life) — the three principles of creation. He is the patron of craftsmen, architects, and artists, and his name may be the root of the word "Egypt" (Ḥwt-kA-Ptḥ → Aigyptos → Egypt).</p>
+<p>Almost everything we know of that telling comes from one stone, and the stone nearly didn’t make it. It’s a stone slab in the British Museum, cut in the eighth century BCE under the king Shabaka, and Breasted, who worked on it more than anyone in his day, says the scribes made it to rescue an old papyrus that worms had eaten and that was falling to pieces. He tells the rest of its story too. At some point after it was carved, someone used it as the bottom stone of a mill, and the grinding rubbed much of the writing nearly flat. When it reached the museum in 1805 the signs were so faint, and the first copyists so unsure of the language, that they numbered the lines backward, starting from the last. It was Breasted, copying it for the Berlin dictionary around 1901, who saw the lines ran the other way and first read it straight.</p>
 
-<twocol left="Creation Through the Heart (Ib)" right="Creation Through the Tongue (Ns)">Ptah first conceived all things in his mind — the heart (ib) being understood as the seat of thought and intention in Kemetic anatomy. Every being, every principle, every aspect of creation was first a thought in the mind of Ptah. The universe begins as an idea. This is a radical philosophical position: consciousness precedes matter.||Ptah then spoke, and what he had conceived became real. The tongue is the instrument that bridges thought and existence — when Ptah named something, it came into being. The creative power of language is not metaphorical here; it is literal. Words are generative. This idea shaped Kemetic ritual, medicine, and law for 3,000 years.</twocol>
+<p>So this is knowledge that was saved twice. Once by Shabaka’s scribes, copying a rotting papyrus onto stone, and once by people bent over a worn millstone with a light, trying to read what the grinding had left. Breasted writes that with a better light than the museum gallery allowed, more could be gotten out.</p>
 
-<callout type="gold">The Shabaka Stone records: "The Ennead of Ptah is the teeth and lips... which pronounced the name of everything." Ptah's theology subsumes and transcends the Heliopolitan Ennead — rather than replacing it, it explains how Atum himself came to exist: through the creative thought and speech of a deeper principle. This is philosophical sophistication of the highest order.</callout>
+<h4>The heart and the tongue</h4>
 
-<reflect>
-What are the ethical implications of a philosophy where consciousness conceives reality before matter exists — where thought precedes and shapes the world?
-How does the creative power attributed to speech and naming change your understanding of the responsibility that comes with language?
-Where do you experience language as genuinely generative — actually creating or reshaping reality rather than simply describing it?
-</reflect>
+<p>The center of the text is the idea that gave it its fame. Breasted explains a word first. The Egyptians, he says, had no word for mind. They used <em>heart</em>. When an Egyptian text says the heart thinks, plans or knows, we should hear what we mean by the mind. With that in hand, here is how the stone says the world works:</p>
+
+<scripture title="The Memphite Theology (Shabaka Stone)" cite="British Museum EA 498 · translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (1912)">
+When the eyes see, the ears hear, and the nose breathes,
+they transmit to the heart.
+It is he (the heart) who brings forth every issue,
+and it is the tongue which repeats the thought of the heart.
+He fashioned all gods, even Atum and his ennead.
+Every divine word came into existence
+by the thought of the heart and the commandment of the tongue.
+</scripture>
+
+<p>It starts with the senses. Before anything is made, the eyes see, the ears hear, the nose breathes, and all of it goes in to the heart. The heart brings forth. The tongue repeats. That’s a person describing their own experience of thinking and speaking, and then saying the world was made the same way. Breasted adds in a note that heart and tongue are the same gender in Egyptian, so the “he” in “He fashioned all gods” could be either; he chose the heart, and says plainly that the choice isn’t certain.</p>
+
+<p>Look at what the line says about Atum. “He fashioned all gods, even Atum and his ennead.” The Memphite priests didn’t throw out the creation of Iunu. Breasted reads the stone as saying Atum is still the one who made the world, but that Atum’s heart and tongue, the very mouth that spoke his words of power, are Ptah. The family from <a href="#ke-ennead">the Ennead</a> is all still there. Memphis simply says what was working inside it. That’s the same habit the other texts showed in <a href="#ke-creation-deep">Many Temples, One Beginning</a>: one city’s telling taken in and given a deeper root, not erased.</p>
+
+<p>The stone keeps going past the gods, and this part is easy to miss:</p>
+
+<scripture title="The Memphite Theology (Shabaka Stone)" cite="British Museum EA 498 · translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (1912)">
+It was he who made the kas and [created] the qualities;
+who made all food, all offerings, by this word;
+who made that which is loved and that which is hated.
+It was he who gave life to the peaceful and death to the guilty.
+</scripture>
+
+<p>The heart and tongue don’t only make things. They make what is loved and what is hated, and they give life to the peaceful and death to the guilty. Right and wrong are part of what was spoken at the start. Breasted, who could be grand about such things, called this the first time in human history anyone said that God gives life to the peaceful and death to the guilty. Whether or not it was the first, it means speech in this world was never neutral. The same power that brought things into being sorts them. That thread runs straight on into <a href="#ke-maat">Maʻat</a>.</p>
+<h4>Thoth, the tongue that is heard</h4>
+
+<p>Ptah isn’t alone in this text. Right after Atum praises Ptah as “the fashioner of the gods,” the stone says: “And Thoth perceived that his strength was greater than all gods. Then Ptah was satisfied, after he had made all things and every divine word.” Thoth is the one who perceives. He’s the witness who knows the measure of what was made.</p>
+
+<p>That fits everything else the Egyptians said about Thoth, the ibis-headed god of Khemenu, the city of <a href="#ke-creation-deep">the Eight</a>. Budge, introducing the Book of the Dead, gathers up what the texts say about him:</p>
+
+<scripture title="Thoth, the Author of the Book of the Dead" cite="E. A. Wallis Budge, The Book of the Dead (British Museum, 1920)">
+Thoth … was believed by the Egyptians to have been
+the heart and mind of the Creator …
+Thoth was also the “tongue” of the Creator,
+and he at all times voiced the will of the great god,
+and spoke the words which commanded every being and thing
+in heaven and in earth to come into existence.
+</scripture>
+
+<p>The heart and the tongue again, and this time they’re Thoth’s. Budge goes on: Thoth framed the laws that keep heaven and earth in order, ordered the courses of the sun, moon and stars, and invented drawing and design, the letters and the art of writing, and mathematics. He was the scribe of the Great Company of the Gods, keeping the record of what people say and do. Later translators of the Shabaka Stone read one damaged passage as saying that the heart took form as Horus and the tongue as Thoth, both of them working as Ptah. That reading hasn’t been checked here against a translation, but it would make the stone say outright what Budge’s summary says: Memphis and Khemenu meeting in the same mouth.</p>
+
+<p>If Ptah is thought becoming a made thing, Thoth is the word that holds it steady once it’s made. Writing, counting, the record. That’s what Thoth teaches in the old texts: what is spoken has to be kept true, measured and remembered. In the Hall of judgment it’s Thoth who announces the result of the weighing of the heart:</p>
+
+<scripture title="Book of the Dead, the Judgment" cite="from the Papyrus of Ani · translated by E. A. Wallis Budge, The Book of the Dead (British Museum, 1920)">
+Then Thoth, the Judge of Truth, of the Great Company of the Gods …
+saith to the gods, “Hearken ye to this word:
+In very truth the heart of Osiris hath been weighed,
+and his soul hath borne testimony concerning him;
+according to the Great Balance his case is truth.”
+</scripture>
+
+<p>The gods answer by calling him “Thoth, who dwelleth in Khemenu,” and what comes out of his “mouth of truth” is confirmed. The heart that thought, and the tongue that spoke, are finally weighed, and Thoth is the one who says what the scale says. That’s where heart and tongue end up: answerable.</p>
+
+<p>And Thoth and Ptah work together. The Book of the Dead keeps the rite called the Opening of the Mouth, which gives the dead back the power to breathe and speak. Budge sums it up: “Thoth recited spells over the gods whilst Ptah untied the bandages and Shu forced open their mouths.” The craftsman undoes the wrapping; the god of words says the words. Making and speaking together, one more time, at the end of a life.</p>
+
+<h4>Made by hand</h4>
+
+<p>Ptah is a craftsman, and the stone doesn’t stop at thinking and speaking. The word goes out into the hands:</p>
+
+<scripture title="The Memphite Theology (Shabaka Stone)" cite="British Museum EA 498 · translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (1912)">
+It was he who made every work, every handicraft, which the hands make,
+the going of the feet, the movement of every limb,
+according to his command,
+through the thought of the heart that came forth from the tongue …
+He fashioned the gods, he made the cities, he settled the nomes …
+He made likenesses of their bodies to the satisfaction of their hearts.
+Then the gods entered into their bodies
+of every wood and every stone and every metal.
+</scripture>
+
+<p>The gods live in statues that the craftsman makes, of wood and stone and metal, and they enter them. Creation here isn’t finished when the word is spoken. It’s finished when something is shaped, a city settled, a figure carved and inhabited. Breasted also reminds his readers that the world Ptah made in this text was the Nile valley, its cities and its districts. It’s a home being made, not a whole cosmos.</p>
+
+<h4>What the body actually does</h4>
+
+<p>We know now that the thinking in the stone’s first line happens in the brain, not the heart. The eyes, ears and nose send their signals to the brain, and speech comes from regions of the brain that plan and drive the tongue and lips. But the heart isn’t simply a pump in that picture either. Signals from the heart and the other organs travel up to the brain all the time, and they change what we perceive, how we feel and how we decide (<src ref="critchley-harrison-2013">Critchley &amp; Harrison 2013</src>). So the heart really is in the conversation, just not where the Egyptians put the thinking.</p>
+
+<p>The link between the hand and the word is real too, and it’s a live question in human evolution. Brain imaging of people learning to make stone tools the old way finds that it uses brain regions that overlap with the ones used for language, and some researchers argue that toolmaking and language grew up together, each pushing the other (<src ref="stout-chaminade-2012">Stout &amp; Chaminade 2012</src>). That’s a hypothesis, argued over, not a settled result. But it’s a strange thing to read next to a stone that says every handicraft comes from the thought of the heart that came forth from the tongue.</p>
+
+<h4>The word in the Kumulipo</h4>
+
+<p>Reading this as a Kanaka Maoli, the closest thing is right there. <a href="#km-kumulipo">The Kumulipo</a> lived in memory and voice before it lived on paper. For generations it went from the heart of one chanter to their tongue and into the ear and heart of the next, the whole two thousand lines, which is very much what the stone describes. And <a href="#km-olelo">ʻōlelo</a> carries weight in our tradition: a name, a chant, a word given can raise up or bring down.</p>
+
+<p>But in the Kumulipo the word doesn’t make the world. In <a href="#km-wa-01">Wā ʻAkahi</a>, <em>“Hanau ka ʻUku-koʻakoʻa,”</em> born was the coral polyp. Nobody speaks it into being. The night gives birth, and the chant names what was born and remembers it in order. Ptah’s tongue commands and the thing is there; the chanter’s tongue honors what came, and keeps it. One is speech that makes. The other is speech that remembers and carries. That’s a real difference, and it says something about each people. Thoth sits close to us here, as the keeper of the record, the one whose work is to hold the word true after the making is done.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The Memphite Theology is quoted from <src ref="breasted-1912">Breasted, Development of Religion and Thought in Ancient Egypt (1912)</src>, pp. 43–48, read in the Internet Archive text. His translation follows Erman’s reconstruction (<src ref="erman-1911">Erman 1911</src>, not yet read here). Breasted calls the stone British Museum Stela No. 797; it is now registered as EA 498. His notes give the stone’s use as a millstone, the backward numbering of its lines by early copyists, and his 1901 facsimile. The Thoth passages and the Opening of the Mouth summary are from <src ref="budge-1920-bod">Budge, The Book of the Dead (1920)</src>; the Thoth description is Budge’s own summary of the Egyptian sources, not a single text.</p>
+    <p><strong>Dating.</strong> Breasted and Erman dated the original composition to the Pyramid Age, the third millennium BCE, from its spelling. Most Egyptologists now think the archaic spelling was deliberate and that the text was composed much later, perhaps in Shabaka’s own time or not long before (<src ref="junge-1973">Junge 1973</src>, not yet read here). The question is still discussed.</p>
+    <p><strong>Not yet read here.</strong> Modern translations of the Shabaka Stone (for example Lichtheim’s) read the damaged section as Horus taking form as the heart and Thoth as the tongue. That is reported, not quoted, until a translation has been read for this platform. The usual derivation of the name Egypt, through the Greek <em>Aigyptos</em>, from <em>Hut-ka-Ptah</em>, “house of the ka of Ptah,” the name of his temple at Memphis, is standard but has not been checked here.</p>
+    <p><strong>Thoth and the later “Hermes”.</strong> Greek writers named Thoth Hermes; Plutarch does so in <src ref="budge-1912-legends">Budge’s Legends of the Gods (1912)</src>. Teachings later circulated under the name of “Hermes Trismegistus,” Thoth thrice-great, come from the Greek-speaking Egypt of the Roman period, written in Greek long after the texts quoted here. Modern books presented as Thoth’s own teaching, such as the “Emerald Tablets of Thoth” (1930s) and <em>The Kybalion</em> (1908), are modern works, not translations of Egyptian texts. This writing stays with what the Egyptian sources say.</p>
+    <p><strong>A correction.</strong> The earlier version of this writing said the stone dated to about 700 BCE but came from a text that “predates the Greek concept of the Logos by over 1,500 years,” and quoted “The Ennead of Ptah is the teeth and lips…” as from the stone without naming a translation. The dating is uncertain, as above, and the quotation came from a modern translation not read here. It also called this “philosophical sophistication of the highest order” and said consciousness precedes matter as a settled reading; those were interpretations, not the text.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: thinking and speech are brain functions; signals from the heart and organs reach the brain and shape perception, emotion and decisions (<src ref="critchley-harrison-2013">Critchley &amp; Harrison 2013</src>). Hypothesis, actively debated: toolmaking and language co-evolved and share brain machinery (<src ref="stout-chaminade-2012">Stout &amp; Chaminade 2012</src>). The science papers are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says the Memphite priests knew neuroscience, and nothing says science confirms them. The comparisons are about the shape of ideas.</p>
+  </div>
+</details>
 `
             }
           ]
