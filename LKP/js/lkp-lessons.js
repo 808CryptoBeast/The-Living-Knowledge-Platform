@@ -131,7 +131,7 @@
     'ke-duat': {
       url: 'assets/images/ke-duat.png',
       pos: 'center center',
-      credit: 'The Duat — Night Journey, Transformation, and Renewal'
+      credit: 'The Duat — The Sun’s Night Journey and the Knowledge That Carries It'
     },
     'ke-maat': {
       url: 'assets/images/ke-maat.png',
@@ -452,17 +452,6 @@
   };
 
   const KEMET_DEEP_FRAMEWORK = {
-    'ke-duat': {
-      movement: 'Crossing Night Toward Renewal',
-      crisis: 'Treating the Duat as superstition hides its disciplined model of transformation through trial.',
-      intelligence: 'transformational endurance',
-      continuity: 'This lesson carries Maʻat into liminal space where renewal is earned through passage, not granted automatically.',
-      pathways: [
-        'Map one ongoing transition where endurance and ethical navigation matter more than speed.',
-        'Define what must be released and what must be preserved during your current night-journey phase.',
-        'Practice transformational endurance by setting one recurring ritual that stabilizes passage.'
-      ]
-    },
     'ke-maat': {
       movement: 'Balancing Cosmic and Social Order',
       crisis: 'When Maʻat is reduced to morality slogans, systemic justice and ecological accountability disappear.',

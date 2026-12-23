@@ -1812,8 +1812,8 @@ Create a digital protocol card for this platform. Include: respect, source, perm
   upsertLesson('kemet', 'kemet-cosmology', {
     id: 'ke-duat',
     num: 'KE·10',
-    title: 'The Duat — Night Journey, Transformation, and Renewal',
-    readTime: '13 min',
+    title: 'The Duat — The Sun’s Night Journey and the Knowledge That Carries It',
+    readTime: '10 min',
     mana: 15,
     xp: 40,
     sceneType: 'primordial',
@@ -1832,34 +1832,99 @@ Create a digital protocol card for this platform. Include: respect, source, perm
         { term: 'Ra', meaning: 'A solar deity connected to the sun journey.' },
         { term: 'Aaru', meaning: 'The Field of Reeds, an ideal renewed realm.' }
       ],
-      activity: 'Draw a twelve-gate night journey. At each gate write one quality needed to grow: courage, truth, patience, kindness, memory.',
+      activity: 'Draw the sun’s twelve-hour night journey. At each hour write one quality needed to grow: courage, truth, patience, kindness, memory.',
       reflection: [
         'Why do stories use night as a place of change?',
         'What helps people move through hard times?'
       ]
     },
     content: `
-<p class="lead">The <strong>Duat</strong> is often translated as the underworld, but that word is too simple. The Duat is a cosmic night realm, a place of passage, testing, danger, knowledge, and renewal. It is where Ra travels during the night so the sun can be reborn at dawn.</p>
+<p class="lead">Every evening the sun goes down in the west, and every morning it comes up in the east. Where is it in between? The Egyptians had an answer, and they wrote it on the walls of their kings’ tombs: it travels through the Duat, the hidden region of the night, hour by hour, and is born again at dawn.</p>
 
-<facts>12::Hours or gates of the night|Ra::Solar traveler|Aaru::Field of Reeds|Transformation::Core pattern</facts>
+<p>Budge, who spells it Tuat, is careful about where the Duat was. In his account of the Book of the Dead he says it wasn’t underground, at least not at first, and it wasn’t in the sky. It lay at the borders of the visible world, in the outer darkness. And it wasn’t a comfortable place. The scribe Ani, arriving there in chapter 175, says so plainly:</p>
 
-<h4>The Night Journey</h4>
-<p>Each night, the sun disappears into the west. In Kemetic cosmology, this disappearance is not death as finality. It is a journey through hidden realms. Ra travels through the Duat, meeting beings, passing gates, confronting chaos, and renewing the power that allows sunrise to return.</p>
+<scripture title="Book of the Dead, chapter 175" cite="from the Papyrus of Ani · as given by E. A. Wallis Budge, The Book of the Dead (British Museum, 1920)">
+What is this to which I have come?
+There is neither water nor air here,
+its depth is unfathomable,
+it is as dark as the darkest night,
+and men wander about here helplessly.
+</scripture>
 
-<h4>The Soul and the Path</h4>
-<p>The Duat also frames the soul's journey after death. The person must know names, gates, words of power, and ethical truth. Knowledge is not trivia here. Knowledge is passage. Speech, memory, and Maʻat become tools of transformation.</p>
+<p>That’s honest. Nothing in it pretends death is pleasant. Budge adds that it was “the land where nothing grew.” And yet the same book holds the other side. When the sun sets, it doesn’t leave the dead behind. It goes to them. In a hymn to Ra at his setting, from chapter 15:</p>
 
-<callout>The Duat teaches that darkness is not only danger. It is the hidden process through which renewal becomes possible. Like Pō and Nun, it refuses to treat darkness as emptiness.</callout>
+<scripture title="Book of the Dead, chapter 15" cite="Hymn to Ra at his setting · as given by E. A. Wallis Budge, The Book of the Dead (British Museum, 1920)">
+All the beautified dead in the Tuat receive him in the horizon of Amentt …
+The lords of the mansions of the Tuat stretch out their hands to thee from their abodes …
+and the hearts of the lords of the Tuat rejoice
+when thou sendest thy light into Amentt …
+Thou hearkenest to the petitions of those who are in their tombs,
+thou dispellest their helplessness and drivest away evil from them.
+Thou givest breath …
+</scripture>
 
-<reflect>
-What does the Duat teach about transformation?
-How does the night journey compare with other teachings about darkness and emergence?
-Why might knowledge, names, and truth be necessary for passage?
-</reflect>
+<p>So the night isn’t empty of light for everyone. Our night is the dead’s day. The sun that leaves us goes to shine on those in the Duat, and they reach out their hands to it. The world above and the world below take turns.</p>
 
-<activity>
-Create a symbolic map of twelve gates. Each gate should ask one ethical question a person must answer before moving forward.
-</activity>
+<h4>A book of knowing</h4>
+
+<p>The fullest map of that journey is a work the Egyptians called the Book of what is in the Duat, now usually called the Amduat. It was painted on the walls of royal tombs in the Valley of the Kings, and Budge translated it from those copies, chiefly the tomb of Seti I. Here is how it names itself:</p>
+
+<scripture title="The Book of what is in the Duat (Amduat), its title" cite="royal tomb copies · translated by E. A. Wallis Budge, The Egyptian Heaven and Hell, vol. I (1905)">
+The writings and the drawings of the hidden palace …
+containing the knowledge of the souls of the Tuat,
+and the knowledge of the secret souls,
+and the knowledge of the doors and the ways
+through and on which the great god journeyeth …
+and the knowledge of the hours and of their gods …
+and the knowledge of the speeches which he maketh to them.
+</scripture>
+
+<p>Count how many times it says knowledge. The book isn’t a story told for its own sake. It’s a body of knowledge: the names of the hours, the doors, the beings along the way, the words that are spoken. And it keeps telling you why that matters. At the end of the third hour: “Whosoever knoweth these things shall have both his habitation and his bread with Ra.” In the seventh, where the great serpent Apep blocks the way and the words of power of Isis turn it back, the text says that whoever utters them will be among those in the boat of Ra, “both in heaven and upon earth; but whosoever knoweth not these figures shall not know how to repulse” the enemy. In the eleventh, whoever makes an exact copy of the forms and knows it “shall be a spirit well equipped both in heaven and earth.”</p>
+
+<p>That’s the thread that runs through these Kemet writings: knowledge carries you. In <a href="#ke-ptah">Ptah and Thoth</a> the heart knows and the tongue speaks things into being; here, knowing the names and the ways is what gets you through the dark. And notice “both in heaven and upon earth.” The book isn’t only for after death. What you know about the night is meant to hold here too.</p>
+
+<p>The night has twelve hours, and the Amduat gives each one a region of its own, with its own gate, its own city and its own gods. The sun travels them in a boat, and in this book he is not the bright disk of noon. Budge calls him “the dead Sun-god Af,” and he stands in a shrine in the form of a ram-headed man, with the disk on his head. In the fourth and fifth hours the path leaves the river and crosses the kingdom of Seker, “he who is on his sand,” and the crew leave their boat for one whose two ends are serpents’ heads, dragged along by four gods. In the seventh he meets Apep. All along the way are beings who help and beings who oppose, and the ones he passes cry out to him, and wail for him after he has gone by.</p>
+<h4>The twelfth hour</h4>
+
+<p>Then comes the last hour, and the strangest image in the book. The text calls this place “the uttermost limit of thick darkness,” and it says Nut and Nu are both there, the sky and the first water, for the birth of the god. Then:</p>
+
+<scripture title="The Book of what is in the Duat (Amduat), the Twelfth Hour" cite="royal tomb copies · translated by E. A. Wallis Budge, The Egyptian Heaven and Hell, vol. I (1905)">
+His gods draw him along by a cord,
+and he entereth into his tail and cometh forth from his mouth,
+and cometh to the birth under the form of Khepera …
+He taketh up his place … at the end of the thick darkness,
+and his hands seal up the Tuat.
+Then this great god taketh up his position in the Eastern Horizon of heaven,
+and Shu receiveth him, and he cometh into being in the East.
+</scripture>
+
+<p>The old sun is pulled through a great serpent, in at the tail and out at the mouth, backward through its whole body, and comes out new. Budge points out that the beetle of Khepera now rides at the front of the boat where the disk sat in the hour before. Khepera, the becoming, the same name the creator had when he first rose out of <a href="#ke-nun">Nun</a>. And look who is waiting: Nu, the water from the beginning, and Nut, who gives birth to the sun each morning, and Shu, who holds up the sky in <a href="#ke-ennead">the Ennead</a> and receives the newborn sun into it. Every dawn is the first morning again, with the whole family present.</p>
+
+<p>So the Duat isn’t only where things end. It’s where they’re remade. The sun goes in old and comes out young, and the hope written on those tomb walls was that the king, and in time anyone who knew the words, would travel in that boat and come out with it.</p>
+
+<h4>What the night really does</h4>
+
+<p>We know the sun doesn’t travel anywhere at night. The Earth turns, and night is our side of the planet facing away, sitting in its own shadow. The sun never stops shining; it’s shining on the other half of the world while we’re in the dark, which is not so far from the hymn’s picture of the light going to the dead while the living sleep. And the end of “thick darkness” is real and measurable: the sky starts to lighten long before sunrise, because sunlight coming over the curve of the Earth is scattered by the high air while the sun itself is still below the horizon, the same scattering that makes the day sky blue (<src ref="rayleigh-1871">Rayleigh 1871</src>). Dawn begins in the sky before it reaches the ground.</p>
+
+<p>There’s a second thing the night does, closer to the Amduat’s concern with knowledge. When we sleep, the brain isn’t idle. Sleep plays an active part in fixing what we learned during the day into lasting memory, replaying and reorganizing it, and people remember better after a night’s sleep than after the same hours awake (<src ref="diekelmann-born-2010">Diekelmann &amp; Born 2010</src>). The Book of the Dead has its own small version of that hope: Budge notes that chapter 25 “restored to him his memory,” so the dead would still know who they were. Knowledge is what the Duat asks for, and knowledge, in a sense, is what our own nights rebuild. That’s a likeness of shape, not proof of anything about the Duat.</p>
+
+<h4>Pō and the Duat</h4>
+
+<p>The <a href="#km-kumulipo">Kumulipo</a> starts with a darkened sun too. Its third line: <em>“O ke au i kukaʻiaka ka la,”</em> at the time when the sun was darkened. But the two darks work differently. In the Kumulipo, <a href="#km-wa-01">Pō</a> is where everything comes from. The night gives birth, wā after wā, and only after seven wā does the chant turn toward Ao and the people of <a href="#km-mookuauhau">the genealogy</a>. It is a beginning, told once, in order. The Duat is a passage made every night, and again at every death. Pō births the world. The Duat renews it.</p>
+
+<p>There is a place where they meet. In Hawaiian tradition the dead also go into Pō, into the realm of the ancestors, and there are known places on the islands, the <em>leina a ka ʻuhane</em>, where spirits leap from the land into it. Pō is where life came from, and where the dead return. That’s a circle, not a straight line, and in that way it is close to the Duat, where the sun goes into the dark each night so that it can come out new. The way I read both, darkness isn’t the end of a life, and knowledge is what carries you through it: in Kemet the names of the hours and the words of power, for us the chant that keeps every generation in its place and remembers where we came from.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The Amduat’s title and its Third, Seventh, Eleventh and Twelfth Hours are quoted from <src ref="budge-1905-amtuat">Budge, The Egyptian Heaven and Hell, vol. I (1905)</src>, read in the Internet Archive text, which is a scan with garbled hieroglyphic passages; the English was checked line by line. Budge’s own errata correct the name of the Twelfth Division’s city, which is not used here. Book of the Dead chapters 15 and 175 and the note on chapter 25 are from <src ref="budge-1920-bod">Budge, The Book of the Dead (1920)</src>; the chapter 175 lines are Budge’s rendering as given in that summary. Modern editions, especially Erik Hornung’s work on the Amduat and the other books of the night, have not yet been read for this platform.</p>
+    <p><strong>Dating.</strong> The Amduat is known from royal tombs of the New Kingdom in the Valley of the Kings, from the early Eighteenth Dynasty on (about the fifteenth century BCE); Budge used the copies there, chiefly that of Seti I. Its ideas may be older than the first surviving copy. The precise date of the earliest copy has not been checked here.</p>
+    <p><strong>Not yet read here.</strong> The Book of Gates, the other great book of the night hours, is in Budge’s second volume and has not yet been read. The Hawaiian tradition of the <em>leina a ka ʻuhane</em>, the spirits’ leaping places into Pō, is well known but is not yet sourced on this platform.</p>
+    <p><strong>A correction.</strong> The earlier version of this writing spoke of “twelve gates” the soul must pass, of the soul being “tested” in the Duat, and of the Duat as a “disciplined model of transformation.” Gates belong to the Book of Gates; the Amduat’s divisions are hours. The weighing of the heart belongs to the Hall of judgment in Book of the Dead chapter 125, which is taken up in <a href="#ke-maat">Maʻat</a>. The Field of Reeds is a Book of the Dead idea and is not discussed here.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: night as the Earth’s shadow from its rotation; twilight from sunlight scattered in the upper atmosphere (<src ref="rayleigh-1871">Rayleigh 1871</src>); sleep’s active role in consolidating memory (<src ref="diekelmann-born-2010">Diekelmann &amp; Born 2010</src>). The science papers are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says the Egyptians knew the Earth turns, or that sleep science confirms the Duat. The comparisons are about the shape of ideas.</p>
+  </div>
+</details>
 `
   });
 
