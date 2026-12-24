@@ -151,7 +151,7 @@
     'ke-medicine': {
       url: 'assets/images/ke-medicine.png',
       pos: 'center center',
-      credit: 'Kemetic Medicine — Imhotep, the Papyri, and the Science of Healing'
+      credit: 'Kemetic Medicine — The Pulse, the Papyri and the Healer’s Words'
     },
     'ke-seshat': {
       url: 'assets/images/ke-seshat.png',
@@ -452,17 +452,6 @@
   };
 
   const KEMET_DEEP_FRAMEWORK = {
-    'ke-medicine': {
-      movement: 'Healing Through Integrated Order',
-      crisis: 'Splitting body and spirit frameworks can produce treatment without restoration of balance.',
-      intelligence: 'whole-system healing logic',
-      continuity: 'Kemetic medicine carries Maʻat into diagnosis and care, integrating procedure, remedy, and ethical orientation.',
-      pathways: [
-        'Map one health challenge using physical, relational, and structural factors instead of a single-cause model.',
-        'Apply whole-system healing logic by identifying one preventive intervention and one restorative intervention together.',
-        'Track how ethical conditions shape health outcomes in your community context.'
-      ]
-    },
     'ke-seshat': {
       movement: 'Measuring to Sustain Civilization',
       crisis: 'When measurement is detached from meaning, data can optimize harm instead of order.',

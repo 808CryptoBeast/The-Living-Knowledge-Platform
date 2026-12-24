@@ -839,54 +839,113 @@ they will be hearers of many things and will have learned nothing.
             {
               id:       'ke-medicine',
               num:      'KE·07',
-              title:    'Kemetic Medicine — Imhotep, the Papyri, and the Science of Healing',
-              readTime: '14 min',
+              title:    'Kemetic Medicine — The Pulse, the Papyri and the Healer’s Words',
+              readTime: '12 min',
               content: `
-<p class="lead">Ancient Kemet produced some of the earliest and most sophisticated medical texts in human history — predating the Greek medical tradition by thousands of years. Kemetic physicians understood anatomy, performed surgical procedures, compounded medicines from plants and minerals, and operated within a framework that saw physical health, spiritual balance, and cosmic alignment as inseparable. The most famous physician of all antiquity was not Greek. He was Kemetic.</p>
+<p class="lead">Egypt had physicians early, and they had specialties. Breasted, in his 1930 edition of a surgical papyrus, points to the tombstone of a palace physician named Iry from the Old Kingdom, found at Giza. Iry was chief of the court physicians, the palace eye-physician, and the “palace physician of the belly,” with the titles <em>“one understanding the internal fluids”</em> and <em>“guardian of the anus.”</em> Medicine was already big enough to divide up. What they wrote down about it survives in a handful of papyri, and two of them say a great deal.</p>
 
-<facts>~3,500 BCE::Earliest medical records|700+::Formulas in the Ebers Papyrus|48::Surgical cases in Edwin Smith Papyrus|Imhotep::First named physician in history</facts>
+<h4>A surgeon’s book</h4>
 
-<h4>Imhotep — Architect, Physician, and Deified Healer</h4>
-<p><strong>Imhotep</strong> (c. 2650–2600 BCE) is among the most extraordinary figures in recorded history. He served under Pharaoh Djoser of the Third Dynasty and is credited as the architect of the <strong>Step Pyramid of Saqqara</strong> — the world's first large stone structure. But his legacy as a healer may be even more significant.</p>
-<p>Imhotep was the <strong>first physician in recorded history whose name we know</strong>. He was so revered for his healing knowledge that, centuries after his death, he was deified — elevated to the status of a god of medicine and wisdom. His temple at Memphis became a center of healing — people traveled from across the ancient world to seek cures there, sleeping in sacred spaces and receiving guidance in dreams (a practice called <em>incubation</em>). The Greeks identified him with their own healing deity Asclepius.</p>
+<p>The first is the Edwin Smith Papyrus, named for the American who bought it in Luxor in 1862. Breasted translated it in 1930. The copy dates from the seventeenth century BCE, but he thought the treatise itself was written at least a thousand years earlier, in the Pyramid Age. It’s a book of forty-eight cases, wounds and fractures, working down the body from the top of the head. Every case follows the same order: the examination, the diagnosis, a verdict, the treatment. And the verdicts are honest. The surgeon says one of three things:</p>
 
-<h4>The Medical Papyri — Written Medicine</h4>
+<scripture title="The Edwin Smith Papyrus, the three verdicts" cite="translated by James Henry Breasted, The Edwin Smith Surgical Papyrus (1930)">
+An ailment which I will treat.
+An ailment with which I will contend.
+An ailment not to be treated.
+</scripture>
 
-<div class="cv-card-grid">
-  <div class="cv-info-card cv-info-card--gold">
-    <div class="cv-info-card__title">The Ebers Papyrus</div>
-    <div class="cv-info-card__subtitle">c. 1550 BCE — 108 pages, 700+ formulas</div>
-    <p>The longest surviving medical papyrus — essentially an encyclopedia of Kemetic medicine. It covers treatments for heart conditions, skin diseases, digestive disorders, eye and dental problems, women's health, and mental illness. Plants used include aloe vera, castor oil, garlic, juniper, myrrh, willow bark (which contains salicin — the active ingredient in aspirin), pomegranate, and coriander. Treatments combine herbal preparations, mineral compounds, and prayers.</p>
+<p>I will treat this. I will fight it. I can’t help this one. That third verdict is a physician admitting the limit of what he can do, written down so the next physician wouldn’t pretend either.</p>
+
+<p>The very first case is a head wound, and before it gets to the wound it explains what “examining” a man means. This is the longest note in the whole papyrus:</p>
+
+<scripture title="The Edwin Smith Papyrus, Case 1, gloss A" cite="translated by James Henry Breasted, The Edwin Smith Surgical Papyrus (1930), p. 104">
+It is measuring things with a bushel …
+like measuring the ailment of a man;
+in order to know the action of the heart.
+There are canals (or vessels) in it (the heart) to every member.
+Now if the priests of Sekhmet or any physician
+put his hands or his fingers upon the head, upon the back of the head,
+upon the two hands, upon the pulse, upon the two feet,
+he measures to the heart,
+because its vessels are in the back of the head and in the pulse;
+and because its pulsation is in every vessel of every member.
+</scripture>
+
+<p>To examine is to measure, and what you’re measuring is the heart, through the pulse that reaches every part of the body. Breasted points out that early Greek medicine has no mention of the pulse until much later, and that this was written, in his estimate, more than twelve centuries before Hippocrates.</p>
+
+<p>The surgeon also knew the brain. Breasted says the papyrus contains the earliest known written word for it. In Case 6, a skull smashed open, the surgeon feels the brain under his fingers, <em>“like those corrugations which form in molten copper,”</em> with something <em>“throbbing and fluttering under thy fingers, like the weak place of an infant’s crown before it becomes whole.”</em> He noticed that a head wound could make a man drag one foot, and that which side was affected depended on which side of the head was hurt, though Breasted thinks he got the side wrong. And in Case 10, a gaping wound over the eyebrow: <em>“thou shouldst draw together for him his gash with stitching.”</em> Breasted calls it the earliest known mention of surgical stitches. The wound was then bound with fresh meat the first day, and afterwards treated with grease, honey and lint.</p>
+
+<h4>The charm on the same roll</h4>
+
+<p>Breasted admired this surgeon. He called the papyrus “the earliest known scientific document,” and he set it against the other Egyptian medical books, full of recipes and spells, which he called the product of “spiritistic superstition.” But the surgeon’s own book doesn’t split that cleanly. Case 9, a forehead smashed open, gives a poultice of ostrich egg ground up with grease, and then:</p>
+
+<scripture title="The Edwin Smith Papyrus, Case 9" cite="translated by James Henry Breasted, The Edwin Smith Surgical Papyrus (1930), pp. 219–220">
+That which is to be said as a charm over this recipe:
+Repelled is the enemy that is in the wound!
+Cast out is the evil that is in the blood …
+This temple does not fall down;
+There is no enemy of the vessel therein.
+I am under the protection of Isis;
+My rescue is the son of Osiris.
+Now afterward thou shouldst cool it for him
+with a compress of figs, grease, and honey,
+cooked, cooled and applied to it.
+</scripture>
+
+<p>Breasted calls it a “hodge-podge of superstitions.” It’s the only case of the forty-eight that uses a charm, and he’s right that it skips the usual examination and verdict. But it’s there, in the surgeon’s own book, and it calls the body a temple. And Case 1 already said who takes the pulse: <em>“the priests of Sekhmet or any physician.”</em> The ones who served the lion goddess of plague and healing were the same people feeling for the heart in the wrists.</p>
+
+<p>The second great papyrus, the Papyrus Ebers, makes the same point more plainly. It’s a long roll, 110 columns, from about 1550 BCE, mostly remedies. Its section on the heart opens almost word for word like the surgeon’s note, but it names three healers side by side:</p>
+
+<scripture title="The Papyrus Ebers, the beginning of the secret book of the physician" cite="translated by Cyril P. Bryan from the German of H. Joachim, The Papyrus Ebers (1930), p. 125">
+In the Heart are the vessels to the whole of the body.
+As to these every physician, every sekhmet-priest, every magician,
+will feel them when he lays his finger on the head,
+on the back of the head, on the hands, on the stomach region,
+on the arms, on the legs.
+Everywhere he feels his Heart because its vessels run to all his limbs.
+</scripture>
+
+<p>Physician, priest and magician, all feeling the same pulse. The Ebers opens with words to be spoken while the medicine is prepared, and those words say where the knowledge comes from. The healer has come from Heliopolis and from Sais, and the god who leads him <em>“has given him the words, who provides the books, and who bestows upon the learned ones and on the physicians who follow him the glory of unravelling that which is obscure.”</em> Then Isis is called on, who healed her son Horus. The prayer and the recipe go together. To the people who wrote these books, that wasn’t two kinds of medicine. It was one.</p>
+
+<h4>Thoth, Imhotep and the healers who became gods</h4>
+
+<p>Bryan’s English, made from a German translation, calls that leader of the physicians “Hermes.” The Egyptian name is Thoth. In his own introduction, Bryan says something about Thoth that is close to the reading I’ve carried through these writings: <em>“it was not as a god that Thoth had gathered the sum of Human Knowledge … on the contrary it was because he had as an ordinary (or extraordinary!) mortal done this great service that he was acclaimed a god by a grateful people and raised to the Pantheon as the God of the Healing Art.”</em> He wonders whether that person was Imhotep. That is Bryan’s opinion from 1930, not something the papyrus says, and Egyptologists don’t treat Thoth as a historical person. But it shows the idea isn’t new: that the ones honoured as gods of knowledge may first have been people who held it (see <a href="#ke-ptah">Ptah, Thoth &amp; the Memphite Theology</a>).</p>
+
+<p>Imhotep is the clearer case. In the earliest sources he is the architect of King Djoser’s step pyramid and a wise man whose sayings were still quoted a thousand years later. His fame as a healer, his temple where the sick came, and the Greeks’ matching of him with their healing god Asclepius all belong to much later centuries. Breasted in 1930 called him “the earliest known physician,” and wondered whether he might have written the surgical treatise, which he labelled “pure conjecture.” What the Old Kingdom actually gives us by name is Iry and the other palace physicians. Imhotep’s story is one of a man of knowledge whose reputation kept growing after him until he was worshipped.</p>
+
+<h4>What the science says about the remedies</h4>
+
+<p>Some of what’s in these rolls works for reasons nobody then could have known. Honey turns up again and again on wounds. Honey is now known to hold back the growth of many bacteria, through its sugar, its acidity and the hydrogen peroxide it slowly releases, and it’s studied as a wound dressing today (<src ref="mandal-2011">Mandal &amp; Mandal 2011</src>). Willow is in the Ebers too, the berries and splinters of the willow tree in dressings and remedies. Willow bark contains salicin, from which salicylic acid comes, the forerunner of aspirin; and in 1971 John Vane showed that aspirin-like drugs work by blocking the body’s making of prostaglandins, the messengers behind pain and inflammation (<src ref="vane-1971">Vane 1971</src>). The Ebers doesn’t use willow the way we use aspirin, and nothing here says the Egyptians knew why their remedies worked. The point is smaller: some of what they learned by watching was real.</p>
+
+<p>A lot of the rest wasn’t. Bryan’s own summary of the Ebers lists remedies of dung and other things no one would use now. These books record what was tried, the good and the useless together.</p>
+
+<h4>Healing in Hawaiʻi</h4>
+
+<p>Davida Malo begins his chapter on the treatment of the sick with a sentence the Ebers could have written: <em>“The medical treatment of the sick was a matter that belonged to the worship of the gods.”</em> When someone fell ill, a messenger went to the <em>kahuna lapaʻau</em> with an offering for the god of medicine. The kahuna asked about the illness, forbade certain foods, and gave a potion. Then, when the illness seemed about to turn, he went and slept a night in the <em>mua</em> to worship the god of medicine and get a sign of whether the sick person would live or die. If rain fell that night it was a bad sign, and he stayed another night.</p>
+
+<p>That night in the mua is very like what the Greeks later said of Imhotep’s temple, where the sick slept to receive a dream. In both places, knowing the outcome of an illness came partly from watching the patient and partly from asking the god.</p>
+
+<p>Emerson, in a note to that chapter, adds a story told to him about how Lono became a healer. Lono, in human form, was farming, and hurt his foot with his ʻōʻō. Kāne told him to put the leaves of the <em>pōpolo</em> growing nearby on it, and the foot was healed. Then Kāne taught Lono the properties of medicinal plants, <em>“Lono then became the great patron of kahuna lapaau.”</em> It’s the Ebers idea again in a Hawaiian telling: healing knowledge handed from one to another, and the one who held it honoured for it. This is Emerson’s note, not Malo’s text. The fuller teaching of Hawaiian plant medicine is in <a href="#km-laau">Laʻau Lapaʻau</a>.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The Edwin Smith Papyrus, Iry the palace physician, and Breasted’s dating and judgements are from <src ref="breasted-1930-smith">Breasted, The Edwin Smith Surgical Papyrus, vol. 1 (1930)</src>, read in the Oriental Institute text on the Internet Archive. The Papyrus Ebers is quoted from <src ref="bryan-1930-ebers">Bryan, The Papyrus Ebers (1930)</src>, an English version of H. Joachim’s German translation, not a direct translation from Egyptian. Malo’s chapter XXX (page 145) and Emerson’s note on Lono (pages 148–149) are from <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, trans. Emerson (1903)</src>. Imhotep’s early reputation as a wise man is from <src ref="breasted-1912">Breasted (1912)</src>. Modern translations of these papyri have not yet been read for this platform.</p>
+    <p><strong>Not yet sourced here.</strong> Imhotep’s later worship as a healer, his temple, the sick sleeping there to receive dreams, and the Greek identification with Asclepius are well known but are not sourced on this platform. Sekhmet’s role as goddess of plague and healing is also given from general knowledge.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing:</p>
+    <ul>
+      <li>listed “I have not polluted the water” among the declarations of Book of the Dead chapter 125. That line is not in Budge’s translation; see <a href="#ke-maat">Maʻat</a>, which reads chapter 125 in full;</li>
+      <li>said Hippocrates “visited Kemet.” No source for that has been found, and it has been removed;</li>
+      <li>called Imhotep “the first physician in recorded history whose name we know.” His fame as a healer is much later than his lifetime; Old Kingdom physicians such as Iry are known by name from their own monuments;</li>
+      <li>said the Edwin Smith surgeon noted that brain injuries affect “the opposite side of the body.” Breasted says the surgeon saw that the side affected depends on the side of the injury, but thinks he got the side wrong;</li>
+      <li>said willow bark in the Ebers was “the active ingredient in aspirin.” Willow is in the Ebers, and salicin is the forerunner of aspirin, but the Ebers does not use it as a pain reliever in any way that has been checked here;</li>
+      <li>gave “~3,500 BCE” for the earliest medical records; no source was found for that date.</li>
+    </ul>
+    <p><strong>Breasted’s own bias.</strong> Breasted called Egyptian recipe-medicine “spiritistic superstition” and Hawaiian ritual healing fared no better with Emerson, who calls it “savagedom” in his notes to the same chapter that tell the Lono story. Their observations are used here; their judgements are not.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: aspirin-like drugs act by blocking prostaglandin synthesis (<src ref="vane-1971">Vane 1971</src>); honey has antibacterial activity (<src ref="mandal-2011">Mandal &amp; Mandal 2011</src>, a review). Both are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says Egyptian or Hawaiian medicine was modern medicine, or that the science validates the prayers that went with the remedies. The comparisons are about how two peoples held healing knowledge.</p>
   </div>
-  <div class="cv-info-card cv-info-card--gold">
-    <div class="cv-info-card__title">The Edwin Smith Papyrus</div>
-    <div class="cv-info-card__subtitle">c. 1600 BCE — 48 surgical cases</div>
-    <p>The world's earliest known surgical text. It describes 48 cases of trauma and surgical conditions, organized anatomically from head to toe. Each case includes an examination, diagnosis, prognosis (rated as "treatable," "contestable," or "not to be treated"), and treatment. The clinical precision is remarkable: the papyrus describes the heart and pulse, the meninges of the brain, sutures, and the use of fresh meat to control bleeding — and notes that brain injuries cause dysfunction on the opposite side of the body.</p>
-  </div>
-</div>
-
-<h4>The 42 Negative Confessions — Maʻat as Medical Ethics</h4>
-<p>The <strong>42 Negative Confessions</strong> from the <em>Book of Coming Forth by Day</em> reveal the ethical framework within which Kemetic medicine — and all of Kemetic life — operated. In the Hall of Two Truths, the soul recited 42 declarations of innocence before 42 divine assessors. They include:</p>
-<ul>
-<li>"I have not done violence to any person."</li>
-<li>"I have not caused pain."</li>
-<li>"I have not caused anyone to weep."</li>
-<li>"I have not polluted the water."</li>
-<li>"I have not killed."</li>
-<li>"I have not caused the destruction of food."</li>
-</ul>
-<p>Read carefully, the 42 Declarations are a comprehensive ethical code covering harm to persons, animals, the environment, community resources, and social relationships. The fact that ecological responsibility sits alongside prohibitions against violence and theft reveals Kemetic ethics as inherently relational — health, justice, ecology, and cosmic order are all expressions of the same principle: Maʻat.</p>
-
-<h4>Spirit and Science — An Integrated System</h4>
-<p>A common Western misreading of Kemetic medicine is to see it as split between "rational" (Edwin Smith type) and "magical" (Ebers type) treatments — as if these represented competing schools of thought. This is a projection of modern Western categories onto an entirely different worldview. For Kemetic physicians, prayer, herbs, surgery, and cosmic alignment were not competing approaches. They were different instruments in a single orchestra. The physical and spiritual dimensions of illness were not separate — they were expressions of a single disruption of Maʻat.</p>
-
-<callout type="gold">When Hippocrates — the "father of Western medicine" — visited Kemet, he was entering a medical tradition already thousands of years old. Greek medicine did not invent rational, empirical healing. It inherited and repackaged a tradition with deep African roots. Knowing this changes everything about how we understand the history of medicine.</callout>
-
-<reflect>
-How does the integrated Kemetic model — where physical, spiritual, and cosmic alignment are inseparable components of health — challenge modern medicine's division of symptom from context?
-What does it mean that Hippocrates was learning from a tradition already thousands of years old when he is called the "father" of Western medicine?
-How might healthcare be transformed if practitioners were evaluated not only on technical skill but on personal balance and right relationship with patients?
-</reflect>
+</details>
 `
             }
           ]
