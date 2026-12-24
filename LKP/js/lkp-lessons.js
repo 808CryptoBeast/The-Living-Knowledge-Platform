@@ -156,7 +156,7 @@
     'ke-seshat': {
       url: 'assets/images/ke-seshat.png',
       pos: 'center center',
-      credit: 'Seshat — Measurement, Writing, Architecture, and Sacred Recordkeeping'
+      credit: 'Seshat — The Lady of the House of Books and the Builder’s Measure'
     },
     'ke-celestial-nile': {
       url: 'assets/images/ke-celestial-nile.png',
@@ -452,17 +452,6 @@
   };
 
   const KEMET_DEEP_FRAMEWORK = {
-    'ke-seshat': {
-      movement: 'Measuring to Sustain Civilization',
-      crisis: 'When measurement is detached from meaning, data can optimize harm instead of order.',
-      intelligence: 'meaningful measurement',
-      continuity: 'Seshat ties writing, architecture, and recordkeeping into a civilizational memory infrastructure.',
-      pathways: [
-        'Audit one metric system in your work/community and identify what important reality it currently excludes.',
-        'Redesign one measure so it reflects long-term stability rather than short-term output only.',
-        'Track how better records improve accountability across generations.'
-      ]
-    },
     'ke-nile-stars': {
       movement: 'Synchronizing Earth Cycles and Sky Time',
       crisis: 'Ignoring seasonal and celestial timing breaks planning, storage, and collective resilience.',

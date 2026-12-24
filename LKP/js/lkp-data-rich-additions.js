@@ -1920,8 +1920,8 @@ and Shu receiveth him, and he cometh into being in the East.
   upsertLesson('kemet', 'kemet-arts', {
     id: 'ke-seshat',
     num: 'KE·11',
-    title: 'Seshat — Measurement, Writing, Architecture, and Sacred Recordkeeping',
-    readTime: '12 min',
+    title: 'Seshat — The Lady of the House of Books and the Builder’s Measure',
+    readTime: '9 min',
     mana: 14,
     xp: 38,
     sceneType: 'constellation',
@@ -1946,27 +1946,94 @@ and Shu receiveth him, and he cometh into being in the East.
       ]
     },
     content: `
-<p class="lead"><strong>Seshat</strong> represents one of the most important principles in any civilization: knowledge must be measured, written, remembered, and protected. She is associated with scribes, records, temple foundations, architecture, mathematics, and the act of stretching the cord to align sacred buildings.</p>
+<p class="lead">Even her name is uncertain. Budge, writing in 1904, says the sign for her is usually read Sefkhet-aabut, that “Seshat” had also been proposed, and that <em>“both readings are merely guesses, for the phonetic value of the sign has not yet been ascertained.”</em> Seshat is the reading most people use now. What isn’t in doubt is what she did. She was the one who wrote things down, counted them, and measured them out.</p>
 
-<h4>Measurement as Sacred Practice</h4>
-<p>To measure is not only to count. In Kemet, measurement was connected to order. The correct alignment of a temple, the record of a reign, the boundaries of fields after Nile flooding, and the keeping of ritual calendars all required precision. Without measurement, Maʻat could not be maintained in administration, architecture, or memory.</p>
+<h4>The lady of the house of books</h4>
 
-<h4>Writing as Architecture of Memory</h4>
-<p>Writing turns speech into durable form. Scribes did not simply copy words. They maintained state records, sacred texts, medical knowledge, astronomical observations, and cultural continuity. Seshat reminds us that every knowledge platform is also a recordkeeping system.</p>
+<p>Budge describes how she appears in temple pictures. She wears a panther skin and a sign on her head like a star or flower with seven points under a pair of inverted horns. In her hands are a scribe’s palette and a writing reed, and her title is <em>“the great one, the lady of the house of books.”</em> In another picture she holds a reed in one hand and in the other a cartouche, the oval that holds a name. Budge reads her there as a recorder of names, <em>“that her associate Thoth might declare them before Osiris.”</em> Thoth speaks the judgement; Seshat keeps the record of who you were.</p>
 
-<compare left="Seshat" right="Digital Knowledge Platform">
-Seshat represents sacred recordkeeping, measurement, memory, and alignment. || A digital platform can preserve lessons, progress, sources, reflections, and credentials — but only if it is designed with integrity.
-</compare>
+<p>And in another scene she holds a notched palm branch and seems to be counting the notches. Budge says the notched palm branch as a sign for counting years goes back to a custom probably older than the dynasties, and he calls her here <em>“the chronographer and chronologist.”</em> She is said to write down a king’s reign on her register as <em>“hundreds of thousands of thirty-year periods.”</em> Budge sums her up as <em>“the inventor of letters, the lady of the builder’s measure, and the founder of architecture.”</em> In the Book of the Dead she builds the dead person’s house: <em>“it was built for me by the goddess Sefekh-aabut (or Sesheta), and the god Khnemu set it up for me upon its walls”</em> (chapter 57).</p>
 
-<reflect>
-What is the relationship between measurement and justice?
-How can recordkeeping protect memory, and how can it also distort memory?
-What should this platform record carefully for future learners?
-</reflect>
+<h4>Counting the years</h4>
 
-<activity>
-Design a symbolic recordkeeping tool for the Living Knowledge Platform. What would it measure: progress, responsibility, reflection, source quality, or community contribution?
-</activity>
+<p>Her counting wasn’t only in pictures. The oldest royal annals Egypt has left are on a broken slab of dark diorite now in Palermo, which Breasted translated in 1906. It listed the kings from before the First Dynasty into the Fifth, and under each king every year got its own box. Each box held the year’s name, taken from its chief event, and as time went on the years were named for the count itself: <em>“Year of the Seventh Occurrence of the Numbering of Gold and Lands.”</em> Breasted says the Palermo Stone shows us the origin of the Egyptian way of dating. The years were numbered by counting the country.</p>
+
+<p>And at the bottom of each box is a measurement in cubits, palms and fingers. Breasted says these have been thought to be the height of that year’s Nile flood, though in 1906 he called that <em>“very uncertain”</em>. If they are, someone was measuring the river every year and writing it down beside the king’s deeds.</p>
+
+<p>On that same stone, in the reign of one of the earliest kings, whose name is broken away, two entries name Seshat:</p>
+
+<scripture title="The Palermo Stone, front" cite="as translated by James Henry Breasted, Ancient Records of Egypt, vol. I (1906), §§ 109, 115">
+Stretching of the Cord (for) the House (called):
+“Thrones-of-the-Gods,”
+(by) the priest of (the goddess) Seshat.
+Great Door.
+4 cubits, 2 palms.
+
+Birth of Seshat and Mefdet.
+3 cubits, 5 palms, 2 fingers.
+</scripture>
+
+<p>“Stretching the cord” was the ceremony that laid out a new temple on the ground. The cord marked its lines before a stone was set. Breasted, in his surgical papyrus edition, calls the word for that cord “an ancient ceremonial word occurring only in the temple foundation ceremony.” So the same goddess counted the years and stretched the lines of the gods’ houses, and on the oldest record we have, her priest is already doing it, with the year’s measurement written underneath.</p>
+
+<h4>Thoth writes, Seshat counts</h4>
+
+<p>Much later, Queen Hatshepsut had the treasures of her expedition to Punt carved on the walls of her temple at Deir el-Bahri, and she had the counting carved too. Breasted translates the scenes. The myrrh is measured out for Amon, and <em>“the lord of Khmunu (Thoth) records them in writing; Sefkhet counts the numbers.”</em> Beside a great pair of scales, gold in rings on one side and weights shaped like cattle on the other, stand the words:</p>
+
+<scripture title="Deir el-Bahri, the Punt reliefs of Hatshepsut" cite="as translated by James Henry Breasted, Ancient Records of Egypt, vol. II (1906), §§ 280–282">
+The balances, accurate and true, of Thoth,
+which the King of Upper and Lower Egypt, Makere (Hatshepsut),
+made for her father, Amon …
+in order to weigh the silver, gold, lapis lazuli, malachite,
+and every splendid costly stone …
+
+Before Sefkhet:
+Recording in writing, reckoning the numbers,
+summing up in millions, hundreds of thousands,
+tens of thousands, thousands, and hundreds.
+</scripture>
+
+<p>It’s the balance from <a href="#ke-maat">the Hall of Maati</a> again, the scales that have to be accurate and true, and here they’re weighing gold for a temple. Seshat stands in front of them doing the sums.</p>
+
+<p>Breasted adds a footnote to the queen’s name in these scenes: it has been erased. After Hatshepsut died, her name was cut out of many of her monuments. So the same wall shows both sides of a record. Seshat was there to make sure the count was right and the name was kept, and someone later came with a chisel to take a name away. A record is only as safe as the people who keep it.</p>
+
+<h4>What the science says about measuring</h4>
+
+<p>Egyptian builders measured with real precision. The great pyramids at Giza are lined up with true north to within a fraction of a degree, and nobody had a compass. In 2000 Kate Spence proposed that the builders found north by watching two stars circling the pole and waiting until they lined up one above the other, and she used the slow drift of those stars over the centuries to suggest dates for the pyramids (<src ref="spence-2000">Spence 2000</src>). Her method for the dating is debated, but the alignment itself is measured fact. Later temple texts are said to describe the cord being stretched by sighting the stars; they have not yet been read for this platform.</p>
+
+<p>The other science is the counting itself. Records kept long enough become data. The Nile’s flood was measured year after year in Egypt for well over a thousand years, and in 2005 Dmitri Kondrashov, Yizhak Feliks and Michael Ghil analysed the surviving yearly records from 622 to 1922 CE and found regular cycles in them, rhythms tied to climate across the Indian Ocean and the Atlantic (<src ref="kondrashov-2005">Kondrashov, Feliks &amp; Ghil 2005</src>). Those records come from long after the Palermo Stone, but they come from the same habit: measure the river every year and write it down.</p>
+
+<h4>The one who knew the plans</h4>
+
+<p>In Hawaiʻi, when a king wanted to build a new <em>luakini</em>, a temple of the highest kind, Malo says the first person sent for was the <em>kahuna kuhikuhi puʻuone</em>:</p>
+
+<scripture title="Davida Malo, Moʻolelo Hawaiʻi, chapter XXXVII, Concerning the Luakini" cite="sections 14–15 · translated by Nathaniel B. Emerson, Hawaiian Antiquities (1903), p. 213">
+It was his function to exhibit a plan of the heiau to the king;
+because this class of persons were thoroughly educated
+in what concerned a heiau.
+They were acquainted with the heiaus which had been built
+from the most ancient times, from Hawaii to Kauai;
+some of which had gone into ruins.
+These kuhi-kuhi-puu-ones knew all about these old temples
+because they had studied them on the ground,
+had seen their sites and knew the plans of them all …
+he first made a sort of plan of the heiau on the ground
+and exhibited it to the king with an explanation of all its parts.
+</scripture>
+
+<p>Emerson notes what the name means: one who points out the sand heaps, because the design was first laid out in sand. Malo gives the rule for laying it out: if the heiau faced west or east, the <em>lana-nuʻu-mamao</em>, the tower of the images, stood at the north end, and if it faced north or south, at the east end. Elsewhere he says the kuhikuhi puʻuone also chose the site itself, and were held in high esteem.</p>
+
+<p>That is the same knowledge Seshat stood for: the plan before the building, the measurement before the stone, and a memory of every temple that came before. In Egypt it was given a goddess with a reed and a cord. In Hawaiʻi it was held by people trained to carry it, who walked the old sites and kept the plans in their heads. The Hawaiian way of counting time by the moon is in <a href="#km-mahina">Mahina</a>, and finding direction by the stars in <a href="#km-starcompass">the star compass</a>.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> Seshat’s pictures, titles and Book of the Dead chapter 57 are from <src ref="budge-1904-gods">Budge, The Gods of the Egyptians, vol. I (1904)</src>, pages 424–426. The Palermo Stone and the Punt reliefs are from <src ref="breasted-1906-records">Breasted, Ancient Records of Egypt, vols. I–II (1906)</src>; Breasted says his Palermo Stone translation largely follows Schaefer and Sethe. The note on the word for “cord” is from <src ref="breasted-1930-smith">Breasted (1930)</src>, the commentary on Case 7. Malo is quoted from <src ref="malo-emerson-1903">Malo, trans. Emerson (1903)</src>, chapter XXXVII, sections 14–17, and chapter XXI, section 26 (about page 106), on the esteem of the kuhikuhi puʻuone; Emerson’s note on the name is his own. Modern studies of Seshat and of the foundation ceremony, including the later temple texts at Edfu and Dendera that describe it in detail, have not yet been read for this platform.</p>
+    <p><strong>Uncertain points.</strong> The reading of the goddess’s name is uncertain, as Budge says. Whether the Palermo Stone’s yearly numbers are Nile heights was “very uncertain” to Breasted; it is commonly accepted now but has not been checked here against a modern study. The erasure of Hatshepsut’s name is noted by Breasted; why and when it was done has not been read here.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave no primary sources. It also compared Seshat to “a digital knowledge platform,” which was not a reading of any text, and has been removed.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: the close alignment of the Giza pyramids to true north. Proposed and debated: Spence’s star method and the dates she drew from it (<src ref="spence-2000">Spence 2000</src>). Established: regular oscillations in the long Nile flood record (<src ref="kondrashov-2005">Kondrashov, Feliks &amp; Ghil 2005</src>). Both papers are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says the kuhikuhi puʻuone and the priests of Seshat were alike in their rites, or that one tradition borrowed from the other. Both keep the knowledge of how to lay out a sacred building, and that is the comparison.</p>
+  </div>
+</details>
 `
   });
 
