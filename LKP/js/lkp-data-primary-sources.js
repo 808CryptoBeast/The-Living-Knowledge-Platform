@@ -176,48 +176,8 @@ The kalo is therefore the older sibling of all Hawaiians.
     /* ── Maʻat ───────────────────────────────────────────────────── */
 
     'ke-maat': {
-      contentPrefix: `
-<scripture title="The Negative Confession — 42 Declarations of Innocence" cite="Book of the Dead, Chapter 125 — New Kingdom, ca. 1550 BCE">
-I have not done wrong.
-I have not robbed with violence.
-I have not stolen.
-I have not slain people.
-I have not destroyed food supplies.
-I have not reduced the bushel.
-I have not falsified the scales.
-I have not cheated in the fields.
-
-These are spoken before Maʻat and her 42 assessors
-in the Hall of Two Truths,
-as the heart is weighed against the feather.
-</scripture>
-
-<callout type="gold">These are not commandments from a god. They are the self-accounting of a person who has lived. You do not confess to Maʻat — you demonstrate to her. The 42 declarations are a map of the ethical life, not a checklist of rules.</callout>
-`,
-      contentSuffix: `
-<manuscript cite="Maxims of Ptahhotep, ca. 2400 BCE — among the oldest written ethical texts in human history">
-Do not be proud of your learning.
-Take counsel with the ignorant as with the learned,
-for the limits of art cannot be reached,
-and no artist's skills are perfect.
-
-Good speech is more hidden than the emerald,
-yet it may be found with maidservants at the grindstones.
-
-If you are great after having been humble,
-having come into wealth after having been poor,
-do not boast of this to others.
-Be kind to those who helped you rise.
-</manuscript>
-
-<reflect title="Living Maʻat">
-The 42 declarations are not confessions of what you did wrong — they are affirmations of a life lived in Maʻat. What would YOUR 42 declarations look like? What would you need to say "I have not done" to live in right relationship?
-Maʻat is described as both a concept (truth, balance, justice) and a goddess who weighs your heart. Why might the Kemetic people have personified ethical order as a female deity with a feather?
-The maxims of Ptahhotep are over 4,000 years old and were written by a vizier — a government official. If a government official wrote these today, what would they say?
-</reflect>
-`,
       kidVersion: {
-        story: `In ancient Egypt, when a person died, they believed something extraordinary happened. Their heart was carried into a great hall — the Hall of Two Truths. In that hall, the goddess Maʻat placed a single feather on one side of a giant scale. Your heart was placed on the other side.\n\nIf your heart was light — if you had lived honestly, treated people fairly, cared for the poor, spoken the truth — your heart would balance with the feather. You could continue your journey.\n\nIf your heart was heavy — full of cruelty, lies, and selfishness — a beast called Ammit would swallow it, and your journey would end.\n\nThe lesson? Maʻat is not just a story about death. It is a daily practice. Every choice you make either lightens or heavies your heart. You are constantly weighing your own heart.`,
+        story: `In ancient Egypt, when a person died, they believed something extraordinary happened. Their heart was carried into a great hall — the Hall of Two Truths. In that hall, the goddess Maʻat placed a single feather on one side of a giant scale. Your heart was placed on the other side.\n\nIf you had lived honestly, treated people fairly, fed the hungry and spoken the truth, your heart would balance exactly with the feather, and the beam of the scale would stay level. You could continue your journey.\n\nIf your heart did not balance, a beast called Ammit would swallow it, and your journey would end.\n\nThe lesson? Maʻat is not just a story about death. It is a daily practice. Every choice you make helps keep your heart level with the truth, or pulls it out of balance.`,
         bigIdeas: [
           'Maʻat means truth, balance, and cosmic justice. It is not just a law — it is the force that holds the universe together.',
           'The opposite of Maʻat is Isfet — chaos, lies, and injustice. Kemetic people believed every person\'s choices either strengthened or weakened the balance of the world.',
@@ -226,11 +186,11 @@ The maxims of Ptahhotep are over 4,000 years old and were written by a vizier �
         vocabulary: [
           { term: 'Maʻat',     meaning: 'Truth, balance, justice, and cosmic order. Also the goddess who holds the feather that your heart is weighed against after death.' },
           { term: 'Isfet',     meaning: 'The opposite of Maʻat — chaos, lies, and injustice. When you lie, cheat, or harm others, you create Isfet in the world.' },
-          { term: 'Ammit',     meaning: 'The "devourer" — part lion, part hippo, part crocodile. She waits in the Hall of Two Truths. If your heart is too heavy, she swallows it.' },
-          { term: 'Duat',      meaning: 'The realm the dead travel through. Not a punishment — a place of transformation and judgment, like a long journey home.' },
-          { term: 'Feather',   meaning: 'The feather of Maʻat — a single ostrich feather — is what a human heart must balance against. A life of truth makes the heart as light as a feather.' }
+          { term: 'Ammit',     meaning: 'The "devourer" — part lion, part hippo, part crocodile. She waits in the Hall of Two Truths. If a heart does not balance with the feather, she swallows it.' },
+          { term: 'Duat',      meaning: 'The hidden region of the night, where the sun travels and the dead are.' },
+          { term: 'Feather',   meaning: 'The feather of Maʻat — a single ostrich feather — is what a human heart must balance against. A life of truth makes the heart balance it exactly, the scale level.' }
         ],
-        activity: `Make your own "Heart Scale." On one side of a piece of paper, write things that make a heart light (kindness, honesty, helping others). On the other side, write things that make it heavy (cruelty, lies, ignoring people who need help). Then look at the past week of your own life. Which side is heavier right now? What is one thing you could do this week to lighten it?`,
+        activity: `Make your own "Heart Scale." On one side of a piece of paper, write things that keep a heart in balance (kindness, honesty, giving bread to the hungry and water to the thirsty). On the other side, write things that pull it out of balance (cruelty, lies, cheating on a measure). Then look at the past week of your own life. What is one thing you could do this week to keep your scale level?`,
         reflection: [
           'If your heart were weighed TODAY against the feather of truth, what would the scale show?',
           'The Kemetic people believed that every single person would face the weighing — from the poorest farmer to the greatest pharaoh. Does that seem fair to you?',

@@ -437,57 +437,302 @@ of every wood and every stone and every metal.
             {
               id:       'ke-maat',
               num:      'KE·04',
-              title:    'Maʻat — Truth, Justice, and Cosmic Balance',
-              readTime: '10 min',
+              title:    'Maʻat — Truth, the Forty-Two and the Level Balance',
+              readTime: '13 min',
               content: `
-<p class="lead"><strong>Maʻat</strong> is perhaps the most central concept in all of Kemetic thought — a principle so fundamental that it organized everything from the movement of stars to the ethics of daily human conduct. Usually translated as "truth" or "justice," those words are too small. Maʻat is cosmic order itself — the principle that things are as they should be, that truth is spoken, that justice is upheld, that the balance between all forces is maintained. Its opposite, <strong>Isfet</strong> — chaos, untruth, injustice — was not merely wrong. It was cosmically dangerous.</p>
+<p class="lead">Maʻat is a word English has to split. Breasted, translating the teaching of Ptahhotep, writes it as “righteousness” and then has to add in brackets “truth, right, justice.” Budge, translating the Book of the Dead, gives “maat (i.e., truth, integrity).” It’s one word in Egyptian. What’s true, what’s right, what’s fair and what holds together were not four things to them. The clearest place to see what the word covered is the hall where a person was judged by it.</p>
 
-<h4>Maʻat as a Goddess</h4>
-<p>Maʻat was personified as a woman wearing a single ostrich feather in her headdress. The feather was her symbol and her instrument — the <strong>Feather of Maʻat</strong>, used in the most important judgment in the Kemetic afterlife tradition: the Weighing of the Heart.</p>
+<h4>The Hall of Maati</h4>
 
-<h4>The Hall of Two Truths: The Weighing of the Heart</h4>
-<ul>
-<li><strong>Anubis</strong> (jackal-headed) oversaw the weighing and guided the soul to judgment.</li>
-<li><strong>Thoth</strong> (ibis-headed, god of wisdom and writing) recorded the outcome on his scroll.</li>
-<li>Heart lighter than or equal to the feather → welcomed into the Field of Reeds (Aaru), eternal paradise.</li>
-<li>Heart heavier than the feather → consumed by <strong>Ammit</strong>. The soul ceased to exist entirely.</li>
-</ul>
+<p>Chapter 125 of the Book of the Dead is the chapter of the judgment. Budge describes it in three parts. In the first, the dead person comes into the Hall of Maati, where Osiris sits in judgment, and speaks:</p>
 
-<h4>Selected Declarations of Innocence</h4>
-<concepts>"I have not committed sin" · "I have not murdered" · "I have not told lies" · "I have not caused pain" · "I have not damaged the fields" · "I have not polluted the water" · "I have not spoken against the poor" · "I have not caused weeping" · "I have lived with truth"</concepts>
+<scripture title="Book of the Dead, chapter 125, the first part" cite="as given by E. A. Wallis Budge, The Book of the Dead (British Museum, 1920)">
+Homage to thee, O Great God, Lord of Maati …
+I know thee, and I know thy name,
+and the names of the Forty-Two who live with thee in the Hall of Maati …
+Behold, I have come to thee,
+and I have brought maat (i.e., truth, integrity) to thee …
+I have not oppressed [my] kinsfolk …
+I have not let any man hunger. I have made no one to weep …
+I have not diminished from the bushel.
+I did not take from or add to the acre-measure.
+I did not encroach on the fields [of others].
+I have not added to the weights of the scales …
+I have not taken milk from the mouths of children.
+I have not driven cattle from their pastures …
+I have not stopped water [when it should flow].
+I have not cut the dam of a canal.
+I have not extinguished a fire when it should burn …
+I am pure. I am pure. I am pure. I am pure.
+</scripture>
 
-<callout>Notice the scope: these declarations cover interpersonal ethics, environmental ethics, economic justice, and cosmic alignment in a single integrated framework. Harming another person and polluting a river were equally violations of Maʻat — because both disrupted the divine order. This is the most integrated ethical system in ancient history.</callout>
+<p>Look at what’s in that list. Some of it is what you’d expect: no murder, no stealing from the temples. But much of it is about other people and about the land. Hunger and weeping. The bushel, the measure of a field, the weights on a scale: a whole market is in there, and the honest measure is part of maat. Milk taken from children. Cattle pushed off their pasture. And water. In a country that lived by the Nile flood and the canals that carried it, stopping water that should flow or cutting the dam of a canal could ruin your neighbours’ fields. Maat wasn’t only about being good inside. It was about keeping the shared things working.</p>
 
-<reflect>
-The 42 Declarations treat harm to persons, animals, water, and community as equally serious violations of cosmic order. How does this integrated ethics compare with modern legal frameworks that separate environmental law from human rights?
-If your heart were weighed by Maʻat today, which declarations would carry the most weight for you personally?
-How does understanding justice as maintenance of cosmic order — rather than just human agreement — change what justice demands?
-</reflect>
+<p>It also starts with knowing. “I know thee, and I know thy name, and the names of the Forty-Two.” The same thing runs through the <a href="#ke-duat">Duat</a>: knowing the names is part of passing through.</p>
+
+<h4>The Forty-Two</h4>
+
+<p>In the second part, Osiris sits at the end of the hall, and along its sides sit the Forty-Two gods, twenty-one on each side. Budge says something about them that changes how the whole list reads: <em>“Each of the Forty-Two gods represents one of the nomes of Egypt.”</em> A nome was a province. So the whole land is sitting in that hall. The dead person walks down the rows and speaks to each one by name:</p>
+
+<scripture title="Book of the Dead, chapter 125, the second part" cite="as given by E. A. Wallis Budge, The Book of the Dead (British Museum, 1920)">
+O Usekh-nemmit, comer forth from Anu, I have not committed sin.
+O Fenti, comer forth from Khemenu, I have not robbed.
+O Neha-hau, comer forth from Re-stau, I have not killed men …
+O Set-qesu, comer forth from Hensu, I have not lied …
+O Nefer-Tem, comer forth from Het-ka-Ptah,
+I have not acted deceitfully; I have not committed wickedness.
+O Nekhen, comer forth from Heqat,
+I have not turned a deaf ear to the words of the Law (or Truth).
+</scripture>
+
+<p>Every province gets its say. A wrong done anywhere is answered for to the place it was done to. That’s the picture, and it doesn’t depend on how old the names are. Budge is honest that most of them aren’t ancient. He thinks the priests made them up between the Twelfth and Eighteenth Dynasties, and their meanings give them away: Fenti is “He of the Nose,” Set-qesu is “Breaker of bones.” He also says the name scholars gave this part, the “Negative Confession,” is “somewhat inexact.” It isn’t a confession. The person is saying what they did not do.</p>
+
+<p>The third part turns it the other way, to what the person did do:</p>
+
+<scripture title="Book of the Dead, chapter 125, the third part" cite="as given by E. A. Wallis Budge, The Book of the Dead (British Museum, 1920)">
+Homage to you, O ye gods who dwell in your Hall of Maati …
+who have no lies in your bodies, who live on truth …
+I live upon truth and I feed upon truth …
+I have given bread to the hungry, water to the thirsty,
+raiment to the naked, and a boat to him that needed one …
+I am pure of mouth, and clean of hands;
+therefore it hath been said by those who saw me,
+“Come in peace, come in peace.”
+</scripture>
+
+<p>Bread, water, clothing and a boat: what a person along the river actually needed. And the proof isn’t the person’s own word. It’s what was said about them by <em>“those who saw me.”</em> The neighbours are witnesses. A good life in Kemet was something other people could see, and they greeted it with “come in peace.”</p>
+
+<h4>The level balance</h4>
+
+<p>The famous picture comes from the Papyrus of Ani, and Budge describes it closely. Ani’s heart sits in one pan of the Great Balance. In the other is <em>“the feather, symbolic of truth and righteousness.”</em> Anubis has charge of the pointer. Thoth, the scribe of the gods, stands ready to write. And beside them waits Amemit, crocodile-headed, lion in front and hippopotamus behind, whose duty, Budge says, was <em>“to eat up the hearts that were light in the balance.”</em></p>
+
+<p>While his heart is on the scale, Ani speaks to it:</p>
+
+<scripture title="Book of the Dead, chapter 30B, spoken at the weighing" cite="from the Papyrus of Ani · as given by E. A. Wallis Budge, The Book of the Dead (British Museum, 1920)">
+My heart of my mother! My heart of my mother!
+My heart of my being!
+Make no stand against me when testifying …
+Thou art my Ka, the dweller in my body …
+Make not my name to stink …
+utter no lie against me before the Great God.
+</scripture>
+
+<p>The heart could testify. It was the seat of will, feeling and reason, and it knew what the person had really done. So the danger in the hall wasn’t a stranger accusing you. It was your own heart telling the truth about you. Then Thoth gives his verdict: <em>“according to the Great Balance his case is truth (i.e., just). No wickedness hath been found in him.”</em> The gods answer that Ani is <em>“true of voice,”</em> and Horus takes him by the hand to Osiris. This is the same Thoth who stands at the tongue in <a href="#ke-ptah">the Memphite Theology</a>: the one who writes the true word down.</p>
+
+<p>Budge also points out something about the picture that most retellings get backwards. Ani’s heart isn’t lighter than the feather. <em>“The beam of the Great Balance remained perfectly horizontal.”</em> The gods, he says, didn’t expect the heart to “kick the beam,” <em>“but were quite satisfied if it exactly counterbalanced Truth.”</em> What was asked was a level balance: a life that matched maat, nothing over and nothing under.</p>
+
+<h4>Living on truth</h4>
+
+<p>In the third part of chapter 125 the gods of the hall <em>“live on truth,”</em> and the dead person says, <em>“I live upon truth and I feed upon truth.”</em> That isn’t only a figure of speech. Budge describes the scenes on the sarcophagus of Seti I, where the blessed dead tend and reap wheat in the kingdom of Osiris, and in the texts with them <em>“the wheat plant is called the maat plant.”</em> Osiris was the grain and was also maat. Of the blessed he says: <em>“They were doers of truth whilst they were upon earth.”</em> Truth was the food.</p>
+
+<p>And maat was old. Ptahhotep, in a teaching Breasted thinks was put in writing in the Twelfth Dynasty under the name of a Fifth Dynasty vizier, tells his son:</p>
+
+<scripture title="The Teaching of Ptahhotep, maxim 4" cite="Prisse Papyrus 6, 3–7 · translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (1912)">
+If thou art a leader issuing ordinances for the multitude,
+seek for thee every excellent matter,
+that thy ordinance may endure without evil therein.
+Great is righteousness (truth, right, justice), enduring …
+it has not been disturbed since the time of Osiris.
+</scripture>
+
+<p>Maat here is older than any king, and the one who rules is told to fit himself to it. How that worked as a teaching for leaders is the subject of <a href="#ke-maat-politics">Maʻat and Those Who Rule</a>.</p>
+
+<h4>What the science says about shared things</h4>
+
+<p>Two of the lines in the hall, <em>“I have not stopped water,”</em> <em>“I have not cut the dam of a canal,”</em> are about something every farming people has to solve: water that many families depend on and no one family owns. Elinor Ostrom spent her career studying how communities actually manage shared resources like irrigation systems, fisheries and pastures. She found that many of them keep those resources going for generations under rules the users make and watch over themselves, and in 2009 she set out a framework for the conditions that help that succeed or fail: the resource itself, the people who use it, and the rules among them (<src ref="ostrom-2009">Ostrom 2009</src>). The hall’s list reads like a set of those rules: honest measures, fields left within their bounds, water let through.</p>
+
+<p>The other thing the hall leans on is a good name. “It hath been said by those who saw me.” “Make not my name to stink.” Biologists who study cooperation call one form of it indirect reciprocity: I help you, and someone else helps me, because others saw what I did. Martin Nowak and Karl Sigmund, reviewing that work in 2005, describe how cooperation can be held up by reputation, and how that depends on people watching one another and passing on what they saw (<src ref="nowak-sigmund-2005">Nowak &amp; Sigmund 2005</src>). The neighbours who say “come in peace” are doing exactly that.</p>
+
+<p>None of this says the Egyptians had economics or game theory, or that the science proves maat. The comparison is about shape: a people working out, in their own terms, what keeps a shared life from coming apart.</p>
+
+<h4>Order and the Kumulipo</h4>
+
+<p>The Kumulipo has its own moment where order is set, and it comes in the thirteenth wā. Papa, who gives birth to islands, lives with Wākea. Then:</p>
+
+<scripture title="The Kumulipo, Wā 13, lines 1795–1801" cite="Hawaiian text and English translation in Martha Warren Beckwith, The Kumulipo: A Hawaiian Creation Chant (1951)">
+O Papa i noho ia Wakea
+Hanau Haʻalolo ka wahine
+Hanau inaina ke keʻu
+Hoʻopunini ia Papa e Wakea
+Kauoha i ka la i ka malama
+O ka po io Kane no muli nei
+O ka po io Hilo no mua ia
+—
+Papa lived with Wakea
+Born was the woman Haʻalolo
+Born was jealousy, anger
+Papa was deceived by Wakea
+He ordered the sun, the moon
+The night to Kane for the younger
+The night to Hilo for the first-born
+</scripture>
+
+<p>Right after that come the kapu: the house platform, the house where Wākea lived, the plants that were set apart. In the chant, the ordering of time and the rules of daily life begin in the same lines that record a wrong. The Kumulipo doesn’t hide it. It keeps the anger and the deception in the genealogy, beside the order that came out of them (<a href="#km-wa-13">Wā ʻUmikūmākolu</a> reads these lines closely).</p>
+
+<p>That’s a real difference from the hall of Maati. In Kemet, maat is there from the beginning, “not disturbed since the time of Osiris,” and a person shows they kept to it by saying what they did not do. In the Kumulipo, the order of the kapu arrives through a broken trust, and the chant remembers the break. I don’t want to make kapu and maat the same thing. They aren’t. But both put order where people live: in the house, the field, the food.</p>
+
+<p>And then the next line of the chant: <em>“Kanu ia Haloa ulu hahaloa,”</em> Hāloa was buried, a long taro stalk grew (line 1811). In Kemet the wheat was called the maat plant, and the blessed lived on truth. In the Kumulipo the kalo grows from Hāloa, and his descendants come into the light. Two peoples who put what is right and what feeds them side by side. The well-known teaching that the kalo is the elder sibling, who feeds the younger as long as the younger cares for it, belongs here too. It is tradition, not yet sourced on this platform. So does the ahupuaʻa, where water came down from the uplands to the sea through many families’ land and was shared along the way (<a href="#km-ahupuaa">Ahupuaʻa</a>). For a closer side-by-side of the two ideas, see <a href="#bridge-aloha-maat">the Aloha and Maʻat bridge</a>.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> Book of the Dead chapter 125 (all three parts), the weighing of Ani’s heart with chapter 30B, Thoth’s verdict, Budge’s remark on the level beam, and the “maat plant” on the sarcophagus of Seti I are from <src ref="budge-1920-bod">Budge, The Book of the Dead (1920)</src>, read in the Project Gutenberg text. The passages are Budge’s own summaries and renderings, mostly following the Papyrus of Ani, and are shortened here with marked omissions. The maxim of Ptahhotep is from <src ref="breasted-1912">Breasted, Development of Religion and Thought in Ancient Egypt (1912)</src>, page 232. The Kumulipo lines are from <src ref="beckwith-1951">Beckwith, The Kumulipo (1951)</src>. Modern translations of chapter 125 and of Ptahhotep have not yet been read for this platform.</p>
+    <p><strong>Dating.</strong> Chapter 125 is a New Kingdom text; the Papyrus of Ani is usually placed in the Nineteenth Dynasty, a date that has not been checked here. Budge thought most of the names of the Forty-Two were made up by priests between the Twelfth and Eighteenth Dynasties. Breasted dates the written teaching of Ptahhotep to the Twelfth Dynasty, although it is attributed to a vizier of the Fifth.</p>
+    <p><strong>Words.</strong> “Maat” is glossed by Budge as “truth, integrity” and by Breasted as “righteousness (truth, right, justice).” The Hawaiian word <em>kapu</em> is not glossed from a dictionary here, because the Pukui and Elbert dictionary (<src ref="pukui-elbert-1986">Pukui &amp; Elbert</src>) could not be consulted for this writing.</p>
+    <p><strong>Not yet sourced here.</strong> The teaching that the kalo is the elder sibling of the Hawaiian people, and the sharing of water through the ahupuaʻa, are well-known tradition but are not yet sourced on this platform.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing said:</p>
+    <ul>
+      <li>that a heart “lighter than or equal to the feather” was welcomed; in Budge’s account the beam stays level, and Amemit eats the hearts that were “light in the balance”;</li>
+      <li>that the declarations include “I have not polluted the water”; that line is not in Budge’s chapter 125. The water lines there are “I have not stopped water [when it should flow]” and “I have not cut the dam of a canal.” The nearest wording is “I have not polluted myself in the holy places of the god of my city”;</li>
+      <li>that the blessed went to the Field of Reeds; Budge’s Papyrus of Ani has “an abiding homestead in the Field of Offerings”;</li>
+      <li>that this was “the most integrated ethical system in ancient history”; no source supports ranking it that way;</li>
+      <li>it also quoted Ptahhotep in a modern copyrighted translation; that wording has been removed, and Breasted’s 1912 translation is used instead.</li>
+    </ul>
+    <p><strong>The science, by how settled it is.</strong> Established: communities managing shared resources such as irrigation under their own rules, and the framework for studying when that works (<src ref="ostrom-2009">Ostrom 2009</src>); cooperation held up by reputation through indirect reciprocity (<src ref="nowak-sigmund-2005">Nowak &amp; Sigmund 2005</src>). Both papers are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says maat and kapu are the same, or that Kemet and Hawaiʻi learned from each other. The comparisons are about the shape of ideas, each in its own tradition.</p>
+  </div>
+</details>
 `
             },
             {
               id:       'ke-maat-politics',
               num:      'KE·05',
-              title:    'Maʻat as Political Philosophy — The Ruler Serves the Principle',
-              readTime: '7 min',
+              title:    'Maʻat and Those Who Rule — The Vizier, the Peasant and the Balance',
+              readTime: '13 min',
               content: `
-<p class="lead">In Kemetic governance, the Pharaoh's primary duty — above all military, administrative, or religious functions — was to <strong>uphold Maʻat</strong>. A pharaoh who ruled unjustly did not merely fail their people — they threatened the continued functioning of the universe. Maʻat was not subject to royal decree. The pharaoh served Maʻat, not the other way around.</p>
+<p class="lead">In <a href="#ke-maat">the Hall of Maati</a> everyone stands before the same balance. But maat wasn’t only for the dead. The living had to keep it too, and the people with the most power had the most to keep. Three texts show how Egyptians said this to the ones who ruled: an old vizier’s teaching to his son, a peasant’s complaint against a great man, and the words a king spoke to every new vizier. All three are read here in James Henry Breasted’s 1912 translations.</p>
 
-<h4>The Maxims of Ptahhotep (~2400 BCE)</h4>
-<p>The Maxims of Ptahhotep — composed by a vizier under Pharaoh Djedkare Isesi during the Old Kingdom — is one of the oldest works of moral philosophy in human history. Selected maxims:</p>
-<ul>
-<li>"If you are great, humble yourself before those lesser than you."</li>
-<li>"Do not be proud because of your knowledge. Consult the ignorant man as well as the wise."</li>
-<li>"How hard and painful are the last hours of an aged man! He grows weaker every day; his eyes become dim, his ears deaf; his strength fades; his heart knows peace no longer."</li>
-</ul>
+<h4>What the father hands to the son</h4>
 
-<callout type="gold">The Maxims of Ptahhotep contain passages on leadership, humility, family life, and the treatment of others that are indistinguishable in sophistication and compassion from the best moral philosophy of any era. They were written approximately 4,400 years ago. The idea that sophisticated ethical thinking is a recent or Western achievement is a colonial fiction. Kemet was thinking about justice, humility, and the good life millennia before Athens.</callout>
+<p>The Teaching of Ptahhotep opens with a scene. The vizier Ptahhotep, under King Isesi, tells the king that old age has come on him: the eyes wax small, the ears are dulled, the heart forgets and remembers not yesterday. He asks to be given “the staff of old age,” which Breasted explains was the term for a son and successor, so that he can teach his son <em>“according to the word of those who have heard the manner of the ancestors.”</em> The king answers, <em>“Instruct him after the word of old.”</em></p>
 
-<reflect>
-What would political leadership look like today if rulers were evaluated first by their alignment with ethical principle rather than accumulation of power?
-How does the Maxim "consult the ignorant man as well as the wise" challenge modern hierarchies about whose knowledge deserves attention?
-What is the cost to a civilization when it forgets that governance exists to serve the principle of order, not the other way around?
-</reflect>
+<p>So the teaching comes from a father to a son, and it claims to carry what the ancestors heard. Breasted is careful about that claim. There really was a line of viziers named Ptahhotep in the Fifth Dynasty, passing the office from father to son. But the copy we have, on the Prisse Papyrus, belongs to the Middle Kingdom, around five hundred years later, and he thinks the sayings mostly grew up among the officials of that later time and were put in the old vizier’s mouth to give them weight. Either way, it was taught as inheritance. Here are a few of the sayings meant for someone who holds power:</p>
+
+<scripture title="The Teaching of Ptahhotep" cite="Prisse Papyrus, maxims 16, 19, 7 and 8 · translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (1912)">
+If thou art a leader, hear quietly the speech of the petitioner.
+He who is suffering wrong desires that his heart be cheered
+to do that on account of which he has come …
+It is an ornament of the heart to hear kindly.
+
+Be not avaricious in dividing … Be not avaricious toward thy kin.
+Greater is the fame of the gentle than that of the harsh.
+
+Beware of altering a word which one prince speaks to another prince,
+by displacing the truth with the like of it.
+
+If thou ploughest and there is growth in the field,
+the god gives it as increase in thy hand.
+Satisfy not thine own mouth beside thy kin.
+</scripture>
+
+<p>Listen to the one who comes to you hurt. Don’t be greedy when you divide. Carry a message as it was said. Feed your family from what grows. Breasted sums up the whole teaching this way: the most prominent imperative throughout is “do right” and “deal justly with all.” Of greed, maxim 18 says <em>“Established is the man whose standard is righteousness … the avaricious is houseless.”</em> And maxim 38 says what the whole teaching depends on, that the son actually listens: <em>“A hearkener is one whom the god loves … His memory is in the mouth of the living who are on earth and those who shall be.”</em></p>
+
+<p>Ptahhotep says “the god,” singular, again and again, without naming which one. I notice it and I leave it there. What it meant to an official of the Middle Kingdom is a question for people who have read far more of these texts than this platform has.</p>
+
+<h4>The peasant and the balance</h4>
+
+<p>The second text is a story, the tale of the Eloquent Peasant, which Breasted says survives in six papyri. A peasant from the Salt-Field in the Natron district loads his donkeys and goes down to Heracleopolis to trade. On the way, an official named Thutenakht spreads linen across the road, which the tale calls <em>“the way belonging to every one,”</em> so that the peasant has to go along the edge of the grain field. One donkey takes a mouthful of grain, and Thutenakht seizes the donkeys and beats the man. The land belongs to the grand steward Rensi, who has a name for justice, so the peasant goes to him.</p>
+
+<p>Rensi’s officials shrug. A little natron and a little salt, they say; let it be replaced. The donkeys, which mean his family won’t eat, they don’t mention. Then the peasant speaks, and he speaks so well that Rensi tells the king, and the king tells Rensi to keep silent and give no decision, so the man will keep talking, and to have every word written down, and to send food to his family meanwhile. The peasant, not knowing any of this, makes speech after speech to a man who won’t answer. In the third, he tells Rensi what a just official is:</p>
+
+<scripture title="The Eloquent Peasant, the third speech" cite="lines 140–167 in Breasted’s numbering · translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (1912)">
+Thou art like the flood,
+thou art the Nile that makes green the fields …
+Ward off the robber, protect the wretched,
+become not a torrent against him who pleads.
+Take heed, for eternity draws near …
+Do the balances err? Does the scale-beam swerve to one side? …
+Speak not falsehood, for thou art the balances.
+Swerve not, for thou art a correct sum.
+Lo, thou art at one with the balances.
+If they tip falsely, thou tippest falsely …
+Thy tongue is the index of the balances,
+thy heart is the weight, thy two lips are the beam thereof.
+</scripture>
+
+<p>It’s the balance from the Hall of Maati, but here it’s a living person. The official doesn’t just use the scale. He <em>is</em> the scale: tongue, heart and lips. If he tips, justice tips. And the peasant reminds him that he’ll stand before the balance himself one day: <em>“Take heed, for eternity draws near.”</em></p>
+
+<p>By the eighth speech he is calling on Thoth, <em>“Pen and Roll and Writing Palette, Thoth who art far from doing evil,”</em> and saying the thing the whole tale is built to say: <em>“Justice is for eternity. It descends with him that doeth it into the grave … His name is not effaced on earth; he is remembered because of good.”</em> He quotes a saying of Ra himself: <em>“Speak the truth, do the truth. For it is great, it is mighty, it is enduring.”</em> Breasted adds a note here that’s worth keeping: the Egyptian word for “truth” in that line is the same word used for right, righteousness and justice, and you can’t pull one of those meanings out from the others.</p>
+
+<p>The end of the papyrus is torn. What survives shows Rensi taking the written roll to the king, who found it <em>“more pleasant to his heart than anything in this whole land,”</em> and then a few broken words from which Breasted thinks Thutenakht was punished and his goods given to the peasant.</p>
+
+<h4>What the king said to the vizier</h4>
+
+<p>The third text comes from the throne itself. Breasted calls it the Installation of the Vizier: the address the king spoke in person whenever a new vizier took office. It’s carved on the walls of three Eighteenth Dynasty tombs at Thebes, best preserved in the tomb of Rekhmire, vizier under Thutmose III. Breasted thinks the words themselves are older, from the Middle Kingdom, because they echo Ptahhotep so closely. His translation, which he says adapts Kurt Sethe’s edition:</p>
+
+<scripture title="The Installation of the Vizier" cite="tomb of Rekhmire, Thebes · translated by James Henry Breasted (after Sethe), Development of Religion and Thought in Ancient Egypt (1912)">
+Look to the office of the vizier;
+be watchful over all that is done therein.
+Behold it is the established support of the whole land.
+Behold, as for the vizierate, it is not sweet;
+behold, it is bitter …
+it is not to show respect-of-persons to princes and councillors;
+it is not to make for himself slaves of any people …
+Behold a prince is in a conspicuous place,
+water and wind report concerning all that he does.
+For behold, that which is done by him never remains unknown …
+Forget not to judge justice.
+It is an abomination of the god to show partiality …
+Look upon him who is known to thee like him who is unknown to thee;
+and him who is near the king like him who is far from his house …
+Behold, the dread of a prince is that he does justice.
+</scripture>
+
+<p>The office is bitter, not sweet. It isn’t for favouring the powerful or making anyone a slave. And everything the vizier does will be known, because <em>“water and wind report”</em> it. The king even warns against getting justice wrong in the other direction. An old vizier named Kheti, afraid people would say he favoured his relatives, ruled against his own kin when they were in the right. <em>“Now that is more than justice,”</em> the king says. Fairness meant treating the known and the unknown the same, not leaning away from your own to look clean.</p>
+
+<p>The address also has the line Breasted points to as the twin of Ptahhotep’s maxim 16: <em>“A petitioner desires that his saying be regarded rather than the hearing of that on account of which he has come.”</em> Even if you dismiss a case, the king says, let the man hear why. A person who came wronged wants first to be heard.</p>
+
+<h4>What the science says about being heard</h4>
+
+<p>That line is very close to one of the steadiest findings in the study of law and authority. Tom Tyler and others have found again and again that people judge whether an authority is legitimate, and whether to accept its decisions, not only by whether they won, but by how they were treated along the way: whether they had a voice, whether the process was neutral, whether they were treated with respect. Tyler’s 2006 review of that work in psychology is the one cited here (<src ref="tyler-2006">Tyler 2006</src>). The Installation asks for voice, neutrality and respect in its own words: hear the petitioner, judge the known like the unknown, tell a man why he was turned away.</p>
+
+<p>The other side of power is the people who live under it. The anthropologist Christopher Boehm, looking across many small-scale societies, argued that egalitarian groups don’t happen by accident. The people keep would-be bosses in check through ridicule, disobedience, leaving, and in the last resort killing, which he called a reverse dominance hierarchy (<src ref="boehm-1993">Boehm 1993</src>). Egypt was no egalitarian society; it had a king. But the peasant’s nine speeches and the vizier’s fear of what <em>“water and wind report”</em> show that even there, the ruler had to answer to the people watching.</p>
+
+<p>As before, none of this says the Egyptians had social science, or that the science confirms maat. It’s the same question asked in two very different ways.</p>
+
+<h4>The body of the government, in Hawaiʻi</h4>
+
+<p>Davida Malo, writing in the 1830s and 1840s, gave a chapter of his <em>Moʻolelo Hawaiʻi</em> to <em>kalaimoku</em>, which Emerson translated as “the civil polity.” He describes the government as a body:</p>
+
+<scripture title="Davida Malo, Moʻolelo Hawaiʻi, chapter XXXVIII" cite="sections 1–2 and 67–71 · translated by Nathaniel B. Emerson, Hawaiian Antiquities (1903)">
+The government was supposed to have one body (kino) …
+The corporate body of the government was the whole nation,
+including the common people and chiefs under the king.
+This is seen to be the case from the fact that
+in a country where there are no people there is no government,
+as on Kaula and Niihoa …
+It is the king’s duty to seek the welfare of the common people,
+because they constitute the body politic.
+Many kings have been put to death by the people
+because of their oppression of the makaainana …
+It was for this reason that some of the ancient kings
+had a wholesome fear of the people.
+</scripture>
+
+<p>No people, no government. The makaʻāinana aren’t outside the body being governed; they are the body. And Malo names the aliʻi who lost their lives or their rule for cruelty to the people: Koihala and Koha-i-ka-lani in Kaʻū, Hakau at Waipiʻo by the hand of ʻUmi, Lono-i-ka-makahiki banished by the people of Kona. That’s the same lesson the Installation gives the vizier, coming from the other direction. In Kemet the king tells his official that the whole land is watching. In Malo, the land acts.</p>
+
+<p>Malo also adds a line that keeps it from being simple: <em>“But the commoners were sure to be defeated when the king had right on his side.”</em> Right, in his account, was the thing that decided it.</p>
+
+<p>The peasant on the road brings one more Hawaiian story to mind. The well-known <em>Kānāwai Māmalahoe</em>, the Law of the Splintered Paddle, is told of Kamehameha I. A fisherman struck him with a paddle when he attacked people on a shore, and years later Kamehameha let him go and made a law that old men, old women and children could lie down by the road in safety. It’s about the same thing as the Eloquent Peasant: whether an ordinary person can travel the road that belongs to everyone without being robbed by the powerful. The Māmalahoe story is tradition, not yet sourced on this platform. Neither is the Hawaiian sense of <em>pono</em>, which a fuller writing would need.</p>
+
+<p>And the line of teaching matters on both sides. Ptahhotep asks to teach his son “the word of those who have heard the manner of the ancestors.” In Hawaiʻi, knowledge of how to rule was held by those trained in it and passed down, and a chief’s right to rule was told through moʻokūʻauhau, the way the Kumulipo itself was kept for a chief’s line (see <a href="#km-wa-13">Wā ʻUmikūmākolu</a> and <a href="#pol-paao-pili">Hawaiʻi Before Pāʻao</a>). In both places the people who held that knowledge were honoured for it. Other traditions tie the right to rule to conduct too; see <a href="#zh-tianming">the Mandate of Heaven</a> and <a href="#th-arii">the ariʻi of the Society Islands</a>.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The Teaching of Ptahhotep (maxims 7, 8, 16, 18, 19, 38 and the introduction), the Eloquent Peasant, and the Installation of the Vizier are quoted from <src ref="breasted-1912">Breasted, Development of Religion and Thought in Ancient Egypt (1912)</src>, pages 215–244, read in the Internet Archive text. Breasted himself says Ptahhotep is “excessively difficult” and gives only part of it; he gives the Peasant mostly as a retelling with quotations, and his Installation translation adapts Sethe’s 1909 edition. Malo is quoted from <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, trans. Emerson (1903)</src>, chapter XXXVIII, pages 249–258, read in the Internet Archive text; Emerson’s footnotes are not used. Modern translations of the Egyptian texts have not yet been read for this platform.</p>
+    <p><strong>Dating.</strong> Breasted places the written Ptahhotep and the Eloquent Peasant in the Middle Kingdom (his “Feudal Age”); the Peasant’s story is set in the Ninth or Tenth Dynasty at Heracleopolis. The Installation is carved in Eighteenth Dynasty tombs (Rekhmire, under Thutmose III; Woser; Hapu) but Breasted argues it was composed in the Middle Kingdom. These datings are Breasted’s and have not been checked against later scholarship here.</p>
+    <p><strong>Not yet sourced here.</strong> The Kānāwai Māmalahoe of Kamehameha I and the Hawaiian sense of <em>pono</em> are well-known tradition but are not yet sourced on this platform. Kamakau’s Ruling Chiefs, which tells of Hakau and ʻUmi at length, has not been read for this platform.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing:</p>
+    <ul>
+      <li>dated Ptahhotep to “~2400 BCE” and said it was “composed by a vizier under Djedkare Isesi”; that is the setting the text gives itself, but the surviving copy is Middle Kingdom, and Breasted thinks the sayings mostly come from that time;</li>
+      <li>quoted maxims (“If you are great, humble yourself…”, “Consult the ignorant man as well as the wise”) in modern wording that could not be matched to Breasted’s 1912 translation; they have been removed;</li>
+      <li>said a pharaoh who ruled unjustly “threatened the continued functioning of the universe” and that Ptahhotep is “indistinguishable in sophistication” from the best philosophy of any era; neither claim was sourced, and they have been removed.</li>
+    </ul>
+    <p><strong>The science, by how settled it is.</strong> Established: people’s acceptance of authority depends heavily on fair process, voice and respectful treatment (<src ref="tyler-2006">Tyler 2006</src>). Well supported but debated in its details: egalitarian groups actively restrain would-be dominants (<src ref="boehm-1993">Boehm 1993</src>). Both are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says Kemet and Hawaiʻi governed alike, or that maat and pono are one idea. Malo and Breasted are quoted side by side because they answer the same question.</p>
+  </div>
+</details>
 `
             }
           ]

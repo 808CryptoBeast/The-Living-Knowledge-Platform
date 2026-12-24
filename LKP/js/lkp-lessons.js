@@ -136,12 +136,12 @@
     'ke-maat': {
       url: 'assets/images/ke-maat.png',
       pos: 'center center',
-      credit: 'Maʻat — Truth, Justice, and Cosmic Balance'
+      credit: 'Maʻat — Truth, the Forty-Two and the Level Balance'
     },
     'ke-maat-politics': {
       url: 'assets/images/ke-maat-politics.png',
       pos: 'center 55%',
-      credit: 'Maʻat as Political Philosophy — The Ruler Serves the Principle'
+      credit: 'Maʻat and Those Who Rule — The Vizier, the Peasant and the Balance'
     },
     'ke-medunetjer': {
       url: 'assets/images/ke-medunetjer.png',
@@ -452,28 +452,6 @@
   };
 
   const KEMET_DEEP_FRAMEWORK = {
-    'ke-maat': {
-      movement: 'Balancing Cosmic and Social Order',
-      crisis: 'When Maʻat is reduced to morality slogans, systemic justice and ecological accountability disappear.',
-      intelligence: 'integrated justice reasoning',
-      continuity: 'Maʻat converts cosmology into lived ethics across person, polity, ecology, and afterlife orientation.',
-      pathways: [
-        'Identify one area where truth, justice, and ecology are being separated and integrate them into one accountability frame.',
-        'Apply integrated justice reasoning to one real conflict and document the tradeoffs clearly.',
-        'Trace how small ethical distortions scale into institutional disorder.'
-      ]
-    },
-    'ke-maat-politics': {
-      movement: 'Submitting Rule to Principle',
-      crisis: 'When rulers claim to define truth, principle is inverted and governance becomes extraction.',
-      intelligence: 'principle-first governance',
-      continuity: 'This lesson extends Maʻat by insisting authority remains accountable to a prior ethical order.',
-      pathways: [
-        'Assess one leadership structure in your context and identify whether principle serves power or power serves principle.',
-        'Design one governance safeguard that protects ethical order from personality capture.',
-        'Track how humility practices alter leadership legitimacy over time.'
-      ]
-    },
     'ke-medunetjer': {
       movement: 'Encoding Reality in Sacred Sign',
       crisis: 'Reducing medu netjer to decorative script severs language from memory, power, and continuity.',

@@ -904,18 +904,7 @@ The Kumulipo unfolds creation through Hawaiian genealogical chant, Pō, birth se
           'What does balance look like in your family?',
           'How can one truthful action help the community?'
         ]
-      },
-      additions: `
-<reflect>
-How does Maʻat make ethics larger than personal behavior?
-What happens when leadership serves itself instead of cosmic balance?
-How can Maʻat be compared with pono without flattening either tradition?
-</reflect>
-
-<activity>
-Make a Maʻat decision chart: write one hard choice, list actions that create balance, and list actions that create isfet or disorder.
-</activity>
-`
+      }
     },
 
     'ke-maat-politics': {
