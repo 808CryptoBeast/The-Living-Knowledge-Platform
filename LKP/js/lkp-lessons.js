@@ -146,7 +146,7 @@
     'ke-medunetjer': {
       url: 'assets/images/ke-medunetjer.png',
       pos: 'center center',
-      credit: 'Medu Netjer — Words of the Gods'
+      credit: 'Medu Netjer — The God’s Words, the Scribe and the Memory'
     },
     'ke-medicine': {
       url: 'assets/images/ke-medicine.png',
@@ -452,17 +452,6 @@
   };
 
   const KEMET_DEEP_FRAMEWORK = {
-    'ke-medunetjer': {
-      movement: 'Encoding Reality in Sacred Sign',
-      crisis: 'Reducing medu netjer to decorative script severs language from memory, power, and continuity.',
-      intelligence: 'symbolic precision',
-      continuity: 'Writing becomes a technology of continuity: recording thought, law, ritual, and identity across millennia.',
-      pathways: [
-        'Identify one modern communication channel where symbolic precision has degraded and causes recurring misunderstanding.',
-        'Apply symbolic precision by redesigning one message for clarity, memory, and consequence.',
-        'Trace what is lost when a culture cannot read its own archive.'
-      ]
-    },
     'ke-medicine': {
       movement: 'Healing Through Integrated Order',
       crisis: 'Splitting body and spirit frameworks can produce treatment without restoration of balance.',

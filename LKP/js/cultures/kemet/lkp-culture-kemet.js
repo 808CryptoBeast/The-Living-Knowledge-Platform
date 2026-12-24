@@ -748,27 +748,92 @@ had a wholesome fear of the people.
             {
               id:       'ke-medunetjer',
               num:      'KE·06',
-              title:    'Medu Netjer — Words of the Gods',
-              readTime: '9 min',
+              title:    'Medu Netjer — The God’s Words, the Scribe and the Memory',
+              readTime: '10 min',
               content: `
-<p class="lead">The ancient Egyptians called their writing system <strong>medu netjer</strong> — "words of the gods." One of the oldest writing systems on Earth (~3200 BCE), Egyptian hieroglyphics are not merely a practical tool for record-keeping — they are a sacred technology in which every sign carries spiritual weight, every text is an act of power, and writing itself is understood as creation.</p>
+<p class="lead">The Egyptians’ name for their sacred writing is usually given as <em>medu netjer</em>, “the god’s words.” Writing wasn’t only a way to keep records. In their oldest religious texts, writing is something the gods themselves do, and the one who holds the god’s book holds the power to make things be.</p>
 
-<facts>~3200 BCE::Earliest Hieroglyphic Writing|700+::Standard Hieroglyphic Signs|1822::Decipherment by Champollion|Rosetta Stone::196 BCE (key to decipherment)</facts>
+<p>The Pyramid Texts, carved inside the burial chambers of kings, imagine the dead king rising to the sky and taking a place beside Ra. Breasted describes one scene where Ra sits with his secretary, the scribe with two pens behind his ears and a roll of papyrus across his knees, and a voice calls out, <em>“O scribe, scribe! Break thy writing kit, smash thy two pens, destroy thy papyrus rolls,”</em> so the king can have the post. In another, the king gains the power of all things as:</p>
 
-<h4>Three Types of Signs</h4>
-<ul>
-<li><strong>Logograms (Ideograms):</strong> Signs that represent the thing they depict. A drawing of a sun (𓇳) means "sun."</li>
-<li><strong>Phonetic Signs:</strong> Signs representing sounds, not meanings. Ancient Egyptian was written without vowels — only consonants were recorded, because vowels were considered the breath of the reader and could not be imprisoned in stone.</li>
-<li><strong>Determinatives:</strong> Silent signs placed at the end of a word to indicate its category — "this word is about walking," "this word is about divinity." They function like emoji used for disambiguation.</li>
-</ul>
+<scripture title="Pyramid Texts § 1146" cite="as translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (1912), p. 125">
+the scribe of the god’s-book,
+which says what is
+and causes to be what is not.
+</scripture>
 
-<callout>When Egypt was conquered and eventually lost control of its own narrative, hieroglyphics were forgotten. The last known hieroglyphic inscription was written in 394 CE. For 1,400 years, no one could read them. The Rosetta Stone — inscribed in 196 BCE in three scripts — was the key that unlocked 3,000 years of recorded human thought. Champollion's decipherment in 1822 was one of the greatest intellectual achievements of the 19th century. Kemet began speaking again.</callout>
+<p>A book that says what is, and makes be what isn’t yet. That’s the same idea as the Memphite Theology, where things come into being through the heart that thinks and the tongue that speaks, with Thoth as the one who carries the word (<a href="#ke-ptah">Ptah, Thoth &amp; the Memphite Theology</a>). Writing puts that tongue on stone.</p>
 
-<reflect>
-What is lost when a civilization can no longer read its own writing — what aspects of continuity break beyond just the texts themselves?
-How does understanding hieroglyphics as "words of the gods" rather than utilitarian record-keeping change the spiritual stakes of writing?
-What does the 1,400 years of silence followed by redecipherment teach about the relationship between knowledge, power, and cultural survival?
-</reflect>
+<h4>How the signs work</h4>
+
+<p>Budge, in his beginner’s book <em>Egyptian Language</em>, sorts the hieroglyphs the way students still learn them, into three kinds. Some are pictures that mean what they show: <strong>ideographs</strong>. Many of the same pictures are also used just for their sound, the way you might draw a bee and a leaf to write “belief”: <strong>phonetics</strong>. And because a word written by its sounds could mean several things, the scribes added a silent sign at the end to show what kind of thing the word was about, a walking man, a god, a house: <strong>determinatives</strong>. Budge says every known inscription after the earliest period has them.</p>
+
+<p>The script mostly wrote the consonants and left the vowels to the reader, a little like older printed Hawaiian, which left out the kahakō and ʻokina and trusted a reader who knew the language to hear them. That’s why nobody today is fully sure how many Egyptian words were pronounced, and why the same god’s name turns up spelled several ways in English.</p>
+
+<p>Budge also describes how carefully the signs were made: cut into stone with “marvellous accuracy,” often painted, sky signs in blue, animals in their own colours. And he notes how little their shapes changed over thousands of years, which he puts down partly to the hard materials and partly to <em>“a conservatism begotten of religious convictions.”</em> The writing was meant to last.</p>
+
+<h4>A name in the mouth of the living</h4>
+
+<p>Lasting didn’t always work. Breasted tells of the tomb chapel of Khnumhotep at Beni Hasan, a great lord of his day. About seven hundred years after it was built, a scribe came in and wrote on the wall with reed pen and ink: <em>“The scribe Amenmose came to see the temple of Khufu and found it like the heavens when the sun rises therein.”</em> He had seen the name of Khufu in passing among the inscriptions and taken the whole chapel for Khufu’s. The owner was so completely forgotten that a trained scribe, standing in his tomb, couldn’t read who he was.</p>
+
+<p>So the Egyptians didn’t trust writing alone. Breasted says they carved prayers on the fronts of their tombs and asked everyone passing by to say them aloud for the dead. The writing waited for a voice. Ptahhotep puts it the same way about a son who listens to his father: <em>“His memory is in the mouth of the living who are on earth and those who shall be”</em> (<a href="#ke-maat-politics">Maʻat and Those Who Rule</a>). The name had to be on the wall and in the mouth.</p>
+
+<h4>Theuth and Thamus</h4>
+
+<p>The Greeks told their own story about Egyptian writing, and it argues with itself. In Plato’s <em>Phaedrus</em>, Socrates tells of an old god of Egypt named Theuth, the ibis god, Thoth, who invented arithmetic, geometry, astronomy, games, and above all letters. Theuth brings his inventions to Thamus, king of all Egypt at Thebes, and says writing will make the Egyptians wiser and give them better memories. The king answers:</p>
+
+<scripture title="Plato, Phaedrus 274e–275b" cite="translated by Benjamin Jowett (Project Gutenberg)">
+O most ingenious Theuth,
+the parent or inventor of an art
+is not always the best judge of the utility or inutility
+of his own inventions to the users of them …
+this discovery of yours will create forgetfulness in the learners’ souls,
+because they will not use their memories;
+they will trust to the external written characters
+and not remember of themselves.
+The specific which you have discovered is an aid
+not to memory, but to reminiscence …
+they will be hearers of many things and will have learned nothing.
+</scripture>
+
+<p>This is a Greek story, not an Egyptian text, and Plato lets his own character say so: <em>“Yes, Socrates, you can easily invent tales of Egypt.”</em> But it puts a real question in Egyptian mouths. Does writing keep knowledge, or does it let people stop carrying it?</p>
+
+<p>Plato also calls Theuth a god who <em>invented</em> the arts. In <a href="#ke-ptah">the Ptah writing</a> I put down the reading that figures like Thoth may have begun as people of great knowledge who were later honoured as gods, the way Imhotep was. Plato’s Theuth fits that picture without proving it: a god remembered for the things he taught.</p>
+
+<h4>The long silence</h4>
+
+<p>Hieroglyphs went on being carved into the Roman period, and the last dated hieroglyphic inscription usually cited is on the island of Philae, from 394 CE. After that, for about fourteen hundred years, nobody could read them. The way back in was a stone. Budge tells it: the Rosetta Stone was found by a French officer near the Rosetta mouth of the Nile in 1799. It carries one decree of Ptolemy V written three ways: in hieroglyphs, in demotic (the everyday Egyptian script), and in Greek, which scholars could read.</p>
+
+<p>Budge credits the first real steps to Thomas Young, and the breakthrough to Jean-François Champollion. In 1822 Champollion compared the Rosetta Stone with an obelisk from Philae that also carried Greek. The Greek on both named Ptolemy, and the obelisk’s Greek also named Cleopatra. The names of rulers were written inside ovals, cartouches, so he could find them in the hieroglyphs, match the signs they shared, and begin to read them as sounds. A king’s name inside its ring was the door back into the whole language.</p>
+
+<h4>What the science says about reading</h4>
+
+<p>Reading is new for human brains, only a few thousand years old, far too recent for the brain to have evolved for it. Stanislas Dehaene and Laurent Cohen describe how learning to read takes over part of the visual system that already recognised objects and faces, a region now called the visual word form area, and retunes it to letters (<src ref="dehaene-cohen-2011">Dehaene &amp; Cohen 2011</src>). Every scribe who learned the signs was remaking a piece of his own brain to do it.</p>
+
+<p>And Thamus’s worry has a modern name. Psychologists call it cognitive offloading: using the body or the world, a note, a list, a device, to lighten what the mind has to hold. Evan Risko and Sam Gilbert reviewed the research in 2016. Offloading lets people do more than memory alone allows, and it also changes what gets remembered, because what is set down outside is less likely to be kept inside (<src ref="risko-gilbert-2016">Risko &amp; Gilbert 2016</src>). Thamus and Theuth were both partly right.</p>
+
+<h4>The chant and the page</h4>
+
+<p>The <a href="#km-kumulipo">Kumulipo</a> lived in memory and voice before it lived on paper: more than two thousand lines carried by people trained to hold them. King Kalākaua had the Hawaiian text printed in 1889, and Queen Liliʻuokalani translated it into English in 1897. That printing is a big part of why it can be read today. And yet the page didn’t replace the voice. A chant written down still has to be chanted to be what it is, the way the Egyptians carved their prayers and then asked every passer-by to speak them.</p>
+
+<p>So both peoples ended up in the same place. Writing that’s kept by a voice lasts; writing nobody speaks can be forgotten even while it’s still on the wall, as Amenmose showed.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The Pyramid Texts scene and § 1146, the Amenmose graffito and the tomb prayers are from <src ref="breasted-1912">Breasted (1912)</src>, pages 120–125 and 271–272. The kinds of signs, the colouring and the decipherment are from <src ref="budge-egyptian-language">Budge, Egyptian Language (read in the 1922 printing)</src>. The Theuth story is from <src ref="plato-phaedrus-jowett">Plato, Phaedrus, trans. Jowett</src>. The Kumulipo’s printing history is as given on this platform from <src ref="kalakaua-1889">Kalākaua 1889</src> and <src ref="liliuokalani-1897">Liliʻuokalani 1897</src>.</p>
+    <p><strong>Words.</strong> “Medu netjer,” the god’s words, is the standard rendering of the Egyptian name for hieroglyphic writing, but no source read for this platform glosses it, so it is given here without a citation.</p>
+    <p><strong>Where Budge is out of date.</strong> Budge says the Egyptians began writing in hieroglyphs “more than seven thousand years ago,” that writing was probably brought into Egypt by invaders from Asia, and that hieroglyphs were used until about 100 BCE. None of these is accepted now: Egyptian writing is generally dated to around 3200 BCE and is usually thought to have developed in Egypt, and hieroglyphs were carved well into the Roman period. Those modern datings are given as the general consensus; the excavation reports behind them have not been read for this platform. Budge dates Ptolemy V’s reign as 205–182 BCE; the Rosetta decree is now usually dated to 196 BCE. The Philae date of 394 CE is the commonly cited one and has not been checked against a publication of the inscription.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing:</p>
+    <ul>
+      <li>opened with a passage titled “On the Power of Sacred Writing” and credited to “Leiden Papyrus I 350, Hymn to Amun.” It could not be found in that hymn, and its lines mix ideas from the Memphite Theology and the image of the balance; it has been removed;</li>
+      <li>said vowels were left out because they “were considered the breath of the reader and could not be imprisoned in stone.” No Egyptian source gives that reason; it has been removed;</li>
+      <li>said that writing a name gave eternal life and erasing it “killed” the person. The Egyptians did care greatly about names, but that wording was not sourced; this version uses the tomb prayers and Ptahhotep instead;</li>
+      <li>tied the loss of the script to Egypt having “lost control of its own narrative”; that was not sourced and has been removed.</li>
+    </ul>
+    <p><strong>The science, by how settled it is.</strong> Established: reading recruits a specific region of the visual system (<src ref="dehaene-cohen-2011">Dehaene &amp; Cohen 2011</src>); people offload memory onto the world, with trade-offs (<src ref="risko-gilbert-2016">Risko &amp; Gilbert 2016</src>). Both are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says the Egyptians knew how the brain reads, or that Plato’s story reports a real Egyptian conversation. The Hawaiian comparison is about how a people keeps its knowledge, not a claim that the two traditions are the same.</p>
+  </div>
+</details>
 `
             },
             {

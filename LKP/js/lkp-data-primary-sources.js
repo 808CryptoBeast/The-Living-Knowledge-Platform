@@ -202,26 +202,11 @@ The kalo is therefore the older sibling of all Hawaiians.
     /* ── Medu Neter / Writing ────────────────────────────────────── */
 
     'ke-medunetjer': {
-      contentPrefix: `
-<scripture title="On the Power of Sacred Writing" cite="Leiden Papyrus I 350, Hymn to Amun — New Kingdom, ca. 1300 BCE">
-The tongue of Ptah is a balance.
-Words do not deviate from Maʻat,
-for he who crosses over evil and good
-is Thoth.
-
-What the heart thinks, the tongue commands.
-What the tongue commands comes into being.
-Ptah is satisfied, his great body at rest,
-for everything he desired has been accomplished.
-</scripture>
-
-<callout>In Kemetic theology, writing was not simply recording — it was CREATION. The same word, "Medu Neter," means both "words" and "the hieroglyphic script." To write a person's name was to give them eternal life. To erase it was to kill them.</callout>
-`,
       kidVersion: {
-        story: `In ancient Egypt, writing was not just communication — it was magic. The Egyptians called their writing "Medu Neter" — literally "words of the gods."\n\nThey believed that when you wrote something, you were doing something sacred. If you wrote a person's name in a tomb, that person could live forever. That's why pharaohs had their names written EVERYWHERE — on walls, columns, statues, coffins. Their name was their immortality.\n\nAnd if you carved a god's image on a wall, that image WAS the god — it gave the god a home in that space. Writing wasn't just symbols. It was living reality.`,
+        story: `The Egyptians had a name for their sacred writing that is usually translated as "Medu Netjer," the god's words.\n\nIn their oldest religious texts, even the sun god Ra has a scribe, sitting beside him with two pens behind his ears and a roll of papyrus on his knees. Writing was something the gods did.\n\nPeople carved prayers on the fronts of their tombs and asked everyone walking by to read them out loud. A name was safest when it was both written on the wall and spoken by the living. Writing and voice worked together.`,
         bigIdeas: [
           'Medu Neter means "words of the gods" — not just a writing system, but a living magical language.',
-          'Writing a name gave it eternal life. Erasing a name was one of the worst punishments — it meant destroying a person\'s existence forever.',
+          'Egyptians wrote names and prayers on tombs and asked visitors to say them aloud, so the dead would be remembered.',
           'The god Thoth was the keeper of writing and knowledge. He recorded the weighing of hearts and held the cosmic library.'
         ],
         vocabulary: [
