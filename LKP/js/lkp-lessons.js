@@ -161,7 +161,7 @@
     'ke-celestial-nile': {
       url: 'assets/images/ke-celestial-nile.png',
       pos: 'center center',
-      credit: 'The Nile, the Stars, and Sacred Timekeeping'
+      credit: 'The Nile, the Stars and the Year — Sothis, the Flood and the Moon'
     },
 
     /* Bridge */

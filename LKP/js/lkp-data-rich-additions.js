@@ -2040,8 +2040,8 @@ and exhibited it to the king with an explanation of all its parts.
   upsertLesson('kemet', 'kemet-arts', {
     id: 'ke-celestial-nile',
     num: 'KE·12',
-    title: 'The Nile, the Stars, and Sacred Timekeeping',
-    readTime: '12 min',
+    title: 'The Nile, the Stars and the Year — Sothis, the Flood and the Moon',
+    readTime: '9 min',
     mana: 14,
     xp: 38,
     sceneType: 'starcompass',
@@ -2067,25 +2067,86 @@ and exhibited it to the king with an explanation of all its parts.
       ]
     },
     content: `
-<p class="lead">Kemetic timekeeping joined earth and sky. The Nile's seasonal flood, agricultural cycles, temple ritual, and celestial observation were not separate sciences. They formed one living calendar of renewal.</p>
+<p class="lead">Egypt’s year began with the river. Breasted puts it plainly in his 1906 chronology: <em>“The Egyptian began his year at the advent of the inundation, and this event, by a happy accident, approximately coincided with the reappearance of Sirius (Sothis) at sunrise on the eastern horizon, after he had been for some length of time invisible.”</em> A flood and a star, arriving together. That’s the whole calendar in one sentence, and the rest of the story is about how the two drifted apart.</p>
 
-<h4>Sopdet and the Year</h4>
-<p>The heliacal rising of Sopdet, associated with Sirius, became an important sign in Egyptian calendrical tradition. Its return near the season of Nile inundation connected star observation with water, agriculture, and the renewal of the land.</p>
+<h4>The star that makes the fruits</h4>
 
-<h4>The Nile as Cosmic Teacher</h4>
-<p>The Nile's flooding could destroy or nourish. Its cycles demanded observation, planning, storage, measurement, and social coordination. This is why astronomy, mathematics, governance, and agriculture grew together. The river required intelligence.</p>
+<p>Sirius, which the Egyptians called Sopdet and the Greeks Sothis, is the brightest star in the night sky. For part of each year it’s too close to the sun to see. Then one morning it shows again, just for a moment, low in the east before sunrise. That first morning is called its heliacal rising, and in Egypt it came in midsummer, when the Nile began to rise.</p>
 
-<callout>Like Hawaiian lunar and ocean observation, Kemetic timekeeping shows that ancient science was embedded in place. The sky was not abstract. It was a calendar for survival, ritual, and governance.</callout>
+<p>The Pyramid Texts tie the two together with a pun. Speaking to Osiris, who was the grain and the green fields, they say:</p>
 
-<reflect>
-How do rivers teach time?
-Why does agriculture need astronomy?
-What similarities do you see between Nile timekeeping and Hawaiian moon or star knowledge?
-</reflect>
+<scripture title="Pyramid Texts § 1065" cite="as translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (1912), p. 22">
+The beloved daughter, Sothis,
+makes thy fruits (rnpwt)
+in this her name of “Year” (rnpt).
+</scripture>
 
-<activity>
-Make a three-part calendar: sky sign, water sign, and human action. Fill in one example for farming, fishing, or gathering.
-</activity>
+<p>The word for year and the word for fruits are almost the same in Egyptian, and the text plays on it. Sothis is the star of Isis, Osiris’s sister, and her return brings the flood, and the flood brings the harvest. The star’s name and the year’s name become one.</p>
+
+<p>The year itself was built from the land. Breasted describes three seasons of four months each, with thirty days to a month: the season of the inundation, when the fields were under water; the season of sowing, when the water went down; and the season of harvest. Twelve months of thirty days make 360, and five more days were added to reach 365. Breasted calls it a <em>“remarkably rational calendar.”</em></p>
+
+<h4>A quarter of a day</h4>
+
+<p>But the star doesn’t keep a 365-day year. Sirius comes back about every 365 and a quarter days. So every four years the calendar’s New Year’s Day arrived one day earlier against the star, and the gap kept growing. It took 1,460 years for the calendar to slip all the way round and meet the star again. This is called the Sothic cycle; Breasted notes, from the Roman writer Censorinus, that a new one began in the 140s CE.</p>
+
+<p>Within one life the slip was small. Breasted says a peasant of fifty or sixty <em>“hardly remarked that the seasons were now ten or twelve days later in the calendar than when he was a lad of ten.”</em> But over centuries the names of the seasons came loose from the weather they were named for, and the texts show it. In the Middle Kingdom, the treasurer Harurre was sent to the malachite mines of Sinai and arrived in a month the calendar called the second season, which should have been cool. He left an inscription for the officials who would come after him:</p>
+
+<scripture title="Inscription of Harurre at Serabit el-Khadem, Sinai" cite="as translated by James Henry Breasted, Ancient Records of Egypt, vol. I (1906), §§ 735–736">
+I arrived in this land in the third month of the second season,
+although it was not the season for going to this Mine-land …
+Let not your faces flinch on that account;
+behold, Hathor will turn it to profit …
+The highlands are hot in summer,
+and the mountains brand the skin.
+</scripture>
+
+<p>The calendar said winter. The mountains said summer. The calendar had walked away from the sun, and he was there in the heat to prove it.</p>
+
+<p>The priests kept watching the star anyway. Among papyri found at Kahun is a letter from a temple official of the Twelfth Dynasty telling his staff that the feast of the Rising of Sothis would fall on the fifteenth day of the eighth month, so they could prepare. Breasted says the temple accounts from the same papyri record the offerings for the feast the next day. The calendar on the page and the star in the sky had drifted months apart, and someone still had to go out before dawn and look.</p>
+
+<h4>What the science says about the star and the flood</h4>
+
+<p>Breasted called the match between Sirius and the flood <em>“a happy accident,”</em> and that’s right. The star doesn’t cause the flood. The Nile rises in summer because of monsoon rains falling far to the south on the highlands of Ethiopia, which pour down the Blue Nile weeks later. The rise of the river and the return of the star happened to fall in the same weeks, and the Egyptians noticed and held on to it. The flood itself was never perfectly regular. The long yearly records of its height show cycles tied to climate over the Indian and Atlantic oceans (<src ref="kondrashov-2005">Kondrashov, Feliks &amp; Ghil 2005</src>).</p>
+
+<p>The star’s return is also less exact than it sounds. Whether you can first see Sirius on a given morning depends on how clear the air is near the horizon, how high you stand, and how good your eyes are. The astronomer Bradley Schaefer has studied how those conditions affect the date of the first sighting of Sirius, and what that means when historians use the old Sothis dates to fix the years of kings (<src ref="schaefer-2000">Schaefer 2000</src>). The priests who went out to watch were doing real observing, with the same limits any observer has.</p>
+
+<h4>Counting by the moon</h4>
+
+<p>Breasted praises the Egyptians for one more thing: they <em>“boldly abandoned the lunar month as the basis of the calendar,”</em> because twelve moons don’t fit a solar year, and chose months of a fixed thirty days instead. Hawaiʻi went the other way, and kept the moon. Davida Malo describes the year in his chapter on <em>“The Divisions of the Year”</em>:</p>
+
+<scripture title="Davida Malo, Moʻolelo Hawaiʻi, chapter XII" cite="sections 2–9 and 12 · translated by Nathaniel B. Emerson, Hawaiian Antiquities (1903), pp. 53–55">
+The year was divided into two seasons, Kau and Hoo-ilo.
+Kau was the season when the sun was directly overhead,
+when daylight was prolonged, when the trade-wind prevailed …
+Hoo-ilo was the season when the sun declined towards the south,
+when the nights lengthened …
+The months in Kau were Iki-iki, answering to May,
+at which time the constellation of the Pleiades set at sunrise …
+There were thirty nights and days in each month …
+These names were given to the different nights
+to correspond to the phases of the moon …
+The first appearance of the moon at evening in the west
+marked the first day of the month.
+It was called Hilo on account of the moon’s slender, twisted form.
+</scripture>
+
+<p>It’s built the same way as Egypt’s, from what the land and sky were doing. Two seasons instead of three, but each month named by what happened in it: the ʻōhiʻa fruit ripening, the cane tassel opening, the mullet spawning, the flying-fish swarming. And the year was set by a star cluster at dawn, the Pleiades, Makaliʻi, setting at sunrise in Ikiiki, the way Egypt set its year by Sirius rising at sunrise. The nights were counted, not the days, and each had a name for the shape of the moon. Emerson adds that the month names differed from island to island.</p>
+
+<p>The first night of the month is Hilo. That’s the night the Kumulipo gives to the first-born, in the lines where Wākea orders the sun, the moon and the nights: <em>“O ka po io Hilo no mua ia,”</em> the night to Hilo for the first-born (line 1801, read in <a href="#ke-maat">Maʻat</a>). A people that counted by the moon put the moon’s first night into its genealogy. The full Hawaiian moon calendar, night by night, is in <a href="#km-mahina">Mahina</a>, and the star knowledge in <a href="#km-starcompass">the star compass</a>.</p>
+
+<p>Both peoples were holding the same thing: a year that has to fit the sky, a river or an ocean, and the work of the people. Egypt chose a fixed count and let it drift, and kept watching the star to know where it really was. Hawaiʻi counted the moon’s nights and watched the stars and the fish and the fruit to keep the months true.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The calendar, the Sothic cycle, the drift and the inscription of Harurre are from <src ref="breasted-1906-records">Breasted, Ancient Records of Egypt, vol. I (1906)</src>, §§ 38–46 and 735–736. The Kahun letter is given as Breasted summarizes it there; its full text has not been read. Pyramid Texts § 1065 is from <src ref="breasted-1912">Breasted (1912)</src>, page 22. Malo is quoted from <src ref="malo-emerson-1903">Malo, trans. Emerson (1903)</src>, chapter XII, with Emerson’s table of island month names. The Kumulipo line is from <src ref="beckwith-1951">Beckwith (1951)</src>.</p>
+    <p><strong>Where Breasted is out of date.</strong> Breasted, following Eduard Meyer, argued that the 365-day calendar was introduced in 4241 BCE. That date is no longer accepted, and when the calendar began is still debated; it is not used here. His specific Julian dates for the rising of Sirius are also left out.</p>
+    <p><strong>Not yet sourced here.</strong> That the Nile flood comes from monsoon rain on the Ethiopian highlands is standard hydrology but is not cited to a specific source on this platform. The Hawaiian tradition that the Makahiki season opened with Makaliʻi rising at dusk is well known but is not yet sourced here; Malo’s chapter XII gives the Pleiades setting at sunrise in Ikiiki.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave no sources, and said astronomy, mathematics, governance and agriculture “grew together” because “the river required intelligence,” which was not drawn from any text. It has been replaced.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: Sirius’s heliacal rising depends on observing conditions (<src ref="schaefer-2000">Schaefer 2000</src>); the long Nile record shows climate-linked oscillations (<src ref="kondrashov-2005">Kondrashov, Feliks &amp; Ghil 2005</src>). Both are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says the Egyptian and Hawaiian calendars are related. Both were built from careful watching of their own sky and their own seasons.</p>
+  </div>
+</details>
 `
   });
 
