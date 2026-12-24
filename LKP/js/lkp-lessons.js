@@ -89,7 +89,7 @@
     'km-olelo': {
       url: 'assets/images/km-olelo.png',
       pos: 'center center',
-      credit: 'ʻŌlelo Hawaiʻi — The Hawaiian Language'
+      credit: 'ʻŌlelo Hawaiʻi — The Breath, the Page and the Law'
     },
     'km-hula': {
       url: 'assets/images/km-hula.png',

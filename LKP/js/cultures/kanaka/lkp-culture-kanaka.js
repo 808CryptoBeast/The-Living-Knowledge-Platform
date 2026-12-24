@@ -1460,26 +1460,152 @@ Where in contemporary life do you see systems that operate on continuous flow an
             {
               id:       'km-olelo',
               num:      'KM·07',
-              title:    'ʻŌlelo Hawaiʻi — The Hawaiian Language',
-              readTime: '8 min',
+              title:    'ʻŌlelo Hawaiʻi — The Breath, the Page and the Law',
+              readTime: '15 min',
               content: `
-<p class="lead">ʻŌlelo Hawaiʻi is one of the most musical languages in the world — built from 5 vowels and 8 consonants, every word a meditation on sound and meaning. It is also a language that nearly died within living memory, and whose revival is one of the most remarkable acts of cultural resistance and restoration in modern history.</p>
+<p class="lead">The Kumulipo opens with a sound before it opens with an idea: <em>O ke au i kahuli wela ka honua.</em> Beckwith puts it into English as “At the time when the earth became hot.” Those words were carried in the voice for generations before anyone wrote them down. ʻŌlelo Hawaiʻi was a spoken language holding genealogy, law, navigation and prayer for centuries, and the written page came late. This writing is about the language itself: how it is built, how it got onto paper, what one law did to it, and how it came back.</p>
 
-<facts>5::Vowels (a, e, i, o, u)|8::Consonants (h, k, l, m, n, p, w, ʻokina)|~1778::Estimated 500,000 Hawaiian speakers|~1981::Fewer than 50 children fluent</facts>
+<h4>Twelve letters and a catch in the breath</h4>
 
-<h4>The Structure of Meaning</h4>
-<p>Hawaiian is a polysynthetic language — single words carry layers of compressed meaning. The word <strong>aloha</strong> alone contains: love, peace, compassion, grace, mercy, kindness, the breath of life (alo = presence + ha = breath). Every place name in Hawaiʻi is a story, an ecological observation, or a genealogical record. <strong>Waikīkī</strong> means "spouting waters." <strong>Honolulu</strong> means "protected bay." The landscape was a living text, and the language was the key to reading it.</p>
+<p>The oldest grammars we can read were written by outsiders who were trying hard to hear it. William DeWitt Alexander’s <em>Short Synopsis of Hawaiian Grammar</em>, first published in 1864, starts with the sounds:</p>
 
-<h4>The Banning of the Language</h4>
-<p>After the illegal overthrow of the Hawaiian Kingdom in 1893, and annexation by the United States in 1898, ʻōlelo Hawaiʻi was banned from schools in 1896. Children were punished for speaking Hawaiian at school. By 1981, fewer than 50 children spoke Hawaiian as their first language. A language that had carried 2,102 lines of the Kumulipo, generations of genealogy, and an entire ecological knowledge system was nearly gone within three generations.</p>
+<scripture title="Alexander, A Short Synopsis of Hawaiian Grammar, § 1–4" cite="W. D. Alexander, first published 1864; quoted from the 1920 printing">
+All purely Hawaiian sounds can be represented by twelve letters,
+of which five are vowels and seven consonants …
+Every word and syllable must end in a vowel,
+and no two consonants are ever heard without a vowel sound between them.
+To this rule there is no exception.
+Besides the sounds mentioned above, there is in many words
+a guttural break or catching of the breath …
+This guttural is properly a consonant,
+and forms an essential part of the words in which it is found.
+</scripture>
 
-<callout type="gold">In 1983, a group of Hawaiian educators and families created the first Hawaiian language immersion preschool — Pūnana Leo (Language Nest). Today, there are over 20 Pūnana Leo schools and a full Hawaiian-medium school system from preschool through university. An estimated 18,000–20,000 people now speak Hawaiian with varying fluency. The language is not just surviving — it is being transmitted to a new generation of children for whom Hawaiian is their first language.</callout>
+<p>That catch in the breath is the ʻokina, and Alexander already counts it as a real consonant in 1864, even though printers of his time marked it with an apostrophe in only <em>“a few common words,”</em> like <em>koʻu</em> (my) and <em>kou</em> (your). He also says where it came from: it <em>“almost invariably takes the place of the Polynesian k. Thus the Polynesian ika, fish, becomes iʻa in Hawaiian.”</em> Emerson, in his notes to David Malo, says the same thing more beautifully: the lost k’s <em>“grave is still marked, however, in the Hawaiian by a peculiar break.”</em> He adds that Māori still says <em>ika</em> and Malay says <em>ikan</em>. So one small mark in a Hawaiian word points back across the whole ocean.</p>
 
-<reflect>
-Why did colonizers specifically target ʻōlelo Hawaiʻi — what did they understand about language that their suppression policy reveals?
-What is contained inside a language that cannot be fully translated into another, and what does that mean for cultural loss?
-How does the fact that every Hawaiian place name carries ecological and historical meaning change how you understand the relationship between language and land?
-</reflect>
+<p>Alexander also notes that <em>“no distinction was formerly made between the sounds of k and t or between those of l and r. The sound of t prevailed on Kauai, that of k on Hawaii.”</em> The letters that went into print were a choice made at a particular time, and Alexander himself thought it was <em>“on some accounts unfortunate that k was chosen.”</em> Kauaʻi’s t is still heard in old chant and in Niʻihau speech today. That last part is tradition, not yet sourced on this platform.</p>
+
+<h4>Not one long word, but words in their place</h4>
+
+<p>You will sometimes read that Hawaiian is “polysynthetic,” meaning that one word packs a whole sentence of meaning by piling pieces onto it, the way some languages of the Americas and the Arctic do. That isn’t how Hawaiian works, and the old grammars said so plainly. Alexander:</p>
+
+<scripture title="Alexander, A Short Synopsis of Hawaiian Grammar, § 10–11" cite="W. D. Alexander, first published 1864; quoted from the 1920 printing">
+The Hawaiian language has no inflections whatever.
+All grammatical relations such as number, case, tense, &amp;c,
+are expressed by separate particles.
+Most words in this language can be used
+either as nouns, adjectives, verbs or adverbs,
+their meaning being indicated by their position in the sentence,
+and by the accompanying particles.
+</scripture>
+
+<p>Alexander goes too far with “no inflections whatever.” Hawaiian does build words with pieces like <em>hoʻo-</em> (to cause or make) and <em>-na</em> (turning an action into a thing), and Lorrin Andrews, writing ten years earlier, gives a list of words like <em>ninau-ia</em>, “the thing asked for,” from <em>nīnau</em>, to ask. But the basic picture holds. Hawaiian is built from short words and small particles, and meaning lives in where a word sits and what sits beside it. Andrews uses <em>aloha</em> to show it. He gives it first as a verb, <em>“ke aloha aku nei au i kuu hoalauna, I love my friend,”</em> and then shows the same word, unchanged, as a noun, an adjective and an adverb, <em>“not so much by altering their forms as by changing their place in the sentence.”</em></p>
+
+<p>That matters for how aloha gets explained. You will often hear that aloha is made of <em>alo</em> (presence, face) and <em>hā</em> (breath), the face-to-face sharing of breath. That is a teaching, and people carry it with care, but it isn’t found in either grammar or in Malo, and the word has close relatives across Polynesia, like Māori <em>aroha</em>, that point to one older root. Here it is marked as a teaching, not yet sourced on this platform, beside what the grammars show.</p>
+
+<p>Alexander gives another example that shows the order of words doing the work. These four sentences all mean “I give this to you”:</p>
+
+<scripture title="Alexander, A Short Synopsis of Hawaiian Grammar, Part II § 4" cite="W. D. Alexander, first published 1864; quoted from the 1920 printing">
+Ke haawi aku nei au i keia ia oe.
+Owau ke haawi aku nei i keia ia oe.
+O keia kaʻu e haawi aku nei ia oe.
+O oe ka mea aʻu e haawi aku nei i keia.
+</scripture>
+
+<p>His rule: <em>“the emphatic word is to be placed at or near the beginning of the sentence.”</em> In the first sentence the giving comes first. In the second it is <em>I</em> who gives. In the third it is <em>this</em> that is given, and in the fourth it is <em>you</em> who receive it. English uses tone of voice for this. Hawaiian uses where the word stands. Alexander calls it <em>“remarkable flexibility.”</em></p>
+
+<h4>Words that know where you are standing</h4>
+
+<p>Malo shows the same thing in how directions were named. He writes that the points of the sky came from the sun, <em>hikina</em> where it rises and <em>komohana</em> where it sets. Facing the sunset, a man’s left hand points to <em>hema</em>, south, and his right to <em>ʻākau</em>, north. But on the land it changes:</p>
+
+<scripture title="David Malo, Moolelo Hawaii, chapter V, § 3 and § 7" cite="translated by Nathaniel B. Emerson as Hawaiian Antiquities (1903), pp. 28–29">
+If a man lived on the western side of an island
+the direction of sun-rising was termed uka,
+and the direction of sun-setting kai,
+so termed because he had to ascend a height in going inland, uka,
+and descend to a lower level in going to the sea, kai …
+If he lived on the eastern side of the island
+he spoke of the west as uka, the east as kai …
+For the same reason he would term South akau,
+because his right hand pointed in that direction.
+</scripture>
+
+<p>So <em>uka</em> and <em>kai</em> are not fixed points on a map. They are “toward the mountain” and “toward the sea” from wherever you stand, and the same word can mean east on one shore and west on the other. Emerson thought it fit the islands exactly: nowhere more than in the Pacific <em>“could the distinction between terra firma and the continent of waters that surrounded it be of greater importance … The makers of the Hawaiian tongue and speech well understood their own needs.”</em> The everyday words <em>mauka</em> and <em>makai</em> are built from these, and they are still how people give directions in Hawaiʻi today.</p>
+
+<p>Place names work this way too. Most of them describe something: a feature of the land, an event, a person, a wind or a rain. Getting the meaning of any one name right takes a real source, because many names have more than one telling. That is why this writing doesn’t give a list of quick translations. Pukui, Elbert and Mookini’s <em>Place Names of Hawaii</em> is the place to start, and it hasn’t been consulted for this platform yet.</p>
+
+<h4>Onto the page</h4>
+
+<p>Writing in Hawaiian began quickly once it began. Andrews records it in the introduction to his 1854 grammar:</p>
+
+<scripture title="Lorrin Andrews, A Grammar of the Hawaiian Language, Introduction § 12–14" cite="Honolulu: Mission Press, 1854">
+The Hawaiian Dialect was reduced to writing
+by the Missionaries of the A. B. C. F. M.,
+and the first book was printed in January, 1822 …
+The materials for the following grammar
+have been taken almost entirely from native manuscripts
+or from documents printed from native manuscripts.
+That is, every example cited to illustrate any principle
+has been copied from a manuscript written by a native
+or from a printed page originally written by a native.
+</scripture>
+
+<p>Thirty-two years after the first printed page, the grammar of the language was being drawn from what Hawaiians themselves were writing. David Malo was one of those writers. Emerson says Malo tried to learn English <em>“but met with no great success,”</em> and instead read <em>“every printed thing that was struck off at the newly established mission press,”</em> building a library <em>“said to have included all the books published in his own language.”</em> He wrote <em>Moolelo Hawaii</em>, the book quoted all through this platform, in Hawaiian. In the following decades Hawaiians filled their own newspapers with genealogies, chants, news and argument. Those pages survive, and many can be searched through the <src ref="papakilo">Papakilo Database</src>.</p>
+
+<p>The same grammar has a sentence that needs to be read out loud and answered. Andrews writes that Hawaiian has <em>“a great want of generic terms,”</em> and goes on: <em>“the language shows that the Hawaiians have never been a reasoning people. They have been better warriors and poets, than philosophers and statesmen.”</em> That was a missionary’s judgment from 1854, and his own book argues against it. He built his whole grammar on Hawaiian writers, and just before it he admits there are tones and accents in the language that are <em>“exceedingly difficult for an adult foreigner ever to obtain.”</em> Malo’s chapter on directions above is a careful system of relative and fixed reference. The Kumulipo is a two-thousand-line genealogy that orders all of life from the coral polyp up. What Andrews took for a missing kind of thinking looks more like his own trouble hearing a different one.</p>
+
+<h4>One sentence of law</h4>
+
+<p>In January 1893 the Hawaiian Kingdom was overthrown. In 1896 the government that took its place, the Republic of Hawaii, passed Act 57, which set up a Department of Public Instruction. Section 30 is one sentence long:</p>
+
+<scripture title="Act 57, Section 30, Laws of the Republic of Hawaii (1896)" cite="Laws of the Republic of Hawaii passed by the Legislature at its Session 1896, English printing">
+The English language shall be the medium and basis of instruction
+in all public and private schools,
+provided that where it is desired that another language shall be taught
+in addition to the English language,
+such instruction may be authorized by the Department …
+Any schools that shall not conform to the provisions of this Section
+shall not be recognized by the Department.
+</scripture>
+
+<p>The word “banned” isn’t in it. It didn’t need to be. Hawaiian could still be taught as a subject if the Department allowed it, but no school could teach <em>in</em> Hawaiian and still be recognized, and the law made school attendance compulsory for children from six to fifteen in the same Act. The Hawaiian-medium schools didn’t survive it. Stories of children punished for speaking Hawaiian at school are widely told in families and in later histories; they are not yet sourced on this platform.</p>
+
+<p>There is something else in that year’s book of laws. The Republic printed its laws in two languages, and the same section appears in Hawaiian:</p>
+
+<scripture title="Pauku 30, Kanawai 57 (1896), Hawaiian printing" cite="Na Kanawai o ka Repubalika o Hawaii, 1896 (spelling as printed; scanning errors corrected)">
+O ka Olelo Beretania no ka mea e aʻo ia ai
+iloko o na kula Aupuni a me na kula kuokoa apau …
+O kekahi mau kula i hooko ole e like me na mea i hoakakaia ma keia Pauku
+aole no lakou e ikeia a hoomaopopoia paha e ka Oihana.
+</scripture>
+
+<p>The law that took Hawaiian out of the classroom had to be published in Hawaiian, because in 1896 Hawaiian was still the language much of the country read.</p>
+
+<p>A century later, in 1993, the United States Congress passed a joint resolution on the hundredth anniversary of the overthrow. It is Public Law 103-150, and it uses the word that the earlier version of this writing used without a source: it <em>“acknowledges the historical significance of this event which resulted in the suppression of the inherent sovereignty of the Native Hawaiian people”</em> and calls it <em>“the illegal overthrow of the Kingdom of Hawaii.”</em> Among its findings, it says the Native Hawaiian people are <em>“determined to preserve, develop and transmit to future generations their ancestral territory, and their cultural identity in accordance with their own spiritual and traditional beliefs, customs, practices, language, and social institutions.”</em></p>
+
+<h4>Coming back</h4>
+
+<p>By the late twentieth century very few children were growing up speaking Hawaiian. In 1983 families and teachers started the first Pūnana Leo, “language nest,” preschools, where little children spend the day in Hawaiian with fluent elders and teachers. It grew into Hawaiian-medium schooling from preschool through university. Those dates and the numbers usually quoted with them are widely reported but are not yet sourced on this platform, so they are left without figures here.</p>
+
+<p>The linguist Michael Krauss gave a warning in 1992 that explains why the nests started with the youngest. Counting languages with only a few speakers left, he asked: <em>“What difference does it make if the youngest speaker is 90 or in fact 9?”</em> The age of the youngest speaker tells you how long a language has. A language lives if children are learning it, and the Pūnana Leo went straight to that point.</p>
+
+<p>Research has also asked what a language does for the people who carry it. Hallett, Chandler and Lalonde (2007) studied First Nations communities in British Columbia and reported that youth suicide rates were much lower in communities where more of the people had a conversational knowledge of their own language. It is a correlation, from communities far from Hawaiʻi, and the authors treat language as one sign of a community holding its own future, not as the only cause. It sits here beside the Hawaiian story, not as proof of it.</p>
+
+<p>Kemet had its own teaching about the power of written and spoken words, and its own worry about what writing does to memory. That is in <a href="#ke-medunetjer">Medu Netjer — The God’s Words, the Scribe and the Memory</a>. The two traditions came to writing very differently: Egypt invented its own script and kept it for three thousand years, while Hawaiʻi kept its knowledge in the voice and took up the alphabet in a single generation. Both treated the right words, said rightly, as something that acts in the world.</p>
+
+<p>The first line of the Kumulipo was spoken for generations before 1822, printed by Kalākaua in 1889, translated by Liliʻuokalani in 1897, and is still chanted today. <em>O ke au i kahuli wela ka honua.</em> The sounds are still the ones Alexander tried to write down: five vowels, open syllables, and the catch in the breath where an old k used to be.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The sounds, the ʻokina, k/t and l/r, “no inflections whatever” and the four ways of saying “I give this to you” are from <src ref="alexander-1864-grammar">Alexander, A Short Synopsis of Hawaiian Grammar</src> (first published 1864; read in the 1920 printing), Part I §§ 1–4, 10–11 and Part II § 4. The first printing in 1822, the grammar drawn from Hawaiian manuscripts, <em>ninau-ia</em>, the uses of aloha, the tones and the “reasoning people” remark are from <src ref="andrews-1854-grammar">Andrews, A Grammar of the Hawaiian Language (1854)</src>, Introduction §§ 12–14 and the chapter on words §§ 35–40. Malo’s chapter V on directions, Emerson’s notes on <em>uka</em> and on <em>iʻa</em>, and Emerson’s account of Malo’s reading are from <src ref="malo-emerson-1903">Malo, trans. Emerson (1903)</src>. Act 57 § 30, in both its English and Hawaiian printings, is from <src ref="laws-rh-1896">the Laws of the Republic of Hawaii, 1896</src>; the Hawaiian quotation keeps the spelling of the printing and corrects only obvious scanning errors. The 1993 resolution is quoted from <src ref="pl-103-150">Public Law 103-150</src>. The Kumulipo line is from <src ref="beckwith-1951">Beckwith (1951)</src>; the 1889 and 1897 printings are <src ref="kalakaua-1889">Kalākaua (1889)</src> and <src ref="liliuokalani-1897">Liliʻuokalani (1897)</src>.</p>
+    <p><strong>Where the old grammars fall short.</strong> Alexander’s “no inflections whatever” overstates the case: Hawaiian has productive word-building (<em>hoʻo-</em>, <em>-na</em>, reduplication). Modern grammars such as Elbert and Pukui’s <em>Hawaiian Grammar</em> (1979) describe this fully but have not been consulted for this platform. Andrews’ judgment that Hawaiians were “never a reasoning people” is quoted so it can be answered, not because it is accepted.</p>
+    <p><strong>Not yet sourced here.</strong> The 1983 founding of the Pūnana Leo and the figures for speakers and schools; how many people spoke Hawaiian in 1778 or how few children spoke it in the 1980s; stories of punishment for speaking Hawaiian in school; the <em>alo</em> + <em>hā</em> teaching of aloha; the meanings of particular place names (the place to check is Pukui, Elbert and Mookini, <em>Place Names of Hawaii</em>); Kauaʻi and Niʻihau keeping the t sound.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing called Hawaiian “polysynthetic,” which the grammars contradict; it is an analytic language that builds meaning from particles and word order. It said Hawaiian was “banned from schools in 1896”; the law made English the only recognized medium of instruction, which closed Hawaiian-medium schools without using the word “ban.” It gave place-name translations, speaker numbers and school counts without sources, and presented <em>alo</em> + <em>hā</em> as the origin of aloha. These have been removed or marked.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: language survival depends on children learning the language (<src ref="krauss-1992">Krauss 1992</src>). Leading but correlational: language knowledge and lower youth suicide rates in British Columbia First Nations communities (<src ref="hallett-2007">Hallett, Chandler &amp; Lalonde 2007</src>). Both are cited from their published records; Krauss is quoted from the published abstract, and neither full text has been read for this platform.</p>
+    <p><strong>How the comparisons are meant.</strong> Nothing here says Hawaiian and Egyptian writing are related. The Kemet link is about how two peoples thought about words, not about where their languages came from.</p>
+  </div>
+</details>
 `
             },
             {
