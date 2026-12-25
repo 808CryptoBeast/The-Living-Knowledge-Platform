@@ -947,6 +947,148 @@ Everywhere he feels his Heart because its vessels run to all his limbs.
   </div>
 </details>
 `
+            },
+            {
+              id:       'ke-thoth',
+              num:      'KE·13',
+              title:    'Thoth — Thrice Great, the Scribe of the Gods',
+              readTime: '12 min',
+              content: `
+<p class="lead">Thoth turns up in almost every writing in this section. He stands in the sun’s boat, keeps the record at the weighing of the heart, gives Isis the words that bring Osiris back, and is the god the scribes prayed to. This writing gathers him in one place: what the Egyptian texts call him, what he does in them, how the Greeks later turned him into Hermes Trismegistus, and the old question of whether he started out as a person.</p>
+
+<h4>What the texts call him</h4>
+
+<p>Budge, in his 1904 <em>Gods of the Egyptians</em>, starts with a warning: in the Pyramid Texts, the oldest religious writing, Thoth only shows up as a helper of the dead king, and <em>“there is no description given in these early works of the functions of the god.”</em> What Thoth does has to be read from later inscriptions, and Budge lists his titles from them:</p>
+
+<scripture title="Titles of Thoth from the later inscriptions" cite="as gathered by E. A. Wallis Budge, The Gods of the Egyptians, vol. I (1904), pp. 400–401">
+Lord of Khemennu, self-created, to whom none hath given birth, god One;
+he who reckons in heaven, the counter of the stars,
+the enumerator of the earth and of what is therein,
+and the measurer of the earth …
+the heart of Ra which cometh forth in the form of the god Thoth …
+lord of divine words, lord of Maat,
+judge of the two combatant gods …
+Twice great … Thrice great.
+</scripture>
+
+<p>That last title is the one to hold onto. <em>“From this last,”</em> Budge says, <em>“were derived the epithets ‘Trismegistos’ and ‘ter maximus’ of the classical writers.”</em> “Thrice great” started as an Egyptian title for Thoth, long before it became part of a Greek name.</p>
+
+<p>His home was Khemenu, the city of the Eight, which the Greeks called Hermopolis, the city of Hermes. He was usually shown as a man with the head of an ibis, or as the ibis itself, and also as a baboon. Budge notes that the Egyptians liked to connect his name with <em>tehh</em>, a weight, a word written with the sign for the heart. So the god of the scribes carries the weight in his name.</p>
+
+<h4>The one who keeps things level</h4>
+
+<p>In the stories Thoth is rarely the one who wins. He is the one who keeps the balance between the ones who fight. When Set covered the Eye of Ra with cloud, it was Thoth who <em>“brought the Eye alive, and whole, and sound, and without defect to its lord.”</em> In the fight between Horus and Set he was the arbiter, and Budge describes the job:</p>
+
+<scripture title="Thoth as arbiter" cite="E. A. Wallis Budge, The Gods of the Egyptians, vol. I (1904), p. 405">
+In all these fights Thoth was the arbiter,
+and his duty was to prevent either god from gaining a decisive victory,
+and from destroying the other;
+in fact, he had to keep these hostile forces in exact equilibrium,
+the forces being light and darkness, or day and night, or good and evil.
+</scripture>
+
+<p>The same idea runs through the judgment of the dead. In the pictures of the weighing, a baboon sits on top of the balance, watching the pointer, and tells the ibis-headed Thoth when the beam is level. Thoth writes the result and speaks it. Budge points out something easy to miss: the weighing is described in the texts <em>“not … as the judging or ‘weighing of actions,’ but as the ‘weighing of words.’”</em> The dead come out of it <em>maa kheru</em>, “true of voice,” the one whose word is right. That judgment is read in full in <a href="#ke-maat">Maʻat — Truth, the Forty-Two and the Level Balance</a>.</p>
+
+<h4>Heart, tongue and the words that work</h4>
+
+<p>Budge’s summary of Thoth’s place is that <em>“he was held to be both the heart and the tongue of Ra, that is to say, he was the reason and the mental powers of the god, and also the means by which their will was translated into speech.”</em> On the Shabaka Stone, the Memphite Theology gives the heart and the tongue to Ptah instead, and names Thoth beside them; that text is in <a href="#ke-ptah">Ptah, Thoth &amp; the Memphite Theology</a>. Either way, Thoth is where thought becomes a spoken word that takes effect. He taught Isis the words that revived Osiris, and the words that brought Horus back after the scorpion’s sting.</p>
+
+<p>The scribes made him their own. The Book of the Dead was credited to him, and the late Book of Breathings says he wrote it <em>“with his own fingers”</em> for the dead person. In chapter 94, the dead person speaks to <em>“the guardian of the book of Thoth”</em> as a scribe:</p>
+
+<scripture title="Book of the Dead, chapter 94" cite="as translated in E. A. Wallis Budge, The Gods of the Egyptians, vol. I (1904), p. 411">
+I am supplied with the books of Thoth …
+I have brought the palette and the ink-pot
+as being the objects which are in the hands of Thoth;
+hidden is that which is in them!
+Behold me in the character of a scribe! …
+I have copied what is right and true,
+and I do bring it unto thee each day.
+</scripture>
+
+<p>And in the Eloquent Peasant, a poor man robbed on the road calls the high steward to account by naming Thoth with the scribe’s own tools:</p>
+
+<scripture title="The Eloquent Peasant, the eighth speech" cite="translated by James Henry Breasted, Development of Religion and Thought in Ancient Egypt (1912), p. 224">
+Do justice for the sake of the lord of justice …
+thou (who art) Pen and Roll and Writing Palette,
+(even) Thoth who art far from doing evil …
+For justice is for eternity.
+It descends with him that doeth it into the grave …
+His name is not effaced on earth;
+he is remembered because of good.
+</scripture>
+
+<p>The pen, the roll and the palette are what a steward and his scribes worked with every day. The peasant is telling the official that the tools in his hands belong to Thoth, so the record he keeps should be just.</p>
+
+<h4>How Thoth became Hermes</h4>
+
+<p>When Greeks came to live in Egypt, they matched Egyptian gods with their own, and Thoth, the god of words and messages, became Hermes. His city became Hermopolis. The Egyptian title “Thrice great” became <em>Trismegistos</em>, and Hermes Trismegistus became the name on a body of Greek writings from Roman-period Egypt, the Hermetica, about God, the soul and the cosmos. Those writings come from roughly the first to the third centuries CE, more than two thousand years after the Pyramid Texts. They carry some Egyptian ideas inside a Greek way of thinking, and they are their own tradition, not translations of Egyptian texts.</p>
+
+<p>The Greek writers also remembered Thoth as the author of a library. Bryan, introducing his 1930 translation of the Ebers medical papyrus, tells it this way:</p>
+
+<scripture title="The Hermetic Books" cite="Cyril P. Bryan, The Papyrus Ebers (1930), introduction">
+Clement of Alexandria writing in A.D. 200,
+and again Jamblichus in A.D. 363,
+recorded that the Egyptian priests possessed forty-two books
+in which was contained the sum of Human Knowledge.
+These books were called by the Greeks the ‘Hermetic Books,’
+because their authorship was ascribed to the god Hermes:
+Hermes being the Greek name for the god
+who in the Egyptian Pantheon was known as Thoth.
+</scripture>
+
+<p>Plato tells a different story about the same god. In the <em>Phaedrus</em>, Theuth brings the gift of writing to King Thamus, and the king warns that it will give people the appearance of wisdom while their memories weaken. That story is read in <a href="#ke-medunetjer">Medu Netjer</a>. Much later again come modern books presented as Thoth’s own teaching, like <em>The Kybalion</em> (1908) and the “Emerald Tablets of Thoth” (1930s). Those are modern works and are not read here as Egyptian sources.</p>
+
+<h4>Was Thoth a person first?</h4>
+
+<p>Bryan goes on from the Hermetic Books to a claim that sits close to the question running through this platform:</p>
+
+<scripture title="Thoth as a mortal" cite="Cyril P. Bryan, The Papyrus Ebers (1930), introduction">
+But it was not as a god that Thoth had gathered
+the sum of Human Knowledge into these so-called Hermetic Books;
+on the contrary it was because he had as an ordinary (or extraordinary!) mortal
+done this great service that he was acclaimed a god by a grateful people …
+Exactly who he was in his mortal state is not clear.
+He is identified by various authorities with Athothis …
+and with Imhotep, who also excelled in every branch of learning.
+</scripture>
+
+<p>That is Bryan’s opinion, written as if it were settled, and most Egyptologists wouldn’t agree with it. The Egyptian texts present Thoth as a god from the beginning, standing beside Ra when he first rose out of Nun. Imhotep is a different case. He is a documented man, an official of King Djoser, who was honored as a god many centuries after his death, and his story is in <a href="#ke-ptah">Ptah, Thoth &amp; the Memphite Theology</a>.</p>
+
+<p>My own reading goes with Bryan here. I see Thoth, and Kāne and Kanaloa too, as people of higher knowledge who were later raised up as gods, because what they knew and taught was so far beyond what others held. It isn’t far from the old saying that God gave people the power of creation. That is my reading, not what the Egyptian texts say about Thoth, and it is set here beside them, not over them.</p>
+
+<p>Hawaiian practice gives that reading somewhere to stand. Malo describes what was done when a king died: the body was taken into the heiau <em>“that it might be deified and transformed into an au-makua.”</em> Later his successor built a new heiau for the bones:</p>
+
+<scripture title="David Malo, Moolelo Hawaii, chapter XXIX, § 13–14" cite="translated by Nathaniel B. Emerson as Hawaiian Antiquities (1903), pp. 142–143">
+His successor then built for the reception of the bones a new heiau,
+which was called a hale poki …
+in it was constructed a net-work to contain the bones,
+which, being placed in an upright position, as if they had been a man,
+were enshrined in the heiau as a god.
+After this these bones continued to be a god demanding worship,
+and such a deity was called an au-makua.
+Common people were sometimes deified,
+but not in the same manner as were kings.
+</scripture>
+
+<p>Emerson adds in a note that <em>“in general an aumakua was an ancestral deity, whose worship and mutual service was handed down from father to son … Ku, Kane, Kanaloa and Lono were aumakuas, as were a host of lesser gods.”</em> So the line between ancestor and akua was already crossed in Hawaiian practice, in both directions. People became akua, and the great akua were also counted as ancestors. The Kumulipo itself puts Kāne and Kanaloa in the same genealogy as the first people.</p>
+
+<h4>The ibis in the catacombs</h4>
+
+<p>Thoth also left a physical record of how many people turned to him. The catacombs at places like Tuna el-Gebel and Saqqara hold millions of mummified sacred ibises, most from around 600 BCE and later, offered to Thoth. A genetic study of fourteen of those mummies found that the birds were about as varied as wild ibis populations across Africa today. The authors read that as a sign that the birds were mostly gathered and tamed from the wild for each year’s demand, not bred in huge farms, as some ancient writings suggest (<src ref="wasef-2019">Wasef et al. 2019</src>). That is one study of a small sample, and it is a clear result for those birds, not a final word on all the catacombs. But it gives a sense of scale: generation after generation of people bringing the god of writing a bird of his own.</p>
+
+<p>Read across the texts, Thoth is the one who keeps the record, measures the stars, keeps the fighters from destroying each other, and turns thought into words that act. Whether he started as a person or was always a god, he stands for the knowledge that the Egyptians most wanted to keep.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> Thoth’s titles, “Thrice great” and Trismegistos, the name and the weight, the arbiter, the weighing of words, the Book of Breathings and Book of the Dead 94 are from <src ref="budge-1904-gods">Budge, The Gods of the Egyptians, vol. I (1904)</src>, pp. 400–412. The Eloquent Peasant is from <src ref="breasted-1912">Breasted (1912)</src>, p. 224. The Hermetic Books and Thoth as a mortal are from <src ref="bryan-1930-ebers">Bryan, The Papyrus Ebers (1930)</src>. Malo and Emerson’s note on aumakua are from <src ref="malo-emerson-1903">Malo, trans. Emerson (1903)</src>, chapter XXIX §§ 3, 13–14 and the notes to chapter XXXII, pp. 157–158.</p>
+    <p><strong>Where the sources are out of date or one-sided.</strong> Budge’s reading of individual titles and his views on early Egyptian “races” are a century old and not followed here. Bryan’s claim that Thoth was a mortal is his own opinion, and he gives no Egyptian evidence for it. The identifications with Athothis or Imhotep are not accepted by Egyptologists.</p>
+    <p><strong>Not yet sourced here.</strong> The dating of the Greek Hermetica to roughly the first to third centuries CE is the standard scholarly view (for example in Brian Copenhaver’s 1992 translation and Garth Fowden’s <em>The Egyptian Hermes</em>, 1986), but neither has been consulted for this platform. The dates of <em>The Kybalion</em> and the “Emerald Tablets” are from their publication histories.</p>
+    <p><strong>The user’s reading.</strong> The reading of Thoth, Kāne and Kanaloa as people of higher knowledge later honored as gods is the author’s own, set beside the sources and not presented as settled.</p>
+    <p><strong>The science.</strong> Established for the sample studied: the ancient ibis mummies are genetically diverse, which fits birds taken from the wild (<src ref="wasef-2019">Wasef et al. 2019</src>). Read from the published abstract; the full text has not been read for this platform.</p>
+  </div>
+</details>
+`
             }
           ]
         }

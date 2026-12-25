@@ -148,6 +148,11 @@
       pos: 'center center',
       credit: 'Medu Netjer — The God’s Words, the Scribe and the Memory'
     },
+    'ke-thoth': {
+      url: 'assets/images/ke-medunetjer.png',
+      pos: 'center center',
+      credit: 'Thoth — Thrice Great, the Scribe of the Gods'
+    },
     'ke-medicine': {
       url: 'assets/images/ke-medicine.png',
       pos: 'center center',
