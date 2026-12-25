@@ -3,7 +3,7 @@
   var T = window._LKP_TAHITI; if (!T) return;
   T.mod('tahiti-origins').lessons.push(
     {
-      id: 'th-taaroa', num: 'TH·01', readTime: '16 min',
+      id: 'th-taaroa', num: 'TH·01', readTime: '12 min',
       title: 'Taʻaroa in the Shell Rumia — Creation from Darkness',
       sources: [T.HENRY],
       connections: [
@@ -18,30 +18,128 @@
         reflection: ['Why might a creation story start in darkness?', 'What would you shout if you were alone in a big empty space?']
       },
       content: `
-<p class="lead">In the creation chant recorded in Teuira Henry’s <em>Ancient Tahiti</em>, existence begins with <strong>Taʻaroa</strong> sitting alone in his shell, <strong>Rumia</strong>, “in darkness for millions of ages.” There is no sky, no land, no sea, no moon, no sun, no stars.</p>
+<p class="lead">The Tahitian creation chant in Teuira Henry’s <em>Ancient Tahiti</em> opens with a name and a claim: <em>O Taʻaroa te tupuna o te mau atua atoʻa; naʻna te mau mea atoʻa i hamani.</em> Henry gives it as “Taʻaroa was the ancestor of all the gods; he made everything.” What follows is one of the great creation chants of the Pacific, and it reads very differently from the Kumulipo, even though Taʻaroa and Kanaloa carry the same old name.</p>
 
-<primary-source cite="Henry, Ancient Tahiti (1928), pp. 336–337. Dictated in 1822 by Paoraʻi, a counsellor of Porapora">
-I parahi Taʻaroa i roto i toʻna paʻa… / Taʻaroa sat in his shell in darkness for millions of ages. The shell was like an egg revolving in endless space, with no sky, no land, no sea, no moon, no sun, no stars.
-</primary-source>
+<h4>Who spoke it, and who wrote it down</h4>
 
-<h4>Who Spoke This Chant</h4>
-<p>Henry’s note credits the chant to <strong>Paoraʻi</strong>, a counsellor of Porapora, in 1822. <strong>Vaiʻau</strong>, a high priest of Porapora, and <strong>Patiʻi</strong>, a high priest of Moʻorea, later recited nearly the same chant. This is island-specific knowledge from named experts. It is not an anonymous “Tahitian myth”.</p>
+<p>Henry’s footnote names the speaker. The chant was <em>“dictated in 1822 by Paoraʻi, a counselor of Porapora. Afterwards Vaiʻau, a high priest of Porapora, recited nearly the same chant, also a little later, Patiʻi, a noted high priest of Moorea.”</em> Other parts of the creation sequence were recited in 1822 and 1824 by Pao-raro and Raʻi-tupu, high priests of Porapora, and in the 1830s by Tamera, a Tahitian high priest. These are named experts, most of them from Porapora in the Leeward Islands, speaking their own knowledge.</p>
 
-<h4>Breaking the Shell</h4>
-<p>Taʻaroa gives the shell “a fillip”, slips out and calls in every direction: <em>Who is above? Who is below?</em> Only his own echo answers. In the text that follows, the shell itself becomes material for the world. The creator does not stand outside creation. The world is made from his own enclosure.</p>
+<p>The man who wrote it down was the Reverend John Muggridge Orsmond of the London Missionary Society, who worked in the islands from 1817. His granddaughter, Teuira Henry, translated and edited his papers, and the Bishop Museum published them in 1928. Orsmond’s own preface, dated 1848, shows the eyes he was writing with. He says he collected the records <em>“as they fell from the lips of priests and bards and other learned natives of both sexes,”</em> and was <em>“struck with the beauty of the language.”</em> In the same preface he hopes readers will see <em>“in the mists of oral tradition and heathenish deformity a finger pointing to an age … enlightened by the lamp of divine revelation.”</em> And he says he <em>“carefully revised”</em> the texts <em>“with the aid of the best native scholars.”</em></p>
 
-<facts>Taʻaroa::Creator, alone before the world|Rumia::Name of his shell (“Upset”)|Pō::Thick, continuous darkness|Paoraʻi::Porapora counsellor who dictated the chant (1822)</facts>
+<p>So there are layers here: the priests who spoke, the missionary who wrote and revised, and the granddaughter who translated a century later. Henry’s footnotes show some of the changes, like <em>“Mai tahito a iuiu mai has been changed to mai tahito roa mai,”</em> where an old word was replaced by a modern one. And by 1822, Pōmare II had already been baptized and much of Tahiti had turned to Christianity. Henry herself notes that the chant <em>“in some points … suggests the Scriptures.”</em> That doesn’t make the chant a missionary invention. The names, the places and the long genealogies are Tahitian through and through. But it is a reason to read slowly.</p>
 
-<h4>Reading With Care</h4>
-<p>Henry’s footnote says the chant “in some points suggests the Scriptures; in others, Hindu beliefs.” That comment belongs to the editor. The chant was recorded about a quarter-century after the London Missionary Society arrived in Tahiti, so its wording may carry layers from that period. A careful reader keeps three things apart: what the chanters said, what the translator chose, and what the editor thought.</p>
+<h4>One Taʻaroa, many natures</h4>
 
-<callout type="bridge">Kin, not copies: Hawaiian <strong>Kanaloa</strong>, Tahitian <strong>Taʻaroa</strong> and Māori <strong>Tangaroa</strong> share a name inherited from a common ancestral language. Their roles differ widely. In Tahiti Taʻaroa is the creator. In many Māori traditions Tangaroa is the atua of the sea. The shared word shows shared ancestry. It does not mean one tradition borrowed from another.</callout>
+<scripture title="Creation of the World" cite="dictated in 1822 by Paoraʻi of Porapora · Teuira Henry, Ancient Tahiti (1928), p. 336">
+Taʻaroa developed himself in solitude;
+he was his own parent, having no father or mother.
+Taʻaroa’s natures were myriads;
+he was Taʻaroa above, Taʻaroa below, Taʻaroa in stone.
+Taʻaroa was a god’s house;
+his backbone was the ridgepole, his ribs were the supporters …
+Myriads were the natures of Taʻaroa,
+but there was only one Taʻaroa,
+above, below, and in Hades.
+</scripture>
 
-<reflect>
-What changes when the creator is alone and must call out into silence?
-Why does it matter that we know the names of the people who dictated this chant?
-How would you separate the chant from the translator’s and editor’s voices?
-</reflect>`
+<p>“Only one Taʻaroa,” with myriad natures. He is his own parent. His titles include Tahi-tumu, the origin, and Taʻaroa-nui Tumu-tahi, the great Taʻaroa, the one foundation. Henry translates his name itself as “The-unique-one.”</p>
+
+<p>Henry adds a grammatical note later in the chant that’s worth knowing. When Taʻaroa speaks to the gods with him, the text uses <em>taua</em>, the old dual form, instead of the plural the modern language would use. Her explanation: <em>“taua was the old theological form of addressing more than one god, perhaps dating from a period when the Tahitians worshipped but one supreme being.”</em> That is Henry’s guess, not something the chant says. But it sits right beside my own reading of our side of the ocean, that before Pāʻao our ancestors honored one source and the many akua came later. Here, in a Tahitian chant written down in 1822, is one Taʻaroa above and below, with the other gods called <em>“only minor, dependent gods.”</em> It could be very old, or it could be shaped by the Christian teaching already in the islands, and probably both are in it. That is the honest place to leave it.</p>
+
+<h4>The shell called Rumia</h4>
+
+<scripture title="Creation of the World" cite="dictated in 1822 by Paoraʻi of Porapora · Teuira Henry, Ancient Tahiti (1928), pp. 336–337">
+Taʻaroa sat in his shell in darkness for millions of ages.
+The shell was like an egg revolving in endless space,
+with no sky, no land, no sea, no moon, no sun, no stars.
+All was darkness, it was continuous, thick darkness.
+Rumia (Upset) was the name of that shell of Taʻaroa …
+But at last Taʻaroa gave his shell a fillip
+which caused a crack resembling an opening for ants.
+Then he slipped out and stood upon his shell …
+And he shouted, “Who is above there, oh?” No voice answered.
+“Who is below there, oh?” No voice!
+“Who is in front there, oh?” No voice!
+“Who is in back there, oh?” No voice!
+There was the echo of his own voice, and that was all.
+</scripture>
+
+<p>A crack the size of an ant’s doorway, a voice shouting into the dark, and only an echo coming back. Then Taʻaroa swims out into the empty space, up and down, and goes back into his shell, where he stays until he tires of it. He slips out of a second shell. The new one becomes the rock and soil of the world, and the old one, Rumia, becomes the dome of the sky, <em>“a confined sky, enclosing the world then forming.”</em></p>
+
+<p>And there in the dark, he grows up:</p>
+
+<scripture title="Creation of the World" cite="Teuira Henry, Ancient Tahiti (1928), p. 337">
+Then Taʻaroa dwelt in the confined sky in total darkness,
+and did not know of light outside, and thus he became a lad.
+But these were the persons within himself,
+memory, thought, steadfast-gaze, and observation;
+these persons knew the land.
+Who gave this boy his name, Taʻaroa?
+He named himself, Taʻaroa.
+</scripture>
+
+<p>The Tahitian names for those four are <em>meharo</em>, <em>manaʻo</em>, <em>tutonu</em> and <em>hiʻohiʻo</em>. Before there is light or land, the creator has memory, thought, a fixed gaze and the habit of looking, and those are the ones that <em>“knew the land.”</em> For a voyaging people, that is close to a description of a navigator: someone who remembers, thinks, holds his eye steady and watches. Then he names himself, as Egypt’s creator does on the Bremner-Rhind papyrus. That reading is in <a href="#ke-nun">Nun &amp; the Primordial Waters</a>.</p>
+
+<h4>The world made from his body</h4>
+
+<p>A second version of the creation, recited by the Porapora high priests Pao-raro in 1822 and Raʻi-tupu in 1824, and by the Tahitian high priest Tamera in 1833, tells what Taʻaroa did when nothing would answer him. He called to the rock and the sand to come to him, and there was no rock and no sand, and <em>“he got vexed because he was not obeyed.”</em> So he made them from himself:</p>
+
+<scripture title="Creation, the second version" cite="recited by Pao-raro (1822), Raʻi-tupu (1824) and Tamera (1833) · Teuira Henry, Ancient Tahiti (1928), p. 339">
+He took his spine for a mountain range,
+his ribs for mountain slopes,
+his vitals for broad floating clouds,
+his flesh for fatness of the earth,
+his arms and legs for strength for the earth;
+his finger nails and toe nails for scales and shells for the fishes;
+his feathers for trees, shrubs, and creepers, to clothe the earth;
+and his intestines for lobsters, shrimps, and eels for the rivers and the seas;
+and the blood of Taʻaroa got heated and drifted away
+for redness for the sky and for rainbows.
+</scripture>
+
+<p>And yet <em>“he still lived, the same head on an indestructible body.”</em> Nothing in the world is made of anything but Taʻaroa. Then the chant turns his shell into a way of seeing everything:</p>
+
+<scripture title="The shells of all things" cite="Teuira Henry, Ancient Tahiti (1928), p. 340">
+The sky is a shell, that is, endless space
+in which the gods placed the sun, the moon … and the constellations of the gods.
+The earth is a shell to the stones, the water, and plants that spring from it.
+Man’s shell is woman because it is by her that he comes into the world;
+and woman’s shell is woman because she is born of woman.
+One cannot enumerate the shells of all the things that this world produces.
+</scripture>
+
+<h4>Rocks that have affinity</h4>
+
+<p>The next chant, recited in 1822 by four Porapora high priests and again in 1835 by Tamera and the chief Anani, gives a genealogy of stone. <em>“The first generation of growth was born, it was affinity rocks.”</em> Then pair after pair: rock from the cliffs and ocean rock, slate rock and clay rock, black rock and white rock, rock of the shore and rock of the reef, each with the same line, <em>“may meet and unite, there is affinity between them.”</em> And one pair that won’t: <em>“Rock that repulses and rock to sit upon may meet and not unite.”</em></p>
+
+<p>That is where the Tahitian chant comes closest to the Kumulipo. The Kumulipo’s first wā is all pairs, the coral and the seaweed, the creature of the sea and the plant of the land guarding each other. Here the rocks of the shore and the reef come in pairs too. The difference is where the pairs come from. In the Kumulipo the night gives birth and there is no maker. In the Tahitian chant every pair is already Taʻaroa, his body and his shell, and he is the one calling them together.</p>
+
+<p>The chant also knows exactly where the foundation is. Henry’s note says that Tumu-nui, the great foundation rock, <em>“stands in utter darkness, far down in the extinct crater of Te-mehani, in Raʻiatea, by a great rushing stream of water called Vai-tu-po,”</em> and that Tumu-iti, the little foundation, is a mushroom-shaped rock about seven feet high on the islet of Toopua inside the reef of Porapora. Raʻiatea, which the chant calls Havaiʻi, is where the land of the world begins.</p>
+
+<h4>Islands from below</h4>
+
+<p>Geology tells its own story of where these islands came from. In 1963 the geophysicist J. Tuzo Wilson proposed that the Hawaiian Islands were built as the Pacific seafloor moved over a fixed hot spot deep in the earth, so that the islands get older the farther they are from the hot spot (<src ref="wilson-1963">Wilson 1963</src>). Dating of the volcanic rocks of French Polynesia found the same pattern there. In the Society Islands the volcanoes get older to the northwest: Tahiti and Mehetia are the youngest, and Raʻiatea, Porapora and Maupiti are older (<src ref="duncan-mcdougall-1976">Duncan &amp; McDougall 1976</src>). That hot-spot picture is established for both island chains, though the details of how hot spots work are still argued.</p>
+
+<p>So the high priests of Porapora, in the old Leeward Islands, placed the world’s foundation rock in Raʻiatea’s crater, in islands that geology says are older than Tahiti. That doesn’t mean the chant was measuring the age of rock. Raʻiatea held Taputapuātea, the great marae, and its place in the chant can come from that alone. But it is the kind of thing worth noticing: a chant about land growing out of a body of stone, from people living on islands that really did rise out of the dark sea floor, one after another.</p>
+
+<h4>Taʻaroa and Kanaloa</h4>
+
+<p>Taʻaroa, Tangaroa in Aotearoa and Kanaloa in Hawaiʻi are the same name, carried through the sound changes of related languages: Tahitian drops the ng and turns it into a glottal stop, Hawaiian turns t into k and r into l. W. D. Alexander, in his preface to Henry’s book, says the chant language <em>“resembles the Hawaiian much more closely than does the modern dialect of Tahiti.”</em> But a shared name doesn’t mean a shared role. In Henry’s chant Taʻaroa is the one who makes everything. In Hawaiʻi, Kanaloa is paired with Kāne and is linked with the ocean, and in the Kumulipo he appears inside the genealogy rather than at the head of it. The shared word shows shared ancestry, and each island carried it its own way.</p>
+
+<p>The two chants answer the same question differently. The Kumulipo begins with a night that gives birth, and everything after it comes as descendants. Paoraʻi’s chant begins with one who sits alone in a shell, calls into the dark, hears only an echo, and makes the world out of himself. Both put darkness first, and both bring the world out of it pair by pair. The Hawaiian side is in <a href="#km-kumulipo">the Kumulipo writings</a>, and the two are set side by side with Kemet in <a href="#br-darkness">Pō and Nun</a>.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> All the chants, Henry’s footnotes, Orsmond’s 1848 preface, Alexander’s preface and the account of Orsmond’s life are from <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>: the creation chant and its notes pp. 336–339, the shells and the affinity of rocks p. 340, the <em>taua</em> note p. 342 n. 21, and the prefaces pp. I–IV. The Tahitian lines quoted keep Henry’s spelling, with the glottal stop she prints as an apostrophe written as ʻ.</p>
+    <p><strong>Reading with care.</strong> The chants were dictated between 1822 and 1835 to a missionary who says he revised them with Tahitian scholars, and were translated and edited by his granddaughter for a 1928 publication. Henry’s footnotes record some modernized words. Her remark that the chant “suggests the Scriptures” and her guess that <em>taua</em> dates from a time of one supreme being are her own views. Orsmond’s description of the old religion as “heathenish deformity” is quoted to show the eyes it was written with.</p>
+    <p><strong>Not yet sourced here.</strong> That Pōmare II had been baptized and much of Tahiti had become Christian by 1822 is standard history but is not cited to a specific source on this platform. Taputapuātea’s importance is treated in its own writing. The Hawaiian traditions about Kanaloa are well known but not cited here beyond the Kumulipo.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing was short and accurate in what it said; it has been expanded from the full chant. Its stated reading time was too long and has been corrected.</p>
+    <p><strong>The user’s reading.</strong> The reading of one source honored before Pāʻao is the author’s own, set beside Henry’s guess and the evidence of missionary influence, and not presented as settled.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: hot-spot origin of the Hawaiian chain (<src ref="wilson-1963">Wilson 1963</src>) and the northwest age progression of the Society Islands (<src ref="duncan-mcdougall-1976">Duncan &amp; McDougall 1976</src>). Both are cited from their published records; their full texts have not been read for this platform. The comparison with the chant is a point of interest, not evidence that the chant records geology.</p>
+  </div>
+</details>
+`
     },
     {
       id: 'th-papa-tupuna', num: 'TH·02', readTime: '18 min',
