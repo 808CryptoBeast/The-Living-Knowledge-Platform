@@ -22,7 +22,7 @@
       theme: 'First life in deep pō: coral and earliest sea forms.',
       englishLens: 'Life begins in oceanic darkness.',
       concepts: ['Koʻa (coral)', 'First paired life', 'Sacred darkness', 'Marine genesis'],
-      relatedConnections: ['ke-nun', 'bridge-darkness']
+      relatedConnections: ['ke-nun', 'br-darkness']
     },
     {
       num: 2,

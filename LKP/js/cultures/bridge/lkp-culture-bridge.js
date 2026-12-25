@@ -19,23 +19,101 @@
             {
               id:       'br-darkness',
               num:      'BR·01',
-              title:    'Kumulipo & Nun — Creation from Primordial Darkness',
-              readTime: '10 min',
+              title:    'Pō and Nun — Two Beginnings in the Dark',
+              readTime: '9 min',
               content: `
-<p class="lead">Both the Hawaiian Kumulipo and Kemetic cosmology begin in the same place: deep, dark, primordial waters. Not empty nothingness. Not a void. A fertile darkness full of potential. The Hawaiian word <strong>Lipo</strong> and the Kemetic concept <strong>Nun</strong> point to the same cosmic intuition: before light, before form, before distinction, there was a deep dark source from which everything emerged.</p>
+<p class="lead">This writing puts two openings next to each other and reads them slowly: the first lines of the Kumulipo, and the creator’s first words in the Egyptian “Book of knowing the evolutions of Ra.” Both begin before there is anything to stand on. They don’t begin the same way, and the differences are where most of the learning is.</p>
 
-<twocol left="Kumulipo — The Deep Darkness" right="Nun — The Primordial Waters">The Kumulipo begins: "O ke au i kahuli wela ka honua" — at the time when the earth became hot. Creation begins in Pō, the sacred darkness. The first beings are marine: coral polyps, sea creatures, the life of the ocean depths. The source is dark, wet, fertile, and generative.||Nun is the infinite dark primordial ocean that existed before creation. From Nun rose the first mound, the benben, and upon it the first god, Atum. Nun is not chaos as disorder — it is unformed potential, the cosmic womb from which order emerges.</twocol>
+<h4>The Kumulipo begins in heat and night</h4>
 
-<h4>The Shared Pattern</h4>
-<p>The pattern is striking: creation begins not with a command from above, but from below — from depth, darkness, water, and heat. Both traditions reject the idea that darkness is evil or empty. Darkness is the womb. Darkness is where life begins. The light emerges from the dark; it does not conquer it.</p>
+<scripture title="The Kumulipo, Wā 1, lines 1–12" cite="Hawaiian text and English translation in Martha Warren Beckwith, The Kumulipo: A Hawaiian Creation Chant (1951)">
+O ke au i kahuli wela ka honua
+O ke au i kahuli lole ka lani
+O ke au i kukaʻiaka ka la
+E hoʻomalamalama i ka malama
+O ke au o Makaliʻi ka po
+O ka walewale hoʻokumu honua ia
+O ke kumu o ka lipo, i lipo ai
+O ke kumu o ka Po, i po ai
+O ka lipolipo, o ka lipolipo
+O ka lipo o ka la, o ka lipo o ka po
+Po wale hoʻi
+Hanau ka po
+—
+At the time when the earth became hot
+At the time when the heavens turned about
+At the time when the sun was darkened
+To cause the moon to shine
+The time of the rise of the Pleiades
+The slime, this was the source of the earth
+The source of the darkness that made darkness
+The source of the night that made night
+The intense darkness, the deep darkness
+Darkness of the sun, darkness of the night
+Nothing but night
+The night gave birth
+</scripture>
 
-<callout type="bridge">Modern cosmology tells us the universe began in conditions of extreme heat and density, before light could travel freely — a dark, hot, undifferentiated state. The Kumulipo's "earth became hot" and Nun's primordial waters are not scientific statements in the modern sense, but they preserve a profound intuition: reality emerges from a dark, dense, generative beginning. Ancient cosmology and modern cosmology are asking the same question with different instruments.</callout>
+<p>Notice what is moving in those lines. The earth is hot. The heavens turn. The sun is darkened. There is already a moon and already Makaliʻi, the Pleiades. The darkness here isn’t the absence of everything. It is a time, <em>ke au</em>, a period in which things are turning and changing, and the dark is thick enough that the chant has to say it again and again: <em>lipo</em>, <em>lipolipo</em>, <em>pō</em>, <em>pō wale hoʻi</em>, nothing but night.</p>
 
-<reflect>
-Why might the insight that creation begins in generative darkness appear independently in cultures separated by thousands of miles and thousands of years?
-How does reframing darkness as full potential rather than empty absence change the way you relate to uncertainty, unknowing, or difficult beginnings?
-What does it mean for wisdom traditions and modern cosmology to be asking the same fundamental question with different instruments?
-</reflect>
+<p>Then line 6: <em>O ka walewale hoʻokumu honua ia</em>, the slime, this was the source of the earth. The very first named thing is wet, soft and living-feeling. And the word that keeps returning is <em>kumu</em>, source, root, foundation, teacher. <em>O ke kumu o ka lipo, i lipo ai</em>: the source of the darkness, through which darkness came. The chant’s own name is built from it, Kumu-lipo, the source in the deep dark.</p>
+
+<p>Line 12 is the turn: <em>Hānau ka pō</em>, the night gave birth. Nobody in the chant makes anything. The night gives birth, and the next lines name a pair born in it, <em>Kumulipo</em>, a male, and <em>Poʻele</em>, a female, and then the coral polyp, the first living thing in the long genealogy. Everything that follows comes by birth, one generation from another, all the way to the chiefly line the chant was composed for. The full first wā is in <a href="#km-kumulipo">the Kumulipo writings</a>.</p>
+
+<h4>Nun begins in water with no place to stand</h4>
+
+<p>The Egyptian text, from the Bremner-Rhind papyrus in the British Museum, copied around the end of the fourth century BCE, starts with a voice:</p>
+
+<scripture title="The Book of knowing the evolutions of Ra" cite="Bremner-Rhind papyrus (BM 10188), version A · translated by E. A. Wallis Budge, Legends of the Gods (1912)">
+I am he who came into being in the form of the god Khepera,
+and I am the creator of that which came into being …
+The sky (or heaven) had not come into being, the earth did not exist,
+and the children of the earth, and the creeping things,
+had not been made at that time.
+I myself raised them up from out of Nu, from a state of helpless inertness.
+I found no place whereon I could stand.
+</scripture>
+
+<p>Here the beginning is water. Nu, or Nun, is still, an <em>“inertness,”</em> with no sky, no earth and no creatures yet. And there is someone in it already. The creator speaks in the first person, and his name, Khepera, comes from the verb <em>kheper</em>, to come into being. His problem is a place to stand. In the second telling on the same papyrus, the first act is a word:</p>
+
+<scripture title="The Book of knowing the evolutions of Ra" cite="Bremner-Rhind papyrus (BM 10188), version B · translated by E. A. Wallis Budge, Legends of the Gods (1912)">
+I brought my own name into my mouth as a word of power,
+and I forthwith came into being under the form of things which are
+and under the form of Khepera …
+nothing whatsoever existed at that time in this earth,
+and it was I who made whatsoever was made.
+</scripture>
+
+<p>And the Book of the Dead, in the opening of chapter 17, has the god of Iunu say it in three short lines: <em>“I am Tem in rising. I am the Only One. I came into being in Nu.”</em> The full reading of these texts is in <a href="#ke-nun">Nun &amp; the Primordial Waters</a>.</p>
+
+<h4>Side by side</h4>
+
+<p>Put the two openings together and some things line up. Both start before the sky and the earth are set apart. Both start wet: the Kumulipo’s <em>walewale</em>, slime, and Egypt’s Nun, the water. Neither treats the dark as evil or empty. In both, what comes next is already held inside it.</p>
+
+<p>The differences are just as clear. Egypt’s beginning has a speaker. Someone stands up out of the water, says his own name, and makes everything else; Book of the Dead 17 calls him <em>“the Only One.”</em> The Kumulipo has no speaker inside the chant and nobody making anything. The night gives birth, a pair comes out of it, and then everything comes by birth from what came before. Nun is still water. The Kumulipo’s dark is hot and turning, with a sky that moves and stars in it. Egypt starts with one and makes many. The Kumulipo starts with a source and a pair, and goes on in pairs.</p>
+
+<p>Egypt also had a telling closer to the Kumulipo’s. At Khemenu the beginning was the Eight: Nu and Naunet, Heh and Hehet, Kek and Keket, and a fourth pair that changes between lists. Each pair is a male and a female form of one name: water, endlessness, darkness, the hidden. That is darkness that comes already paired, like Kumulipo and Poʻele. It is in <a href="#ke-creation-deep">Many Temples, One Beginning</a>, and it is a reminder that “the Egyptian view” was never just one telling.</p>
+
+<p>My own reading of <em>kumu</em> goes with what I’ve said elsewhere on this platform: before Pāʻao, our ancestors honored one source, and the many akua came later. The Kumulipo’s opening can be read that way, since the first thing it names over and over is <em>ke kumu</em>, the source, before any god is named at all. That is my reading, not the only one. Beckwith and others read the chant as a genealogy of the chiefly line, with akua inside that same genealogy, and the chant itself does not say how its source should be worshipped.</p>
+
+<h4>Life in the warm dark</h4>
+
+<p>Science has its own story of a beginning in the warm, wet dark, and it sits beside both of these, not over them. A leading idea about where life started puts it in the deep sea, at hydrothermal vents where hot, mineral-rich water rises through the seafloor far from sunlight (<src ref="martin-2008">Martin, Baross, Kelley &amp; Russell 2008</src>). When researchers reconstructed the genes that all living things share, the last universal common ancestor they found looked like a single-celled life form that lived without oxygen, fed on hydrogen and carbon dioxide, and liked heat, the kind of life that fits those vents (<src ref="weiss-2016">Weiss et al. 2016</src>).</p>
+
+<p>That idea is leading but not settled. Other researchers argue for shallow pools on land, or other places, and the question is still open. It also isn’t the Kumulipo. The chant’s slime isn’t a hydrothermal vent, and its coral polyp isn’t the first cell. But the order is worth noticing. The Kumulipo starts life in heat, in the dark and in the sea, and begins its genealogy with the small creatures of the reef before anything on land. People who watched the ocean closely put the beginning where many biologists now look for it.</p>
+
+<p>Egypt’s still water and Hawaiʻi’s hot dark night are two ways of saying that the beginning was full. The Kumulipo answers with birth and genealogy, and the Egyptian text with a voice that names itself. Read side by side, each makes the other easier to hear.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The Kumulipo lines 1–12, in Hawaiian and English, are from <src ref="beckwith-1951">Beckwith (1951)</src>, as they appear in the line-numbered chant on this platform; the pair Kumulipo and Poʻele are lines 13–14 and the coral polyp line 15. The Bremner-Rhind texts are from <src ref="budge-1912-legends">Budge, Legends of the Gods (1912)</src>. Book of the Dead 17 is from <src ref="budge-1920-bod">Budge, The Book of the Dead (1920)</src>. The Eight are from Budge’s footnote to the Hymn to Osiris in the same 1912 volume.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing opened with a passage labeled “Pyramid Texts, Utterance 217 — O Nun, you who were before the gods came into being …” That wording does not match Utterance 217, which is a spell for the king’s coming to Ra-Atum, and no source for it has been found; it has been removed. Its Hawaiian chant block gave lines that are not the Kumulipo’s opening in that order, and its English, labeled as Liliʻuokalani’s 1897 translation, was Beckwith’s 1951 wording. Liliʻuokalani’s own translation (<src ref="liliuokalani-1897">Liliʻuokalani 1897</src>) has not been read for this platform. The old version also said the two traditions arrived at “the same profound understanding” and that this might show “something real about how the universe works”; that has been taken out. Similar images in two traditions are not evidence that either is correct.</p>
+    <p><strong>The user’s reading.</strong> The reading of <em>kumu</em> as one source honored before Pāʻao is given as the author’s own view, beside the readings of Beckwith and others, and is not presented as settled.</p>
+    <p><strong>The science, by how settled it is.</strong> Leading but debated: life beginning at deep-sea hydrothermal vents (<src ref="martin-2008">Martin et al. 2008</src>) and the reconstruction of the last universal common ancestor as a heat-loving organism that lived without oxygen (<src ref="weiss-2016">Weiss et al. 2016</src>). Other origin settings, such as land-based pools, are still argued for. Both papers are cited from their published records; their full texts have not been read for this platform.</p>
+    <p><strong>How the comparison is meant.</strong> Nothing here says Hawaiian and Egyptian thinkers were in contact, or that one tradition explains the other.</p>
+  </div>
+</details>
 `
             },
             {

@@ -229,50 +229,23 @@ The kalo is therefore the older sibling of all Hawaiians.
     ══════════════════════════════════════════════════════════════════ */
 
     'br-darkness': {
-      contentPrefix: `
-<scripture title="Nun — Kemetic Primordial Waters" cite="Pyramid Texts, Utterance 217 — ca. 2400 BCE">
-O Nun, you who were before the gods came into being,
-before the sky was separated from the earth,
-before the dry from the wet —
-you who hold all within your limitless body:
-from you came the first arising.
-</scripture>
-
-<chant lang="ʻŌlelo Hawaiʻi" title="Pō — Hawaiian Primordial Darkness (Kumulipo, Wā 1)">
-O ke au i kahuli wela ka honua
-O ke au i kahuli lole ka lani
-O ka lipolipo, o ka lipolipo
-O ka lipolipo o ka lā
-O ka lipolipo o ka pō
-</chant>
-
-<primary-source cite="Queen Lili'uokalani, 1897">
-At the time when the earth became hot
-At the time when the heavens turned about
-The slime, this was the source of the earth
-The source of the darkness that made darkness
-The source of the night that made night
-</primary-source>
-
-<callout type="bridge">Separated by thousands of miles of ocean, Kemetic and Kānaka Maoli thinkers arrived at the same profound understanding: creation does not begin with light. It begins in the formless deep — Nun, Pō — where all possibility waits to emerge.</callout>
-`,
       kidVersion: {
-        story: `Two civilizations, thousands of miles apart, asked the same question: where did everything come from?\n\nIn ancient Egypt, they said: before anything existed, there was Nun — a vast, still, dark ocean that held all possibility.\n\nIn ancient Hawaiʻi, they said: before anything existed, there was Pō — the primordial darkness, like the deepest part of the ocean at night.\n\nNeither tradition said creation started from nothing. Both said it started from a fullness — a darkness so complete it contained everything that would ever exist.\n\nThis is the Bridge lesson: sometimes people across the world, without ever meeting, discover the same deep truths.`,
+        story: `Long ago, Hawaiians chanted how the world began. It began in the night. The earth was hot, the sky was turning, and it was very, very dark. The first thing named was slime, soft and wet. Then the night gave birth, and the first living thing born was the tiny coral polyp in the sea.\n\nIn ancient Egypt, people told it another way. Before anything existed there was Nun, a great still water. A god came into being inside it, said his own name out loud, and stood up to make the world.\n\nThe two stories are different. In Hawaiʻi the night gives birth, and everything comes from parents, one after another. In Egypt a god speaks and makes things. But both say the beginning was dark and wet, and that it was full, not empty.\n\nScientists today also wonder whether life began in the dark, warm deep sea. They are still figuring it out. Their story does not prove the old ones, and the old ones do not prove theirs. They are different ways of asking the same big question.`,
         bigIdeas: [
-          'Nun (Kemet) and Pō (Kānaka Maoli) are the same profound idea: creation begins in a formless darkness full of potential.',
-          'These traditions developed independently — no contact between ancient Egypt and ancient Hawaiʻi. Yet they arrived at similar understandings.',
-          'When separate cultures arrive at the same wisdom, it might mean that wisdom is pointing toward something real about how the universe works.'
+          'The Kumulipo begins in a hot, dark night that gives birth.',
+          'Egypt’s Nun is a still, dark water where a god comes into being and speaks.',
+          'Two stories can share an image, like darkness and water, and still be different in important ways.'
         ],
         vocabulary: [
-          { term: 'Nun', meaning: 'Kemetic primordial ocean — limitless, dark, still, containing all potential before creation.' },
-          { term: 'Pō',  meaning: 'Hawaiian primordial darkness — the "deep dark" from which all life emerges in the Kumulipo.' },
-          { term: 'Bridge Lesson', meaning: 'A lesson that finds the connections between Hawaiian and Kemetic knowledge — not to say they are the same, but to find where they speak to each other.' }
+          { term: 'Pō', meaning: 'Night, darkness. In the Kumulipo the night gives birth to the first living things.' },
+          { term: 'Kumu', meaning: 'Source, root, foundation, teacher. The Kumulipo is named for the source in the deep dark.' },
+          { term: 'Nun', meaning: 'The still, dark water that came before everything in Egyptian tellings.' }
         ],
-        activity: `Draw two circles side by side. Label one "Nun" and one "Pō." Inside each, write what that tradition says about primordial darkness. Then in the space BETWEEN the circles (where they overlap), write what both traditions agree on. Outside both circles, write what makes each one unique.`,
+        activity: `Draw two pictures side by side. In one, draw the Kumulipo’s beginning: a hot, dark night and a tiny coral polyp being born. In the other, draw Egypt’s beginning: still dark water with a god standing up out of it. Under each, write one thing that is the same and one thing that is different.`,
         reflection: [
-          'Why do you think two cultures so far apart came up with similar ideas about where everything came from?',
-          'Darkness is usually thought of as scary or negative. These traditions say it is the SOURCE. How does that change how you think about darkness?',
-          'What other ideas might humans across the world have discovered independently? What does that say about us as a species?'
+          'In the Kumulipo, the night gives birth. In Egypt, a god speaks. What is different about those two ways of beginning?',
+          'Why do you think both stories begin in the dark?',
+          'Can two stories be alike and still be different? What is an example from your own life?'
         ]
       }
     }

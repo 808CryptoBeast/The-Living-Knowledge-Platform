@@ -332,7 +332,7 @@
       sceneType: 'creation',
       concepts: ['Pō', 'Ao', 'Koʻa', 'Moʻokūʻauhau', 'Kumulipo Wā 1–16', 'Sacred darkness', 'Emergence', 'Kinship ecology', 'Stewardship'],
       sources: SOURCE_SETS.kanakaCore,
-      related: ['km-wakea', 'ke-nun', 'bridge-darkness', 'bridge-genealogy-ecology', 'br-cosmology-evolution', 'vd-nasadiya', 'dt-songlines-intro'],
+      related: ['km-wakea', 'ke-nun', 'br-darkness', 'bridge-genealogy-ecology', 'br-cosmology-evolution', 'vd-nasadiya', 'dt-songlines-intro'],
       connections: [
         {
           cultureId: 'kemet',
@@ -342,7 +342,7 @@
         },
         {
           cultureId: 'bridge',
-          lessonId: 'bridge-darkness',
+          lessonId: 'br-darkness',
           axis: 'Bridge',
           note: 'Use the bridge lens to compare pattern without collapsing difference.'
         },
@@ -730,7 +730,7 @@ Map your own neighborhood as if it were an ahupuaʻa. Identify high ground, wate
       sceneType: 'primordial',
       concepts: ['Nun', 'Ogdoad', 'Atum', 'Ennead', 'Ptah', 'Maʻat', 'Primordial waters', 'Creation through speech'],
       sources: SOURCE_SETS.kemetCore,
-      related: ['km-kumulipo', 'ke-nun', 'ke-ennead', 'ke-ptah', 'bridge-darkness', 'bridge-word-creation'],
+      related: ['km-kumulipo', 'ke-nun', 'ke-ennead', 'ke-ptah', 'br-darkness', 'bridge-word-creation'],
       connections: [
         {
           cultureId: 'kanaka',
@@ -740,7 +740,7 @@ Map your own neighborhood as if it were an ahupuaʻa. Identify high ground, wate
         },
         {
           cultureId: 'bridge',
-          lessonId: 'bridge-darkness',
+          lessonId: 'br-darkness',
           axis: 'Bridge',
           note: 'Use bridge language carefully: similarity should sharpen respect for difference.'
         },
@@ -789,7 +789,7 @@ The Kumulipo unfolds creation through Hawaiian genealogical chant, Pō, birth se
       sceneType: 'primordial',
       concepts: ['Nun', 'Primordial waters', 'Emergence', 'Atum', 'Creation before form'],
       sources: SOURCE_SETS.kemetCore,
-      related: ['km-kumulipo', 'bridge-darkness', 'ke-ennead'],
+      related: ['km-kumulipo', 'br-darkness', 'ke-ennead'],
       connections: [
         {
           cultureId: 'kanaka',
@@ -799,7 +799,7 @@ The Kumulipo unfolds creation through Hawaiian genealogical chant, Pō, birth se
         },
         {
           cultureId: 'bridge',
-          lessonId: 'bridge-darkness',
+          lessonId: 'br-darkness',
           axis: 'Bridge',
           note: 'Follow synthesis threads while preserving each source context.'
         },
@@ -985,67 +985,27 @@ The Kumulipo unfolds creation through Hawaiian genealogical chant, Pō, birth se
       }
     },
 
-    'bridge-darkness': {
+    'br-darkness': {
       mana: 14,
       xp: 38,
       sceneType: 'primordial',
-      concepts: ['Pō', 'Nun', 'Primordial water', 'Darkness', 'Potential', 'Creation'],
+      concepts: ['Pō', 'Kumu', 'Nun', 'Walewale', 'Khepera', 'The Eight of Khemenu', 'Hydrothermal vents'],
       sources: SOURCE_SETS.bridge,
-      related: ['km-kumulipo', 'ke-nun', 'bridge-pairs'],
+      related: ['km-kumulipo', 'ke-nun', 'ke-creation-deep'],
       connections: [
         {
           cultureId: 'kanaka',
           lessonId: 'km-kumulipo',
           axis: 'Source',
-          note: 'Return to Hawaiian source chant context.'
+          note: 'The Kumulipo’s first wā, read in full.'
         },
         {
           cultureId: 'kemet',
           lessonId: 'ke-nun',
           axis: 'Source',
-          note: 'Return to Kemetic scripture context.'
-        },
-        {
-          cultureId: 'vedic',
-          axis: 'Future Thread',
-          note: 'Future expansion: compare primordial waters and speech-creation motifs.'
+          note: 'Nun and the Bremner-Rhind papyrus, read in full.'
         }
-      ],
-      kidVersion: {
-        summary: 'Both Hawaiian and Kemetic traditions describe beginnings through deep darkness or deep water. These are not empty places; they are full of possibility.',
-        bigIdeas: [
-          'Darkness can mean potential.',
-          'Water can mean source and beginning.',
-          'Cultures can share patterns while staying unique.'
-        ],
-        vocabulary: [
-          { term: 'Pō', meaning: 'Deep generative darkness in Hawaiian thought.' },
-          { term: 'Nun', meaning: 'Primordial waters in Kemetic thought.' }
-        ],
-        activity: 'Use two colors, deep blue and black, to draw a beginning place full of hidden life.',
-        reflection: [
-          'Why do beginnings sometimes look quiet or hidden?',
-          'How can two cultures share a pattern but not be the same?'
-        ]
-      },
-      additions: `
-<h4>Bridge Expansion: Kumulipo, Evolution, and Contemporary Cosmology</h4>
-<p>The bridge work here is comparative and careful: we are not claiming that Hawaiian or Kemetic traditions were secretly doing modern physics. We are recognizing that different knowledge systems asked similar origin questions and preserved sophisticated pattern-language about emergence, relation, and order.</p>
-
-<twocol left="Kumulipo Sequence" right="Scientific Dialogue Points">Wā 1–8 move through oceanic beginnings, relational pairings, and increasing life complexity before the transition to human genealogical lines in Wā 9–16. The chant encodes staged unfolding, interdependence, and continuity between humans and earlier life forms.||Potential dialogue points include: evolutionary staging (simple to complex life forms), deep-time emergence, and the insight that humans are continuous with earlier life rather than separate from it.</twocol>
-
-<twocol left="Pō / Nun Intuition" right="Big Bang-Era Conversation">Both traditions preserve a deep-source beginning: dark, fertile, undifferentiated potential.||Modern cosmology describes an early hot dense state, expansion, and later structure formation. The resonance is in shared inquiry about origins under extreme conditions, not in literal equation of terms.</twocol>
-
-<compare left="Quantum/String Metaphor (Use Carefully)" right="What We Must Not Do">
-You can use metaphorical parallels: hidden structure, relation before visible form, pattern-like emergence, and reality described through unseen dynamics. || Do not claim the Kumulipo predicts quantum field equations or string models. Do not flatten chant traditions into modern theory vocabulary. Keep comparison dialogical, not extractive.
-</compare>
-
-<callout type="bridge"><strong>Bridge protocol:</strong> Similarity is a conversation starter, not a proof of sameness. The goal is mutual illumination with cultural specificity intact. Keep Hawaiian terms in Hawaiian context, Kemetic terms in Kemetic context, and scientific terms in scientific method context.</callout>
-
-<activity>
-Use three columns: (1) Kumulipo / Nun source language, (2) scientific concept family (evolution, Big Bang cosmology, quantum, string), (3) boundary statement. Fill each row with one resonance and one non-equivalence sentence.
-</activity>
-`
+      ]
     },
 
     'bridge-pairs': {
@@ -1054,7 +1014,7 @@ Use three columns: (1) Kumulipo / Nun source language, (2) scientific concept fa
       sceneType: 'bridge',
       concepts: ['Complementarity', 'Paired forces', 'Male/female pairing', 'Sky/earth', 'Order/emergence'],
       sources: SOURCE_SETS.bridge,
-      related: ['km-wakea', 'ke-ennead', 'bridge-darkness'],
+      related: ['km-wakea', 'ke-ennead', 'br-darkness'],
       kidVersion: {
         summary: 'Many creation stories use pairs: sky and earth, dark and light, water and land, order and movement. Pairs help explain balance.',
         bigIdeas: [
@@ -1117,7 +1077,7 @@ When teaching this comparison, emphasize that resonance does not prove sameness.
       sceneType: 'cosmology',
       concepts: ['Kumulipo', 'Evolution', 'Big Bang', 'Emergence', 'Scale', 'Genealogy', 'Time', 'Complexity'],
       sources: SOURCE_SETS.bridge,
-      related: ['km-kumulipo', 'ke-nun', 'bridge-darkness'],
+      related: ['km-kumulipo', 'ke-nun', 'br-darkness'],
       kidVersion: {
         summary: 'The Kumulipo traces how life unfolds step by step: coral, sea creatures, plants, land animals, people. Science shows that life evolves the same way. The universe unfolds the same way too — from simple energy to complex galaxies to life. All these stories use the same pattern: simple things combine to make complicated things.',
         bigIdeas: [
@@ -1599,7 +1559,7 @@ What responsibility do we have when learning initiated or debated knowledge thro
       sceneType: 'philosophy',
       concepts: ['Dao', 'Naming', 'Wu wei', 'Return', 'Pattern', 'Non-forcing'],
       sources: SOURCE_SETS.chineseCore,
-      related: ['vd-nasadiya', 'yo-ifa', 'bridge-darkness']
+      related: ['vd-nasadiya', 'yo-ifa', 'br-darkness']
     },
 
     'zh-yinyang': {
@@ -1808,7 +1768,7 @@ Create a digital protocol card for this platform. Include: respect, source, perm
     sceneType: 'primordial',
     concepts: ['Duat', 'Ra', 'Night journey', 'Twelve hours', 'Aaru', 'Transformation'],
     sources: SOURCE_SETS.kemetCore,
-    related: ['ke-maat', 'ke-nun', 'bridge-darkness'],
+    related: ['ke-maat', 'ke-nun', 'br-darkness'],
     kidVersion: {
       summary: 'The Duat is a mysterious night world where the sun travels, the soul is tested, and renewal becomes possible. It teaches that darkness can be a place of transformation.',
       bigIdeas: [

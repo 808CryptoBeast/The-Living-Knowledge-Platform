@@ -311,7 +311,7 @@
     'br-darkness': {
       url: 'assets/images/bridge/bridge-darkness.png',
       pos: 'center center',
-      credit: 'Kumulipo & Nun — Creation from Primordial Darkness'
+      credit: 'Pō and Nun — Two Beginnings in the Dark'
     },
     'br-aloha-maat': {
       url: 'assets/images/bridge/bridge-aloha-maat.png',

@@ -881,10 +881,10 @@ function skyPos(azDeg, altDeg, r = 68) {
 let GALAXY_DEFS = [];
 
 const BRIDGE_CONCEPTS = [
-  { id: "br-creation",  label: "Creation from P\u014d",  lessonId: "bridge-darkness",   color: 0x8899ff, hex: "#8899ff", az: 350, alt: 72, r: 62, major: true  },
+  { id: "br-creation",  label: "Creation from P\u014d",  lessonId: "br-darkness",   color: 0x8899ff, hex: "#8899ff", az: 350, alt: 72, r: 62, major: true  },
   { id: "br-pairs",     label: "Paired Forces",           lessonId: "bridge-pairs",       color: 0x7b88ff, hex: "#7b88ff", az: 340, alt: 58, r: 64, major: false },
   { id: "br-alohamaat", label: "Aloha \u2194 Ma\u02beat", lessonId: "bridge-aloha-maat", color: 0xaa99ff, hex: "#aa99ff", az: 8,   alt: 64, r: 63, major: true  },
-  { id: "br-star",      label: "Star Knowledge",          lessonId: "bridge-darkness",    color: 0x7b88ff, hex: "#7b88ff", az: 355, alt: 48, r: 65, major: false }
+  { id: "br-star",      label: "Star Knowledge",          lessonId: "br-darkness",    color: 0x7b88ff, hex: "#7b88ff", az: 355, alt: 48, r: 65, major: false }
 ];
 
 let CONNECTIONS = [
