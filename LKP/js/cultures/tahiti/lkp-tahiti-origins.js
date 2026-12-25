@@ -142,7 +142,7 @@ One cannot enumerate the shells of all the things that this world produces.
 `
     },
     {
-      id: 'th-papa-tupuna', num: 'TH·02', readTime: '18 min',
+      id: 'th-papa-tupuna', num: 'TH·02', readTime: '11 min',
       title: 'Papa Tupuna — Genealogy, Marae and the House of Marô-te-tini',
       sources: [T.HENRY, { ref: 'mitchell-1988', label: 'R. L. Mitchell, “Historian Completes Paper on Kahuna Nui Paʻao,” Ka Wai Ola O OHA (Jan. 1988), p. 14', url: 'https://kawaiola.news/wp-content/uploads/2017/10/KA_WAI_OLA_198801.pdf#page=15', sourceType: 'research', sourceConfidence: 'passage verified' }],
       connections: [
@@ -157,23 +157,123 @@ One cannot enumerate the shells of all the things that this world produces.
         reflection: ['Why would a chief need to know their ancestors?', 'What should we do when two families remember a story differently?']
       },
       content: `
-<p class="lead">In the Society Islands, genealogy decided rank, gave rights to land and to a marae, and tied a family to its gods. Henry prints a genealogy titled <strong>“The Ancient Family of Marô-te-tini of Porapora”</strong>, credited to Mrs. Charlotte Platt. It is one of the most important documents for anyone studying links between Porapora, Huahine, Raʻiatea and Hawaiʻi.</p>
+<p class="lead">In the Society Islands a genealogy, <em>papa tupuna</em>, was never only a family list. It was how a chief proved rank, how a family proved its land, how a marae kept its titles and how the people counted time. Henry’s <em>Ancient Tahiti</em> shows all of that, and it also prints one long family line from Porapora that matters a great deal to us in Hawaiʻi. This writing reads how genealogy worked first, and then that line.</p>
 
-<h4>What the Genealogy Records</h4>
-<p>The line begins with <strong>Te-fatu</strong>, who is said to have come “from Rotuma to Porapora”, and his son <strong>Marô-te-tini</strong>, whose marae was <em>Fare-rua</em>. In the thirteenth generation Henry lists two brothers, the sons of Te-iho-tu-mata-nevaneva and Te-puʻe-tua: <strong>Te-iho-tu-mata-aroaro</strong> and <strong>Paao</strong>. Their father’s sister <strong>Rere-ao</strong> married three chiefs: Tetua-na-hia of Maupiti, <strong>Hua-tere</strong> of Huahine, and Hua-tere’s brother <strong>Piri-raʻau</strong>.</p>
+<h4>Taught by chanting</h4>
+
+<p>Henry describes the schools where priests and teachers were trained, the <em>fare-haʻapiiraʻa</em>, houses of learning:</p>
+
+<scripture title="The houses of learning" cite="Teuira Henry, Ancient Tahiti (1928), p. 154">
+Teaching was principally by chanting.
+The main subjects in the teachers’ schools were:
+history, heraldry, geography, navigation, astronomy, astrology,
+mythology, time, numbers, seasons,
+genealogies (by which they counted the generations,
+which marked their chronology),
+and studying enigmas and similes, called parau-piri
+— a favorite pastime.
+</scripture>
+
+<p>Genealogy sits in that list next to navigation and astronomy, as one of the sciences a learned person had to master. And it was the calendar of the past. Henry says elsewhere that since there was no written record of years, <em>“being good genealogists, they reckoned long periods by the uʻi or generation. The names of their kings and queens vaguely marked the succession of those uʻi.”</em> A generation was the unit of history. That is the same way the Kumulipo and our own moʻokūʻauhau measure time: not in years but in who came after whom.</p>
+
+<h4>The marae holds the names</h4>
+
+<p>Genealogy was tied to stone. Every level of marae, from the great national temples down, held titles and names. At the local marae, <em>“were attached the titles and genealogies of the chieftain families or the nobility of the land.”</em> And at the smallest, the family marae, the link between a name and a piece of land was absolute:</p>
+
+<scripture title="The family, or ancestral marae" cite="Teuira Henry, Ancient Tahiti (1928), pp. 140–141">
+The family or ancestral temple, called marae tupuna,
+the god of which was always a family secret,
+was erected upon every portion of land that a person owned.
+To the marae were attached the hereditary names of the family,
+without which they could give no proof of their ownership of the land …
+They have transmitted to memory and to writing, in these later times,
+their genealogies on both parents’ sides,
+which they carefully conceal from others
+who might wish to dispute their rights to lands.
+</scripture>
+
+<p>So a genealogy was a land title, and a family kept it the way you would keep a deed: close, and not shown to people who might use it against you. Henry adds that moving a boundary stone or building a marae on a neighbor’s border to claim land was called <em>ai-fenua</em>, “eating land,” and was rarely tried <em>“because of the odium it would produce.”</em></p>
+
+<p>That is worth keeping in mind for this whole platform. A published genealogy is still somebody’s family. Henry printed these lines because families gave them to her grandfather or to her. Reading them carefully and respectfully is different from taking them as material.</p>
+
+<h4>A stone from Rotuma</h4>
+
+<p>Genealogy and marae come together in one of the stories Henry tells about Porapora, the island the old chants call Vavau. A prince named Te-fatu came from Rotuma, far to the west, bringing a stone from his own marae:</p>
+
+<scripture title="Te-fatu and the marae Fare-rua" cite="Teuira Henry, Ancient Tahiti (1928), pp. 122–123">
+There came to Porapora (Vavau) from Rotuma … a prince named Te-fatu (The-lord) …
+He was allowed to land with his marae stone
+and was received into the royal house of Porapora,
+where he married a princess named Te-ʻura (Redness),
+in consequence of which a new royal marae was erected.
+As the stone brought from Rotuma was used as the chief corner stone,
+the royal marae of Rotuma and Porapora were blended,
+and the new marae was named Fare-rua (Double-house).
+</scripture>
+
+<p>A marriage between two royal lines made a new marae, and the marae was literally built from both islands. Then comes what Henry calls <em>“an ancient historic record known in the entire group, in the words of the old scholars.”</em> Te-fatu and his son Marô-te-tini sail from island to island giving gifts: to Tahaʻa lightning and saplings and athletes, to Raʻiatea sea urchins and fish, to Huahine hibiscus to shade and blossom, and to Porapora sea snails and sea cucumbers and mussels <em>“to cut off the end of the house of Havaiʻi,”</em> which Henry explains as becoming independent of Raʻiatea. Each island gets its gifts, and each island gets its own pastime: sleep for Raʻiatea, argument for Huahine, paddling for Porapora. It is a genealogy turned into a map of relationships between islands.</p>
+
+<h4>The ancient family of Marô-te-tini</h4>
+
+<p>Henry prints that family’s line in full, under the title <em>“The Ancient Family of Marô-te-tini of Porapora,”</em> with a note that it came <em>“from Mrs. Charlotte Platt”</em> and that <em>“Fare-rua (Two-houses) was the marae of Maro-te-tini at Porapora.”</em> It opens with the same marriage:</p>
+
+<scripture title="The Ancient Family of Marô-te-tini of Porapora" cite="from Mrs. Charlotte Platt · Teuira Henry, Ancient Tahiti (1928), pp. 262–263">
+Te-fatu (The-lord) of the ocean, who came from Rotuma to Porapora,
+married Te-ʻura (The-redness), of the royal family of that island,
+and begat two sons:
+Marô-te-tini (Persistent-thousands),
+Marô-tau-a-roa (Persistence-of-long-duration).
+Marô-te-tini’s wife is not mentioned, but they had eight sons:
+Puni (Hide), Te-ʻiva (The-darkness), Horoi (Wash), Ma-te-hā (With-the-four),
+Pā (Fortification), Taha-rae (Side-of-forehead),
+Tahi-rua (Place-of-pits), Ohure-haʻapā (Ward-off-seat).
+</scripture>
+
+<p>Henry translates every name, and the names are worth reading slowly. Among Marô-te-tini’s sons are Hide, Wash and Fortification. One son of the line carries a marae in his name, <em>Pua-raʻi-te-raʻa-o-Mataʻi-reʻa</em>, Sky-flower-the-sacredness-of-Mataʻi-reʻa, of Huahine. A later chief is <em>Teriʻi-taumi-hau</em>, Sovereign-giving-weight-to-government. Henry also notes a pair of children who were <em>“proclaimed kings on the day of their birth.”</em> The line moves between Porapora, Raʻiatea, Tahaʻa, Huahine, Moʻorea and Maupiti through marriage, the way the Te-fatu story says it would.</p>
+
+<p>Then, on page 264, comes the generation that has drawn so much attention from Hawaiʻi. Teriʻi-taumi-hau married Te-roro-ai-na of Raʻiatea, and their children were a son, Te-iho-tu-mata-nevaneva, and a daughter, Rere-ao. The son’s children were <em>Te-iho-tu-mata-aroaro</em> and <em>Paao</em>. Their aunt Rere-ao married three chiefs in turn: Tetua-na-hia of Maupiti, <em>Hua-tere</em> of Huahine, and Hua-tere’s brother <em>Piri-raʻau</em>.</p>
 
 <div data-lkp-widget="genealogy" data-focus="th-paao" data-layers="henry-1928"></div>
 
-<h4>Genealogy Is Not Only Biology</h4>
-<p>Henry’s list counts generations. When Rudolph Mitchell reused the same family in 1988, he numbered it as a line of <em>rulers</em>: Rere-ao is his #15, following her brother as ruler. The two numberings measure different things, and confusing them would create false parent–child links. This is why the platform stores parentage, marriage and succession as separate kinds of relationship.</p>
+<p>A Paao from Porapora with an elder brother, and a Piri of Huahine connected to him through his aunt. In 1988 the Hawaiian historian Rudolph Leikaimana Mitchell proposed that these are our Pāʻao, the kahuna who came from Kahiki, and Pili, the chief he brought to Hawaiʻi. That comparison, what supports it and what is still open, is set out in full in <a href="#pol-paao-pili">Hawaiʻi Before Pāʻao</a>. Here it is enough to see where it comes from: one family’s genealogy, given to Henry by Charlotte Platt and printed in 1928.</p>
 
-<callout type="gold">Protocol: genealogies belong to families. A published genealogy is still part of a living descent group’s heritage. Being able to read it is not permission to reproduce it, re-attribute it, or turn it into tokens.</callout>
+<p>One caution belongs with it. Henry’s list counts generations of parents and children. Mitchell, reusing the same family, numbered it as a line of rulers, so that Rere-ao is his number 15, ruling after her brother. Both numberings are careful, and they measure different things. Mix them up and you create parent-and-child links that the genealogy never claims. That is why this platform stores parentage, marriage and succession as separate kinds of relationship.</p>
 
-<reflect>
-How does a genealogy make political claims as well as family ones?
-Why might two careful historians number the same family differently?
-What responsibilities come with studying someone else’s ancestors?
-</reflect>`
+<h4>Lines that run into each other</h4>
+
+<p>David Malo describes Hawaiian genealogy in almost the same terms as Henry, and then reaches across to Tahiti himself:</p>
+
+<scripture title="David Malo, Moolelo Hawaii, chapter I, § 10–11" cite="translated by Nathaniel B. Emerson as Hawaiian Antiquities (1903), p. 20">
+The genealogies have many separate lines,
+each one different from the other, but running into each other.
+Some of the genealogies begin with Kumu-lipo as the initial point;
+others with Pali-ku; others with Lolo; still others with Pu-anue;
+and others with Ka-po-hihi …
+There are, however, three genealogies that are greatly thought of
+as indicating the Hawaiian people as well as their kings.
+These are Kumu-lipo, Pali-ku, and Lolo.
+And it would seem as if the Tahitians and Nuuhivans had perhaps the same origin,
+for their genealogies agree with these.
+</scripture>
+
+<p>Malo also says, just before, that genealogies disagreed because <em>“the advocate of each genealogy claim[ed] his own version to be the correct one.”</em> He wasn’t troubled that there were many lines. Lines that run into each other are how a genealogy of islands looks. Henry’s Porapora family running through six islands, Te-fatu coming from Rotuma, Malo seeing Tahitian lines that agree with the Kumulipo: these are the same web seen from different shores.</p>
+
+<h4>What the radiocarbon dates say</h4>
+
+<p>Archaeology tells its own story about the order of those shores. In 2011 Wilmshurst and colleagues looked again at 1,434 radiocarbon dates from East Polynesia and kept only the most reliable ones. They found that the Society Islands were settled first in East Polynesia, around AD 1025 to 1120, and that after a pause of somewhere between 70 and 265 years people spread <em>“in one major pulse to all remaining islands,”</em> including Hawaiʻi, Aotearoa and Rapa Nui, around AD 1190 to 1290 (<src ref="wilmshurst-2011">Wilmshurst et al. 2011</src>). That short chronology is the leading view now, though some researchers argue for earlier dates in particular places.</p>
+
+<p>If it holds, the Society Islands were the first home in the east and the place the voyages went out from, which fits what the chants say about Havaiʻi and the house of Havaiʻi. It also means the distance in time between those first settlers and the families Henry recorded is a few dozen generations, the kind of span a long genealogy can actually hold. That doesn’t prove any particular name in a genealogy. Genealogies were also political, and Malo says plainly that people adjusted them. But it means the two kinds of record are measuring the same span of time, one by carbon and one by <em>uʻi</em>.</p>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> From <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>: the houses of learning p. 154, generations as chronology p. 327, the local and family marae pp. 139–141, Te-fatu and Fare-rua and the historic record of gifts pp. 122–123, and the Ancient Family of Marô-te-tini pp. 262–264. Malo is quoted from <src ref="malo-emerson-1903">Malo, trans. Emerson (1903)</src>, chapter I §§ 8–11. Mitchell’s numbering is from <src ref="mitchell-1988">Mitchell (1988)</src>.</p>
+    <p><strong>Reading with care.</strong> The Platt genealogy is one family’s record as given to Henry. Henry does not say when it was recorded or who first held it. The English meanings of names are Henry’s translations. Some of the islands’ old names (Vavau for Porapora, Havaiʻi for Raʻiatea, ʻUporu for Tahaʻa) are Henry’s; the Hawaiian comparisons are discussed in <a href="#pol-paao-pili">Hawaiʻi Before Pāʻao</a>.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing was accurate in what it said but short, and its stated reading time was too long. It has been expanded from Henry’s own chapters on marae and learning.</p>
+    <p><strong>The science, by how settled it is.</strong> Leading view: the short chronology for East Polynesian settlement (<src ref="wilmshurst-2011">Wilmshurst et al. 2011</src>), quoted from its published abstract; the full text has not been read for this platform. The comparison between radiocarbon dates and genealogical generations is a way of thinking about the two records, not a dating of any person named here.</p>
+  </div>
+</details>
+`
     }
   );
 })();
