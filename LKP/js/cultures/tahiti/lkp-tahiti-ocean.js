@@ -236,7 +236,7 @@ Why should we compare meanings carefully, even when the words look the same?
     <p><strong>The texts quoted.</strong> From <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>: Orsmond’s Preface I (1848) and W. D. Alexander’s Preface II in the front matter; Havaiʻi and its cognates p. 115; tahutahu and kahuna p. 203 n. 2; numbers pp. 323–324 (from Pōmare II, 1818; the italics that marked obsolete numerals did not survive in the text used here, so the list is not read for which word is older); nights and days p. 327; the old and modern words in Hina’s song p. 460 nn. 14–21. Alexander’s grammar is quoted from <src ref="alexander-1864-grammar">Alexander 1864</src>, §§ 2, 4 and 33.</p>
     <p><strong>Reading with care.</strong> Orsmond’s and Henry’s words for the old religion (“heathenish deformity”) are their own. Alexander’s remark that the chants resemble Hawaiian is an observation by a scholar who knew both languages, not a measured study. <em>Hapa</em> as a word for people of mixed descent is common knowledge in Hawaiʻi but is not cited to a source here.</p>
     <p><strong>The science, by how settled it is.</strong> Well supported: Austronesian languages, Polynesian among them, trace back to Taiwan, and the tree shows pulses and pauses (<src ref="gray-2009">Gray, Drummond &amp; Greenhill 2009</src>). Still argued: whether Eastern Polynesian languages split as a tree or formed through contact after one rapid dispersal (<src ref="walworth-2014">Walworth 2014</src>). Both are quoted from their published abstracts; their full texts have not been read for this platform.</p>
-    <p><strong>Not yet sourced here.</strong> The custom of replacing words that appeared in a high chief’s name. The history of the Fare Vānaʻa (Académie tahitienne) and of Tahitian in schools. Davies’s 1851 Tahitian dictionary.</p>
+    <p><strong>Not yet sourced here.</strong> How widely the custom of replacing words in a high chief’s name was practiced. One case, <em>ʻuru</em> giving way to <em>upoʻo</em> for the head, is told in Henry p. 425 and quoted in <a href="#th-fenua">Fenua</a>. The history of the Fare Vānaʻa (Académie tahitienne) and of Tahitian in schools. Davies’s 1851 Tahitian dictionary.</p>
     <p><strong>Corrections.</strong> The earlier version was accurate but short, and it overstated its reading time. Its founding date for the Académie tahitienne (1972) has been taken out until it can be cited. Henry’s <em>Havaiʻi</em> has been added to the table.</p>
   </div>
 </details>
@@ -248,23 +248,123 @@ Why should we compare meanings carefully, even when the words look the same?
       sources: [T.HENRY],
       connections: [{ cultureId: 'kanaka', lessonId: 'km-ahupuaa', axis: 'Ecology', label: 'Ahupuaʻa' }, { cultureId: 'maori', lessonId: 'mi-kaitiakitanga', axis: 'Ecology', label: 'Kaitiakitanga' }],
       kidVersion: {
-        summary: 'People in the Society Islands lived from mountain to reef: breadfruit and taro on land, fish in the lagoon. They used rules called rāhui to let fish and plants recover.',
+        summary: 'People in the Society Islands lived from mountain to reef. A story says the breadfruit tree grew from a father who gave his body so his children could eat. Owners could close their food for a time with a rāhui and open it again later.',
         bigIdeas: ['Land and sea were cared for together.', 'Resting a place helps life come back.', 'Each island has its own knowledge.'],
-        vocabulary: [{ term: 'Fenua', meaning: 'Land; also placenta, as Hawaiian ʻāina and Māori whenua relate land to birth.' }, { term: 'Rāhui', meaning: 'A restriction that rests a place so it can recover.' }],
+        vocabulary: [{ term: 'Fenua', meaning: 'Land, from the mountain to the reef (Hawaiian ʻāina, Māori whenua).' }, { term: 'ʻUru', meaning: 'Breadfruit, and an old word for head.' }, { term: 'Rāhui', meaning: 'A restriction that rests a place so it can recover.' }],
         activity: 'Choose a place near you and suggest one rule that would help it recover.',
         reflection: ['Why might resting a place be a form of respect?']
       },
       content: `
-<p class="lead">High islands and lagoons shaped Society Islands life from summit to reef. Breadfruit (<em>ʻuru</em>), taro, coconut and banana were grown inland, and fish were taken in the lagoon and beyond the reef. Each district had its named mountains, rivers, assembly grounds and marae. Henry records many of these district by district.</p>
+<p class="lead">Henry’s book walks the land district by district, and every entry follows the same order. Here is Faʻaʻa: <em>“The mountain above is Fau-iti; the assembly ground below, Tau-aʻa; the point outside, Pu-fau; the river is Tipae-ruʻi… The marae was Ahu-raʻi… The harbor outside was called Tipae-ruʻi, now named Papeʻete Harbor”</em> (p. 77). Then come the high chief, the under chief and the orator. Mountain, assembly ground, point, river, marae, harbor, chiefs. A district was known by the line from the summit down to the sea, and by who spoke for it. That’s the shape of <em>fenua</em> in these pages. It ran from the mountain to the reef and it came with people.</p>
 
-<h4>Rāhui</h4>
-<p>A <strong>rāhui</strong> rested a resource or place under a restriction, often declared with chiefly or religious authority. Communities in French Polynesia have revived rāhui in recent decades as a form of marine stewardship grounded in ancestral practice. A detailed source record for modern rāhui is still to be added to the evidence registry.</p>
+<h4>The land as a fish</h4>
 
-<callout type="bridge">Compare: the Hawaiian kapu on ʻōpelu and aku that Malo ties to Pili’s voyage (ch. IV §12), and Māori rāhui. Related tools for keeping relationship with living resources.</callout>
+<p>Tahiti itself was spoken of as a body. In Raʻiatean tradition Tahiti was once a fish that swam away from Havaiʻi, and Henry records the formal <em>“heralding of Tahiti, to assert its greatness in extolling the land.”</em> It names the island part by part.</p>
+
+<scripture title="The heralding of Tahiti, the fish" cite="Teuira Henry, Ancient Tahiti (1928), pp. 433–434">
+Beginning with the peninsula, Taiʻarapu, Border of the crooked paths:
+Matarufau is the crown of the head of the fish.
+Mou-ʻoro is the nose of the fish.
+Ana-reià are the nostrils [they are twin caves].
+Mount Tahuareva is the upper jaw. Tautira cape is the under jaw.
+Hitiaʻa is the left pectoral fin. Papara is the right pectoral fin.
+Vai-hi-ria lake is the blowhole of the fish.
+Mount Orohenâ is the upper horn.
+Matavai is the horn of the ventral fin.
+Tapahi is the heart.
+Motu-aʻau is the umbilicus.
+Te-ʻetu-roaroa is the central point.
+</scripture>
+
+<p>The name itself carries the story. Henry’s sources, Pōmare II, the chief Mahine and the priest Tamera, said Tahiti <em>“once formed a part of Havaiʻi and, quickened into a living fish, was from there conducted to its present position,”</em> <em>“hence the name Tâ-hiti (Transplanted)”</em> (p. 437). Our side remembers the same land from far off. Henry prints a passage from the chant of Kū-aliʻi of Oʻahu, from Fornander: <em>“O Kahiki, land of the far-reaching ocean, land where ʻOlopana dwelt… The men of Kahiki have ascended up the backbone of heaven; and up there they trample indeed, and look down below.”</em> Her note reads the backbone of heaven as Mount Orohena, the fish’s dorsal fin.</p>
+
+<p>Every name in that chant is a real place. The lake is the blowhole, the reef islet is the navel, the cape is the jaw. To know the heralding was to know the island, and to know where you stood on its body. Malo does something close for our islands. The mountains at the center of an island are the <em>kua-hiwi</em>, <em>“back-bone,”</em> the peaks are the <em>kua-lono</em>, and below them comes the <em>kua-mauna</em>, <em>“the rounded swell of the mountain.”</em> He also lays out how the land was divided, from the <em>moku</em> down to the <em>ahupuaʻa</em>, the <em>ʻili ʻāina</em>, the <em>moʻo ʻāina</em> and the <em>kīhāpai</em>, the farm patch (<src ref="malo-emerson-1903">Malo, ch. VII §§ 4–10</src>). Our ahupuaʻa ran from the mountain to the sea, the same line Henry follows in every Tahitian district.</p>
+
+<h4>The man who became breadfruit</h4>
+
+<p>The land fed people because, in the tradition, people became the land’s food. Henry’s sources said that <em>“after the sky was raised… and mortality of human beings increased, many new plants sprang up from their bodies.”</em> The coconut came from a human head, and Henry follows the comparison through. <em>“The two small holes were the eyes,”</em> the <em>“tears became the water of the nut,”</em> and the <em>ʻuto</em> that feeds the sprout came from the brain. The <em>toa</em> trees grew <em>“from warriors’ bodies”</em> (p. 420, from Moʻo, a priest of Moʻorea, 1824, and Anani, a chief of Taiarapu, 1840).</p>
+
+<p>The breadfruit has its own story, written down in 1887 by Tupaia of Motu-tapu from his grandfather Tataura, the same pair who gave Henry the canoe song of Rū in <a href="#th-voyaging">Voyaging</a>. There was a famine on Raʻiatea in the reign of Noho-ariʻi, so bad that people ate red clay, bitter land crabs and ferns. Rua-taʻata and his wife Rumau-ariʻi took their four children up into a mountain cave.</p>
+
+<scripture title="Rua-taʻata, the parent of the breadfruit" cite="written in 1887 by Tupaia of Motu-tapu from his grandfather Tataura, in Teuira Henry, Ancient Tahiti (1928), pp. 423–425">
+One evening, Rua-taʻata said to his wife:
+“O Rumau-ariʻi! when you awake in the morning, go outside,
+and you will see my hands which have become leaves;
+look at the trunk and two branchings of the tree,
+and they will be my body and legs;
+look at the round fruit upon it, which will be the cranium of my head,
+and the heart inside the fruit will be my tongue.
+Roast the fruit, soak it in water, beat off the skin, and eat some,
+and feed our children also with it
+that they and you may no longer be craving for food.”
+Early in the morning, the woman arose, went out, and looked up,
+and saw that all around the place was shaded by a beautiful tree.
+Then the wife knew the meaning of her husband’s words;
+and weeping, she collected the fruit, which she roasted,
+and then she fed her children with breadfruit and ate some herself.
+“Here, from my husband, Rua-taʻata, who let himself become breadfruit
+because of his sorrow for me and our children without food.”
+</scripture>
+
+<p>A father gave his body so his children could eat, and the food carries his name. <em>ʻUru</em> means head and it means breadfruit. Then the story follows the tree as it spreads. The king’s servants find breadfruit cores floating down the stream and trace them up the valley. They carry the tree to the family marae at Ahunoa. A man from Tahaʻa breaks off a root and plants it on Tahaʻa, and is called Taihi, Wrencher, ever after. The king has the tree moved to ʻŌpoa and planted in front of him. A woman begs a bunch of roots and plants them in a far valley. Meanwhile <em>“shoots sprang up from the roots that were broken inland, and they formed a clump of trees which soon brought forth fruit.”</em> At the end the tree is laden with <em>“all the different varieties of the breadfruit known in these islands.”</em></p>
+
+<p>The story also records a custom of the language. When King Mahuru of Raʻiatea took the name Uru, the word could no longer be used for a person’s head, and <em>“peoples’ heads were ever afterwards called upoʻo in deference to him.”</em> Henry notes that even in her day <em>“the human head is called upoʻo and not ʻuru”</em> (p. 425 n. 31). A chief’s name could take a word out of everyday speech. More on how Tahitian words changed is in <a href="#th-reo">Reo</a>.</p>
+
+<h4>Rāhui, a restriction on the land</h4>
+
+<p>Henry mentions <em>rāhui</em> only briefly, and it comes from the land’s edge. <em>“People of all classes made hideous images of wood from their own marae, invested them with all the power they could muster, and then attached them to posts, in clusters looking in all directions. These they firmly planted upon the boundaries of their land, and heaped around with stones for private, incidental restriction of food. They were called tiʻi-pū-rahui (clustered-fetchers-for-restriction), differing only in dimensions, according to the rank or class of the proprietor, who removed them at pleasure”</em> (p. 208). The word “hideous” is hers. The practice is clear enough. Owners set a rāhui at the boundary to close their food for a time and opened it when they chose, and the images on the posts watched every direction.</p>
+
+<p>Our side remembers kapu on living things that came by sea. Malo writes that on Pili’s voyage <em>“Pili was accompanied by two schools of fish, one of ʻōpelu and another of aku, and when the wind kicked up a sea, the aku would frisk and the ʻōpelu would assemble together, as a result of which the ocean would entirely calm down… On this account the ʻōpelu and the aku were subject to a tabu in ancient times”</em> (<src ref="malo-emerson-1903">Malo, ch. IV § 12, pp. 25–26</src>). In that account the kapu repays a debt. The fish carried the voyagers, and the people held back from the fish in return.</p>
+
+<p>Rāhui is still in use. Communities in French Polynesia, and across the Pacific, have set rāhui on reefs and lagoons in recent decades. A 2016 collection edited by Tamatoa Bambridge, <em>The Rahui: Legal Pluralism in Polynesian Traditional Management of Resources and Territories</em>, studies it across Polynesia, from its political roots to its place in modern law (<src ref="bambridge-2016">Bambridge 2016</src>). That book has not yet been read for this platform. Nothing about its findings is claimed here beyond its title and subject.</p>
+
+<h4>Making the land live again</h4>
+
+<p>When war had passed over a district, the land itself had to be restored before families came home. Henry calls it <em>raumatavehi</em>, <em>“enveloping in hallowedness.”</em> The dead were gathered and buried. The marae were purified with sea water, and <em>“the water courses that had been broken away from irrigating ditches were turned on again.”</em> Then the god was brought home, and a branch of a sacred breadfruit tree was broken off, not cut, and laid before him.</p>
+
+<scripture title="Purifying the land after war" cite="Teuira Henry, Ancient Tahiti (1928), p. 320">
+Here is a part of a breadfruit tree for thee, O god;
+make fruitful the land.
+We are going to recall the dependent ones, the aged,
+and the women and children, to return home.
+Hold not anger against thy pig feeders (the people);
+spare thy shadows (priests), O god!
+Then the priests turned round to the assembly of warriors,
+and the high priest said:
+Here is word from the mouth of the queen;
+the sweet odor of the land is restored,
+and now we must go and bring back our families who are absent.
+</scripture>
+
+<p><em>“The sweet odor of the land is restored.”</em> In that line the land comes back first, and then the people. Henry says the honor belonged <em>“especially to the queen, whose tender heart yearned towards the scattered people.”</em> She also records that the same restoration ended with another human sacrifice, the <em>turu-ariʻi</em>, to steady the throne (p. 320). The breadfruit branch and the sacrifice belong to the same rite, and this writing gives both.</p>
+
+<p>Henry also gives the speech that closed a war, and it describes a land at peace. <em>“Let the gods be gods, and the priests be priests in the marae, the chiefs be chiefs… Let the artisans return to their various vocations; let the fishermen fish, and let the land be ripe with the food of the farmer”</em> (p. 319). Peace there means everyone back in their place and the land producing again.</p>
+
+<h4>What the breadfruit shows</h4>
+
+<p>The breadfruit story ends with people carrying roots from valley to valley and island to island. Botanists have found that the tree’s history depends on exactly that. Nyree Zerega, Diane Ragone and Timothy Motley compared DNA from more than 200 breadfruit cultivars and its wild relatives. They found that <em>“most Melanesian and Polynesian cultivars appear to have arisen over generations of vegetative propagation and selection,”</em> that is, grown from root cuttings and shoots and chosen over many generations, and that <em>“breadfruit depends on humans for dispersal”</em> (<src ref="zerega-2004">Zerega, Ragone &amp; Motley 2004</src>). By that account, it reached each island because someone carried it.</p>
+
+<p>That sits beside the story of Rua-taʻata without proving it. In the story Taihi wrenches off a root and plants it on Tahaʻa, a woman begs a bunch of roots for a far valley, and shoots spring from the roots broken inland. The science describes a tree that only spread that way. The story names the people who did it.</p>
+
+<callout type="bridge">Fenua, ʻāina, whenua: the land from the mountain to the reef. Compare the ahupuaʻa that Malo lays out, the kapu on ʻōpelu and aku from Pili’s voyage, and Māori rāhui. Each one keeps the people and the living things of a place in a relationship.</callout>
 
 <reflect>
-How does stewardship change when people and fish share genealogy?
-</reflect>`
+A father became breadfruit so his children could eat. What does it mean that a people’s staple food carries a parent’s name and body?
+The land was purified and its water turned back on before the families came home. Why would the land come first?
+How does a rāhui at the boundary of your land change the way you see what grows inside it?
+</reflect>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> From <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>: the district of Faʻaʻa p. 77; tiʻi-pū-rahui p. 208; the peace speech p. 319 and the purification of land p. 320; plants from human bodies p. 420 (from Moʻo, 1824, and Anani, 1840); the breadfruit pp. 423–425 (written 1887 by Tupaia of Motu-tapu from Tataura); the heralding of Tahiti pp. 433–434; the Kū-aliʻi chant and the departure of the fish p. 437 (from Pōmare II, Mahine and Tamera, 1822 and 1824). Malo is quoted from <src ref="malo-emerson-1903">Malo, trans. Emerson (1903)</src>, ch. IV § 12 and ch. VII §§ 4–10.</p>
+    <p><strong>Reading with care.</strong> Henry’s word “hideous” for the tiʻi is her own. The translation of <em>Tâ-hiti</em> as “Transplanted” is her sources’ folk meaning of the name. The Kū-aliʻi lines are quoted by Henry from Fornander’s <em>Polynesian Race</em> and have not been checked against Fornander directly.</p>
+    <p><strong>The science, by how settled it is.</strong> Well supported: Polynesian breadfruit was spread by people, mostly as cuttings and shoots, and selected over generations (<src ref="zerega-2004">Zerega, Ragone &amp; Motley 2004</src>, quoted from its published abstract). The full text has not been read for this platform.</p>
+    <p><strong>Not yet sourced here.</strong> The findings of <src ref="bambridge-2016">Bambridge 2016</src> on rāhui, and any specific modern rāhui in French Polynesia. A Hawaiian tradition of a parent becoming breadfruit is told in Hawaiʻi but is not yet cited to a source on this platform. The word <em>fenua</em> as “placenta” has been taken out of the summary for young readers until it can be cited.</p>
+    <p><strong>Corrections.</strong> The earlier version was a few short paragraphs that claimed a 12-minute reading time. Its pointer to Malo ch. IV § 12 is confirmed.</p>
+  </div>
+</details>
+`
     }
   );
 })();
