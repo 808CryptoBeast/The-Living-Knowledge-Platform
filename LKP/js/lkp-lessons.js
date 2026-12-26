@@ -149,7 +149,8 @@
       credit: 'Medu Netjer — The God’s Words, the Scribe and the Memory'
     },
     'ke-thoth': {
-      url: 'assets/images/ke-medunetjer.png',
+      url: 'assets/images/ke-thoth.png',
+      fallback: 'assets/images/ke-medunetjer.png',
       pos: 'center center',
       credit: 'Thoth — Thrice Great, the Scribe of the Gods'
     },
@@ -231,6 +232,58 @@
       url: 'assets/images/dogon/dg-03.png',
       pos: 'center center',
       credit: 'Knowledge Keepers & Transmission — Dogon Wisdom in the World'
+    },
+
+    /* Tahiti — files go in assets/images/tahiti/; a missing file shows the placeholder */
+    'th-taaroa': {
+      url: 'assets/images/tahiti/th-taaroa.png',
+      pos: 'center center',
+      credit: 'Taʻaroa in the Shell Rumia — Creation from Darkness'
+    },
+    'th-papa-tupuna': {
+      url: 'assets/images/tahiti/th-papa-tupuna.png',
+      pos: 'center center',
+      credit: 'Papa Tupuna — Genealogy, Marae and the House of Marô-te-tini'
+    },
+    'th-arii': {
+      url: 'assets/images/tahiti/th-arii.png',
+      pos: 'center center',
+      credit: 'Ariʻi — Rank, Girdles of Feathers and the Authority to Rule'
+    },
+    'th-taputapuatea': {
+      url: 'assets/images/tahiti/th-taputapuatea.png',
+      pos: 'center center',
+      credit: 'Taputapuātea — The Marae at ʻŌpoa and Sacred Architecture'
+    },
+    'th-tapu-mana': {
+      url: 'assets/images/tahiti/th-tapu-mana.png',
+      pos: 'center center',
+      credit: 'Tapu, Mana and the Tahuʻa — Religious Authority'
+    },
+    'th-voyaging': {
+      url: 'assets/images/tahiti/th-voyaging.png',
+      pos: 'center center',
+      credit: 'Vaʻa and the Star Path — Navigation from the Leeward Islands'
+    },
+    'th-reo': {
+      url: 'assets/images/tahiti/th-reo.png',
+      pos: 'center center',
+      credit: 'Te Reo Tahiti — Language Kinship Across Polynesia'
+    },
+    'th-fenua': {
+      url: 'assets/images/tahiti/th-fenua.png',
+      pos: 'center center',
+      credit: 'Fenua — Land, Lagoon and Ecological Knowledge'
+    },
+    'th-havaii-hawaii': {
+      url: 'assets/images/tahiti/th-havaii-hawaii.png',
+      pos: 'center center',
+      credit: 'Havaiʻi and Hawaiʻi — Names, Kahiki and Ancestral Connection'
+    },
+    'th-ao-api': {
+      url: 'assets/images/tahiti/th-ao-api.png',
+      pos: 'center center',
+      credit: 'Te Ao Āpī — Continuity, Colonization and Living Tahitian Culture'
     },
 
     /* Māori */
@@ -367,9 +420,9 @@
       placeholder: true
     },
     tahiti: {
+      url: 'assets/images/tahiti/th-taputapuatea.png',
       pos: 'center center',
-      credit: 'Tahiti & the Society Islands',
-      placeholder: true
+      credit: 'Tahiti & the Society Islands'
     },
     default: {
       pos: 'center center',
@@ -1341,6 +1394,16 @@
 
     resolveFirstExistingImage(img.url).then(found => {
       if (token !== heroResolveToken || state.activeLessonId !== lesson.id) return;
+
+      if (!found && img.fallback) {
+        resolveFirstExistingImage(img.fallback).then(alt => {
+          if (token !== heroResolveToken || state.activeLessonId !== lesson.id) return;
+          if (!alt) { applyPlaceholder(hero, lesson, img); return; }
+          applyRealHero(hero, { ...img, url: alt });
+          syncHeroLightbox();
+        });
+        return;
+      }
 
       if (!found) {
         applyPlaceholder(hero, lesson, img);
