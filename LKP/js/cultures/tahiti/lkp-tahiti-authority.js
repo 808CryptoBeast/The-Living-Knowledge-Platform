@@ -245,7 +245,7 @@ Hence is our saying, He kākano i ruia mai i Rangiātea
 `
     },
     {
-      id: 'th-tapu-mana', num: 'TH·05', readTime: '15 min',
+      id: 'th-tapu-mana', num: 'TH·05', readTime: '19 min',
       title: 'Tapu, Mana and the Tahuʻa — Religious Authority',
       sources: [T.HENRY],
       connections: [{ cultureId: 'kanaka', lessonId: 'pol-paao-pili', axis: 'Religion', label: 'Kapu, kahuna and the luakini' }],
@@ -257,20 +257,155 @@ Hence is our saying, He kākano i ruia mai i Rangiātea
         reflection: ['How is respect different from fear?']
       },
       content: `
-<p class="lead">In the Society Islands, as in Hawaiʻi and Aotearoa, <strong>tapu</strong> marked people, places, times and things as sacred and restricted. <strong>Mana</strong> named effective, often inherited, power and authority. <strong>Tahuʻa</strong> were specialists, from canoe builders to high priests. Henry lists many priestly offices, including the <em>tahuʻa-pure</em> (prayer priests) and the binders of sacred sennit.</p>
+<p class="lead">The usual way to explain tapu is to give a definition: sacred, restricted, set apart. Henry’s priests didn’t start with a definition. They started with a place. The account she was given by the priests Tamera and Patiʻi opens with the marae and what it did to the people who came near it. That’s a good place to start, because in these islands tapu was something you could see in how people walked, how they held their clothes and how far out a canoe kept from a point of land.</p>
 
-<h4>Religion and Rule</h4>
-<p>Chiefly rule and marae ritual were bound together. Investiture, war, and offerings including human sacrifice took place at marae. The sacrifices are documented by Henry and by eyewitness accounts from Cook’s voyages. Henry also records a tradition that a living man was placed beneath each corner of the investiture pillar at Taputapuātea. This lesson presents these practices as part of the historical record. It does not use them to sensationalise or condemn a whole civilisation.</p>
+<scripture title="Chant on marae" cite="from the priests Tamera and Patiʻi, in Teuira Henry, Ancient Tahiti (1928), p. 150">
+Marae were the sanctity and glory of the land;
+they were the pride of the people of these islands.
+It was owing to the ancestral marae
+that people could say they had an inheritance.
+A place of dread and of great silence was the marae;
+a person’s errand must be to pray in going there, but for no other purpose.
+The gods could not be deceived.
+A holy place was the marae, an awe-inspiring place;
+it was a place that awakened conscience, a dreaded place.
+When a canoe passed along the shore,
+it withdrew far off as it approached the point where stood the royal marae,
+the people lowered their clothes, and paddled lightly until they passed the place.
+Potent were the horns of the marae;
+fugitives that were chased by warriors, conspirators and captives
+who were chased to be slain, would run to the front of the marae and were saved.
+But persons destined to be sacrificed found no place of refuge in all the land.
+</scripture>
 
-<h4>Comparing Tahuʻa and Kahuna</h4>
-<p>Tahitian <em>tahuʻa</em>, Hawaiian <em>kahuna</em> and Māori <em>tohunga</em> are related words. In Hawaiʻi, Davida Malo describes two priestly orders: Kū, whose priests traced descent to <strong>Kanalu</strong>, and Lono. Whether the Hawaiian high priesthood took its later form through contact with the Society Islands, as the Pāʻao traditions suggest, is examined in the Pāʻao lesson with all of the sources set side by side.</p>
+<p>Look at what that one chant holds. The marae is where a family’s claim to land comes from, <em>“that people could say they had an inheritance.”</em> It is a place that <em>“awakened conscience.”</em> It is a refuge for someone running from warriors. And the same ground is where the people marked for sacrifice had no refuge at all. The Tahitian line for “potent were the horns of the marae” is <em>“E mana to te tihi marae,”</em> the corners of the marae had mana. So in one breath the priests used both words this writing is about, and they used them for protection and for death at the same place.</p>
+
+<p>That’s why tapu shouldn’t be reduced to “sacred” or to “forbidden.” In Henry’s pages it is both, and more. She glosses the word differently depending on where it falls. A man offered at the shrine is a <em>tapu</em>, “pledge or sacrifice” (p. 196). The rite at a royal heir’s coming of age is the <em>amoʻa-tapu</em>, “putting aside of restriction” (p. 188). The Māori, she says, release people from <em>“vows and pledges named tapu (sacred)”</em> by immersion in a river (p. 116). A pledge, a restriction, a sacredness that can be taken on and set down again. The common thread is a binding. Something or someone is held apart, for the gods, until the right act releases it.</p>
+
+<h4>Raʻa, the god Sacredness</h4>
+
+<p>Tahitian has another word that sits right next to tapu, <em>raʻa</em>, and Henry gives it a genealogy. In the long chant of the gods’ origins, the sacredness itself is born as a god.</p>
+
+<scripture title="The birth of Raʻa" cite="Teuira Henry, Ancient Tahiti (1928), p. 357">
+The artisans and messengers were all gods;
+they had power in Hades and on earth.
+Then was conjured forth the god Raʻa (Sacredness);
+holiness, greatness, glory, and holding anger were the attributes of the god Raʻa.
+These qualities he bestowed upon the assemblies of the host of gods
+at the ceremonies of men on earth.
+When Raʻa got enraged, he caused destruction to come by the wind.
+Rapatiʻa (Steady-blowing) was the name of that wind,
+and land was the price of that wind.
+Raʻa and Tū-papa (Rock-abider) begat the god Te-va-hunuhunu (Soothing-wind),
+who healed wounds and sicknesses on the battlefield.
+</scripture>
+
+<p>Two things stand out to me. Sacredness here is something given. Raʻa bestows holiness and glory on the gods’ gatherings <em>“at the ceremonies of men on earth,”</em> so it arrives when people do the ceremony right. And sacredness comes with a wind that destroys when it is angered and a child-wind that heals. Raʻa’s anger had a price, and the price was land.</p>
+
+<p>The first line matters for how I read all of this. The Tahitian is <em>“E atua anaʻe te tahuʻa e te arere, e mana to ratou i te Pô e i te ao nei,”</em> the tahuʻa and the messengers were all gods, and they had mana in the Pō and in this world. Henry translates <em>tahuʻa</em> there as “artisans.” Elsewhere she calls them “authors.” So the chant says the people who knew how to make things and carry the word were counted among the gods. My own reading of our akua is that they were people of higher knowledge who were later honored as gods, the way Egypt raised Thoth. This line doesn’t prove that. It does say plainly that the experts were placed with the gods, and that their mana reached into both the Pō and the ao. I hold that next to what I’ve said about Thoth in <a href="#ke-thoth">Thoth, the Scribe of the Gods</a>.</p>
+
+<p>Mana is given in the same way. Of Tāne, the chant says <em>“Naʻa Taʻaroa Tane i haʻamana,”</em> Taʻaroa made him great, and <em>“all his greatness emanated from Taʻaroa”</em> (p. 399). The verb is <em>haʻamana</em>, to cause to have mana. Mana passes from a source to someone, and here even a great god has it because it was given to him.</p>
+
+<h4>Where the word comes from</h4>
+
+<p>Linguists have asked how old the word is. Robert Blust traced <em>mana</em> back through the Oceanic languages and found cognates meaning “thunder” and “wind.” He argues that the oldest form, Proto-Oceanic <em>*mana</em>, <em>“did not refer to a detachable spiritual or supernatural power that could be possessed by humans, but rather to powerful forces of nature such as thunder and storm winds that were conceived as the expression of an unseen supernatural agency,”</em> and that the sense of mana as a power people hold grew from that as Oceanic speakers moved east (<src ref="blust-2007">Blust 2007</src>). It sits close to Raʻa’s wind, but it shouldn’t be made to do more than it does. Blust is reconstructing a word from sound changes across many languages. He isn’t reading the Tahitian chant, and the chant doesn’t need him. The two sit side by side. In one, sacredness has a storm wind. In the other, the word for power may once have named the storm.</p>
+
+<h4>The tahuʻa, “authors”</h4>
+
+<p>Henry’s account of the priesthood came from Tamera and Anani, high priests of Tahiti, and it opens with a telling word choice: <em>“Persons skilled in various professions were called tahuʻa (authors).”</em> Then comes the list. The <em>tahuʻa-pure</em>, author of prayer, is the priest, and the <em>tahuʻa-nui</em> is the high priest. But the same word covers the <em>tahuʻa-parau-tumu-fenua</em>, teachers of the land’s original knowledge, <em>“both men and women,”</em> and the <em>tahuʻa-raʻau</em>, doctors, <em>“both men and women.”</em> It also covers the director of marae building, the house builder, the canoe builders and the fisherman <em>“who studied fishing seasons by means of a calendar”</em> (pp. 153–154). Our <em>kahuna</em> is the same word and covers the same ground.</p>
+
+<p>The knowledge was taught in schools. The priests’ schools, for men only, were the <em>fare-ʻai-raʻa-upu</em>, <em>“houses-in-which-to-absorb-invocations,”</em> built on sacred ground. The teachers’ schools, the <em>fare-haʻapiiraʻa</em>, were for men and women. <em>“As they had no written form of language, instruction was oral, thus developing the memory to an extraordinary degree.”</em> The subjects were <em>“history, heraldry, geography, navigation, astronomy, astrology, mythology, time, numbers, seasons, genealogies,”</em> and riddles (p. 154). A novice learned the prayers and then went out at night, <em>“upon the hills in the woods and upon the seashore,”</em> to learn to read <em>“the fall of meteors, the flight of clouds, the cry of birds and insects,”</em> and Henry says <em>“the study of which they never tired”</em> (p. 155).</p>
+
+<p>Then he was examined. He stood before the fraternity and recited, and <em>“if he broke down in any part of his speech he had to take up his lesson again and reappear later.”</em> Once he passed he was an <em>utu-paʻa</em>, “lips-inured.” If anyone questioned his title afterward, this is what he said.</p>
+
+<scripture title="The answer of a new priest" cite="from Tamera and Anani, in Teuira Henry, Ancient Tahiti (1928), p. 156">
+I am no beggar; I am no eater of scraps!
+An invoker from Taʻere am I.
+Purau bark have I taken to the teachers;
+fish I have chopped for the teachers;
+finely braided clothes have I taken to the teachers;
+mats have I taken to the teachers;
+fruit batter have I pounded for the teachers;
+and family pigs have I taken to the teachers.
+</scripture>
+
+<p>Henry’s note says <em>“Taʻere was the god and source of all knowledge.”</em> The priest proves who he is by naming what he gave to his teachers and then, she says, <em>“the famous teachers and priests who had taught him.”</em> His authority comes from his line of teachers, much as an aliʻi’s comes from his line of ancestors. I read that as a form of mana you could see. You earned it through years of service and memory, and anyone could ask you to account for it.</p>
+
+<h4>Taking sacredness on and setting it down</h4>
+
+<p>Tapu could be put on and taken off. Before the great <em>paʻi-atua</em> ceremony, the priest consecrated himself at home: he <em>“did not mingle with his family or cook, or do any domestic work,”</em> bathed often, ate little and slept apart (p. 157). When the ceremony ended, the fraternity prayed their way back out of it: <em>“We are leaving sacredness, let holiness be there [with you], O gods!”</em> and they <em>“returned to their homes to enjoy life as ordinary beings”</em> (p. 177).</p>
+
+<p>The same page shows tapu was also uneven and bent where it suited people. <em>“Pork and turtle and the flesh of great white fish were publicly withheld from women and children as too sacred for them to eat, but by special dispensation the priests allowed their wives and children to partake at home with them,”</em> and <em>“other men also secretly indulged their wives and children in these forbidden meats.”</em> Malo describes our ʻai kapu with less patience. He calls it <em>“a grievous tax on husband and wife, an iniquitous imposition, at war with domestic peace,”</em> and writes that <em>“many women were put to death by reason of infraction of some tabu.”</em> He doesn’t know who started it. Some say Wākea, some Luhau-kapawa, and he asks anyone who knows the truth to <em>“speak out.”</em> He records that it was ended by Liholiho at Kailua in October 1819 (<src ref="malo-emerson-1903">Malo, ch. XI §§ 1, 7–10, pp. 50–52</src>). Malo was writing as a Christian convert, and that shapes how hard he is on it. The facts he gives, the separate ovens and houses and the death penalty, aren’t in doubt.</p>
+
+<h4>A god could be let go</h4>
+
+<p>One passage in Henry shows the system from another side. When a family kept getting sick and dying, and prayers to the god of their ancestral marae did nothing, they met and said, <em>“This god is no longer helping us; he is a man-devouring god. Let us cast him off and seek the favor of another deity!”</em> Then the family priest or the head of the family went to the marae and said this.</p>
+
+<scripture title="Casting off a god" cite="Teuira Henry, Ancient Tahiti (1928), p. 178">
+There is casting off, I am casting thee off!
+Do not come in to possess me again;
+let me not be a seat for thee again!
+let me not know thee again; do thou not know me again.
+Go and seek some other medium for thyself in another home.
+Let it not be me, not at all!
+I am wearied of thee — I am terrified with thee! I am expelling thee.
+Go even to the Vai-tu-pō (River-in-darkness),
+into the presence of Taʻaroa, thy father,
+Taʻaroa, the father of all gods.
+Return not again to me.
+</scripture>
+
+<p>So the relationship went both ways. A god who failed the family could be sent back to Taʻaroa, and <em>“another god was chosen to take his place, and so on, until the evil in the family ceased.”</em> The ariʻi could be put down to tread the sand, as in <a href="#th-arii">Ariʻi</a>, and in the same way a family god could be told to go. Only Taʻaroa stays above it all, as the father every god returns to.</p>
+
+<h4>What was done at the marae</h4>
+
+<p>Henry doesn’t look away from human sacrifice, and neither does this writing. Her account, again from Tamera and Anani, says that before the flood <em>“the people were in favor with the gods, so that they had no need of human sacrifices.”</em> A drought came to Havaiʻi, and the king said, <em>“Let us offer a man as a tapu (pledge or sacrifice) to atone for unintentional offenses.”</em> After the rain came it <em>“remained the custom ever afterwards for the king or high priest to decide when such a sacrifice was required.”</em> She says this <em>“happened very seldom until ʻOro, god of war, came into favor after the Flood, when he required many human sacrifices”</em> (p. 196).</p>
+
+<p>The victims were <em>“war captives,”</em> <em>manahune</em> of the lowest rank, and <em>“men of the middle classes who made themselves obnoxious to those in power,”</em> and they were taken by surprise. Captain Henry, whose account she gives, watched one man struck down in a crowded house at <em>“merely a downward glance of the eye”</em> from the chief, and fled through the wall of the house (p. 197). She lists the occasions too: the founding stone of a national marae, the rites of a royal firstborn, the inauguration of a sovereign, the first stitch and the finishing of the <em>maro ʻura</em> (p. 198). At Taputapuātea, tradition said a living man had been placed beneath each corner of the investiture stone, so that the stone was also called <em>Te-papa-o-na-maha</em>, the rock of the four (p. 120). On ordinary occasions a long banana shoot, <em>taʻata-o-meia-roa</em>, stood in for a man. Henry adds that the banana shoot <em>“was also a symbol of peace,”</em> and that the same atonement was used <em>“by doctors in healing the sick”</em> (p. 198).</p>
+
+<p>I set this down as part of the record. It doesn’t stand for a whole people, and it isn’t hidden either. It also shows the darkest side of tapu. A person could be made a pledge to the gods by someone with more power, and then there was no refuge for him anywhere. Our luakini under the order of Kū carried the same weight, and that history is set out with all its sources in <a href="#pol-paao-pili">Pāʻao and Pili</a>.</p>
 
 <div data-lkp-widget="evidence" data-claim="luakini-sacrifice"></div>
 
+<h4>When the priest himself broke tapu</h4>
+
+<p>The rules bound the tahuʻa too. Henry lists the <em>pahara aiaai</em>, mortal sins of the priests during sacred times. They were doing domestic work, irreverence in offering victims, <em>“clumsiness in processions or failing in religious recitals,”</em> <em>“hurrying over prayers to serve the food,”</em> and greed over the head of a pig or turtle. Anyone who saw a priest do one of these was to report him, and the community met and suspended him, <em>“a great degradation.”</em> In time a priest proposed his pardon, the high priest and the people agreed, and the offender came with a chicken and a sprig of <em>ʻava</em> to confess (pp. 198–199). Then he was taken to the sea.</p>
+
+<scripture title="Restoring a priest who broke tapu" cite="Teuira Henry, Ancient Tahiti (1928), p. 199">
+Hearken, O god, inspirer through the loin girdle, to thy body of priests!
+Cleanse thy priest who has offended,
+that his domestic defilement be cleansed in the trackless ocean,
+be lost in the murmuring sea;
+that the debasement, the sin of this thy priest be cleansed.
+Restore him to holiness, that he may again cut up cavalla fish,
+again nurse the gods, again herald them, shout for them,
+that he may again beat the drums and again obtain the ava leaf.
+Hearken to us, O gods!
+</scripture>
+
+<p>This part matters. When tapu was broken, there was a way back. The fault was named, the community decided, the offering was made and the ocean carried the wrong away. Henry says the broad ocean was the <em>“sacred emblem of purification by immersion”</em> across Polynesia (p. 116).</p>
+
+<h4>Kahuna and tahuʻa</h4>
+
+<p>On our side, Malo describes two rituals a king could follow. The ritual of Kū was <em>“very strict (polea), the service most arduous,”</em> and its priests <em>“were also called priests of the order of Kanalu, because that was the name of their first priestly ancestor.”</em> The ritual of Lono <em>“was milder, the service more comfortable,”</em> and its priests were <em>“of the order of Paliku”</em> (<src ref="malo-emerson-1903">Malo, ch. XXXVII §§ 2–3, p. 210</src>). Like the Tahitian priest naming his teachers, a Hawaiian order named the ancestor it came from. Whether our high priesthood took its later shape through Pāʻao and the Society Islands is a separate question, and it is laid out in <a href="#pol-paao-pili">the Pāʻao lesson</a>.</p>
+
 <reflect>
-How can a sacred restriction both protect and control?
-What makes the difference between authority people honour and authority people fear?
-</reflect>`
+How can one sacred restriction both protect and control?
+The tahuʻa had to answer for their knowledge to their teachers and their fraternity. Who do people with knowledge answer to now?
+What does it say about a people that they kept a way to cast off a god, and a way to bring a fallen priest home?
+</reflect>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> All from <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>: the chant on marae p. 150 (from the priests Tamera and Patiʻi); Raʻa and the tahuʻa as gods p. 357 and Tāne made great by Taʻaroa p. 399 (from the creation chants, Tahitian text and Henry’s English side by side); the priesthood, schools, novitiate and the new priest’s answer pp. 153–156 (from Tamera and Anani, high priests of Tahiti); consecration p. 157 and leaving sacredness and the food restrictions p. 177 (from Pōmare II, Mahine and the priests generally); casting off a god p. 178; human sacrifice pp. 196–198 (from Tamera and Anani, except three paragraphs); mortal sins and restoration pp. 198–199; the stone of the four p. 120; the meanings of tapu pp. 116, 188 and 196. Malo is quoted from <src ref="malo-emerson-1903">Malo, trans. Emerson (1903)</src>, ch. XI and ch. XXXVII.</p>
+    <p><strong>Reading with care.</strong> Henry translates <em>tahuʻa</em> as “authors” on p. 153 and as “artisans” on p. 357. Comparisons in her text with Egypt, India and the Jewish ephod are her own. The account of the priest’s possession and feats on pp. 152–153, which Pōmare II, Tamatoa III and missionaries said they witnessed, is not used here. Malo wrote after his conversion to Christianity, and his judgment of the ʻai kapu should be read with that in mind.</p>
+    <p><strong>The science, by how settled it is.</strong> A scholarly argument, not settled fact: Blust’s reconstruction of Proto-Oceanic <em>*mana</em> as naming thunder and storm winds, from cognates across Oceanic languages (<src ref="blust-2007">Blust 2007</src>). It is quoted from the published abstract, and the full article has not been read for this platform. Other anthropologists, Roger Keesing among them, have argued over what mana means. Those works are not yet sourced on this platform.</p>
+    <p><strong>Not yet sourced here.</strong> When and how tapu was set aside in Tahiti under Pōmare II. The cognates of Tahitian <em>raʻa</em> in Hawaiian and Māori. Bradd Shore’s and Douglas Oliver’s studies of tapu and mana in the Society Islands.</p>
+    <p><strong>Corrections.</strong> The earlier version was a few short paragraphs that claimed a 15-minute reading time. Its statements were accurate. The living men beneath the investiture stone are confirmed on p. 120 as Henry’s report of tradition. Malo’s orders of Kū (Kanalu) and Lono are confirmed in ch. XXXVII.</p>
+  </div>
+</details>
+`
     }
   );
 })();
