@@ -107,7 +107,7 @@ Why might people name a new home after an old one, or after the people who first
 `
     },
     {
-      id: 'th-ao-api', num: 'TH·10', readTime: '12 min',
+      id: 'th-ao-api', num: 'TH·10', readTime: '10 min',
       title: 'Te Ao Āpī — Continuity, Colonization and Living Tahitian Culture',
       sources: [T.HENRY],
       connections: [{ cultureId: 'kanaka', lessonId: 'km-olelo', axis: 'Language', label: 'Language revitalization' }],
@@ -119,20 +119,83 @@ Why might people name a new home after an old one, or after the people who first
         reflection: ['What helps a culture continue when outsiders try to change it?']
       },
       content: `
-<p class="lead">Society Islands history after European contact includes missionary conversion from the 1790s, the Pōmare kingdom, French annexation, and decades of French nuclear testing in the Tuamotu (1966–1996). Through all of it, <strong>Māʻohi</strong> people carried language, genealogy, dance, voyaging and marae forward.</p>
+<p class="lead">Henry’s book doesn’t open with creation. It opens with a prophecy. At ʻŌpoa, at one of the last great gatherings before European ships came, a whirlwind tore the crown off a tall <em>tamanu</em> tree at Taputapuātea and left the trunk standing. The priests looked at one another in silence, and then the priest Vaitā spoke. Two priests of Porapora, Auna-iti and Vai-au, gave Henry’s grandfather this account in 1823, and Henry says it <em>“was also generally affirmed by the natives when the missionaries arrived among them.”</em></p>
 
-<h4>Knowledge Did Not End With Change</h4>
-<p>The recording of the creation chant in 1822, by Porapora counsellors and priests after conversion, shows how knowledge was held and passed on even as institutions changed. The same pattern appears in Hawaiʻi after the ʻAi Noa of 1819. The end of a state religion is not the end of ancestral knowledge.</p>
+<scripture title="The prophecy of Vaitā" cite="from Auna-iti and Vai-au, priests of Porapora, 1823, in Teuira Henry, Ancient Tahiti (1928), pp. 4–5">
+I see before me the meaning of this strange event!
+There are coming the glorious children of the Trunk,
+who will see these trees here, in Taputapuatea.
+In person, they differ from us,
+yet they are the same as we, from the Trunk,
+and they will possess this land.
+There will be an end to our present customs,
+and the sacred birds of sea and land
+will come to mourn over what this tree that is severed teaches.
+This unexpected speech amazed the priests and sages,
+and we enquired where such people were to be found.
+“They are coming on a ship without an outrigger,” was Vaitā’s reply.
+</scripture>
 
-<h4>Living Practice</h4>
-<p>Today the reo is taught and promoted, the annual Heiva celebrates dance and song, voyaging canoes again cross between Tahiti and Hawaiʻi, and Taputapuātea is cared for as a World Heritage cultural landscape. This lesson is a starting point. Contemporary Tahitian voices should lead its future expansion.</p>
+<p>The others laughed at him. A canoe without an outrigger would turn over. A high priest of Huahine told him <em>“he had gone back to childhood or was insane.”</em> So Vaitā had a wooden trough weighted with stones and set in the sea, and <em>“there the umete sat upon the waves with no signs of upsetting.”</em> The priests swore vengeance on him if he was wrong. <em>“But we had not long to wait for its fulfillment.”</em></p>
 
-<callout type="gold">Editorial note: this lesson needs contemporary Māʻohi authors and community review before it is extended. Gaps are marked here rather than filled with outside summaries.</callout>
+<p>Two things in the prophecy matter for how this writing reads what came after. The newcomers <em>“differ from us, yet they are the same as we, from the Trunk.”</em> Vaitā didn’t call them gods or monsters. He called them relatives from the same source. And what he grieved was <em>“an end to our present customs.”</em> He didn’t say the end of the people. Henry adds a second prophecy from a Raʻiatean priest named Teitei. He told King Tamatoa <em>“that there would come a time when the restrictions on food for women would cease, and they would be free to eat turtle and all other food sacred to the gods and men”</em> (p. 5). On our side, Malo records that the ʻai kapu <em>“was abolished by Kamehameha II, known as Liholiho, at Kailua, Hawaii,”</em> in 1819 (<src ref="malo-emerson-1903">Malo, ch. XI § 10, p. 52</src>). The old order ended in both island groups within a few years of each other.</p>
+
+<h4>The ship called Te-rapu</h4>
+
+<p>Henry records the arrival of the missionaries this way. On March 3, 1797, <em>“for the first time in the records of Tahiti, several earthquake shocks were felt,”</em> with a high sea and a storm. People threw themselves on the ground and cried out to their gods. <em>“On the following day, the 4th, there hove in sight the London missionary ship ‘Duff,’ to which the natives attributed the commotion and in consequence named it Te-rapu (The-stirrer), a name they have always retained.”</em> She closes her history of the voyagers there, calling the thirty years from Wallis in 1767 to the <em>Duff</em> in 1797 <em>“the prelude to its modern history”</em> (pp. 31–32).</p>
+
+<p>Henry was writing as a missionary’s granddaughter, and that colors what she says next: <em>“The good effect that the quake had upon the minds of the Tahitians towards the missionaries and their work was great.”</em> The people themselves named the ship <em>the stirrer</em>, and that name says something too.</p>
+
+<h4>How the knowledge came through</h4>
+
+<p>Almost everything in these ten writings comes from people who had already lived through the change. The creation chant of Taʻaroa was <em>“dictated in 1822 by Paoraʻi, a counselor of Porapora,”</em> and recited by the high priests Pao-raro and Raʻi-tupu (p. 336). Tamera, Anani and Patiʻi kept giving accounts of the marae and the priesthood into the 1830s and 1840s. Pōmare II, the king who brought in the new religion, was also among Henry’s sources for the old one. The priests had lost their marae, and they still knew the chants word for word and gave them.</p>
+
+<p>The record came very close to being lost. Orsmond’s finished manuscript was given to the French commandant in 1848. Its fate <em>“is unknown. It was believed to have been burned among other public documents about 1850”</em> (Preface V–VI). What survived were Orsmond’s notes, and his granddaughter worked from those. The editor says that <em>“during her stay in Hawaii (1890–1905), Miss Henry is reported to have worked unceasingly on this manuscript. Residence in Honolulu gave access to literature not available in Tahiti, enabling her to make comparative Polynesian studies.”</em> So much of the Tahitian record we have was put together in Honolulu. Henry died before it was printed. Bishop Museum published it in 1928 from a manuscript that was <em>“a collection of disconnected sections,”</em> with <em>“a few pages… missing.”</em></p>
+
+<p>The people kept knowledge in their own ways too. When the old gods were set aside, Henry says, <em>“they were careful to gather up and bury their tiʻi, allowing very few of them to fall into the hands of incredulous foreigners”</em> (p. 208). The images were buried rather than handed over. Some of it was also lost for good. Tupaia of Motu-tapu, who recited the canoe song of Rū and wrote down the breadfruit story, died <em>“without transmitting to others the old art of chanting the heraldry and archaeology of the land for the royal house of Raʻiatea”</em> (p. 461 n. 23).</p>
+
+<p>And the change cost the land. The editor notes that Orsmond, to get timber for his churches, roads and bridges, <em>“did not hesitate to fell the village breadfruit and coconut trees, as he felt that the bountiful food supply so near at hand contributed to idleness.”</em> In <a href="#th-fenua">Fenua</a>, the breadfruit is a father who gave his body so his children could eat. The missionary who saved that story also cut down those trees.</p>
+
+<h4>From kingdom to colony</h4>
+
+<p>Henry lived through the French takeover and mentions it only in passing. The editor’s preface speaks of <em>“the harassed times that followed the French occupation of Tahiti,”</em> when Orsmond broke with the other missionaries and was dismissed from the London Missionary Society in 1844 (Preface V). Henry notes that the royal pageantry at Papeʻete under Queen Pōmare <em>“did not cease to be a custom up to the end of the monarchy,”</em> and that <em>“the French rulers”</em> were included <em>“with the Tahitian sovereigns”</em> (p. 115). That’s close to all she says. The French protectorate of the 1840s, the war that came with it, and the annexation that ended the Pōmare kingdom in 1880 are not yet sourced on this platform. A Tahitian telling of those years should be read here, not filled in from outside summaries.</p>
+
+<p>Our own kingdom was overthrown in 1893 and annexed in 1898. The law that took ʻōlelo Hawaiʻi out of the schools came in 1896, and that history is in <a href="#km-olelo">ʻŌlelo Hawaiʻi</a>. Both peoples had their kings and queens replaced by a foreign government within the same century.</p>
+
+<h4>The tests</h4>
+
+<p>From 1966 France tested nuclear weapons at Moruroa and Fangataufa in the Tuamotus. A peer-reviewed study gives the scale of the first years. <em>“Between 1966 and 1974, France conducted 41 atmospheric nuclear tests in Polynesia, but their potential health effects have not previously been investigated.”</em> Florent de Vathaire and colleagues compared nearly every French Polynesian diagnosed with thyroid cancer between 1981 and 2003 with people from the general population. They found <em>“an increasing risk… of thyroid cancer with increasing thyroid dose received before age of 15 years.”</em> They also wrote that the estimate <em>“is based on limited exposure data,”</em> and that <em>“the release of information on exposure, currently classified, would greatly improve the reliability of the risk estimation”</em> (<src ref="de-vathaire-2010">de Vathaire et al. 2010</src>).</p>
+
+<p>I set that last line down plainly. When the scientists wrote it, part of the record of what was done to these islands was being held back from the people who live there. The study measured one cancer, using the data it was allowed to see. What it couldn’t measure isn’t settled by its silence. The later underground tests, which ran until 1996, and the long fight over them are not yet sourced on this platform.</p>
+
+<h4>What is carried now</h4>
+
+<p>Some things can be cited here. In 2017 UNESCO inscribed Taputapuātea on the World Heritage List as a cultural landscape. Its account and what it records are set out in <a href="#th-taputapuatea">Taputapuātea</a> (<src ref="unesco-taputapuatea">UNESCO 2017</src>). In 1976 Hōkūleʻa sailed from Hawaiʻi to Tahiti without instruments, along the road the chants remember, and that voyage is in <a href="#km-hokuleaa">Hōkūleʻa</a>. The chants Vaitā’s generation gave to Orsmond were printed, and they are read again in these writings.</p>
+
+<p>Many things can’t be cited here yet: the Heiva and its dance, the teaching of te reo Tahiti in schools today, the Māʻohi voyaging canoes, and the people who look after the marae. Those belong to living Māʻohi people, and they should be told in their words. This platform hasn’t read them yet, and won’t write them from the outside.</p>
+
+<callout type="gold">Editorial note: this writing ends the Tahiti series where the platform’s sources end. Contemporary Māʻohi authors, scholars and community review are needed before it is extended. Gaps are marked here rather than filled with outside summaries.</callout>
+
+<p>Vaitā’s words hold up across the whole series. The newcomers came, and they possessed the land, as he said. The old customs ended, as he said. But he also said they were <em>“the same as we, from the Trunk,”</em> and he never said the people would end. The priests who laughed at him are the same priests who later gave their chants to the missionary’s pen. They knew the end of the marae wasn’t the end of what the marae knew.</p>
 
 <reflect>
-How do language, dance and voyaging work as archives?
+Vaitā called the newcomers “the same as we, from the Trunk.” What would it mean to meet the people who change your world as relatives?
+Why would people bury their tiʻi rather than hand them over?
+A study said part of the record was still classified. Who should hold the knowledge of what happened to a land?
 Who should decide how a living culture is represented on a learning platform?
-</reflect>`
+</reflect>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> From <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>: the prophecies of Vaitā and Teitei pp. 4–5 (from Auna-iti and Vai-au of Porapora, 1823); the earthquake and the <em>Duff</em> pp. 31–32; Queen Pōmare’s pageantry p. 115; the burial of tiʻi p. 208; the creation chant’s sources p. 336; Tupaia’s death p. 461 n. 23; the editor’s Preface V–VIII on Orsmond, the lost manuscript and Henry’s years in Honolulu. Malo is quoted from <src ref="malo-emerson-1903">Malo, trans. Emerson (1903)</src>, ch. XI § 10.</p>
+    <p><strong>Reading with care.</strong> The prophecy was recorded by a missionary from priests who were by then Christian, and it may have been shaped by hindsight. It is given here as they told it. Henry’s remark on the “good effect” of the earthquake is her own. The editor’s description of Orsmond, including the “native’s natural love of ease,” reflects the views of its time.</p>
+    <p><strong>The science, by how settled it is.</strong> A peer-reviewed finding with stated limits: thyroid cancer risk in French Polynesia rose with radiation dose received in childhood from the atmospheric tests (<src ref="de-vathaire-2010">de Vathaire et al. 2010</src>). It is quoted from the published abstract; the full text has not been read for this platform.</p>
+    <p><strong>Not yet sourced here.</strong> The French protectorate, the Franco-Tahitian war and the 1880 annexation. The underground tests to 1996 and later disclosures. The Heiva, the Fare Vānaʻa, Māʻohi voyaging and contemporary marae care. Contemporary Māʻohi writing of any kind.</p>
+    <p><strong>Corrections.</strong> The earlier version gave a list of events with no sources. Its line that the creation chant was recorded in 1822 by Porapora counsellors and priests after conversion is confirmed (p. 336). Its statements about the Heiva, reo teaching and voyaging are now marked as not yet sourced.</p>
+  </div>
+</details>
+`
     }
   );
 })();
