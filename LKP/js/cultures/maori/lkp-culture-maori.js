@@ -19,31 +19,154 @@
               id:       'mi-te-po',
               num:      'MI·01',
               title:    'Te Kore & Te Pō — Potential, Night, and Becoming',
-              readTime: '17 min',
+              readTime: '12 min',
               content: `
-<p class="lead">Many Māori creation accounts begin not with a simple empty void, but with deep phases of potential, darkness, gestation, and becoming: <strong>Te Kore</strong>, the realm before visible being, and <strong>Te Pō</strong>, the night through which life, thought, atua, and world take shape. These are not failures of creation. They are the conditions through which creation gathers itself before the world becomes visible.</p>
+<p class="lead">The Māori beginning is usually taught today as three steps: <strong>Te Kore</strong>, the nothing, then <strong>Te Pō</strong>, the night, then <strong>Te Ao Mārama</strong>, the world of light. But the oldest written records don’t all line up that way. One begins with thought, then night, then the nothing that brings forth light. Another begins with night, then light, then the nothing. Reading them side by side, the order changes, but one thing doesn’t. Nothing in them is empty. Every stage gives birth to the next.</p>
 
-<h4>Te Kore as Potential</h4>
-<p><strong>Te Kore</strong> can be translated in different ways depending on iwi, teacher, and context: void, nothingness, absence, potential, or the realm before being. The important point is that it should not be flattened into a dead emptiness. In many whakapapa sequences, Te Kore is charged with possibility. It is the condition before form, but not the absence of meaning.</p>
+<h4>Who wrote these down</h4>
 
-<h4>The Deepening Through Te Pō</h4>
-<p><strong>Te Pō</strong> is night, darkness, and the long unfolding before light. Some whakapapa name many nights or phases of night, showing creation as gradual intensification rather than instant appearance. Night becomes layered: first darkness, deep darkness, searching darkness, gestating darkness, the darkness where the world is still held close inside itself.</p>
+<p>The first record is in <em>Te Ika a Maui</em>, published in 1855 by the Reverend Richard Taylor, a Church Missionary Society missionary. He says in his dedication that he had <em>“labored many years in New Zealand”</em> and there <em>“acquired the information here presented.”</em> He doesn’t name the people who recited the creation song to him, and that matters. The words came from Māori experts whose names are not in the book.</p>
 
-<facts>Te Kore::Potential before form|Te Pō::Generative night|Te Ao Mārama::World of light|Whakapapa::Layered relation</facts>
+<p>Taylor’s own view is clear from how he introduces the song. He writes that there is <em>“a degree of thought perceptible in their traditions of the creation,”</em> and that the ideas <em>“are not so puerile, as those even of the more civilized heathen nations of old.”</em> That’s a missionary’s praise, and it’s a backhanded one. I’m quoting it so we can see the eyes the song was written down with. The song itself he printed in Māori in his footnotes, and that is where to look first.</p>
 
-<h4>Te Ao Mārama</h4>
-<p>The visible world is often called <strong>Te Ao Mārama</strong>, the world of light. But light does not cancel darkness. It reveals the relations formed in darkness. The movement from Te Kore through Te Pō into Te Ao Mārama is not a rejection of origin. It is a passage from hidden potential into relational visibility.</p>
+<p>The second record is Edward Shortland’s <em>Maori Religion and Mythology</em> of 1882. Shortland was a physician who later served as Native Secretary of New Zealand, and he opens his chapter with a sentence that sounds like a denial but isn’t: <em>“The Maori had no tradition of the Creation.”</em> He means there was no maker standing outside the world. What there was instead, he says, was <em>“the generative Power,”</em> beginning with darkness, with <em>“Po (=Night) as a person capable of begetting a race of beings resembling itself.”</em></p>
 
-<h4>Why This Matters</h4>
-<p>If Te Kore and Te Pō are read as empty nothingness, the whole creation sequence is weakened. Māori creation begins with depth, gestation, and relation. It teaches that what is unseen may still be real, and that visible life depends on hidden conditions.</p>
+<p>Shortland also says these genealogies <em>“are held to be very sacred, and not to be repeated except in places set apart as sacred,”</em> and that an error, or even a hesitation, in reciting a karakia <em>“was deemed fatal to its efficacy.”</em> And his preface tells how he got this chapter. The man who gave it to him <em>“had been educated to become a tohunga; but had afterwards become a professing Christian.”</em> He told it <em>“at night unknown to any of his people, and under promise that I would not read what I wrote to any of his people.”</em> When Shortland came back to New Zealand years later, he learned the man <em>“had died soon after I left,”</em> and that his family put his death down to the anger of their atua, because he had <em>“trampled on the tapu by making noa or public things sacred.”</em> The man himself, Shortland says, confessed that was the cause of his illness.</p>
 
-<callout type="bridge">Careful resonance: Māori Te Pō and Kanaka Maoli Pō share a Polynesian language family and creation-depth pattern. Similarity can deepen learning, but each tradition must be approached through its own genealogies, protocols, and living communities.</callout>
+<p>That story belongs at the front of anything written from this book. The genealogy below reached print because one man broke a tapu, and his own people believed it cost him his life. Shortland doesn’t give his name. I’m reading it here because it was published and has been public for well over a century, but it came out of the dark at a price, and it is not the whole of the knowledge. The iwi and the people who carry these genealogies now are the authority on them, not a book from 1882 and not this page.</p>
 
-<reflect>
-Where do you mistake hidden preparation for absence?
-How does Te Pō change the meaning of darkness?
-What becomes visible only after it has been protected in darkness?
-</reflect>
+<h4>Thought before night</h4>
+
+<p>Taylor divides the song into periods, and he calls the first <em>“the epoch of thought.”</em> Here it is in Māori as he printed it, with his English beside it.</p>
+
+<scripture title="The epoch of thought" cite="creation song, reciters unnamed · Richard Taylor, Te Ika a Maui (1855), pp. 14–15">
+Na te kune te pupuke
+Na te pupuke te hihiri
+Na te hihiri te mahara
+Na te mahara te hinengaro
+Na te hinengaro te manako
+Ka hua te wananga
+
+From the conception the increase,
+from the increase the thought,
+from the thought the remembrance,
+from the remembrance the consciousness,
+from the consciousness the desire.
+The word became fruitful.
+</scripture>
+
+<p>Every line is built the same way: <em>na</em>, from, one thing, and then the thing it gives rise to. It’s a genealogy, but what is being born isn’t gods or land yet. It’s the inside of a mind. Taylor gives <em>kune</em> as conception and <em>pupuke</em> as increase. <em>Hihiri</em> he gives as thought. <em>Mahara</em>, remembrance. <em>Hinengaro</em>, which he gives as consciousness. <em>Manako</em>, desire.</p>
+
+<p><em>Hinengaro</em> is a word worth staying with. Elsdon Best, writing in 1922, says it is one of the words Māori use for what English calls <em>“mind,”</em> and that it means <em>“mind, conscience, seat of thought and emotions, the heart (as seat of the foregoing), desire.”</em> He also notes it is the name of an inner organ of the body. So the mind in this song is not floating apart from a body. Best traces the word across the Pacific too: <em>finangalo</em> in Sāmoa and Tonga, <em>hinaaro</em> in Tahiti, <em>hinenao</em> in the Marquesas. The idea of mind sits in an old shared word.</p>
+
+<p>The last line is the one Taylor translates as <em>“the word became fruitful.”</em> In Māori it is <em>ka hua te wānanga</em>. <em>Hua</em> is fruit, to bear fruit. <em>Wānanga</em> is sacred knowledge, the knowledge taught in the whare wānanga, the house of learning. So the song says that once there was desire, knowledge bore fruit. Taylor chose “the word,” which echoes the opening of John’s gospel, and I think we should notice that choice and set it aside. The Māori says knowledge.</p>
+
+<h4>Then the nights</h4>
+
+<p>Only after knowledge has borne fruit does night come. The song goes on:</p>
+
+<scripture title="The nights" cite="Taylor, Te Ika a Maui (1855), pp. 14–15">
+Ka noho i a rikoriko
+Ka puta ki waho ko te po,
+Ko te po nui, te po roa,
+Te po i tuturi, te po i pepeke,
+Te po uriuri, te po tangotango,
+Te po wawa, te po te kitea,
+Te po te waia,
+Te po i oti atu ki te mate.
+
+It dwelt with the feeble glimmering;
+it brought forth night:
+the great night, the long night,
+the lowest night, the loftiest night,
+the thick night, to be felt,
+the night to be touched,
+the night not to be seen,
+the night of death.
+</scripture>
+
+<p>Taylor adds a note he says was told to him: <em>“during these periods there was no light — there were no eyes to the world.”</em> And then a single line in Māori, <em>Oti atu koutou ki te Po</em>, you are finished, gone off into the Night.</p>
+
+<p>The nights are not described as one darkness. They have size, <em>nui</em> and <em>roa</em>, great and long. They have height and depth, <em>tuturi</em> and <em>pepeke</em>, which Taylor gives as the lowest and the loftiest. And they have texture: <em>tangotango</em>, the night that can be touched, and <em>uriuri</em>, the deep dark. The darkness is something you could feel with your hands before anyone had eyes to see it.</p>
+
+<h4>Three relatives who put thought in the dark</h4>
+
+<p>Reading this as a Kanaka Maoli, the word <em>uriuri</em> stops me. In the Kumulipo the second wā opens with two nights who become parents, <em>“O Pouliuli ke kane, O Powehiwehi ka wahine,”</em> Pō-uliuli the male and Pō-wehiwehi the female (lines 136–138, in <a href="#km-wa-02">Wā ʻElua</a>). Māori <em>r</em> is often Hawaiian <em>l</em>, so <em>pō uriuri</em> and <em>pō uliuli</em> sound like the same deep night carried in two languages. In the Kumulipo that night is a parent of the fish. In Taylor’s song it is one of the long nights before any eyes.</p>
+
+<p>The Tahitian chant in Henry’s <em>Ancient Tahiti</em> does something close to Taylor’s epoch of thought. Taʻaroa sits in his shell <em>“in total darkness, and did not know of light outside.”</em> And then: <em>“these were the persons within himself, memory, thought, steadfast-gaze, and observation; these persons knew the land”</em> (p. 337, in <a href="#th-taaroa">Taʻaroa</a>). Memory and thought, in the dark, before the world is opened.</p>
+
+<p>So here are three relatives. The Kumulipo begins with the heat and the slime and lets the nights become parents. The Tahitian chant puts memory and thought inside the one who sits in darkness. And the song Taylor recorded puts thought, memory and mind first of all, before the night itself. They don’t say the same thing, and I don’t want to force them into one story. But all three refuse to treat the dark as empty, and two of them put knowing at the very start.</p>
+
+<h4>Night first: Shortland’s order</h4>
+
+<p>Shortland’s genealogy runs another way. It starts with night, and the nothing comes after the light.</p>
+
+<scripture title="Maori cosmogony" cite="from a tohunga-trained informant, unnamed · Edward Shortland, Maori Religion and Mythology (1882), pp. 12–13">
+Te Po (= The Night).
+Te Po-teki (= hanging Night).
+Te Po-terea (= drifting Night).
+Te Po-whawha (= moaning Night).
+Hine-ruakimoe.
+Te Po.
+Te Ata (= The Morn).
+Te Ao-tu-roa (= The abiding Day).
+Te Ao-marama (= bright Day).
+Whaitua (= space).
+Te Kore (= The Void).
+Te Kore-tuatahi. Te Kore-tuarua.
+Kore-nui. Kore-roa. Kore-para.
+Kore-whiwhia. Kore-rawea.
+Kore-te-tamaua (= Void fast bound).
+Te Mangu (= the black).
+</scripture>
+
+<p>Shortland sorts these in his margin into <em>“Powers of Night and Darkness,” “Powers of Light,”</em> and <em>“Powers of Cosmos without form and void.”</em> After Te Mangu, the black, joins with Mahorahora-nui-a-Rangi, the great expanse of Rangi, the props of the sky are born, and the genealogy moves on through the winds to Tiki, whom Shortland marks as the first man, and on down to human beings.</p>
+
+<p>The two records were written down by different men from different people, and they don’t agree on where Te Kore goes. That isn’t a problem to fix. Māori knowledge has always been held by iwi and hapū, each with its own lines, and Taylor’s unnamed reciters and Shortland’s unnamed tohunga are two voices, not a contradiction. The three-step order taught today, Te Kore then Te Pō then Te Ao Mārama, is a third arrangement that many teachers use. What the old records share is the method, one state begetting the next, and not a single fixed list.</p>
+
+<h4>The nothing that gives birth</h4>
+
+<p><em>Kore</em> is an everyday Māori word. In Taylor’s own collection of proverbs it shows up again and again as the plain negative, <em>e kore e</em>, will not. So when the genealogy names <em>Te Kore</em>, it takes the word for “not” and makes it an ancestor.</p>
+
+<p>And in both records that ancestor is fertile. Shortland’s Kore runs through nine names, the first void, the second void, the great void, the long void, and the last of them is <em>Kore-te-tamaua</em>, “void fast bound,” as if the nothing itself is being tied down before it hands on to the black. In Taylor’s song, the Kore is what brings forth light and breath:</p>
+
+<scripture title="From the nothing" cite="Taylor, Te Ika a Maui (1855), pp. 14–16">
+Na te kore i ai,
+Te kore te wiwia,
+Te kore te rawea,
+Ko hotupu, ko hauora,
+Ka noho i te atea,
+Ka puta ki waho, te rangi e tu nei.
+
+From the nothing the begetting,
+from the nothing the increase,
+from the nothing the abundance,
+the power of increasing,
+the living breath;
+it dwelt with the empty space, and produced the atmosphere which is above us.
+</scripture>
+
+<p><em>Hauora</em>, which Taylor gives as “the living breath,” is still the everyday Māori word for health. The nothing begets the breath of life. That is the opposite of a dead void.</p>
+
+<h4>Into the light, and down to people</h4>
+
+<p>Taylor’s song goes on through the sky dwelling with the dawn and bringing forth the moon, the sky dwelling with heat and bringing forth the sun, <em>“thrown up above, as the chief eyes of Heaven,”</em> until <em>“the Heavens became light, the early dawn, the early day, the mid-day.”</em> The night had no eyes. The light begins when the sky is given eyes. Then the sky dwells with Hawaiki and produces land, and the lands are named. Then the gods, then people.</p>
+
+<p>The song doesn’t stop at the gods. It runs straight on into a line of human names, Ngae, Tatiti, Ruatapu, Toe, Rauru. Taylor guessed that <em>“the latter part will be some great Chief’s genealogy attached to this Song of the Creation.”</em> Whether he was right or not, the shape is the one the Kumulipo has, where the chant that begins in the slime of the deep ends in the line of a chief. The night, the nothing and the light are all part of one genealogy, and a living family stands at the end of it.</p>
+
+<p>Taylor also says <em>“the first and most ancient were the gods of the night, as night preceded light,”</em> and that their chief was <em>“Hine-nui-te-po, great mother night, the grand parent of the rest.”</em> She comes back in <a href="#mi-hinetitama">Hine-tītama &amp; Hine-nui-te-pō</a>, where the night that came before life becomes the night that receives the dead. The separation of sky and earth, which opens the world of light, is in <a href="#mi-rangi-papa">Ranginui &amp; Papatūānuku</a>. And the beginnings of Hawaiʻi, Tahiti and Kemet are set side by side in <a href="#br-darkness">the Bridge</a>.</p>
+
+<callout type="gold">These genealogies are sacred. Shortland’s informant gave his in secret, and his people believed breaking that tapu took his life. This writing reads what was printed in 1855 and 1882. It is not an iwi teaching, and the iwi and hapū who hold their own whakapapa are the authority on them.</callout>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The creation song, its Māori text and Taylor’s English are from <src ref="taylor-1855">Taylor, Te Ika a Maui (1855)</src>, pp. 14–16, with his remarks on the gods of night and Hine-nui-te-pō on pp. 15–16 and his dedication on the opening pages. Taylor does not name the people who recited it. The cosmogony, the preface account of the informant, and the remarks on sacredness are from <src ref="shortland-1882">Shortland, Maori Religion and Mythology (1882)</src>, preface pp. VII–VIII and pp. 10–13. The meaning of <em>hinengaro</em> and its Pacific forms are from <src ref="best-1922">Best, Spiritual and Mental Concepts of the Maori (1922)</src>, pp. 39–40. Taʻaroa’s inner persons are from <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>, p. 337, and Pō-uliuli and Pō-wehiwehi from <src ref="beckwith-1951">Beckwith, The Kumulipo (1951)</src>, lines 136–138. Māori lines keep the spelling of the printed books, without macrons.</p>
+    <p><strong>Reading with care.</strong> Both books were written by Pākehā who chose what to print and how to translate it. Taylor was a missionary and his praise of the song is condescending. His “the word became fruitful” for <em>ka hua te wānanga</em> sounds like the Gospel of John. Shortland’s phrase “making noa or public things sacred” seems to be the wrong way around (the charge was making sacred things public), but it is quoted as printed. Shortland’s informant chose to speak, but his people treated it as a breach of tapu, and that is the reason this writing does not quote more than it needs to.</p>
+    <p><strong>Not yet sourced here.</strong> That Māori <em>r</em> often corresponds to Hawaiian <em>l</em> is well known in Polynesian linguistics but is not cited to a specific source on this platform. The same goes for the everyday meanings of <em>wānanga</em> and the whare wānanga, of <em>hua</em> as fruit, and of <em>hauora</em> as health. That the Te Kore, Te Pō, Te Ao Mārama order is widely taught today is not cited to a specific modern teacher. Taylor’s and Shortland’s careers are given only as their title pages and dedications state them.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave one fixed order, Te Kore then Te Pō then Te Ao Mārama, and said “some whakapapa name many nights” without saying which. It now shows two recorded orders and quotes the nights as they were written down. Its stated reading time was too long and has been corrected.</p>
+  </div>
+</details>
 `
             },
             {
