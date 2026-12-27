@@ -8,7 +8,7 @@
      • Everything else              — Network with cache fallback
 ═══════════════════════════════════════════════════════════════════════════ */
 
-const CACHE_VERSION = 'lkp-v96';
+const CACHE_VERSION = 'lkp-v100';
 const SHELL_CACHE   = CACHE_VERSION + '-shell';
 const DATA_CACHE    = CACHE_VERSION + '-data';
 const IMAGE_CACHE   = CACHE_VERSION + '-images';

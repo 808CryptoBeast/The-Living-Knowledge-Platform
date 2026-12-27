@@ -3338,7 +3338,7 @@
         });
       }
 
-      if (lesson.id === 'km-kumulipo' || lesson.id.startsWith('km-wa-') || lesson.id === 'km-mookuauhau') {
+      if (lesson.id === 'km-kumulipo' || lesson.id.startsWith('km-wa-') || lesson.id === 'km-mookuauhau' || body.querySelector('[data-kumu-tradition], .kumu-hero')) {
         initKumulipoExperience(body);
         if (window.LKPKumulipoReader) window.LKPKumulipoReader.bind(body);
         if (lesson.id === 'km-kumulipo' && window.KUMULIPO_WA_UI && typeof window.KUMULIPO_WA_UI.insert === 'function') {

@@ -33,6 +33,8 @@
 
   var KIND_LABEL = {
     hawaiian: 'Hawaiian knowledge',
+    maori: 'Māori knowledge',
+    tahitian: 'Tahitian knowledge',
     cosmology: 'Cosmology',
     physics: 'Physics',
     biology: 'Biology',
@@ -258,7 +260,89 @@
     return out + '</div>';
   }
 
+  // Other traditions read in the same three views. Their recorded texts are
+  // written into the writing itself as <tradition-source> blocks; each is lifted
+  // into the source view, in order, and the writing can point to one with
+  // <button data-trad-goto="N">. A writing with no such blocks is left as it is.
+  var TRADITIONS = {
+    mi: {
+      label: 'Whakapapa & Creation',
+      sourceTab: 'The Recorded Texts',
+      items: [
+        { id: 'mi-te-po',         short: 'Te Kore & Te Pō',     gist: 'Thought, the nights, the nothing that gives birth' },
+        { id: 'mi-rangi-papa',    short: 'Rangi & Papa',        gist: 'The children part their parents' },
+        { id: 'mi-whakapapa',     short: 'Whakapapa',           gist: 'Genealogy as a way of knowing' },
+        { id: 'mi-hineahuone',    short: 'Hineahuone',          gist: 'The first woman shaped from earth' },
+        { id: 'mi-hinetitama',    short: 'Hine-tītama',         gist: 'Dawn becomes the great woman of night' },
+        { id: 'mi-maui',          short: 'Māui',                gist: 'The world shaped, and death not beaten' },
+        { id: 'mi-kaitiakitanga', short: 'Kaitiakitanga',       gist: 'Care that follows from kinship' }
+      ]
+    }
+  };
+
+  function traditionArcHTML(tr, currentId) {
+    var n = 0, here = 0;
+    var items = tr.items.map(function (w, i) {
+      var cur = w.id === currentId;
+      if (cur) here = i + 1;
+      n++;
+      return '<li class="kumu-arc__wa kumu-arc__wa--ao' + (cur ? ' is-current' : '') + '">' +
+        '<a href="#' + w.id + '"' + (cur ? ' aria-current="page"' : '') + ' title="' + esc(w.gist) + '">' +
+          '<span class="kumu-arc__dot" aria-hidden="true"></span>' +
+          '<span class="kumu-arc__num">' + (i + 1) + '</span>' +
+          '<span class="kumu-arc__close">' + esc(w.short) + '</span>' +
+          '<span class="kumu-arc__gist">' + esc(w.gist) + '</span>' +
+        '</a></li>';
+    }).join('');
+    return '<div class="kumu-where"><p class="kumu-where__label"><span>' + esc(tr.label) + '</span><span class="kumu-where__count">' + here + ' of ' + n + '</span></p>' +
+      '<nav class="kumu-arc kumu-arc--compact kumu-arc--tradition" style="--trad-n:' + n + '" aria-label="' + esc(tr.label) + '"><ol class="kumu-arc__line">' + items + '</ol>' +
+      (here ? '<p class="kumu-arc__here">' + esc(tr.items[here - 1].short) + ' — ' + esc(tr.items[here - 1].gist) + '.</p>' : '') +
+      '</nav></div>';
+  }
+
+  function traditionSourceHTML(blocks) {
+    return '<div class="kumu-chant trad-sources">' + blocks.map(function (b, i) {
+      var stanzas = b.text.replace(/\r\n/g, '\n').trim().split(/\n\s*\n/).map(function (st) {
+        return '<div class="trad-source__stanza">' + st.split('\n').map(function (l) {
+          return '<p>' + l.trim() + '</p>';
+        }).join('') + '</div>';
+      }).join('');
+      return '<article class="trad-source" id="trad-source-' + (i + 1) + '">' +
+        '<header class="kumu-chant__head"><h3>' + esc(b.title) + '</h3>' +
+        (b.cite ? '<p class="kumu-chant__edition">' + esc(b.cite) + '</p>' : '') + '</header>' +
+        '<div class="trad-source__text">' + stanzas + '</div></article>';
+    }).join('') + '</div>';
+  }
+
+  function traditionTransform(html, lesson, tr) {
+    var blocks = [];
+    html = html.replace(/<tradition-source(?:\s+title="([^"]*)")?(?:\s+cite="([^"]*)")?\s*>([\s\S]*?)<\/tradition-source>/gi, function (_m, t, c, inner) {
+      blocks.push({ title: t || '', cite: c || '', text: inner });
+      return '';
+    });
+    var data = null;
+    html = html.replace(/<kumu-connections>([\s\S]*?)<\/kumu-connections>/i, function (_m, json) {
+      try { data = JSON.parse(json); } catch (e) { data = null; }
+      return '';
+    });
+    if (!blocks.length && !data) return html;
+    return '<div class="kumu-views" data-kumu-tradition="' + esc(lesson.id) + '">' +
+      traditionArcHTML(tr, lesson.id) +
+      '<nav class="kumu-views__tabs" role="tablist" aria-label="Ways to read this writing">' +
+        '<button type="button" role="tab" data-kumu-view="writing" aria-selected="true"><span class="kumu-views__tab-title">The Writing</span><small>Thought and interpretation</small></button>' +
+        (blocks.length ? '<button type="button" role="tab" data-kumu-view="chant" aria-selected="false"><span class="kumu-views__tab-title">' + esc(tr.sourceTab) + '</span><small>Original sources</small></button>' : '') +
+        '<button type="button" role="tab" data-kumu-view="connections" aria-selected="false"><span class="kumu-views__tab-title">Connections</span><small>Research and relationships</small></button>' +
+      '</nav>' +
+      '<section class="kumu-view" role="tabpanel" data-kumu-panel="writing">' + html + '</section>' +
+      (blocks.length ? '<section class="kumu-view" role="tabpanel" data-kumu-panel="chant" hidden>' + traditionSourceHTML(blocks) + '</section>' : '') +
+      '<section class="kumu-view" role="tabpanel" data-kumu-panel="connections" hidden>' + connectionsHTML(0, html, data, lesson) + '</section>' +
+      '<button type="button" class="kumu-views__back" data-kumu-back hidden>Back to where you were reading</button>' +
+      '</div>';
+  }
+
   function transform(html, lesson) {
+    var trKey = lesson && lesson.id ? lesson.id.split('-')[0] : '';
+    if (TRADITIONS[trKey]) return traditionTransform(html, lesson, TRADITIONS[trKey]);
     if (!lesson || !/^km-/.test(lesson.id)) return html;
     var waMatch = lesson.id.match(/^km-wa-(\d+)$/);
     var wa = waMatch ? Number(waMatch[1]) : 0;
@@ -342,6 +426,16 @@
         returnTo = { view: current, y: getY() };
         show('chant', { noScroll: true });
         goLine(Number(go.dataset.kumuGoto));
+        back.hidden = false;
+        return;
+      }
+
+      var tg = e.target.closest('button[data-trad-goto]');
+      if (tg) {
+        returnTo = { view: current, y: getY() };
+        show('chant', { noScroll: true });
+        var art = views.querySelector('#trad-source-' + tg.dataset.tradGoto);
+        if (art) { art.scrollIntoView({ block: 'start' }); flash(art); }
         back.hidden = false;
         return;
       }

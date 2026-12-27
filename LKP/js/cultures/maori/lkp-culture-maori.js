@@ -19,10 +19,19 @@
               id:       'mi-te-po',
               num:      'MI·01',
               title:    'Te Kore & Te Pō — Potential, Night, and Becoming',
-              readTime: '12 min',
+              readTime: '15 min',
               content: `
-<p class="lead">The Māori beginning is usually taught today as three steps: <strong>Te Kore</strong>, the nothing, then <strong>Te Pō</strong>, the night, then <strong>Te Ao Mārama</strong>, the world of light. But the oldest written records don’t all line up that way. One begins with thought, then night, then the nothing that brings forth light. Another begins with night, then light, then the nothing. Reading them side by side, the order changes, but one thing doesn’t. Nothing in them is empty. Every stage gives birth to the next.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Māori · Whakapapa & Creation · MI·01</p>
+  <h2 class="kumu-hero__title">Te Kore &amp; Te Pō</h2>
+  <p class="kumu-hero__subtitle">Thought, the nights, and the nothing that gives birth</p>
+</section>
 
+<section class="kumu-section kumu-reveal">
+<p class="lead">The Māori beginning is usually taught today as three steps: <strong>Te Kore</strong>, the nothing, then <strong>Te Pō</strong>, the night, then <strong>Te Ao Mārama</strong>, the world of light. But the oldest written records don’t all line up that way. One begins with thought, then night, then the nothing that brings forth light. Another begins with night, then light, then the nothing. Reading them side by side, the order changes, but one thing doesn’t. Nothing in them is empty. Every stage gives birth to the next.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
 <h4>Who wrote these down</h4>
 
 <p>The first record is in <em>Te Ika a Maui</em>, published in 1855 by the Reverend Richard Taylor, a Church Missionary Society missionary. He says in his dedication that he had <em>“labored many years in New Zealand”</em> and there <em>“acquired the information here presented.”</em> He doesn’t name the people who recited the creation song to him, and that matters. The words came from Māori experts whose names are not in the book.</p>
@@ -34,7 +43,9 @@
 <p>Shortland also says these genealogies <em>“are held to be very sacred, and not to be repeated except in places set apart as sacred,”</em> and that an error, or even a hesitation, in reciting a karakia <em>“was deemed fatal to its efficacy.”</em> And his preface tells how he got this chapter. The man who gave it to him <em>“had been educated to become a tohunga; but had afterwards become a professing Christian.”</em> He told it <em>“at night unknown to any of his people, and under promise that I would not read what I wrote to any of his people.”</em> When Shortland came back to New Zealand years later, he learned the man <em>“had died soon after I left,”</em> and that his family put his death down to the anger of their atua, because he had <em>“trampled on the tapu by making noa or public things sacred.”</em> The man himself, Shortland says, confessed that was the cause of his illness.</p>
 
 <p>That story belongs at the front of anything written from this book. The genealogy below reached print because one man broke a tapu, and his own people believed it cost him his life. Shortland doesn’t give his name. I’m reading it here because it was published and has been public for well over a century, but it came out of the dark at a price, and it is not the whole of the knowledge. The iwi and the people who carry these genealogies now are the authority on them, not a book from 1882 and not this page.</p>
+</section>
 
+<section class="kumu-section kumu-reveal">
 <h4>Thought before night</h4>
 
 <p>Taylor divides the song into periods, and he calls the first <em>“the epoch of thought.”</em> Here it is in Māori as he printed it, with his English beside it.</p>
@@ -54,13 +65,16 @@ from the remembrance the consciousness,
 from the consciousness the desire.
 The word became fruitful.
 </scripture>
+<p><button type="button" class="trad-goto" data-trad-goto="1">Read Taylor’s whole song in English</button></p>
 
 <p>Every line is built the same way: <em>na</em>, from, one thing, and then the thing it gives rise to. It’s a genealogy, but what is being born isn’t gods or land yet. It’s the inside of a mind. Taylor gives <em>kune</em> as conception and <em>pupuke</em> as increase. <em>Hihiri</em> he gives as thought. <em>Mahara</em>, remembrance. <em>Hinengaro</em>, which he gives as consciousness. <em>Manako</em>, desire.</p>
 
 <p><em>Hinengaro</em> is a word worth staying with. Elsdon Best, writing in 1922, says it is one of the words Māori use for what English calls <em>“mind,”</em> and that it means <em>“mind, conscience, seat of thought and emotions, the heart (as seat of the foregoing), desire.”</em> He also notes it is the name of an inner organ of the body. So the mind in this song is not floating apart from a body. Best traces the word across the Pacific too: <em>finangalo</em> in Sāmoa and Tonga, <em>hinaaro</em> in Tahiti, <em>hinenao</em> in the Marquesas. The idea of mind sits in an old shared word.</p>
 
 <p>The last line is the one Taylor translates as <em>“the word became fruitful.”</em> In Māori it is <em>ka hua te wānanga</em>. <em>Hua</em> is fruit, to bear fruit. <em>Wānanga</em> is sacred knowledge, the knowledge taught in the whare wānanga, the house of learning. So the song says that once there was desire, knowledge bore fruit. Taylor chose “the word,” which echoes the opening of John’s gospel, and I think we should notice that choice and set it aside. The Māori says knowledge.</p>
+</section>
 
+<section class="kumu-section kumu-reveal">
 <h4>Then the nights</h4>
 
 <p>Only after knowledge has borne fruit does night come. The song goes on:</p>
@@ -84,11 +98,14 @@ the night to be touched,
 the night not to be seen,
 the night of death.
 </scripture>
+<p><button type="button" class="trad-goto" data-trad-goto="2">Read the whole song in Māori</button></p>
 
 <p>Taylor adds a note he says was told to him: <em>“during these periods there was no light — there were no eyes to the world.”</em> And then a single line in Māori, <em>Oti atu koutou ki te Po</em>, you are finished, gone off into the Night.</p>
 
 <p>The nights are not described as one darkness. They have size, <em>nui</em> and <em>roa</em>, great and long. They have height and depth, <em>tuturi</em> and <em>pepeke</em>, which Taylor gives as the lowest and the loftiest. And they have texture: <em>tangotango</em>, the night that can be touched, and <em>uriuri</em>, the deep dark. The darkness is something you could feel with your hands before anyone had eyes to see it.</p>
+</section>
 
+<section class="kumu-section kumu-reveal">
 <h4>Three relatives who put thought in the dark</h4>
 
 <p>Reading this as a Kanaka Maoli, the word <em>uriuri</em> stops me. In the Kumulipo the second wā opens with two nights who become parents, <em>“O Pouliuli ke kane, O Powehiwehi ka wahine,”</em> Pō-uliuli the male and Pō-wehiwehi the female (lines 136–138, in <a href="#km-wa-02">Wā ʻElua</a>). Māori <em>r</em> is often Hawaiian <em>l</em>, so <em>pō uriuri</em> and <em>pō uliuli</em> sound like the same deep night carried in two languages. In the Kumulipo that night is a parent of the fish. In Taylor’s song it is one of the long nights before any eyes.</p>
@@ -96,7 +113,9 @@ the night of death.
 <p>The Tahitian chant in Henry’s <em>Ancient Tahiti</em> does something close to Taylor’s epoch of thought. Taʻaroa sits in his shell <em>“in total darkness, and did not know of light outside.”</em> And then: <em>“these were the persons within himself, memory, thought, steadfast-gaze, and observation; these persons knew the land”</em> (p. 337, in <a href="#th-taaroa">Taʻaroa</a>). Memory and thought, in the dark, before the world is opened.</p>
 
 <p>So here are three relatives. The Kumulipo begins with the heat and the slime and lets the nights become parents. The Tahitian chant puts memory and thought inside the one who sits in darkness. And the song Taylor recorded puts thought, memory and mind first of all, before the night itself. They don’t say the same thing, and I don’t want to force them into one story. But all three refuse to treat the dark as empty, and two of them put knowing at the very start.</p>
+</section>
 
+<section class="kumu-section kumu-reveal">
 <h4>Night first: Shortland’s order</h4>
 
 <p>Shortland’s genealogy runs another way. It starts with night, and the nothing comes after the light.</p>
@@ -119,11 +138,14 @@ Kore-whiwhia. Kore-rawea.
 Kore-te-tamaua (= Void fast bound).
 Te Mangu (= the black).
 </scripture>
+<p><button type="button" class="trad-goto" data-trad-goto="3">Read Shortland’s whole genealogy</button></p>
 
 <p>Shortland sorts these in his margin into <em>“Powers of Night and Darkness,” “Powers of Light,”</em> and <em>“Powers of Cosmos without form and void.”</em> After Te Mangu, the black, joins with Mahorahora-nui-a-Rangi, the great expanse of Rangi, the props of the sky are born, and the genealogy moves on through the winds to Tiki, whom Shortland marks as the first man, and on down to human beings.</p>
 
 <p>The two records were written down by different men from different people, and they don’t agree on where Te Kore goes. That isn’t a problem to fix. Māori knowledge has always been held by iwi and hapū, each with its own lines, and Taylor’s unnamed reciters and Shortland’s unnamed tohunga are two voices, not a contradiction. The three-step order taught today, Te Kore then Te Pō then Te Ao Mārama, is a third arrangement that many teachers use. What the old records share is the method, one state begetting the next, and not a single fixed list.</p>
+</section>
 
+<section class="kumu-section kumu-reveal">
 <h4>The nothing that gives birth</h4>
 
 <p><em>Kore</em> is an everyday Māori word. In Taylor’s own collection of proverbs it shows up again and again as the plain negative, <em>e kore e</em>, will not. So when the genealogy names <em>Te Kore</em>, it takes the word for “not” and makes it an ancestor.</p>
@@ -147,7 +169,9 @@ it dwelt with the empty space, and produced the atmosphere which is above us.
 </scripture>
 
 <p><em>Hauora</em>, which Taylor gives as “the living breath,” is still the everyday Māori word for health. The nothing begets the breath of life. That is the opposite of a dead void.</p>
+</section>
 
+<section class="kumu-section kumu-reveal">
 <h4>Into the light, and down to people</h4>
 
 <p>Taylor’s song goes on through the sky dwelling with the dawn and bringing forth the moon, the sky dwelling with heat and bringing forth the sun, <em>“thrown up above, as the chief eyes of Heaven,”</em> until <em>“the Heavens became light, the early dawn, the early day, the mid-day.”</em> The night had no eyes. The light begins when the sky is given eyes. Then the sky dwells with Hawaiki and produces land, and the lands are named. Then the gods, then people.</p>
@@ -155,8 +179,21 @@ it dwelt with the empty space, and produced the atmosphere which is above us.
 <p>The song doesn’t stop at the gods. It runs straight on into a line of human names, Ngae, Tatiti, Ruatapu, Toe, Rauru. Taylor guessed that <em>“the latter part will be some great Chief’s genealogy attached to this Song of the Creation.”</em> Whether he was right or not, the shape is the one the Kumulipo has, where the chant that begins in the slime of the deep ends in the line of a chief. The night, the nothing and the light are all part of one genealogy, and a living family stands at the end of it.</p>
 
 <p>Taylor also says <em>“the first and most ancient were the gods of the night, as night preceded light,”</em> and that their chief was <em>“Hine-nui-te-po, great mother night, the grand parent of the rest.”</em> She comes back in <a href="#mi-hinetitama">Hine-tītama &amp; Hine-nui-te-pō</a>, where the night that came before life becomes the night that receives the dead. The separation of sky and earth, which opens the world of light, is in <a href="#mi-rangi-papa">Ranginui &amp; Papatūānuku</a>. And the beginnings of Hawaiʻi, Tahiti and Kemet are set side by side in <a href="#br-darkness">the Bridge</a>.</p>
+</section>
 
+<section class="kumu-section kumu-reveal">
+<h4>Beside the song: a dark with no eyes, and a memory that can’t slip</h4>
+
+<p>Two things in these records line up with what science has learned, and I want to put them beside the song, not underneath it. The song doesn’t need science to be true on its own terms, and science isn’t proving the song.</p>
+
+<p>The first is Taylor’s note about the nights: <em>“there were no eyes to the world.”</em> Cosmology describes a long stretch after the early universe cooled when there was matter but no starlight yet, before the first stars and galaxies formed. Astronomers call it the cosmic dark ages, and the light that ended it came from the first stars switching on, a few hundred million years in (<src ref="bromm-yoshida-2011">Bromm &amp; Yoshida 2011</src>). The faint glow left over from the time before that, the cosmic microwave background, was first measured in 1965 (<src ref="penzias-wilson-1965">Penzias &amp; Wilson 1965</src>). In the song, light begins when the sky is given eyes, the sun and moon thrown up as <em>“the chief eyes of Heaven.”</em> In cosmology, the dark ends when the first stars light. Those are two different kinds of knowing, and the likeness is in the shape: a long, full darkness before anything shines, and a world that becomes visible all at once.</p>
+
+<p>The second is Shortland’s warning that an error, or even a hesitation, in a karakia <em>“was deemed fatal to its efficacy.”</em> Research on oral traditions has asked how long chants and genealogies stay so stable across generations. David Rubin’s study of memory in oral traditions points to the constraints that hold a recitation in place, rhythm, sound patterns and a fixed order of parts, so that each line helps call up the next (<src ref="rubin-1995">Rubin 1995</src>). The <em>na te … te …</em> chain in Taylor’s song is that kind of structure: every line begins with what the last one ended on. A rule that one slip ruins the whole karakia is a tapu, and it is also a discipline that keeps the line unbroken.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
 <callout type="gold">These genealogies are sacred. Shortland’s informant gave his in secret, and his people believed breaking that tapu took his life. This writing reads what was printed in 1855 and 1882. It is not an iwi teaching, and the iwi and hapū who hold their own whakapapa are the authority on them.</callout>
+</section>
 
 <details class="kumu-research">
   <summary>Research notes, sources and corrections</summary>
@@ -164,53 +201,476 @@ it dwelt with the empty space, and produced the atmosphere which is above us.
     <p><strong>The texts quoted.</strong> The creation song, its Māori text and Taylor’s English are from <src ref="taylor-1855">Taylor, Te Ika a Maui (1855)</src>, pp. 14–16, with his remarks on the gods of night and Hine-nui-te-pō on pp. 15–16 and his dedication on the opening pages. Taylor does not name the people who recited it. The cosmogony, the preface account of the informant, and the remarks on sacredness are from <src ref="shortland-1882">Shortland, Maori Religion and Mythology (1882)</src>, preface pp. VII–VIII and pp. 10–13. The meaning of <em>hinengaro</em> and its Pacific forms are from <src ref="best-1922">Best, Spiritual and Mental Concepts of the Maori (1922)</src>, pp. 39–40. Taʻaroa’s inner persons are from <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>, p. 337, and Pō-uliuli and Pō-wehiwehi from <src ref="beckwith-1951">Beckwith, The Kumulipo (1951)</src>, lines 136–138. Māori lines keep the spelling of the printed books, without macrons.</p>
     <p><strong>Reading with care.</strong> Both books were written by Pākehā who chose what to print and how to translate it. Taylor was a missionary and his praise of the song is condescending. His “the word became fruitful” for <em>ka hua te wānanga</em> sounds like the Gospel of John. Shortland’s phrase “making noa or public things sacred” seems to be the wrong way around (the charge was making sacred things public), but it is quoted as printed. Shortland’s informant chose to speak, but his people treated it as a breach of tapu, and that is the reason this writing does not quote more than it needs to.</p>
     <p><strong>Not yet sourced here.</strong> That Māori <em>r</em> often corresponds to Hawaiian <em>l</em> is well known in Polynesian linguistics but is not cited to a specific source on this platform. The same goes for the everyday meanings of <em>wānanga</em> and the whare wānanga, of <em>hua</em> as fruit, and of <em>hauora</em> as health. That the Te Kore, Te Pō, Te Ao Mārama order is widely taught today is not cited to a specific modern teacher. Taylor’s and Shortland’s careers are given only as their title pages and dedications state them.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: the cosmic dark ages before the first stars (<src ref="bromm-yoshida-2011">Bromm &amp; Yoshida 2011</src>) and the measurement of the cosmic microwave background (<src ref="penzias-wilson-1965">Penzias &amp; Wilson 1965</src>). Well supported: the role of rhythm, sound and fixed order in keeping oral traditions stable (<src ref="rubin-1995">Rubin 1995</src>). All three are cited from their published records; their full texts have not been read for this platform. The comparisons are points of interest beside the song, not evidence that it records cosmology.</p>
+    <p><strong>The recorded texts.</strong> The Recorded Texts view gives Taylor’s whole song in his English and in Māori, and Shortland’s genealogy through the first human generations, as printed.</p>
     <p><strong>Corrections.</strong> The earlier version of this writing gave one fixed order, Te Kore then Te Pō then Te Ao Mārama, and said “some whakapapa name many nights” without saying which. It now shows two recorded orders and quotes the nights as they were written down. Its stated reading time was too long and has been corrected.</p>
   </div>
 </details>
+
+<tradition-source title="The creation song, in Taylor’s English" cite="Richard Taylor, Te Ika a Maui (1855), pp. 14–15. Reciters not named. Taylor’s period headings are kept; his bracketed note is his own.">
+The first period may be styled the epoch of thought —
+From the conception the increase,
+From the increase the thought,
+From the thought the remembrance,
+From the remembrance the consciousness,
+From the consciousness the desire.
+
+The second period is that of night —
+The word became fruitful;
+It dwelt with the feeble glimmering;
+It brought forth night:
+The great night, the long night,
+The lowest night, the loftiest night,
+The thick night, to be felt,
+The night to be touched,
+The night not to be seen,
+The night of death.
+
+This (we are told) is all we have to do with night; during these periods there was no light — there were no eyes to the world.
+
+The third period is that of light —
+From the nothing the begetting,
+From the nothing the increase,
+From the nothing the abundance,
+The power of increasing,
+The living breath;
+It dwelt with the empty space, and produced the atmosphere which is above us,
+The atmosphere which floats above the earth;
+The great firmament above us, dwelt with the early dawn,
+And the moon sprung forth;
+The atmosphere above us, dwelt with the heat,
+And thence proceeded the sun;
+They were thrown up above, as the chief eyes of Heaven:
+Then the Heavens became light,
+The early dawn, the early day,
+The mid-day. The blaze of day from the sky.
+
+The fourth period —
+The sky above dwelt with Hawaiki, and produced land. Taporapora, Tauwarenikau, Kuku-paru, Wawau-atea, Wiwhi-te-Rangiora.
+
+The fifth period: the land being thus formed, then were produced the gods —
+Ru-ou-hoko, Ruatupu, Ruatawiti, Rua-kaipo, &amp;c.
+
+The sixth period, when men were produced —
+Ngae, Ngaenui, Ngaeroa, Ngaepea, Ngaetuturi, Ngapepeke,
+Tatiti, Ruatapu, Toe, Rauru-tama-rakei-ora.
+</tradition-source>
+
+<tradition-source title="The creation song, in Māori" cite="Taylor, Te Ika a Maui (1855), pp. 15–16, from his footnotes. Spelling and line breaks as printed, without macrons. The scan is unclear in a few places; “hotupu” is read from a blurred word that sits where Taylor’s English has “the power of increasing”.">
+Na te kune te pupuke
+Na te pupuke te hihiri
+Na te hihiri te mahara
+Na te mahara te hinengaro
+Na te hinengaro te manako
+Ka hua te wananga
+Ka noho i a rikoriko
+Ka puta ki waho ko te po,
+Ko te po nui, te po roa,
+Te po i tuturi, te po i pepeke,
+Te po uriuri, te po tangotango,
+Te po wawa, te po te kitea,
+Te po te waia,
+Te po i oti atu ki te mate.
+
+Oti atu koutou ki te Po — e.
+
+Na te kore i ai,
+Te kore te wiwia
+Te kore te rawea,
+Ko hotupu, ko hauora,
+Ka noho i te atea,
+Ka puta ki waho, te rangi e tu nei,
+Ka noho i Hawaiki,
+Ka puta ki waho ko Taporapora,
+Ko Tauwarenikau, ko Kukuparu,
+Ko Wawauatea, ko Wiwhi te Rangiora,
+Ko Ru, no Ru, ko Ouhoko,
+Na Ouhoko, ko Ruatupu,
+Ko Ruatawito, na Ruatawito
+Ruakaipo, na Ruakaipo
+Ko Ngae, Ngae nui, Ngae roa,
+Ngae pea, Ngae tuturi, Ngae
+Pepeke, ko Tatiti, ko Rua
+Tapu, ko Toe, ko Rauru
+Ko Tama rakei ora, ko &amp;c.
+
+Ko te rangi e tere tere ana
+I runga o te whenua
+Ka noho te rangi nui e tu nei
+Ka noho i a ata tuhi, ka puta
+Ki waho te marama, ka noho.
+Te rangi i tu nei, ka noho i a
+Te werowero, ka puta ki waho
+Ko te ra, kokiritia ana
+Ki runga, hei pukanohi
+Mo te rangi, ka tau te
+Rangi, te ata tuhi, te
+Ata rapa, te ata ka
+Mahina, ka mahina
+Te ata i Hikurangi.
+</tradition-source>
+
+<tradition-source title="Maori cosmogony: the Powers of Night, Light and the Void" cite="Edward Shortland, Maori Religion and Mythology (1882), pp. 12–14. Dictated in secret by a man trained as a tohunga, unnamed; Shortland’s English glosses in brackets. The genealogy continues past what is shown here.">
+Powers of Night and Darkness:
+Te Po (= The Night).
+Te Po-teki (= hanging Night).
+Te Po-terea (= drifting Night).
+Te Po-whawha (= moaning Night).
+Hine-ruakimoe.
+Te Po.
+
+Powers of Light:
+Te Ata (= The Morn).
+Te Ao-tu-roa (= The abiding Day).
+Te Ao-marama (= bright Day).
+Whaitua (= space).
+
+Powers of Cosmos without form and void:
+Te Kore (= The Void).
+Te Kore-tuatahi.
+Te Kore-tuarua.
+Kore-nui.
+Kore-roa.
+Kore-para.
+Kore-whiwhia.
+Kore-rawea.
+Kore-te-tamaua (= Void fast bound).
+Te Mangu (= the black).
+
+From the union of Te Mangu with Mahorahora-nui-a-Rangi (= The great expanse of Rangi) came four children:
+1. Toko-mua (= elder prop).
+2. Toko-roto (= middle prop).
+3. Toko-pa (= last prop).
+4. Rangi-potiki (= child Rangi).
+
+The Air, Winds. Genealogical descent from Toko-mua:
+Tu-awhio-nuku (= Tu of the whirlwind). Tu-awhio-rangi.
+Paroro-tea (= white skud). Hau-tuia (= piercing wind). Hau-ngangana (blustering wind).
+Ngana. Ngana-nui. Ngana-roa. Ngana-ruru. Ngana-mawaki.
+Tapa-huru-kiwi. Tapa-huru-manu.
+
+Human beings begin to exist:
+Tiki. Tiki-te-pou-mua (The 1st Man). Tiki-te-pou-roto. Tiki-haohao. Tiki-ahu-papa.
+Te Papa-tutira. Ngai. Ngai-nui. Ngai-roa. Ngai-peha.
+Te Atitutu. Te Ati-hapai. Toi-te-huatahi. Rauru …
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"maori","name":"The epoch of thought","note":"Conception, increase, thought, remembrance, mind, desire; then knowledge bears fruit (ka hua te wānanga).","refs":["taylor-1855"]},
+ {"kind":"maori","name":"Hinengaro, the mind that is also an organ","note":"Mind, conscience, seat of thought and emotions; finangalo in Sāmoa and Tonga, hinaaro in Tahiti.","refs":["best-1922"]},
+ {"kind":"maori","name":"The nights have size, height and texture","note":"Pō nui, pō roa, pō uriuri, pō tangotango: night that can be touched before there are eyes.","refs":["taylor-1855"]},
+ {"kind":"maori","name":"Night first, then light, then the nine Kore","note":"Shortland’s order, ending in Kore-te-tamaua and Te Mangu, the black.","refs":["shortland-1882"]},
+ {"kind":"maori","name":"Te Kore gives birth","note":"From the nothing the begetting, and the living breath, hauora.","refs":["taylor-1855","shortland-1882"]},
+ {"kind":"hawaiian","name":"Pō-uriuri and Pō-uliuli","note":"The same deep night in two languages; in the Kumulipo it is a parent of the fish.","refs":["beckwith-1951"],"links":["km-wa-02","km-kumulipo"]},
+ {"kind":"tahitian","name":"Memory and thought inside Taʻaroa in the dark","note":"“Memory, thought, steadfast-gaze, and observation; these persons knew the land.”","refs":["henry-1928"],"links":["th-taaroa"]},
+ {"kind":"cosmology","name":"No eyes to the world: the cosmic dark ages","note":"A long dark before the first stars lit; set beside the song, not as proof of it.","refs":["bromm-yoshida-2011","penzias-wilson-1965"],"links":["br-darkness"]},
+ {"kind":"philosophy","name":"A chain that holds itself in memory","note":"Each line begins with what the last ended on; constraints that keep oral traditions stable.","refs":["rubin-1995"]},
+ {"kind":"history","name":"A tapu broken to reach print","note":"Shortland’s informant spoke in secret and his people believed it cost him his life.","refs":["shortland-1882"]},
+ {"kind":"history","name":"Who wrote it down, and with what eyes","note":"A missionary’s condescending praise; “the word became fruitful” echoing John’s gospel.","refs":["taylor-1855"]},
+ {"kind":"tradition","name":"Where the nights lead","links":["mi-rangi-papa","mi-hinetitama"]}
+]}</kumu-connections>
 `
             },
             {
               id:       'mi-rangi-papa',
               num:      'MI·02',
               title:    'Ranginui & Papatūānuku — The First Separation',
-              readTime: '18 min',
+              readTime: '14 min',
               content: `
-<p class="lead"><strong>Ranginui</strong>, the sky father, and <strong>Papatūānuku</strong>, the earth mother, are joined in close embrace. Their children live cramped in darkness between them. Creation opens when the children debate how to make space, and Tāne separates sky and earth so light can enter the world.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Māori · Whakapapa & Creation · MI·02</p>
+  <h2 class="kumu-hero__title">Ranginui &amp; Papatūānuku</h2>
+  <p class="kumu-hero__subtitle">Slay them, or rend them apart</p>
+</section>
 
-<callout type="gold">Protocol note: There are many iwi and hapū versions of creation. This lesson gives a broad public teaching pattern, not a final version that replaces local authority, whakapapa, or tikanga.</callout>
+<section class="kumu-section kumu-reveal">
+<p class="lead">Most people who know one Māori story know this one. <strong>Ranginui</strong>, the sky, and <strong>Papatūānuku</strong>, the earth, lie locked together, their children cramped in the dark between them, until <strong>Tāne</strong> pushes them apart and light comes in. The best-known telling is the one Sir George Grey printed in 1855. Read closely, and beside the other old records, it’s harder and stranger than the short version. The children argue about killing their parents. The parents call what happens to them slaying. And people are already there, hidden in the dark.</p>
+</section>
 
-<h4>Creation as Space for Relation</h4>
-<p>The separation is not simply a physical event. It creates the breathing room in which life, weather, forests, winds, seas, and humans can exist. But it is also painful: love, grief, and consequence enter the world with light. Ranginui weeps as rain; Papatūānuku sighs as mist. Creation is not a clean victory over darkness. It is a relational reordering with cost.</p>
+<section class="kumu-section kumu-reveal">
+<h4>A governor’s book</h4>
 
-<h4>The Debate Among the Children</h4>
-<p>In many tellings, the children discuss whether their parents should be killed or separated. The decision matters. Creation is not only force; it is deliberation. The world of light comes through a choice about how to transform a suffocating relation without destroying the parents.</p>
+<p>Grey’s <em>Polynesian Mythology</em> opens with a preface that tells you exactly why it exists. He arrived as Governor of New Zealand at the end of 1845, during war, and found that the chiefs he had to deal with <em>“frequently quoted, in explanation of their views and intentions, fragments of ancient poems or proverbs, or made allusions which rested on an ancient system of mythology,”</em> and his interpreters couldn’t explain them. So, he writes, he set out <em>“to collect its traditional poems and legends, to induce their priests to impart to me their mythology,”</em> because he could not let <em>“so close a veil”</em> remain between himself and the chiefs <em>“whom it was my duty to attach to British interests.”</em></p>
 
-<h4>Tāne and the Opening of Light</h4>
-<p><strong>Tāne</strong>, associated with forests and birds, places his shoulders or back against Papatūānuku and pushes with his legs against Ranginui until sky and earth are separated. The space between them becomes the humanly livable world. Forests grow upward in the opened space, birds move between earth and sky, and light enters as relation becomes breathable.</p>
+<p>So this book was made by the man governing the country, to help him govern it. He also says plainly what he thought of what he collected: <em>“That their traditions are puerile, is true; that the religious faith of the races who trust in them is absurd, is a melancholy fact.”</em></p>
 
-<h4>The Atua as Kin Domains</h4>
-<table>
-<thead><tr><th>Atua</th><th>Domain</th><th>Relational Meaning</th></tr></thead>
-<tbody>
-<tr><td><strong>Tāne</strong></td><td>Forests, birds, life in the opened world</td><td>Growth, shelter, vertical connection between earth and sky</td></tr>
-<tr><td><strong>Tangaroa</strong></td><td>Sea and marine life</td><td>Oceanic abundance, depth, movement, and marine kinship</td></tr>
-<tr><td><strong>Tāwhirimātea</strong></td><td>Winds, storms, weather</td><td>Grief and anger at the separation; atmosphere as active relation</td></tr>
-<tr><td><strong>Rongo</strong></td><td>Cultivated foods, peace</td><td>Food, ritual calm, cultivated life, and social restoration</td></tr>
-<tr><td><strong>Haumia-tiketike</strong></td><td>Uncultivated foods</td><td>Wild nourishment, hidden foods, and survival knowledge</td></tr>
-<tr><td><strong>Tūmatauenga</strong></td><td>Humanity, conflict, skill</td><td>Human action, war, tools, courage, and responsibility</td></tr>
-</tbody>
-</table>
+<p>And yet the story itself is told in a Māori voice. It begins <em>“According to the traditions of our race,”</em> and keeps saying <em>“these sayings are found in our ancient religious services.”</em> Grey says the work <em>“is compiled from the written or orally delivered narratives of many,”</em> that <em>“no considerable continuous portion of the original whereof was derived from one person,”</em> and that he had already published the Māori text in a separate volume. He names none of the people. One fire burned his first notebooks, he says, and he started again. What we have is Māori narration, arranged and translated by a governor.</p>
+</section>
 
-<h4>The First Crisis</h4>
-<p><strong>Tāwhirimātea</strong> refuses the separation and attacks his siblings with storms. This is important: creation does not erase conflict. It reveals unresolved grief. The world is born into weather, struggle, repair, and continuing responsibility.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Slay them, or rend them apart</h4>
 
-<callout>The first separation teaches that light creates responsibility. Once the world is visible, relations can be damaged or cared for. Knowledge begins with seeing consequence.</callout>
+<p>Grey’s telling starts in the same deep night as <a href="#mi-te-po">Te Pō</a>. Rangi and Papa <em>“still both clave together,”</em> and their children <em>“were ever thinking amongst themselves what might be the difference between darkness and light.”</em> The ages of that darkness <em>“were considered as beings, and were each termed a Po.”</em> Then the children hold a council.</p>
 
-<reflect>
-Why does creation require space between beings who love each other?
-What does Tāwhirimātea teach about grief inside creation?
-How does the first separation change the way you understand sky, earth, weather, forest, sea, and food?
-</reflect>
+<scripture title="The children of Heaven and Earth" cite="Māori narrators, unnamed · George Grey, Polynesian Mythology (1855), pp. 2–3">
+“Let us now determine what we should do with Rangi and Papa,
+whether it would be better to slay them or to rend them apart.”
+Then spoke Tu-matauenga, the fiercest of the children of Heaven and Earth,
+“It is well, let us slay them.”
+Then spake Tane-mahuta, the father of forests …
+“Nay, not so. It is better to rend them apart,
+and to let the heaven stand far above us,
+and the earth lie under our feet.
+Let the sky become as a stranger to us,
+but the earth remain close to us as our nursing mother.”
+</scripture>
+
+<p>Tūmatauenga wants them dead. Tāne says separate them, and the reason he gives is about relationship, not only light. The sky will become <em>a stranger</em>. The earth will stay <em>close</em>, as the one who nurses us. In this telling, that is the choice that makes the earth the parent who is near and the sky the parent who is far.</p>
+
+<p>All the brothers agree except one. Tāwhirimātea, the father of winds and storms, <em>“grieved greatly at the thought of his parents being torn apart.”</em> Five agree, one refuses. Grey says this, too, is in the old prayers: <em>“Darkness, darkness, light, light, the seeking, the searching, in chaos, in chaos.”</em></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Head on his mother, feet against his father</h4>
+
+<p>One by one the brothers try. Rongo-mā-tāne, father of cultivated food, <em>“struggles, but he rends them not apart.”</em> Tangaroa, father of fish and reptiles, fails. Haumia-tiketike, father of the food that grows wild, fails. Tūmatauenga fails. Then Tāne rises, and he tries first with his hands and arms, and that fails too.</p>
+
+<scripture title="The separation" cite="Grey, Polynesian Mythology (1855), p. 4">
+Lo, he pauses; his head is now firmly planted on his mother the earth,
+his feet he raises up and rests against his father the skies,
+he strains his back and limbs with mighty effort.
+Now are rent apart Rangi and Papa,
+and with cries and groans of wo they shriek aloud,
+“Wherefore slay you thus your parents?
+Why commit you so dreadful a crime as to slay us,
+as to rend your parents apart?”
+But Tane-mahuta pauses not …
+far, far beneath him he presses down the earth;
+far, far above him he thrusts up the sky.
+</scripture>
+<p><button type="button" class="trad-goto" data-trad-goto="1">Read Grey’s whole chapter</button></p>
+
+<p>Two things in this are easy to miss. Tāne doesn’t push with his shoulders. He turns upside down, head on his mother and feet against his father. Taylor’s 1855 version has the same, <em>“down went his head below, up went his heels above,”</em> and adds a note that Tāne <em>“is represented as a tree with its head downward and roots upward; and thus trees were supposed formerly to grow.”</em> The god of the forest pushes the sky away the way a tree would if it stood on its head, and Taylor was told that trees once grew like that.</p>
+
+<p>And the parents don’t see it as gentle. Tāne had argued against killing them, and they cry out <em>“Wherefore slay you thus your parents?”</em> The children chose the softer way, and to the parents it still felt like death. Creation here isn’t clean. It comes with a crime that the parents name.</p>
+
+<p>Then the line that changes the whole picture: <em>“No sooner was heaven rent from earth than the multitude of human beings were discovered whom they had begotten, and who had hitherto lain concealed between the bodies of Rangi and Papa.”</em> People weren’t made after the light came. They were already there in the dark, and the light only showed them.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The brother who would not agree</h4>
+
+<p>Tāwhirimātea had refused, and now he acts. Grey says he <em>“dreads also that the world should become too fair and beautiful,”</em> so he follows his father up into the sky, and there, with Rangi listening, he begets the winds and sends them out to the four quarters. Then the clouds: <em>“dense clouds, massy clouds, dark clouds, gloomy thick clouds, fiery clouds … clouds of thunder storms, and clouds hurriedly flying.”</em></p>
+
+<p>The storm breaks the forests of Tāne. It lashes the sea, and Tangaroa flees into the deep. His grandchildren split in two. Ika-tere, father of fish, cries <em>“let us all escape to the sea,”</em> and Tu-te-wehiwehi, father of reptiles, answers <em>“let us rather fly inland.”</em> So fish went to the sea and reptiles to the forest, and Grey says that is why Tangaroa and Tāne have been at war ever since. Tāne gives people canoes, spears, hooks and nets to catch Tangaroa’s children, and Tangaroa swallows Tāne’s children with floods and wears away the shore.</p>
+
+<p>Papa protects two of her sons. When Tāwhiri comes for Rongo and Haumia, the foods, <em>“Papa, to save these for her other children, caught them up, and hid them in a place of safety.”</em> The mother who was just torn from her husband is still hiding her children inside herself.</p>
+
+<p>Only Tūmatauenga stands. <em>“Tu-matauenga, or man, still stood erect and unshaken upon the breast of his mother Earth.”</em> And then he turns on his brothers, because they left him to fight alone. He snares Tāne’s birds, nets Tangaroa’s fish, digs up Rongo’s and Haumia’s roots, and eats them. Grey gives the reason in a word that matters: his brothers were <em>“made common, or articles of food.”</em> To eat something makes it <em>noa</em>, ordinary, free of tapu. Tū then gave each brother his own incantations, so that people could take food from the forest, the sea and the gardens, and Grey adds that there were prayers to the sky for fair weather and to the earth <em>“that she might produce all things abundantly.”</em> Only Tāwhiri could not be eaten, so he is left as man’s enemy, and still attacks him in storms by sea and land.</p>
+
+<p>Reading this as a Kanaka Maoli, the eating is the part I recognize. Food comes from the elder siblings of people, and you approach it with the right words. The Tahitian side of tapu and noa is followed in <a href="#th-tapu-mana">Tapu and Mana</a>.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Mist and dew</h4>
+
+<p>Grey ends where the story is best known:</p>
+
+<scripture title="Their love still continues" cite="Grey, Polynesian Mythology (1855), p. 15">
+Up to this time the vast Heaven has still ever remained separated from his spouse the Earth.
+Yet their mutual love still continues —
+the soft warm sighs of her loving bosom still ever rise up to him,
+ascending from the woody mountains and valleys,
+and men call these mists;
+and the vast Heaven, as he mourns through the long nights his separation from his beloved,
+drops frequent tears upon her bosom,
+and men seeing these, term them dew-drops.
+</scripture>
+
+<p>In Grey it is dew, not rain, that is Rangi’s tears, and he weeps <em>“through the long nights.”</em> The rain in this telling belongs to the storm. It’s a quiet ending, after everything. The parents don’t come back together, the war between the brothers never ends, and the love goes on anyway, every morning, as mist going up and dew coming down.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Other tellings</h4>
+
+<p>Grey’s isn’t the only one. Shortland, from a different narrator, tells it very differently. Rangi has been wounded in the thigh by Tangaroa, and the children he begets while lying hurt are named for his recovery, Tāne-tuturi when he can stretch his legs, Tāne-ua-tika when he can hold up his neck. Then Tāne-nui-a-Rangi <em>“had seen the light of the Sun shining under the armpit of Rangi.”</em> His brothers say <em>“Let us kill our father, because he has shut us up in darkness, and let us leave our mother for our parent.”</em> Tāne says raise him instead. So they roll Rangi over onto ropes while he sleeps, their sister Paea takes him on her back, and two props, Tokohurunuku and Tokohururangi, push him up.</p>
+
+<scripture title="The farewell" cite="Shortland, Maori Religion and Mythology (1882), p. 20">
+Haere ra, e Rangi, e! ko te wehenga taua i a Rangi.
+Go, O Rangi, alas! for my separation from Rangi.
+
+Heikona ra, e Papa, e! ko te wehenga taua i a Papa.
+Remain there, O Papa. Alas! for my separation from Papa.
+</scripture>
+<p><button type="button" class="trad-goto" data-trad-goto="2">Read Shortland’s telling</button></p>
+
+<p>No screams of murder here, only a farewell called across the gap, the way people still say goodbye: <em>haere rā</em>, go well, to the one leaving, and <em>e noho rā</em>, or here <em>heikona rā</em>, stay there, to the one who stays.</p>
+
+<p>Taylor’s 1855 version is different again. He says the heavy sky lay on the earth and <em>“rendered her barren,”</em> and one brother, Tutenganahau, <em>“cruelly cut the sinews which united the two”</em> before Tāne could push. The children’s counsel is in verse: <em>“The largeness, the length, the height of their thought, to kill their mother, that man might live.”</em> Here it is the mother they talk of killing.</p>
+<p><button type="button" class="trad-goto" data-trad-goto="3">Read Taylor’s telling</button></p>
+
+<p>Taylor also has a footnote that reaches back to Tahiti. <em>“Ru is also a Tahaitian god. The same tradition of the heaven being joined to the earth is there found, and that they were only separated by the Teva, an insignificant plant … till their god Ruu lifted it up.”</em> Henry’s <em>Ancient Tahiti</em>, published seventy years later from other people, says the same. The sky was held down by a great octopus, Tumu-raʻi-fenua, and after it was killed, Rū drew the sky up and <em>“propped it with the flat tops of the pia … the teve”</em> and other plants, and was left hump-backed from the effort (pp. 405–410). Then Māui took over. Two islands, two separate records, the same small plant under the sky.</p>
+<p><button type="button" class="trad-goto" data-trad-goto="4">Read Henry’s Tahitian telling</button></p>
+
+<p>In Hawaiʻi the sky father and earth mother are Wākea and Papa, and their story is told in <a href="#km-wakea">Wākea &amp; Papahānaumoku</a>. The name Papa is the same word in all three places.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Reading it now</h4>
+
+<p>What the old records agree on is short. Sky and earth were joined. Their children lived in the dark between them. The children argued about killing them and chose to part them instead, and one child refused. The parting was violent, and the grief didn’t end. Light, winds, food, fishing, war and the separation of fish from reptiles all come out of that one family quarrel. Everything else, who pushed, how, which parent they meant to kill, and whether the parents screamed or said goodbye, belongs to the narrator and the iwi it came from.</p>
+
+<p>The people who come out of it are not the masters of the world. They’re the youngest children of the same parents as the forest and the sea, standing on their mother, eating their elder brothers with the right words. Their own beginnings, the first woman shaped from the earth, are in <a href="#mi-hineahuone">Tāne &amp; Hineahuone</a>.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the story: dew on clear nights, and the split between fish and the land</h4>
+
+<p>Two parts of Grey’s telling sit next to things science has studied, and I’ll put them side by side without making one prove the other.</p>
+
+<p>Grey says Rangi weeps <em>“through the long nights”</em> and his tears are dew. Dew forms at night, when the ground and the leaves give off their warmth to a clear sky and cool below the temperature of the air, so water from the air settles on them. J. L. Monteith’s 1957 study of dew worked through where that water comes from, how much of it is drawn up from the soil itself and how much from the air (<src ref="monteith-1957">Monteith 1957</src>). Dew is heaviest on clear, still nights, when nothing stands between the earth and the open sky. In the story, the tears fall when the sky is furthest away and nothing is between them. And the mist that rises from the woody valleys, Papa’s sighs, comes off the land as it warms. The water goes up from her and comes down from him, every day.</p>
+
+<p>The second is the quarrel between Ika-tere and Tu-te-wehiwehi, fish going to the sea and reptiles going inland. Biology tells a long version of that parting. The animals with backbones that live on land descend from fish, and fossils like <em>Tiktaalik</em>, a fish with a neck, a flat head and fins built like the beginnings of limbs, show part of that move from water to land about 375 million years ago (<src ref="daeschler-2006">Daeschler et al. 2006</src>). In the story the two cousins split in one argument and curse each other’s future. In biology the split took millions of years. Both say the creatures of the sea and the creatures of the land are close kin who went different ways. The Kumulipo follows the same move in <a href="#km-wa-04">Wā ʻEhā</a>, where the sea creeps onto the land.</p>
+
+<p>And there is a timeline from archaeology. Rat-gnawed seeds and the bones of the Pacific rat, which came in the voyaging canoes, put the first people in Aotearoa at around AD 1280 (<src ref="wilmshurst-2008">Wilmshurst et al. 2008</src>). Whatever these traditions held before then, they were brought here in canoes from Hawaiki, and the Tahitian likeness, the same small plant under the sky, comes from that shared voyaging past.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">There are many iwi and hapū tellings of this story, with different names and orders. This writing reads three printed records from 1855 and 1882, each made by a Pākehā from Māori narrators he does not name. It is not an iwi teaching.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>The texts quoted.</strong> The main telling and the preface are from <src ref="grey-1855">Grey, Polynesian Mythology (1855)</src>: preface pp. III–XIII, the council pp. 1–3, the separation p. 4, Tāwhirimātea’s war and Tangaroa’s children pp. 5–9, Tūmatauenga pp. 9–13, mist and dew p. 15. The other tellings are from <src ref="shortland-1882">Shortland, Maori Religion and Mythology (1882)</src>, pp. 18–20, and <src ref="taylor-1855">Taylor, Te Ika a Maui (1855)</src>, pp. 18–21, including the Tahitian footnote on p. 19. The Tahitian raising of the sky is from <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>, pp. 405–410: the octopus chant was heard in 1822 from the priests Auna, Moʻo, Raʻi-tupu and Pape-aru of Porapora, and the raising of the sky in 1833 and 1834 from Tamera and Patiʻi.</p>
+    <p><strong>Reading with care.</strong> Grey wrote as Governor and says he collected the material to win over chiefs for British interests. He calls the traditions puerile. He joined pieces from many narrators into one story, so his version is a compilation, not one person’s telling. His line that <em>“it was the great God that taught these prayers to man”</em> (p. 13) may reflect a Christian narrator or Grey’s own wording; it isn’t used in this writing. Spellings in quotes are as printed, without macrons.</p>
+    <p><strong>Not yet sourced here.</strong> Modern scholarship credits much of Grey’s Māori text to the Te Arawa writer Wiremu Maihi Te Rangikāheke, but that is not cited to a specific source on this platform, so the narrators are left unnamed above. The everyday farewells <em>haere rā</em> and <em>e noho rā</em> are common Māori usage, not cited here. The idea that eating makes things noa is Grey’s word “common” read through tapu and noa; Grey himself doesn’t use the word noa here.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: how dew forms on clear nights (<src ref="monteith-1957">Monteith 1957</src>) and the fish-to-tetrapod transition shown by <em>Tiktaalik</em> (<src ref="daeschler-2006">Daeschler et al. 2006</src>). Well supported: first settlement of Aotearoa around AD 1280 (<src ref="wilmshurst-2008">Wilmshurst et al. 2008</src>). All three are cited from their published records; their full texts have not been read for this platform. The comparisons sit beside the story; they are not evidence that it records meteorology or evolution.</p>
+    <p><strong>The recorded texts.</strong> The Recorded Texts view gives Grey’s whole chapter, Shortland’s and Taylor’s tellings, and Henry’s Tahitian raising of the sky, as printed. Grey’s chapter was read from a scanned copy and cleaned by hand; a word may still be off.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing said Tāne pushed with <em>“his shoulders or back”</em> against Papa; in Grey and Taylor his head is on the earth and his feet against the sky. It said Rangi weeps as rain; in Grey his tears are dew. It listed Rongo as the atua of peace; Grey gives Rongo only as cultivated food (Shortland gives peace and feasts to Tahu). It said Tāwhiri’s attack was the first crisis; Grey goes on to Tūmatauenga turning on his brothers, which the old version left out. Its stated reading time was too long and has been corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="The Children of Heaven and Earth" cite="George Grey, Polynesian Mythology (1855), pp. 1–15, the whole chapter. Māori narrators not named; compiled and translated by Grey. Read from the scanned edition; spelling as printed, without macrons.">
+Men had but one pair of primitive ancestors; they sprang from the vast heaven that exists above us, and from the earth which lies beneath us. According to the traditions of our race, Rangi and Papa, or Heaven and Earth, were the source from which, in the beginning, all things originated. Darkness then rested upon the heaven and upon the earth, and they still both clave together, for they had not yet been rent apart; and the children they had begotten were ever thinking amongst themselves what might be the difference between darkness and light; they knew that beings had multiplied and increased, and yet light had never broken upon them, but it ever continued dark. Hence these sayings are found in our ancient religious services: “There was darkness from the first division of time, unto the tenth, to the hundredth, to the thousandth” that is, for a vast space of time; and these divisions of times were considered as beings, and were each termed a Po; and on their account there was as yet no world with its bright light, but darkness only for the beings which existed.
+
+At last the beings who had been begotten by Heaven and Earth, worn out by the continued darkness, consulted amongst themselves, saying, “Let us now determine what we should do with Rangi and Papa, whether it would be better to slay them or to rend them apart. Then spoke Tu-matauenga, the fiercest of the children of Heaven and Earth, “It is well, let us slay them.” Then spake Tane-mahuta, the father of forests and of all things that inhabit them, or that are constructed from trees, “Nay, not so. It is better to rend them apart, and to let the heaven stand far above us, and the earth lie under our feet. Let the sky become as a stranger to us, but the earth remain close to us as our nursing mother” The brothers all consented to this proposal, with the exception of Tawhiri-ma-tea, the father of winds and storms, and he, fearing that his kingdom was about to be overthrown, grieved greatly at the thought of his parents being torn apart. Five of the brothers willingly consented to the separation of their parents, but one of them would not agree to it.
+
+Hence, also, these sayings of old are found in our prayers, “Darkness, darkness, light, light, the seeking, the searching, in chaos, in chaos;” these signified the way in which the offspring of heaven and earth sought for some mode of dealing with their parents, so that human beings might increase and live.
+
+So, also, these sayings of old time, “The multitude, the length” signified the multitude of the thoughts of the children of Heaven and Earth, and the length of time they considered whether they should slay their parents, that human beings might be called into existence; for it was in this manner that they talked and consulted amongst themselves.
+
+But at length their plans having been agreed on, lo, Rongo-ma-tane, the god and father of the cultivated food of man, rises up, that he may rend apart the heavens and the earth; he struggles, but he rends them not apart. Lo, next, Tangaroa, the god and father of fish and reptiles, rises up, that he may rend apart the heavens and the earth; he also struggles, but he rends them not apart. Lo, next, Haumia-tikitiki, the god and father of the food of man which springs without cultivation, rises up and struggles, but ineffectually. Lo, then, Tu-matauenga, the god and father of fierce human beings, rises up and struggles, but he, too, fails in his efforts. Then, at last, slowly uprises Tane-mahuta, the god and father of forests, of birds, and of insects, and he struggles with his parents; in vain he strives to rend them apart with his hands and arms. Lo, he pauses; his head is now firmly planted on his mother the earth, his feet he raises up and rests against his father the skies, he strains his back and limbs with mighty effort. Now are rent apart Rangi and Papa, and with cries and groans of woe they shriek aloud, “Wherefore slay you thus your parents? Why commit you so dreadful a crime as to slay us, as to rend your parents apart?” But Tane-mahuta pauses not, he regards not their shrieks and cries; far, far beneath him he presses down the earth; far, far above him he thrusts up the sky.
+
+Hence these sayings of olden time, “It was the fierce thrusting of Tane which tore the heaven from the earth, so that they were rent apart, and darkness was made manifest, and so was the light.”
+
+No sooner was heaven rent from earth than the multitude of human beings were discovered whom they had begotten, and who had hitherto lain concealed between the bodies of Rangi and Papa. Then, also, there arose in the breast of Tawhiri-ma-tea, the god and father of winds and storms, a fierce desire to wage war with his brothers, because they had rent apart their common parents. He from the first had refused to consent to his mother being torn from her lord and children; it was his brothers alone that wished for this separation, and desired that Papa-tu-a-nuku, or the Earth alone, should be left as a parent for them.
+
+The god of hurricanes and storms dreads also that the world should become too fair and beautiful, so he rises, follows his father to the realms above, and hurries to the sheltered hollows in the boundless skies; there he hides and clings, and nestling in this place of rest he consults long with his parent, and as the vast Heaven listens to the suggestions of Tawhiri-ma-tea, thoughts and plans are formed in his breast, and Tawhiri-ma-tea also understands what he should do. Then by himself and the vast Heaven were begotten his numerous brood, and they rapidly increased and grew. Tawhiri-ma-tea despatches one of them to the westward, and one to the southward, and one to the eastward, and one to the northward; and he gives corresponding names to himself and to his progeny the mighty winds.
+
+He next sends forth fierce squalls, whirlwinds, dense clouds, massy clouds, dark clouds, gloomy thick clouds, fiery clouds, clouds which precede hurricanes, clouds of fiery black, clouds reflecting glowing red light, clouds wildly drifting from all quarters and wildly bursting, clouds of thunder storms, and clouds hurriedly flying. In the midst of these Tawhiri-ma-tea himself sweeps wildly on. Alas! alas! then rages the fierce hurricane; and whilst Tane-mahuta and his gigantic forests still stand, unconscious and unsuspecting, the blast of the breath of the mouth of Tawhiri-ma-tea smites them, the gigantic trees are snapt off right in the middle; alas! alas! they are rent to atoms, dashed to the earth, with boughs and branches torn and scattered, and lying on the earth, trees and branches all alike left for the insect, for the grub, and for loathsome rottenness.
+
+From the forests and their inhabitants Tawhiri-ma-tea next swoops down upon the seas, and lashes in his wrath the ocean. Ah! ah! waves steep as cliffs arise, whose summits are so lofty that to look from them would make the beholder giddy; these soon eddy in whirlpools, and Tangaroa, the god of ocean, and father of all that dwell therein, flies affrighted through his seas; but before he fled, his children consulted together how they might secure their safety, for Tangaroa had begotten Punga, and he had begotten two children, Ika-tere, the father of fish, and Tu-te-wehiwehi, or Tu-te-wanawana, the father of reptiles.
+
+When Tangaroa fled for safety to the ocean, then Tu-te-wehiwehi and Ika-tere, and their children, disputed together as to what they should do to escape from the storms, and Tu-te-wehiwehi and his party cried aloud, “Let us fly inland;” but Ika-tere and his party cried aloud, “Let us fly to the sea.” Some would not obey one order, some would not obey the other, and they escaped in two parties: the party of Tu-te-wehiwehi, or the reptiles, hid themselves ashore; the party of Punga rushed to the sea. This is what, in our ancient religious services, is called the separation of Tawhiri-ma-tea.
+
+Hence these traditions have been handed down: — “Ika-tere, the father of things which inhabit water, cried aloud to Tu-te-wehiwehi, ‘Ho, ho, let us all escape to the sea’ “But Tu-te-wehiwehi shouted in answer, ‘Nay, nay, let us rather fly inland’ “Then Ika-tere warned him, saying, ‘Fly inland, then; and the fate of you and your race will be, that when they catch you, before you are cooked, they will singe off your scales over a lighted wisp of dry fern’ “But Tu-te-wehiwehi answered him, saying, ‘Seek safety, then, in the sea; and the future fate of your race will be, that when they serve out little baskets of cooked vegetable food to each person, you will be laid upon the top of the food to give a relish to it’ “Then without delay these two races of beings separated. The fish fled in confusion to the sea, the reptiles sought safety in the forests and scrubs”
+
+Tangaroa, enraged at some of his children deserting him, and, being sheltered by the god of the forests on dry land, has ever since waged war on his brother Tane, who, in return, has waged war against him.
+
+Hence Tane supplies the offspring of his brother Tu-matauenga with canoes, with spears and with fishhooks made from his trees, and with nets woven from his fibrous plants, that they may destroy the offspring of Tangaroa; whilst Tangaroa, in return, swallows up the offspring of Tane, overwhelming canoes with the surges of his sea, swallowing up the lands, trees, and houses that are swept off by floods, and ever wastes away, with his lapping waves, the shores that confine him, that the giants of the forests may be washed down and swept out into his boundless ocean, that he may then swallow up the insects, the young birds, and the various animals which inhabit them, — all which things are recorded in the prayers which were offered to these gods.
+
+Tawhiri-ma-tea next rushed on to attack his brothers Rongo-ma-tane and Haumia-tikitiki, the gods and progenitors of cultivated and uncultivated food; but Papa, to save these for her other children, caught them up, and hid them in a place of safety; and so well were these children of hers concealed by their mother Earth, that Tawhiri-ma-tea sought for them in vain.
+
+Tawhiri-ma-tea having thus vanquished all his other brothers, next rushed against Tu-matauenga, to try his strength against his; he exerted all his force against him, but he could neither shake him or prevail against him. What did Tu-matauenga care for his brother’s wrath? he was the only one of the whole party of brothers who had planned the destruction of their parents, and had shown himself brave and fierce in war; his brothers had yielded at once before the tremendous assaults of Tawhiri-ma-tea and his progeny — Tane-mahuta and his offspring had been broken and torn in pieces — Tangaroa and his children had fled to the depths of the ocean or the recesses of the shore — Rongo-ma-tane and Haumia-tikitiki had been hidden from him in the earth — but Tu-matauenga, or man, still stood erect and unshaken upon the breast of his mother Earth; and now at length the hearts of Heaven and of the god of storms became tranquil, and their passions were assuaged.
+
+Tu-matauenga, or fierce man, having thus successfully resisted his brother, the god of hurricanes and storms, next took thought how he could turn upon his brothers and slay them, because they had not assisted him or fought bravely when Tawhiri-ma-tea had attacked them to avenge the separation of their parents, and because they had left him alone to show his prowess in the fight. As yet death had no power over man. It was not until the birth of the children of Taranga and of Makea-tu-tara, of Maui-taha, of Maui-roto, of Maui-pae, of Maui-waho, and of Maui-tikitiki-o-Taranga, the demi-god who tried to drain Hine-nui-te-po, that death had power over men. If that goddess had not been deceived by Maui-tikitiki, men would not have died, but would in that case have lived for ever; it was from his deceiving Hine-nui-te-po that death obtained power over mankind, and penetrated to every part of the earth.
+
+Tu-matauenga continued to reflect upon the cowardly manner in which his brothers had acted, THE CHILDREN OF HEAVEN AND EAETH. 1 1 in leaving him to show his courage alone, and he first sought some means of injuring Tane-mahuta, because he had not come to aid him in his combat with Tawhiri-ma-tea, and partly because he was aware that Tane had had a numerous progeny, who were rapidly increasing, and might at last prove hostile to him, and injure him, so he began to collect leaves of the whanake tree, and twisted them into nooses, and when his work was ended, he went to the forest to put up his snares, and hung them up — ha! ha! the children of Tane fell before him, none of them could any longer fly or move in safety.
+
+Then he next determined to take revenge on his brother Tangaroa, who had also deserted him in the combat; so he sought for his offspring, and found them leaping or swimming in the water; then he cut many leaves from the flax-plant, and netted nets with the flax, and dragged these, and hauled the children of Tangaroa ashore.
+
+After that, he determined also to be revenged upon his brothers Rongo-ma-tane and Haumia-tikitiki; he soon found them by their peculiar leaves, and he scraped into shape a wooden hoe, and plaited a basket, and dug in the earth and pulled up all kinds of plants with edible roots, and the
+
+plants which had been dug up withered in the sun.
+
+Thus Tu-matauenga devoured all his brothers, and consumed the whole of them, in revenge for their having deserted him and left him to fight alone against Tawhiri-ma-tea and Rangi.
+
+When his brothers had all thus been overcome by Tu, he assumed several names, namely, Tu-kariri, Tu-ka-nguha, Tu-ka-taua, Tu-whaka-heke-tangata, Tu-mata-wha-iti, and Tu-matauenga; he assumed one name for each of his attributes displayed in the victories over his brothers. Four of his brothers were entirely deposed by him, and became his food; but one of them, Tawhiri-ma-tea, he could not vanquish or make common, by eating him for food, so he, the last born child of Heaven and Earth, was left as an enemy for man, and still, with a rage equal to that of Man, this elder brother ever attacks him in storms and hurricanes, endeavouring to destroy him alike by sea and land.
+
+Now, the meanings of these names of the children of the Heaven and Earth are as follows: — Tangaroa signifies fish of every kind; Rongo-ma-tane signifies the sweet potato, and all vegetables cultivated as food; Haumia-tikitiki signifies fern root, and all kinds of food which grow wild; Tane-mahuta signifies forests, the birds and insects which inhabit them, and all things fashioned from wood; Tawhiri-ma-tea signifies winds and storms; and Tu-matauenga signifies man.
+
+Four of his brothers having, as before stated, been made common, or articles of food, by Tu-matauenga, he assigned for each of them fitting incantations, that they might be abundant, and that he might easily obtain them.
+
+Some incantations were proper to Tane-mahuta, they were called Tane.
+
+Some incantations were for Tangaroa, they were called Tangaroa.
+
+Some were for Rongo-ma-tane, they were called Rongo-ma-tane.
+
+Some were for Haumia-tikitiki, they were called Haumia.
+
+The reason that he sought out these incantations was, that his brothers might be made common by him, and serve for his food. There were also incantations for Tawhiri-ma-tea to cause favourable winds, and prayers to the vast Heaven for fair weather, as also for mother Earth that she might produce all things abundantly. But it was the great God that taught these prayers to man. There were also many prayers and incantations composed for man, suited to the different times and circumstances of his life — prayers at the baptism of an infant; prayers for abundance of food, for wealth; prayers in illness; prayers to spirits, and for many other things.
+
+The bursting forth of the wrathful fury of Tawhiri-ma-tea against his brothers, was the cause of the disappearance of a great part of the dry land; during that contest a great part of mother Earth was submerged. The names of those beings of ancient days who submerged so large a portion of the earth were — Terrible-rain, Long-continued-rain, Fierce-hail-storms; and their progeny were, Mist, Heavy-dew, and Light-dew, and these together submerged the greater part of the earth, so that only a small portion of dry land projected above the sea.
+
+From that time clear light increased upon the earth, and all the beings which were hidden between Rangi and Papa before they were separated, now multiplied upon the earth. The first beings begotten by Rangi and Papa were not like human beings; but Tu-matauenga bore the likeness of a man, as did all his brothers, as also did a Po, a Ao, a Kore, te Kimihanga and Punuku, and thus it continued until the times of Ngainui and his generation, and of Whiro-te-tupua and his generation, and of Tiki-tawhito-ariki and his generation, and it has so continued to this day.
+
+The children of Tu-matauenga were begotten on this earth, and they increased, and continued to multiply, until we reach at last the generation of Maui-taha, and of his brothers Maui-roto, Maui-waho, Maui-pae, and Maui-tikitiki-o-Taranga.
+
+Up to this time the vast Heaven has still ever remained separated from his spouse the Earth. Yet their mutual love still continues — the soft warm sighs of her loving bosom still ever rise up to him, ascending from the woody mountains and valleys, and men call these mists; and the vast Heaven, as he mourns through the long nights his separation from his beloved, drops frequent tears upon her bosom, and men seeing these, term them dew-drops.
+</tradition-source>
+
+<tradition-source title="Tāne raises Rangi: Shortland’s telling" cite="Edward Shortland, Maori Religion and Mythology (1882), pp. 18–20. Narrator not named. Shortland’s footnotes left out.">
+While Rangi lay wounded he begat his child Kueo (= Moist). The cause of this name was Rangi’s wetting his couch while he lay ill of his wound. After Kueo, he begat Mimi-ahi, so-called from his making water by the fireside. Next he begat Tane-tuturi (= straight-leg-Tane), so-called because Rangi could now stretch his legs. Afterwards he begat Tane-pepeki (= bent-leg-Tane), so-called because Rangi could sit with his knees bent. The next child was Tane-ua-tika (= straight-neck Tane), for Rangi’s neck was now straight, and he could hold up his head. The next child born was called Tane-ua-ha (= strong-neck-Tane), for Rangi’s neck was strong. Then was born Tane-te-waiora (= lively Tane), so called because Rangi was quite recovered. Then was born Tane-nui-a-Rangi (= Tane great son of Rangi). And last of all was born Paea, a daughter. She was the last of Rangi’s children. With Paea they came to an end, so she was named Paea, which signifies ‘closed.’
+
+Some time after the birth of these children the thought came to Tane-nui-a-Rangi to separate their father from them. Tane had seen the light of the Sun shining under the armpit of Rangi; so he consulted with his elder brothers what they should do. They all said, “Let us kill our father, because he has shut us up in darkness, and let us leave our mother for our parent.” But Tane advised, “Do not let us kill our father, but rather let us raise him up above, so that there may be light.” To this they consented; so they prepared ropes, and when Rangi was sound asleep they rolled him over on the ropes, and Paea took him on her back. Two props were also placed under Rangi. The names of the props were Tokohurunuku, and Tokohururangi. Then lifting him with the aid of these two props, they shoved him upwards. Then Papa thus uttered her farewell to Rangi.
+
+Haere ra, e Rangi, e! ko te wehenga taua i a Rangi.
+“Go, O Rangi, alas! for my separation from Rangi.”
+
+And Rangi answered from above:
+
+Heikona ra, e Papa, e! ko te wehenga taua i a Papa.
+“Remain there, O Papa. Alas! for my separation from Papa.”
+
+So Rangi dwelt above, and Tane and his brothers dwelt below with their mother, Papa.
+</tradition-source>
+
+<tradition-source title="The counsel and the propping: Taylor’s telling" cite="Richard Taylor, Te Ika a Maui (1855), pp. 19–21. Narrators not named. Taylor’s footnote on Tāne and on the Tahitian Ru is given after the text.">
+The offspring of Papa and Rangi are next represented as holding a council, to decide what was to be done with their parents, that the earth might be rendered fruitful; for, as the tradition states, for a long long period “from the first night to the tenth night, to the hundredth night, to the thousandth night, all was dark, the thick opaque heaven laid on the earth, and rendered her barren. In vain did she seek for offspring in the likeness of the night, or of the day. Then they considered what must be done for Rangi and Papa. Shall we slay them, or shall we separate them?” Tumata-uenga said yes, let us kill them. Tane Mahuta replied no, by no means, rather let us separate them; let one be placed above and let the other remain below; let the one be like a stranger far removed from us; let the other be near as a father or mother to us. All agreed to this counsel; one only was strongly opposed to their separation; five decided that they should be parted; one only loved them. These are the words: —
+
+“The night, the night,
+The day, the day,
+The seeking, the adzing out,
+From the nothing, the nothing.
+Their seeking thought also for their mother,
+That man might arise.
+Behold this is the word,
+The largeness, the length,
+The height of their thought,
+To kill their mother,
+That man might live:
+This was their counsel.”
+
+“Tutenganahau cruelly cut the sinews which united the two. The first then laid hold of her, but did not succeed; the second laid hold, but with no more success; the third did the same; the fourth, the fifth, and he alone was able. Alas for Rangi and Papa; alas for the power of Tane Mahuta, for him was reserved the propping up: down went his head below, up went his heels above. Up entirely went Rangi; down entirely went Papa. By him were they divided: the night was made distinct; the day also was made distinct.”
+
+Taylor’s notes: Tane Mahuta is represented as a tree with its head downward and roots upward; and thus trees were supposed formerly to grow. — Ru is also a Tahaitian god. The same tradition of the heaven being joined to the earth is there found, and that they were only separated by the Teva, an insignificant plant, till their god Ruu lifted it up. “Na Ruu i to te rai,” Ru did elevate, or raise the heavens.
+</tradition-source>
+
+<tradition-source title="The raising of the sky of Rumia: the Tahitian telling" cite="Teuira Henry, Ancient Tahiti (1928), pp. 409–410. Received in 1833 and 1834 from Tamera and Patiʻi. Henry’s English; the Tahitian text is printed beside it in her book.">
+At last Rû drew up the sky, Rumia (Upset), for his king, Aster, the ninth of the sky (Betelguese in Orion). So he drew and drew the sky until it reached the summit of Mou’a-raha (Flat-hill) on Porapora and of Moua-ava’rivari (Slender-hill) on Havai’i (or Ra’iatea). And he propped it with the flat tops of the pia (Tacca pinnatifida), the teve (Amorphophallus campanulatus), the auari’i’roa (Terminalia catappa), and the tall tree coral from the shoals of the sea.
+
+Rû only lifted the sky, but he did not succeed in quite raising it when he became hump-backed, his eyelids became ectropion, and he got badly ruptured, so that his small intestines dropped away and settled in the horizon of Porapora, and there they became clouds which are called the Rua-nu’u-a-Rû (Source-of-hosts-of-Rû) to this day.
+
+Then Tino-rua (Dual-body) looked from the ocean and went and struggled with the sky for his king, Oropa’a (Dauntless-warrior), of the deep. But the sky did not get lifted up by Tino-rua.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"maori","name":"Slay them, or rend them apart","note":"Tūmatauenga wants them dead; Tāne says let the sky be a stranger and the earth stay close as our nursing mother.","refs":["grey-1855"]},
+ {"kind":"maori","name":"Head on his mother, feet against his father","note":"Tāne turns upside down, the way a tree was said to stand; the parents cry that their children are slaying them.","refs":["grey-1855","taylor-1855"]},
+ {"kind":"maori","name":"People were already there in the dark","note":"The multitude of human beings hidden between Rangi and Papa is discovered when the light comes.","refs":["grey-1855"]},
+ {"kind":"maori","name":"The one who refused","note":"Tāwhirimātea’s winds and clouds break the forests and drive Tangaroa into the sea.","refs":["grey-1855"]},
+ {"kind":"maori","name":"Eating makes things common","note":"Tūmatauenga makes his brothers food and gives each his incantations; only the storm cannot be eaten.","refs":["grey-1855"],"links":["th-tapu-mana"]},
+ {"kind":"maori","name":"A farewell instead of a scream","note":"Shortland’s telling: ropes, Paea, two props, and “Haere ra, e Rangi” called across the gap.","refs":["shortland-1882"]},
+ {"kind":"tahitian","name":"Rū and the teve under the sky","note":"Taylor heard of it in 1855; Henry printed the full Tahitian telling in 1928.","refs":["henry-1928","taylor-1855"],"links":["th-taaroa"]},
+ {"kind":"hawaiian","name":"Wākea and Papa","note":"The same name, Papa, for the earth mother in all three places.","links":["km-wakea"]},
+ {"kind":"ecology","name":"Mist rising, dew falling","note":"Dew forms on clear still nights as the ground cools under an open sky.","refs":["monteith-1957"]},
+ {"kind":"biology","name":"Fish to the sea, reptiles inland","note":"The long move of backboned animals from water to land; Tiktaalik.","refs":["daeschler-2006"],"links":["km-wa-04"]},
+ {"kind":"history","name":"When the story reached Aotearoa","note":"Pacific rat evidence for first settlement around AD 1280.","refs":["wilmshurst-2008"]},
+ {"kind":"history","name":"A governor’s book","note":"Grey collected these to win the chiefs for British interests, and called them puerile.","refs":["grey-1855"]},
+ {"kind":"tradition","name":"Before and after","links":["mi-te-po","mi-hineahuone"]}
+]}</kumu-connections>
 `
             },
             {

@@ -371,6 +371,18 @@ body[data-theme="light"] .cv-thread { background: rgba(255, 255, 255, .9); color
 .kumu-chant__tools input[type="number"] { width: 5.5rem; }
 .kumu-chant__count { opacity: .7; }
 
+/* Other traditions: recorded texts in the source view */
+.trad-source { margin: 0 0 3rem; padding: 1.2rem 1.3rem 1rem; border-left: 3px solid rgba(240, 201, 106, .45); background: rgba(255, 255, 255, .02); border-radius: 0 12px 12px 0; transition: box-shadow .4s; }
+.trad-source.is-target { box-shadow: 0 0 0 2px rgba(240, 201, 106, .6); }
+.kumu-view .trad-source__stanza { margin: 0 0 1.2rem; }
+.kumu-view .trad-source__stanza p { margin: 0; padding: 0; font-family: var(--font-display, serif); font-size: 1.04rem; line-height: 1.55; }
+.kumu-arc--compact.kumu-arc--tradition .kumu-arc__line { grid-template-columns: repeat(var(--trad-n, 7), 1fr); }
+.kumu-arc--compact.kumu-arc--tradition .kumu-arc__line::before { background: #f0c96a; opacity: .55; left: 7%; right: 7%; }
+.kumu-arc--compact.kumu-arc--tradition .kumu-arc__close { position: static; width: auto; height: auto; clip: auto; overflow: visible; white-space: normal; font-size: .66rem; line-height: 1.3; text-align: center; opacity: .62; max-width: 7rem; }
+.kumu-arc--compact.kumu-arc--tradition .kumu-arc__wa.is-current .kumu-arc__close { opacity: 1; color: #f0c96a; }
+.trad-goto { appearance: none; background: none; border: 0; padding: 0; color: #f0c96a; font: inherit; font-size: .85rem; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.kumu-conn__kind--maori, .kumu-conn__kind--tahitian { color: #f0c96a; }
+
 .kumu-conn__group { margin: 0 0 2.4rem; }
 .kumu-conn__group h3 { font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; opacity: .7; margin: 0 0 1rem; }
 .kumu-conn__kind { margin: 1.4rem 0 .6rem; font-size: 1rem; }
