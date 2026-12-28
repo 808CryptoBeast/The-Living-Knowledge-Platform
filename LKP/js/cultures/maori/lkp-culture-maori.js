@@ -1409,29 +1409,294 @@ Thus end the deeds of the son of Makeatutara, and of Taranga, and the deeds of t
               title:    'Māui — World-Shaping, Fire, Sun, and Islands',
               readTime: '17 min',
               content: `
-<p class="lead"><strong>Māui</strong> is not usually the first creator of the cosmos, but he is one of the great world-shapers. Across Polynesian traditions, Māui appears as a boundary-crosser, trickster, culture hero, and transformer. In Māori traditions, his deeds help explain islands, fire, the pace of the sun, and the limits of human life.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Māori · Whakapapa & Creation · MI·06</p>
+  <h2 class="kumu-hero__title">Māui</h2>
+  <p class="kumu-hero__subtitle">The child who should have died</p>
+</section>
 
-<h4>Fishing Up Land</h4>
-<p>One famous Māori account tells how Māui fishes up the North Island, known in this frame as <strong>Te Ika-a-Māui</strong>, the fish of Māui. His canoe is associated with the South Island, <strong>Te Waka-a-Māui</strong>. The story is not only a landscape explanation. It is a way of reading land as event, body, relationship, and memory.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead"><strong>Māui</strong> is the youngest. He was born too early, thrown into the sea wrapped in his mother’s topknot, and came back. He slowed the sun, fished up the land, brought fire back to the world, and died trying to pass through Hine-nui-te-pō. And he belongs to all of us. The Māori tellings, the Tahitian chant and our own Kumulipo each tell him their own way, with the same name.</p>
+</section>
 
-<h4>Slowing the Sun</h4>
-<p>Māui and his brothers slow the sun so people have enough daylight for work, food, and life. This transforms time itself into a humanly livable rhythm. The lesson is not domination of the sun as a resource. It is the rebalancing of cosmic force so community life can continue.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>Fire and Mahuika</h4>
-<p>In the fire traditions, Māui seeks the source of fire from <strong>Mahuika</strong>. The episode teaches curiosity, danger, transmission, and the placement of fire in the world. Fire becomes knowledge that must be handled with skill, humility, and consequence-awareness.</p>
+<p>The main telling here is the long Māui story in Grey’s Māori volume, <em>Ko nga Mahinga a nga Tupuna Maori</em> (1854), with Grey’s English of 1855 beside it. Its narrator isn’t named, but he speaks as one of the people. He ends with <em>“na reira matou nga tangata maori i mau tonu ai ki enei korero o mua”</em>: that is why we, the Māori people, hold fast to these stories of old, to teach them to those who come after. Te Rangi Hīroa (Sir Peter Buck) gives Māui’s place among the culture heroes, and Richard Taylor (1855) adds how he was invoked. From Tahiti there is the chant Teuira Henry received from the high priests Tamera of Tahiti and Patiʻi of Moʻorea. And from home there is the fifteenth wā of the Kumulipo, in Beckwith’s edition. Wherever Grey’s English and his Māori differ, I follow the Māori.</p>
+</section>
 
-<h4>The Failed Quest Against Death</h4>
-<p>Some traditions tell of Māui's attempt to overcome death through Hine-nui-te-pō. The attempt fails. This matters because Māui's brilliance has limits. The world-shaper cannot erase the sacred boundary of death. Knowledge includes daring, but also the recognition that some thresholds cannot be conquered.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Born in the topknot</h4>
 
-<facts>Te Ika-a-Māui::The fish of Māui, North Island frame|Te Waka-a-Māui::The canoe of Māui, South Island frame|Mahuika::Fire ancestress/source|Hine-nui-te-pō::Boundary of death and return</facts>
+<p>Māui turns up uninvited at a dance in the great house. When his mother Taranga counts her sons, Māui-taha, Māui-roto, Māui-pae and Māui-waho, there is a fifth, and she tells him to get out: he’s no child of hers. So he tells her how he was born:</p>
 
-<callout type="bridge">Māui is a major Polynesian figure, and his stories resonate across Aotearoa, Hawaiʻi, Tahiti, Sāmoa, Tonga, and beyond. The shared pattern is real, but local names, places, genealogies, and meanings are not interchangeable.</callout>
+<scripture title="Ki roto ki tou tikitiki" cite="Grey (ed.), Ko nga Mahinga a nga Tupuna Maori (1854), p. 11; Grey’s English, Polynesian Mythology (1855), pp. 18–19">
+… a he mea takai a hau e koe ki roto ki tou tikitiki, a he mea apoapo a hau e te rimu …
+… I knew I was born at the side of the sea, and was thrown by you into the foam of the surf, after you had wrapped me up in a tuft of your hair, which you cut off for the purpose;
+then the seaweed formed and fashioned me, as caught in its long tangles the ever-heaving surges of the sea rolled me …
+at that moment appeared there also my great ancestor, Tama-nui-ki-te-Rangi …
+he caught me up and carried me to his house, and he hung me up in the roof that I might feel the warm smoke and the heat of the fire, so I was saved alive by the kindness of that old man.
+</scripture>
 
-<reflect>
-When does cleverness become responsibility?
-What does Māui teach about changing conditions so life can continue?
-Where do limits protect the world from human overreach?
-</reflect>
+<p>He proves who he is by reciting his brothers’ names, which he heard from inside her. Taranga takes him back and names him for the topknot he was wrapped in: <em>Māui-tikitiki-a-Taranga</em>. The elder brothers grumble about <em>“this little abortion”</em>, but the two eldest answer them with a teaching worth keeping: <em>“these are the ways by which men gain influence in the world — by labouring for abundance of food to feed others — by collecting property to give to others,”</em> and they warn against becoming like the children of Rangi and Papa, who fought each other.</p>
+
+<p>The Tahitian chant tells the same birth almost exactly. The last of six Māui, <em>Mâ-û-i-pû-fenua</em>, was <em>“prematurely born, enveloped in an earthly clod; like a jellyfish was the covering.”</em> His parents thought he was dead. They wrapped him in a breadfruit-bark girdle <em>“tied on with the hair head-dress”</em> and cast him into the sea, and his ancestors Roʻura and Rofero raised him in a coral cave under the ocean. When he came home and knocked, his mother Uahea asked who he could be, and he answered, <em>“I am Mâ-û-i, of course.”</em></p>
+
+<p>The Kumulipo makes his mother Hina-a-ke-ahi, Hina-of-the-fire, and has him born strangely too: <em>“He huamoa ke keiki a Hina,”</em> Hina’s child came in the shape of an egg (<a href="#km-wa-15">Wā ʻUmikūmālima</a>). In all three he is the child nobody expected to live.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="1">Read the birth in Māori and English</button> <button type="button" class="trad-goto" data-trad-goto="4">Read the Tahitian chant</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The jawbone of Muri-ranga-whenua</h4>
+
+<p>Before his great work Māui goes to his ancestress Muri-ranga-whenua and asks for her jawbone, <em>“by which the great enchantments can be wrought.”</em> She answers, <em>“Take it, it has been reserved for thee.”</em> Everything that follows is done with a piece of an elder’s body, given freely. In Grey’s telling the hook that pulled up the land was <em>“pointed with part of the jaw-bone of Muri-ranga-whenua,”</em> and the same bone was the weapon he struck the sun with.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Slowing the sun</h4>
+
+<p>Māui’s reason is plain in Grey’s telling: the days were too short. He says to his brothers, <em>“Let us now catch the sun in a noose, so that we may compel him to move more slowly, in order that mankind may have long days to labour in to procure subsistence for themselves.”</em> His brothers say nobody can get near it for the heat. He reminds them of everything he has already done.</p>
+
+<p>Making the ropes was itself a gift. <em>“In doing this they discovered the mode of plaiting flax into stout square-shaped ropes (tuamaka), and the manner of plaiting flat ropes (paharahara), and of spinning round ropes.”</em> They travel east by night, hiding by day, to the edge of the place the sun rises from, build clay walls and hiding huts, and set the noose. The sun comes up <em>“like a fire spreading far and wide over the mountains and forests,”</em> the ropes are pulled tight, and Māui strikes him with the jawbone. The sun cries out, <em>“Why should you wish to kill Tama-nui-te-Ra?”</em> and that is how people learned his second name. In the Māori the ending is simple: <em>“ka tahi ka ata haere taua maia nei a Tama-nui-te-Ra,”</em> and from then on Tama-nui-te-Rā went slowly.</p>
+
+<p>The Kumulipo says it in four lines, and assumes everyone knows the story:</p>
+
+<scripture title="Lilo ke kau ia Maui" cite="The Kumulipo, Wā 15, ed. and trans. Martha Warren Beckwith (1951)">
+Kilika ke kaua a Maui i ka La — Everyone knows about the battle of Maui with the sun
+I kipuka ‘ahele a Maui — With the loop of Maui’s snaring-rope
+Lilo makali‘i i ka La — Winter [?] became the sun’s
+Lilo ke kau ia Maui — Summer became Maui’s
+</scripture>
+
+<p>In Aotearoa he wins longer days, and in Hawaiʻi he wins <em>kau</em>, the season of long days. Henry also reports a Hawaiian telling that Māui threw his noose from the hill Ka-hole-o-ka-lā on Oʻahu and caught the sun above Haleakalā, the House of the Sun.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="2">Read the sun, the fish and the fire in Grey</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The fish that is Papatūānuku</h4>
+
+<p>The brothers won’t take him fishing, so he hides in the bottom of their canoe and comes out when it is too far from shore to send him back. He has them paddle further than anyone fishes, strikes his own nose and baits the hook with his blood, and lets the line down. What comes up first is the house of an old one named Tonganui, and then the land itself. Grey’s English: <em>“there floated up, hanging to his line, the fish of Maui, a portion of the earth, of Papa-tu-a-Nuku.”</em> The Māori says it even more plainly: <em>“he ika whenua, ko Papa-tu-a-Nuku”</em>, a land-fish, and it is Papatūānuku.</p>
+
+<p>Māui goes to find a priest so the fish can be offered and cut up properly. His brothers don’t wait. They start eating and cutting, the gods are angered, and the fish thrashes: <em>“That is the reason that this island is now so rough and uneven — that here stands a mountain — that there lies a plain — that here descends a vale — that there rises a cliff.”</em> If they had waited, it would have lain smooth. The narrator counts it as <em>“the second evil which took place after the separation of Heaven from Earth.”</em> And the hook is still there: <em>“kei Heretaunga, ko te Matau-a-Maui,”</em> the cape at the southern end of Hawke’s Bay.</p>
+
+<p>The Kumulipo names the hook: <em>“O Manai-a-ka-lani o ka makau ia, o ka lou ana o na moku e hui ka moana kahiko,”</em> Manaiakalani, that is the hook, for drawing together the lands of old ocean. Our wā holds both relationships to the land, as <a href="#km-wa-15">Wā ʻUmikūmālima</a> says: Papa gave birth to the islands, and Māui hauls them together. Grey’s narrator holds both too. The land is Māui’s fish, and the fish is Papatūānuku.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Fire from Mahuika</h4>
+
+<p>Māui puts out every fire in the village in the night, just to see where fire comes from. His mother sends for fire from <em>“my great ancestress Mahu-ika,”</em> but no one will go, so Māui goes, after his parents warn him not to play tricks on her. She asks where he’s from, and when he says from the direction of the wind that blows right upon her, she says, <em>“Oh, then, you are my grand-child.”</em> She pulls out a fingernail and fire flows from it. He goes a little way off, puts it out, and comes back for another, nail after nail, hands and feet, until she sees the trick, throws down the last one, and the whole world catches fire. Māui, as an eagle, calls on Tāwhirimātea and Whatitiri for rain, and the fire is drowned.</p>
+
+<p>But not all of it. <em>“Before it was all lost, she saved a few sparks which she threw, to protect them, into the Kaikomako, and a few other trees, where they are still cherished; hence, men yet use portions of the wood of these trees for fire when they require a light.”</em> The Māori: <em>“ko te oranga o tana ahi i whiua e ia ki te kaikomako,”</em> the life of her fire she threw into the kaikōmako. And his parents say what parents say: you heard us warn you, and you played tricks anyway, so it served you right.</p>
+
+<p>Henry reports that at Hilo, Māui got fire from within the earth with the help of the ʻalae, the mudhen, <em>“whose face was scorched with the heat in getting it and has remained red ever since.”</em> In the Kumulipo it is Hina’s great mudhen, <em>“the sister bird,”</em> that Māui seizes for bait for Manaiakalani. And his mother there is Hina-of-the-fire.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>His death, and his piko</h4>
+
+<p>The Māori tellings end with Māui going into Hine-nui-te-pō to win life for people, and the tīwakawaka laughing (<a href="#mi-hinetitama">MI·05</a>). Henry notes that the Tahitians told it differently: <em>“the demigods did not die like common mortals but went on from land to land doing wonderful things, and at last, still living, disappeared in their season from mortal eyes.”</em></p>
+
+<p>The Kumulipo gives him a grave and a birthplace on Oʻahu: <em>“I Kahulu‘u ka ewe i Waikane ka piko, ha‘ule i Hakipu‘u i Kualoa,”</em> at Kahuluʻu the afterbirth, at Waikāne the navel cord, he died at Hakipuʻu in Kualoa. That is the same care Te Rangi Hīroa describes for a Māori child, the whenua buried and the pito placed in the land (<a href="#mi-whakapapa">MI·03</a>). Even the shape-shifter who belonged to every island has his ewe and piko set in the ground.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Atua, or one of us?</h4>
+
+<p>Te Rangi Hīroa puts Māui among the culture heroes, not the gods: <em>“as they were credited with magical powers, they have been regarded sometimes as gods. The most prominent of these was Mauitikitiki a Taranga … In spite of his marvellous feats he was not deified and worshipped, except, evidently, in Tonga.”</em> Taylor wrote that Māui <em>“does not appear to have been generally prayed to as a god; yet he was invoked for their kumara crops and success in fishing,”</em> and gives the start of a karakia to him: <em>“Maui e hoea mai to heru …”</em></p>
+
+<p>That is close to how I read the akua. Māui is a man with knowledge nobody else had, who did what nobody else could, for the sake of the people, and who died. Some places prayed to him and some didn’t. Te Rangi Hīroa also writes, in his section on family gods, that <em>“throughout Polynesia, the lesser gods were created by deifying ancestors.”</em> He says that of the lesser gods, not of Tāne or Tangaroa. My reading is that akua like Kāne and Kanaloa were people like that, whose knowledge got them honoured as gods. Māui shows that process half done. He has a mother, brothers, a wife, descendants, a grave and a piko, and he is still invoked for the crops.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="3">Read the Kumulipo’s Māui lines</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Reading it now</h4>
+
+<p>Across the three traditions, Māui is the child who should have died and didn’t. He was saved by ancestors in the sea or on the shore, and he spent his life getting things for people that they couldn’t get for themselves: longer days, land, fire, and, if he had made it through, life without death. Each gift comes with a cost. The sun is wounded, the land is cut up by greedy brothers, the fire nearly burns the world, and the last attempt kills him. In the Māori tellings, the gifts that lasted came from elders’ bodies: Muri-ranga-whenua’s jawbone, Mahuika’s nails, and the land, which is Papatūānuku herself.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the story: short days and hidden land</h4>
+
+<p>Two of Māui’s deeds sit next to things geology has found. I’ll set them side by side without making either prove the other.</p>
+
+<p>Māui thought the days were too short. Earth’s days really were shorter long ago. The Moon’s pull raises tides, and the tides act as a slow brake on Earth’s spin. Layered tidal rocks laid down hundreds of millions of years ago show a day of only about twenty-two hours, and the year held more days (<src ref="williams-2000">Williams 2000</src>). The day has been getting longer ever since, by tiny amounts, and it still is. In the story one man slowed the sun with ropes. In geology the Moon slows the Earth. Both say the length of the day is not fixed.</p>
+
+<p>Māui pulled the land up out of the sea. The islands of Aotearoa are the highest parts of a continent, Zealandia, and most of it is under the ocean (<src ref="mortimer-2017">Mortimer et al. 2017</src>). Our islands in Hawaiʻi rose from the sea floor as volcanoes, one after another, as the Pacific plate moved over a hot spot (<src ref="wilson-1963">Wilson 1963</src>). The chants talk about land drawn up from under the water. The rocks say the land really is there under the water, and in places it really did come up. And for fire, people learned to make and keep it over a very long time (<src ref="gowlett-2016">Gowlett 2016</src>). In the Māori telling it was kept in the kaikōmako, the wood you rub to get it back.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Māui is told differently by every iwi and every island, and many places name their own landmarks for him. This writing reads Grey’s Māori text of 1854 and his English, Te Rangi Hīroa (1949), Taylor (1855), Henry’s Tahitian chant, and the Kumulipo. It is not an iwi teaching.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Native-language texts first.</strong> <src ref="grey-1855">Grey (ed.), Ko nga Mahinga a nga Tupuna Maori (1854)</src>: the birth p. 11, the sun pp. 19–20, the fish and the hook pp. 22–23, the fire pp. 23–25; Māori writing as printed, narrator not named. <src ref="beckwith-1951">The Kumulipo, Wā 15, ed. Beckwith (1951)</src>, lines 1985–2048. <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>, pp. 407–410, in the account of the sky’s raising given by the high priests Tamera of Tahiti and Patiʻi of Moʻorea (1825; the raising of the sky of Rumia in 1833–34), with Henry’s English; and pp. 465–468, Henry’s own comparative notes, including the Hawaiian sun and fire tellings, which she gives without naming her sources.</p>
+    <p><strong>Māori scholarship.</strong> <src ref="buck-1949">Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949)</src>, “Culture Heroes”, p. 465, and “Family and Inferior Gods”, p. 464.</p>
+    <p><strong>Beside them.</strong> <src ref="grey-1855">Grey, Polynesian Mythology (1855)</src>, pp. 16–58, his English of the same telling. <src ref="taylor-1855">Taylor, Te Ika a Maui (1855)</src>, p. 31: the karakia to Māui and his invocation for kūmara and fishing.</p>
+    <p><strong>Reading with care.</strong> Grey’s footnote on p. 18, that children born too early were buried with special rites or became malicious spirits, is his own note, not part of the narrative, and isn’t used. Grey’s English calls Māui’s hook “enchanted” and his power “enchantments”; the Māori words are not glossed here. The Bishop Museum’s editor notes that a hook once said to be Manaiakalani has an identification <em>“as mythical as the story”</em> (Henry p. 467, note). The sun-noose landmarks on Oʻahu and Maui and the fire at Hilo are Henry’s reports; Hawaiian sources for them are not yet read here.</p>
+    <p><strong>Not yet sourced here.</strong> The Hawaiian Māui moʻolelo in Hawaiian-language newspapers and in Fornander’s collection. Te Ika-a-Māui as a name for the North Island and Te Waka-a-Māui for the South: Henry gives the first; the second isn’t cited here.</p>
+    <p><strong>Māori scholars to read next (not consulted).</strong> Ngata and Te Hurinui, <em>Ngā Mōteatea</em>, for songs naming Māui. The writings of Wiremu Maihi Te Rangikāheke, whom modern scholarship credits with much of Grey’s Māori text (not yet cited to a source here). Ranginui Walker, <em>Ka Whawhai Tonu Matou</em> (1990).</p>
+    <p><strong>The science, by how settled it is.</strong> Established: Earth’s day has lengthened over geological time as the Moon’s tides slow its spin (<src ref="williams-2000">Williams 2000</src>). Established: the islands of Aotearoa are the highest parts of a mostly submerged continent, Zealandia (<src ref="mortimer-2017">Mortimer et al. 2017</src>), and Hawaiʻi’s islands rose from the sea floor as volcanoes (<src ref="wilson-1963">Wilson 1963</src>). Well supported: people learned to make and control fire over a long time (<src ref="gowlett-2016">Gowlett 2016</src>). All are cited from their published records; their full texts have not been read for this platform. They sit beside the story and are not evidence for it.</p>
+    <p><strong>The recorded texts.</strong> The birth in Māori and English; the sun, the fish and the fire in Grey’s English, with Māori lines; the Kumulipo’s Māui lines; Henry’s Tahitian birth of the last Māui.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave Māui’s deeds in general terms without sources. It has been rewritten from the texts above, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="The birth of Māui" cite="George Grey (ed.), Ko nga Mahinga a nga Tupuna Maori (1854), pp. 10–11, narrator not named, cleaned by hand from the scan without macrons; then Grey’s English, Polynesian Mythology (1855), pp. 18–20.">
+… e ki ana ra pea au nei, nau ano au, ina hoki i whanau ano au i te taha te akau, a i whiua atu au e koe, ki te hukahuka o te tai, a he mea takai a hau e koe ki roto ki tou tikitiki, a he mea apoapo a hau e te rimu, takai atu, takai mai, a na te apu-hau, na te apu-matangi au i whakahoki mai ki uta nei, a takaia ana au e nga tawhaowhao o te akau roa, a tau mai ana te tini o te ngaro, ki te karamuimui i a au, me nga manu hoki, ka puta mai hoki toku tupuna, a Tama-nui-ki-te-Rangi, ka kitea ki te ngaro, me nga manu, e karamui ana i runga i nga tawhaowhao, ka rere mai taua tupuna nei, ka heua ake, ara! he tangata, ka tahi au ka tangohia ake.”
+
+“Ka kawea atu au e ia ki roto ki te whare, he mea whakairi ki runga noi ai, kia ngaua ake e te auahi e te mahana, a ora noa ake au i te mahi atawhai a taua tupuna nei …”
+
+Ka tahi tona whaea ka karanga atu ki a Maui-potiki, “Ko koe ano taku whakamutunga, me te ruahinetanga o taku tinana, a ka mea atu nei a hau ki a koe, ko Maui-tikitiki-o-Taranga,” taua maia.
+
+Then little Maui spoke out quite boldly, and said, “Very well, I’d better be off then, for I suppose, as you say it, I must be the child of some other person; but indeed I did think I was your child when I said so, because I knew I was born at the side of the sea, and was thrown by you into the foam of the surf, after you had wrapped me up in a tuft of your hair, which you cut off for the purpose; then the seaweed formed and fashioned me, as caught in its long tangles the ever-heaving surges of the sea rolled me, folded as I was in them, from side to side; at length the breezes and squalls which blew from the ocean drifted me on shore again, and the soft jelly-fish of the long sandy beaches rolled themselves round me to protect me; then again myriads of flies alighted on me to buzz about me and lay their eggs, that maggots might eat me, and flocks of birds collected round me to peck me to pieces, but at that moment appeared there also my great ancestor, Tama-nui-ki-te-Rangi, and he saw the flies and the birds collected in clusters and flocks above the jelly-fish, and the old man ran, as fast as he could, and stripped off the encircling jelly-fish, and behold within there lay a human being; then he caught me up and carried me to his house, and he hung me up in the roof that I might feel the warm smoke and the heat of the fire, so I was saved alive by the kindness of that old man. At last I grew, and then I heard of the fame of the dancing of this great House of Assembly. It was that which brought me here. But from the time I was in your womb, I have heard the names of these your first-born children, as you have been calling them over until this very night, when I again heard you repeating them. In proof of this I will now recite your names to you, my brothers. You are Maui-taha, and you are Maui-roto, and you are Maui-pae, and you are Maui-waho, and as for me, I’m little Maui-the-baby, and here I am sitting before you.”
+
+When his mother, Taranga, heard all this, she cried out, “You dear little child, you are indeed my last-born, the son of my old age, therefore I now tell you your name shall be Maui-tiki-tiki-a-Taranga, or Maui-formed-in-the-top-knot-of-Taranga,” and he was called by that name.
+</tradition-source>
+<tradition-source title="The sun, the fish and the fire" cite="George Grey, Polynesian Mythology (1855), pp. 35–38, 42–45 and 45–49, his English of the Māori text; cleaned from the scan.">
+The young hero, Maui, had not been long at home with his brothers when he began to think, that it was too soon after the rising of the sun that it became night again, and that the sun again sank down below the horizon, every day, every day; in the same manner the days appeared too short to him. So at last, one day he said to his brothers, “Let us now catch the sun in a noose, so that we may compel him to move more slowly, in order that mankind may have long days to labour in to procure subsistence for themselves.” But they answered him, “Why, no man could approach it on account of its warmth, and the fierceness of its heat.” But the young hero said to them, “Have you not seen the multitude of things I have already achieved? Did not you see me change myself into the likeness of every bird of the forest; you and I equally had the aspect and appearance of men, yet I by my enchantments changed suddenly from the appearance of a man and became a bird, and then, continuing to change my form, I resembled this bird or that bird, one after the other, until I had by degrees transformed myself into every bird in the world, small or great; and did I not after all this again assume the form of a man? [This he did soon after he was born, and it was after that he snared the sun.] Therefore, as for that feat, oh, my brothers, the changing myself into birds, I accomplished it by enchantments, and I will by the same means accomplish also this other thing which I have in my mind.” When his brothers heard this, they consented on his persuasions to aid him in the conquest of the sun.
+
+Then they began to spin and twist ropes to form a noose to catch the sun in, and in doing this they discovered the mode of plaiting flax into stout square-shaped ropes (tuamaka), and the manner of plaiting flat ropes (paharahara), and of spinning round ropes; at last, they finished making all the ropes which they required. Then Maui took up his enchanted weapon, and he took his brothers with him, and they carried their provisions, ropes, and other things with them, in their hands. They travelled all night, and as soon as day broke, they halted in the desert, and hid themselves that they might not be seen by the sun; and at night they renewed their journey, and before dawn they halted, and hid themselves again; at length they got very far, very far, to the eastward, and came to the very edge of the place out of which the sun rises.
+
+Then they set to work and built on each side of this place a long high wall of clay, with huts of boughs of trees at each end to hide themselves in: when these were finished, they made the loops of the noose, and the brothers of Maui then lay in wait on one side of the place out of which the sun rises, and Maui himself lay in wait upon the other side.
+
+The young hero held in his hand his enchanted weapon, the jaw-bone of his ancestress — of Muri-ranga-whenua, and said to his brothers, “Mind now, keep yourselves hid, and do not go showing yourselves foolishly to the sun; if you do, you will frighten him; but wait patiently until his head and fore legs have got well into the snare, then I will shout out; haul away as hard as you can on the ropes on both sides, and then I’ll rush out and attack him, but do you keep your ropes tight for a good long time (while I attack him), until he is nearly dead, when we will let him go; but mind now, my brothers, do not let him move you to pity with his shrieks and screams.”
+At last the sun came rising up out of his place, like a fire spreading far and wide over the mountains and forests; he rises up, his head passes through the noose, and it takes in more and more of his body, until his fore-paws pass through; then are pulled tight the ropes, and the monster began to struggle and roll himself about, whilst the snare jerked backwards and forwards as he struggled. Ah! was not he held fast in the ropes of his enemies!
+
+Then forth rushed that bold hero, Maui-tiki-tiki-o-Taranga, with his enchanted weapon. Alas! the sun screams aloud; he roars; Maui strikes him fiercely with many blows; they hold him for a long time, at last they let him go, and then weak from wounds the sun crept slowly along its course. Then was learnt by men the second name of the sun, for in its agony the sun screamed out, “Why am I thus smitten by you! oh, man! do you know what you are doing? Why should you wish to kill Tama-nui-te-Ra?” Thus was learnt his second name. At last they let him go. Oh, then, Tama-nui-te-Ra went very slowly and feebly on his course.
+
+[…]
+
+Maui then asked his brothers to give him a little bait to bait his hook with; but they replied, “We will not give you any of our bait.” So he doubled his fist and struck his nose violently, and the blood gushed out, and he smeared his hook with his own blood for bait, and then he cast it into the sea, and it sank down, and sank down, till it reached to the small carved figure on the roof of a house at the bottom of the sea, then passing by the figure, it descended along the outside carved rafters of the roof, and fell in at the doorway of the house, and the hook of Maui-tikitiki-o-Taranga caught first in the sill of the doorway.
+
+Then, feeling something on his hook, he began to haul in his line. Ah! ah! there ascended on his hook the house of that old fellow Tonganui. It came up, up; and as it rose high, oh, dear! how his hook was strained with its great weight; and then there came gurgling up foam and bubbles from the earth, as of an island emerging from the water, and his brothers opened their mouths and cried aloud.
+
+Maui all this time continued to chaunt forth his incantations amidst the murmurings and wailings of his brothers, who were weeping and lamenting, and saying, “See now, how he has brought us out into the open sea, that we may be upset in it, and devoured by the fish.” Then he raised aloud his voice, and repeated the incantation called Hiki, which makes heavy weights light, in order that the fish he had caught might come up easily, and he chanted an incantation beginning thus, — “Wherefore, then, oh! Tonganui, Dost thou hold fast so obstinately below there?” When he had finished his incantation, there floated up, hanging to his line, the fish of Maui, a portion of the earth, of Papa-tu-a-Nuku. Alas! alas! their canoe lay aground.
+
+Maui then left his brothers with their canoe, and returned to the village; but before he went he said to them, “After, I am gone, be courageous and patient; do not eat food until I return, and do not let our fish be cut up, but rather leave it until I have carried an offering to the gods from this great haul of fish, and until I have found a priest, that fitting prayers and sacrifices may be offered to the god, and the necessary rites be completed in order. We shall thus all be purified. I will then return, and we can cut up this fish in safety, and it shall be fairly portioned out to this one, and to that one, and to that other; and on my arrival you shall each have your due share of it, and return to your homes joyfully; and what we leave behind us will keep good, and that which we take away with us, returning, will be good too.”
+Maui had hardly gone, after saying all this to them, than his brothers trampled under their feet the words they had heard him speak. They began at once to eat food, and to cut up the fish. When they did this, Maui had not yet arrived at the sacred place, in the presence of the god; had he previously reached the sacred place, the heart of the deity would have been appeased with the offering of a portion of the fish which had been caught by his disciples, and all the male and female deities would have partaken of their portions of the sacrifice. Alas! alas! those foolish, thoughtless brothers of his cut up the fish, and behold the gods turned with wrath upon them, on account of the fish which they had thus cut up without having made a fitting sacrifice. Then, indeed, the fish began to toss about his head from side to side, and to lash his tail, and the fins upon his back, and his lower jaw. Ah! ah! well done Tangaroa, it springs about on shore as briskly as if it was in the water.
+
+That is the reason that this island is now so rough and uneven — that here stands a mountain — that there lies a plain — that here descends a vale — that there rises a cliff. If the brothers of Maui had not acted so deceitfully, the huge fish would have lain flat and smooth, and would have remained as a model for the rest of the earth, for the present generation of men. This, which has just been recounted, is the second evil which took place after the separation of Heaven from Earth.
+
+Thus was dry land fished up by Maui after it had been hidden under the ocean by Rangi and Tawhiri-ma-tea. It was with an enchanted fish-hook that he drew it up, which was pointed with a bit of the jaw-bone of his ancestress Muri-ranga-whenua; and in the district of Heretaunga they still show the fish-hook of Maui, which became a cape stretching far out into the sea, and now forms the southern extremity of Hawke’s Bay.
+
+[…]
+
+The hero now thought that he would extinguish and destroy the fires of his ancestress of Mahu-ika. So he got up in the night, and put out the fires left in the cooking-houses of each family in the village; then, quite early in the morning, he called aloud to the servants, “I hunger, I hunger; quick, cook some food for me.” One of the servants thereupon ran as fast as he could to make up the fire to cook some food, but the fire was out; and as he ran round from house to house in the village to get a light, he found every fire quite out — he could nowhere get a light.
+
+When Maui’s mother heard this, she called out to the servants, and said, “Some of you repair to my great ancestress Mahu-ika; tell her that fire has been lost upon earth, and ask her to give some to the world again.” But the slaves were alarmed, and refused to obey the commands which their masters, the sacred old people, gave them; and they persisted in refusing to go, notwithstanding the old people repeatedly ordered them to do so.
+
+At last, Maui said to his mother, “Well; then I will fetch down fire for the world; but which is the path by which I must go?” And his parents, who knew the country well, said to him, “If you will go, follow that broad path that lies just before you there; and you will at last reach the dwelling of an ancestress of yours; and if she asks you who you are, you had better call out your name to her, then she will know you are a descendant of hers; but be cautious, and do not play any tricks with her, because we have heard that your deeds are greater than the deeds of men, and that you are fond of deceiving and injuring others, and perhaps you even now intend in many ways, to deceive this old ancestress of yours, but pray be cautious not to do so.”
+But Maui said, “No, I only want to bring fire away for men, that is all, and I’ll return again as soon as I can do that?” Then he went, and reached the abode of the goddess of fire; and he was so filled with wonder at what he saw, that for a long time he could say nothing. At last he said, “Oh, lady, would you rise up? Where is your fire kept? I have come to beg some from you.”
+
+Then the aged lady rose right up, and said, “Au-e! who can this mortal be?” And he answered, “It’s I.” “Where do you come from?” said she; and he answered, “I belong to this country.” “You are not from this country,” said she; “your appearance is not like that of the inhabitants of this country. Do you come from the north-east?” he replied, “No.” “Do you come from the south-east?” he replied, “No.” “Are you from the south?” he replied, “No.” “Are you from the westward?” he answered, “No.” “Come you, then, from the direction of the wind which blows right upon me?” and he said, “I do.” “Oh, then,” cried she, “you are my grand-child; what do you want here? “He answered, “I am come to beg fire from you.” She replied, “Welcome, welcome; here then is fire for you.”
+
+Then the aged woman pulled out her nail; and as she pulled it out fire flowed from it, and she gave it to him. And when Maui saw she had drawn out her nail to produce fire for him, he thought it a most wonderful thing! Then he went a short distance off, and when not very far from her, he put the fire out, quite out; and returning to her again, said, “The light you gave me has gone out, give me another.” Then she caught hold of another nail, and pulled it out as a light for him; and he left her, and went a little on one side, and put that light out also; then he went back to her again, and said, “Oh, lady, give me, I pray you, another light, for the last one has also gone out. And thus he went on and on, until she had pulled out all the nails of the fingers of one of her hands; and then she began with the other hand, until she had pulled all the finger-nails out of that hand, too; and then she commenced upon the nails of her feet, and pulled them also out in the same manner, except the nail of one of her big toes. Then the aged woman said to herself at last, “This fellow is surely playing tricks with me.”
+
+Then out she pulled the one toe-nail that she had left, and it, too, became fire, and as she dashed it down on the ground the whole place caught fire. And she cried out to Maui, “There, you have it all now! “And Maui ran off, and made a rush to escape, but the fire followed hard after him, close behind him; so he changed himself into a fleet-winged eagle, and flew with rapid flight, but the fire pursued, and almost caught him as he flew. Then the eagle dashed down into a pool of water; but when he got into the water he found that almost boiling too: the forests just then also caught fire, so that it could not alight anywhere, and the earth and the sea both caught fire too, and Maui was very near perishing in the flames.
+
+Then he called on his ancestors Tawhiri-ma-tea and Whatitiri-matakataka, to send down an abundant supply of water, and he cried aloud, “Oh, let water be given to me to quench this fire which pursues after me;” and lo, then appeared squalls and gales, and Tawhiri-ma-tea sent heavy lasting rain, and the fire was quenched; and before Mahuika could reach her place of shelter, she almost perished in the rain, and her shrieks and screams became as loud as those of Maui had been, when he was scorched by the pursuing fire: thus Maui ended this proceeding. In this manner was extinguished the fire of Mahuika, the goddess of fire; but before it was all lost, she saved a few sparks which she threw, to protect them, into the Kaikomako, and a few other trees, where they are still cherished; hence, men yet use portions of the wood of these trees for fire when they require a light.
+</tradition-source>
+<tradition-source title="Māui in the Kumulipo" cite="The Kumulipo, Wā 15, lines 1985–2048, Hawaiian with Martha Warren Beckwith’s English (1951) where she gives it.">
+1985  Hanau Maui mua, hanau Maui waena — Born was Maui the first, born was Maui the middle one
+1986  Hanau Maui-kiki‘i, hanau Maui-a-ka-malo — Born was Maui-ki‘iki‘i, born was Maui of the loincloth
+1987  O ka malo o Akalana i humea — The loincloth with which Akalana girded his loins
+1988  Ho‘okauhua Hina-a-ke-ahi, hanau he moa — Hina-of-the-fire conceived, a fowl was born
+1989  He huamoa ke keiki a Hina i ho‘okauhua — The child of Hina was delivered in the shape of an egg
+1990  ‘A‘ohe ho‘i he moa o ka moe ana — She had not slept with a fowl
+1991  He moa ka ka hanau ana — But a fowl was born
+1992  Alala ke keiki, ninau Hina — The child chirped, Hina was puzzled
+1993  ‘A‘ohe ho‘i he kanaka o ka moe ana he keiki ka — Not from sleeping with a man did this child come
+1994  He keiki aiwaiwa na Hina-a-ke-ahi — It was a strange child for Hina-of-the-fire
+1995  Ukiuki Kia[‘i]-loa ma laua o Kia[‘i]-a-ka-poko — The two guards [?] were angry, the tall and the short one
+1996  O na kaikunane ia o Hina — The brothers of Hina
+1997  O na kia[‘i] elua iloko o ke ana ha — The two guards within the cave
+1998  Paio haká Maui, hina ua kia[‘i] — Maui fought, those guards fell
+1999  Kahe ka wai ‘ula i ka lae o Maui — Red blood flowed from the brow [?] of Maui
+2000  O ka ua mua ia a Maui — That was Maui’s first strife
+2001  Ki‘i i ka pu ‘awa hiwa a Kane ma laua o Kanaloa — He fetched the bunch of black kava of Kane and Kanaloa
+2002  O ka ua alua ia a Maui — That was the second strife of Maui
+2003  O ka ua akolu ke ku‘eku‘e o ka ‘ahu‘awa — The third strife was the quarrel over the kava strainer
+2004  O ka ua aha o ka ‘ohe a Kane ma laua o Kanaloa — The fourth strife was for the bamboo of Kane and Kanaloa
+2005  O ka ua alima o ka paehumu[‘] — The fifth strife was over the temple inclosure for images [?]
+2006  O ka ua aono o ka anu‘u — The sixth strife was over the prayer tower in the heiau [?]
+2007  Nu[n]u Maui, ninau i ka makuakane — Maui reflected, asked who was his father
+2008  Ho‘ole Hina, "‘A‘ole au makua — Hina denied: "You have no father
+2009  O ka malo o Kalana o ka makua ia" — The loincloth of Kalana, that was your father"
+2010  ‘Ono i ka i‘a na Hina-a-ke-ahi — Hina-of-the-fire longed for fish
+2011  A‘o i ka lawai‘a, kena Hina-a-ke-ahi — He learned to fish, Hina sent him
+2012  "E ki‘i oe i ko makuakane — "Go get [it] of your parent
+2013  Aia ilaila ke aho, ka makau — There is the line, the hook
+2014  O Manai-a-ka-lani o ka makau ia — Manai-a-ka-lani, that is the hook
+2015  O ka lou [a]na o na moku e hui ka moana kahiko" — For drawing together the lands of old ocean"
+2016  Ki‘i [a]na ka ala‘e nui a Hina — He seized the great mudhen of Hina
+2017  Ke kaikuahine manu — The sister bird
+2018  O ka ua ahiku [o] na ua a Maui — That was the seventh strife of Maui
+2019  O ke kupua e‘u nana i ho‘olou — He hooked the mischievous shape-shifter
+2020  Ke ‘a, ka waha, ka opina o Pimoe — The jaw of Pimoe as it snapped open
+2021  O ka i‘a ‘Aimoku e halulu ai ka moana — The lordly fish that shouts over the ocean
+2022  Lilo Pimoe moe i kaina a Maui — Pimoe crouched in the presence of Maui
+2023  Ulu aloha o Mahanaulu‘ehu — Love grew for Mahana-ulu-‘ehu
+2024  O kama a Pimoe — Child of Pimoe
+2025  Lawena uka ai Maui i na i‘a koe ka pewa — Maui drew them [?] ashore and ate all but the tailfin
+2026  I ho‘ohalulu a‘e Kane ma laua o Kanaloa — Kane and Kanaloa were shaken from their foundation
+2027  O ka ua a hikilele ‘iwa a Maui — By the ninth strife of Maui
+2028  Ola Pimoe ma ka pewa — Pimoe "lived through the tailfin"
+2029  Ola Mahanaulu‘ehu ma ka hi‘u — Mahana-ulu-‘ehu "lived through the tail"
+2030  Lilo Hina-ke-ka ia Pe‘ape‘a — Hina-ke-ka was abducted by Pe‘ape‘a
+2031  O ke akua pe‘ape‘a o Pe‘ape‘a — Pe‘ape‘a, god of the octopus family
+2032  O ka ua ho‘olawa ia a Maui — That was Maui’s last strife
+2033  I waluhia ka maka o Pe‘ape‘a-makawalu — He scratched out the eyes of the eight-eyed Pe‘ape‘a
+2034  Kikeke ka ua ia Moemoe — The strife ended with Moemoe
+2035  Kilika ke kaua a Maui i ka La — Everyone knows about the battle of Maui with the sun
+2036  I kipuka ‘ahele a Maui — With the loop of Maui’s snaring-rope
+2037  Lilo makali‘i i ka La — Winter [?] became the sun’s
+2038  Lilo ke kau ia Maui — Summer became Maui's
+2039  Inu i ka wailena ma ke kuna — He drank the yellow water to the dregs [?]
+2040  O Kane ma laua o Kanaloa — Of Kane and Kanaloa
+2041  O kaua i ka ho‘upa‘upa — He strove with trickery
+2042  Puni Hawai‘i, puni Maui — Around Hawai‘i, around Maui
+2043  Puni Kauai, puni Oahu — Around Kauai, around Oahu
+2044  I Kahulu‘u ka ewe i Waikane ka piko — At Kahulu‘u was the afterbirth [deposited], at Waikane the navel cord
+2045  Ha‘ule i Hakipu‘u i Kualoa — He died at Hakipu‘u in Kualoa
+2046  O Maui-a-ka-malo — Maui-of-the-loincloth
+2047  O ka ho‘okala kupua o ka moku — The lawless shape-shifter of the island
+2048  He moku--no — A chief indeed
+</tradition-source>
+<tradition-source title="The last Māui (Tahiti)" cite="Teuira Henry, Ancient Tahiti (1928), pp. 408–409, in the account given in 1825 by Tamera and Patiʻi, high priests of Tahiti and Moʻorea; Henry’s English, with one passage of the Tahitian.">
+The last Mâ-û-i was prematurely born, enveloped in an earthly clod; like a jellyfish was the covering of this last Mâ-û-i, and his parents did not know that there was a developed being within it.
+“This child is dead!” “Is he dead?” “He is quite dead!” “Wrap him in a breadfruit-bark loin girdle and tie it on with the hair head-dress, and when the prayer for the repose of his soul is ended cast him into the sea!”
+The wrappings and binding were done, the prayer was over, then he was thrown into the sea! But the heart of Mâ-û-i was still fluttering in his bosom while he floated and floated on the waves of the sea! And his ancestors beneath the ocean, Ro-’ura and Ro-fero, seeing the bundle floating about, caught it, and they took out the little boy from the envelopes and saw that it was a living person, a person with eight heads … They nursed the child in a coral cave beneath the ocean, and he grew up and became matured.
+
+Not long afterward the sixth Mâ-û-i returned to the cave of his mother; Uahea was there with her five children when this Mâ-û-i knocked at the door, and behold there stood a man with eight heads! And the mother enquired: “Who can you be?”
+The son answered: “I am Mâ-û-i, of course.”
+Ua ta’o atura teie Mâ-û-i: “Ovau teie, Mâ-û-i-pû-fenua, o Mâ-û-i-ti’iti’i o te rà, e Uahea! … Mai roto mai au i te ana o te moana, e Uahea, io Rô’ura ma Rôfero ra.”
+Then this Mâ-û-i answered: “This is I, Mâ-û-i-pu-fenua (Mâ-û-i-of-the-earthly-clod), Mâ-û-i-ti’iti’i (Mâ-û-i-of-the-headdress), son of the Sun, O Uahea! … I have come from the cavern of the deep, Uahea, where Ro’ura and Rofero are.”
+… This was Mâ-û-i who drew up the sky and traveled over it to the land; this was Mâ-û-i who noosed the sun, and many more works did he do.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"maori","name":"Born in the topknot","note":"Wrapped in Taranga’s hair and thrown into the surf, raised by Tama-nui-ki-te-Rangi in the smoke of his house.","refs":["grey-1855"]},
+ {"kind":"maori","name":"Feed others, give to others","note":"The eldest brothers’ teaching: influence comes from labouring for food and property to give away.","refs":["grey-1855"]},
+ {"kind":"maori","name":"The jawbone of Muri-ranga-whenua","note":"An elder’s jawbone, given freely, becomes the weapon and the hook.","refs":["grey-1855"]},
+ {"kind":"maori","name":"Slowing Tama-nui-te-Rā","note":"Ropes plaited for the first time, a noose at the sun’s rising place, and long days for people to work.","refs":["grey-1855"]},
+ {"kind":"maori","name":"He ika whenua, ko Papatūānuku","note":"The fish Māui pulls up is land, and the land is Papatūānuku; the greedy brothers make it rough.","refs":["grey-1855"],"links":["mi-rangi-papa"]},
+ {"kind":"maori","name":"Mahuika’s nails and the kaikōmako","note":"Fire from an ancestress’s fingernails, saved in the trees people still rub for fire.","refs":["grey-1855"]},
+ {"kind":"maori","name":"His death at the door of night","note":"Māui goes into Hine-nui-te-pō to win life for people, and the tīwakawaka laughs.","refs":["grey-1855"],"links":["mi-hinetitama"]},
+ {"kind":"tahitian","name":"Mâ-û-i-pû-fenua","note":"Born early in an earthly clod, thrown into the sea in a hair headdress, raised in a coral cave: “I am Mâ-û-i, of course.”","refs":["henry-1928"],"links":["th-taaroa"]},
+ {"kind":"hawaiian","name":"Hina-of-the-fire and the egg","note":"In the Kumulipo Māui’s mother is Hina-a-ke-ahi, and her child comes as an egg.","refs":["beckwith-1951"],"links":["km-wa-15"]},
+ {"kind":"hawaiian","name":"Manaiakalani","note":"The hook for drawing together the lands of old ocean.","refs":["beckwith-1951"],"links":["km-wa-15"]},
+ {"kind":"hawaiian","name":"Summer became Māui’s","note":"With his snaring rope, the season of long days was won from the sun.","refs":["beckwith-1951"]},
+ {"kind":"hawaiian","name":"Ewe at Kahuluʻu, piko at Waikāne","note":"Even the shape-shifter’s afterbirth and navel cord are placed in the land.","refs":["beckwith-1951","buck-1949"],"links":["mi-whakapapa"]},
+ {"kind":"philosophy","name":"Culture hero, sometimes a god","note":"Te Rangi Hīroa: not deified except in Tonga; lesser gods were made by deifying ancestors.","refs":["buck-1949","taylor-1855"],"links":["pol-paao-pili"]},
+ {"kind":"cosmology","name":"The days were shorter","note":"The Moon’s tides have slowed Earth’s spin; ancient days were about 22 hours.","refs":["williams-2000"]},
+ {"kind":"ecology","name":"Land under the sea","note":"Zealandia is mostly submerged; Hawaiʻi rose from the sea floor.","refs":["mortimer-2017","wilson-1963"]}
+]}</kumu-connections>
 `
             },
             {
