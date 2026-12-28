@@ -907,33 +907,256 @@ The cause of the preservation of their Genealogies becomes intelligible when we 
               id:       'mi-hineahuone',
               num:      'MI·04',
               title:    'Tāne & Hineahuone — Human Emergence from Earth',
-              readTime: '16 min',
+              readTime: '15 min',
               content: `
-<p class="lead">After the world of light opens, creation continues through the search for human life. In many public Māori accounts, <strong>Tāne</strong> forms <strong>Hineahuone</strong>, the first woman, from the earth at Kurawaka. Human life is therefore not outside the world of atua, whenua, and whakapapa. Humanity comes from earth, breath, desire for continuity, and sacred relation.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Māori · Whakapapa & Creation · MI·04</p>
+  <h2 class="kumu-hero__title">Tāne &amp; Hineahuone</h2>
+  <p class="kumu-hero__subtitle">Gather up the earth at Kurawaka</p>
+</section>
 
-<callout type="gold">Protocol note: Hineahuone traditions vary by iwi and teaching context. This lesson follows a broad public pattern and should be read as an orientation, not a replacement for local whakapapa or tikanga.</callout>
+<section class="kumu-section kumu-reveal">
+<p class="lead">In the Māori tellings the first human is a woman, and nobody gives birth to her. Tāne goes down to the beach at Kurawaka, heaps up the earth in the shape of a body, and breathes into it. She sneezes and is alive. Her name is <strong>Hineahuone</strong>, the woman heaped up from earth.</p>
+</section>
 
-<h4>The Search for Human Life</h4>
-<p>Tāne's work does not end with separating Ranginui and Papatūānuku. The opened world still requires human continuity. In some accounts, Tāne seeks the female element needed for human birth. This search matters because humanity is not created as isolated dominance. Humanity emerges from relation: atua seeking continuity through earth.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>Kurawaka and the Red Earth</h4>
-<p>Hineahuone is often associated with <strong>Kurawaka</strong>, a place of sacred red earth. Her name can be read through earth-formed womanhood: <em>hine</em> as woman or female principle and <em>ahuone</em> as earth formed or heaped up. The body is not separate from land. Human origin is a whenua origin.</p>
+<p>Te Rangi Hīroa (Sir Peter Buck) leads again. In <em>The Coming of the Maori</em> (1949) he gives this story its own section, “The Creation of Man”, and sets two Māori versions side by side: what he calls <em>“the popular Maori version,”</em> and the longer teaching of Te Matorohanga’s school, written down by H. T. Whatahoro. He tells both carefully, and he says plainly where he doubts the second. Beside him is Edward Shortland’s <em>Maori Religion and Mythology</em> (1882), which prints part of its telling in Māori, from the same chapter as the genealogy in <a href="#mi-te-po">MI·01</a>. Shortland doesn’t name his teacher. The Reverend Richard Taylor (1855) adds Tiki, and Elsdon Best (1922) adds a saying that people still use. Taylor, Shortland and Best were Pākehā.</p>
 
-<h4>Breath and Animation</h4>
-<p>In public tellings, Tāne shapes Hineahuone and breathes life into her. Breath is not merely biological function. It marks animation, relationship, and the crossing from formed matter into living personhood. The lesson is subtle: earth form becomes human life through breath within a sacred relational field.</p>
+<p>Then I’ve gone beyond Aotearoa, because Te Rangi Hīroa did. The Tahitian chant of the first man was recited in 1822 by Mahine, chief of Maiʻao, and in 1833 by the chief Anani and the high priest Tamera. And on our side, Davida Malo wrote down what the Kumulipo says about the first human being.</p>
+</section>
 
-<facts>Hineahuone::Earth-formed first woman|Kurawaka::Sacred red-earth origin place|Hā::Breath, life, animation|Whenua::Land and placenta</facts>
+<section class="kumu-section kumu-reveal">
+<h4>The name</h4>
 
-<h4>Humanity as Kin, Not Master</h4>
-<p>This account places people inside a chain of dependency. Human beings are not introduced as owners of creation. They are latecomers formed from earth, animated through breath, and bound to atua and whenua. The human role is therefore not extraction-first authority, but responsibility born from origin.</p>
+<p>Te Rangi Hīroa translates <em>Hineahuone</em> as <em>“Earth-formed-maid”</em> and adds that <em>“a common variation of her name is Hinehauone.”</em> Shortland gives <em>“The earth formed maid.”</em> The pieces are in Tregear’s dictionary. <em>Hine</em> is a girl or woman. <em>Ahu</em> is <em>“a heap; to heap up; piled up,”</em> and also <em>“to cultivate the soil”</em> and <em>“to tend, foster, protect.”</em> Tregear sets <em>ahua</em>, <em>“to be pregnant,”</em> beside it. <em>One</em> is <em>“the beach, the shore … sand,”</em> and <em>oneone</em> is <em>“the earth, the soil.”</em></p>
 
-<callout type="bridge">Careful resonance: Hineahuone and Hāloa both place humanity in bodily relation with earth and plant/land continuity. The comparison is powerful, but each tradition carries its own genealogy and protocol.</callout>
+<p>So her name holds the whole act: earth heaped up, then tended. And the place, <em>Kurawaka</em>, carries <em>kura</em>, which Tregear gives as red. Te Rangi Hīroa says the gods moulded her <em>“out of the red earth at Kurawaka.”</em></p>
+</section>
 
-<reflect>
-How does human origin from earth change the meaning of responsibility?
-What is lost when humanity is treated as separate from whenua?
-Where does breath become obligation in your own practice?
-</reflect>
+<section class="kumu-section kumu-reveal">
+<h4>The search through nature</h4>
+
+<p>She wasn’t the first try. Both tellings say Tāne searched a long time for a woman who could bear a human child, and every one of his unions made something else.</p>
+
+<p>In Shortland, Tāne first wants his own mother. Papa tells him, <em>“Do not turn your inclination towards me, for evil will come to you,”</em> and sends him to his ancestresses one after another. Mumuhango gives birth to the tōtara tree. Hine-tu-a-maunga, the mountain maid, gives birth to <em>“the rusty water of mountains, and the monster reptiles common to mountains.”</em> Rangahore brings forth stone. Ngaore, <em>“the tender one,”</em> brings forth the toetoe grass, and Pakoti brings forth flax. Each time Tāne comes back to Papa unhappy.</p>
+
+<scripture title="Gather up the earth" cite="Edward Shortland, Maori Religion and Mythology (1882), pp. 21–22">
+Tane had a great many other wives at his mother’s bidding, but none of them pleased him, and his heart was greatly troubled, because no child was born to give birth to Man;
+so he thus addressed his mother — “Old lady, there will never be any progeny for me.”
+Thereupon Papa said, “Go to your ancestor, Ocean, who is grumbling there in the distance.
+When you reach the beach at Kura-waka, gather up the earth in the form of man.”
+</scripture>
+
+<p>Te Rangi Hīroa gives the Matorohanga version of the same search. Tāne mated with Hinewaoriki and she bore the kahika and mataī trees. Mumuhanga bore the tōtara. Punga bore insects, Parauri bore the tūī, and other unions brought more birds. Hinetuparimaunga, the mountain, bore children whose line ran to water, taniwha, lizards, reefs, rocks, stones, gravel and sand. He notices something about the list: <em>“though these births took place in a distant land of myth, the nine named trees are all indigenous to New Zealand.”</em></p>
+
+<p>Then: <em>“By this time it became evident that the appropriate female element did not exist in nature. Though the search had failed, it must be admitted that Tane’s activities had helped materially to provide a suitable setting for man, who was yet to be created.”</em> In other words, the forest, the birds, the water and the stones all came first, as Tāne’s children, and so they are older relatives of the people who came later.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Shaping her at Kurawaka</h4>
+
+<p>Shortland describes the work with the hands: <em>“So Tane went and scraped up the earth at Kura-waka. He gathered up the earth, the body was formed, and then the head, and the arms; then he joined on the legs, and patted down the surface of the belly, so as to give the form of man.”</em> He goes back and tells Papa the body is finished. She sends him to four more ancestresses, Mauhi, Whete, Taua-ki-te-marangai and Pungaheko, each of whom gives a part of the woman’s body that bears children. Shortland prints that part only in Māori. It ends <em>“Ka oti, katahi ka tapa ko Hineahuone”</em>: when it was finished, he named her Hineahuone.</p>
+
+<p>Te Rangi Hīroa’s Matorohanga version makes it the work of many. The gods <em>“decided to mould a female after their own form out of the red earth at Kurawaka on the puke (mons Veneris) of the Earth-mother.”</em> So she was shaped from Papa’s own body. Blood, bones and organs <em>“were supplied and arranged in position by different members of the 36 named gods,”</em> and <em>“the lungs being supplied by Tawhirimatea, the god of the winds.”</em> The breath in her chest came from the wind.</p>
+
+<p>He doesn’t accept everything he’s been handed. John White had tried to match the old names for the woman’s parts to modern anatomy, and Te Rangi Hīroa says that was <em>“crediting the composers of the myth with a knowledge of anatomy which I am sure neither they nor their followers ever possessed.”</em> That’s a Māori scholar refusing to let a Pākehā collector make the chant say more than it says.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="1">Read Shortland’s telling, with its Māori</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Breath, and a sneeze</h4>
+
+<p>Then the form had to be brought to life:</p>
+
+<scripture title="The ira tangata" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), p. 451">
+The task of vivifying the inanimate form was delegated to Tane.
+He breathed into its nostrils, the figure drew a breath, sneezed, and came to life and so the ira tangata was created.
+To maintain Io’s position as the real Creator of life, it is stated, the breath of life and the blood were conveyed from him by the whatukura Rehua.
+The first female thus created was named Hineahuone (Earth-formed-maid) and a common variation of her name is Hinehauone.
+</scripture>
+
+<p><em>Ira tangata</em> is human life, as against <em>ira atua</em>, the life of the atua. Te Rangi Hīroa says the Matorohanga teachers set out to make the ira tangata <em>“in distinction to the ira atua.”</em> Hineahuone is where the one becomes the other. Notice too that the line about Io is reported with distance, <em>“it is stated.”</em> He treats the Io teaching as the work of one school, not of every iwi.</p>
+
+<p>The sneeze is still with people. Best wrote in 1922 that <em>“Tihe mauri ora”</em> <em>“was repeated by a parent when a child sneezed,”</em> and that <em>“a sneeze was the first sign of life that came from Hine-ahu-one, the Earth-formed Maid, when vivified by Tane; hence the above usage.”</em> He quotes one telling: <em>“the panting of Tane-te-waiora in the mouth and nostrils of Hine caused her to acquire the ira tangata,”</em> and then, <em>“tihe mauri ora ki te whai ao, ki te ao marama,”</em> which he renders as the mauri ora showing itself by a sneeze, into the world of light. So every time someone sneezes and hears <em>tihe mauri ora</em>, the first woman’s first breath is being remembered.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="2">Read Te Rangi Hīroa’s whole section</button> <button type="button" class="trad-goto" data-trad-goto="6">Read Best on the sneeze</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What she bore</h4>
+
+<p>Shortland: <em>“Tane took Hine-ahu-one to wife. She first gave birth to Tiki-tohua — the egg of a bird from which have sprung all the birds of the air. After that, Tiki-kapakapa was born — a female. Then first was born for Tane a human child.”</em> In Te Rangi Hīroa’s version their daughter is <em>Hinetitama</em>, the Dawn-maid. What happens to her, and how she becomes Hine-nui-te-pō, belongs to the next writing, <a href="#mi-hinetitama">Hine-tītama &amp; Hine-nui-te-pō</a>.</p>
+
+<p>Te Rangi Hīroa also gives the count. From Hineahuone’s granddaughter, a genealogy runs 28 generations to Ngātoroirangi, the priest of the Arawa canoe, and Percy Smith counted 52 generations from Tāne and Hineahuone to about 1900. His comment on it: <em>“The fact that the time is rather short does not render the genealogy less valuable to the person who can memorize and recite it.”</em> The first woman is the top of a line people could still recite (<a href="#mi-whakapapa">MI·03</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Tiki</h4>
+
+<p>Some iwi gave the making of people to Tiki instead. Taylor, 1855: <em>“his great work was that of making man, which he is said to have done after his own image. One account states, that he took red clay and kneaded it with his own blood, and so formed the eyes and limbs, and then gave the image breath.”</em> In another of Taylor’s lines the first woman <em>“was not born, but formed out of the earth by the Arohi-rohi, or quivering heat of the sun and the echo.”</em> The greenstone <em>heitiki</em> worn at the neck, he says, is a remembrance of Tiki.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="3">Read Taylor on Tiki</button></p>
+
+<p>Te Rangi Hīroa sorts this out across Polynesia. Tiki <em>“was regarded as a definite individual, who was the first man in various parts of Polynesia, including the Society Islands (‘Ti’i) and Hawaii (Ki’i).”</em> The Matorohanga school instead made <em>tiki</em> a name for Tāne’s own power to beget. He thinks that was <em>“a later development thought out by an inner circle of priests whose ideas had not reached or been accepted by all the Maori tribes.”</em> And he ends: <em>“The creation of the first female from earth is certainly an ancient concept, as proved by its wide distribution and by the fact that in the various versions her name is a compound of one (earth or sand).”</em> In the Marquesas she is Hinamataone, in Mangareva Hinaone, in Rapa Nui Hinapopoia, and in a Tuamotu chant Tāne makes a woman named Hauone.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Tiʻi ahu one, and Laʻilaʻi</h4>
+
+<p>In Tahiti it’s the first man who is made, and the words are the same. Henry’s “Creation of Man”, recited by Mahine of Maiʻao in 1822 and by Anani and Tamera in 1833, has Taʻaroa and Tū look down into the empty room for people and say, <em>“E hamani rà i te taata!”</em>, we must now make man. Then:</p>
+
+<scripture title="O Ti’i ahu one" cite="Teuira Henry, Ancient Tahiti (1928), p. 402. Recited by Mahine, chief of Mai’ao (1822), and by Anani and the high priest Tamera (1833)">
+A rahu ra Ta’aroa i raro i te aro o ha’eha’a, tu maira o Ti’i ho’e roa ra taata.
+So Ta’aroa conjured up from below, and there stood forth Ti’i (Fetcher), only one man.
+O te taata matamua roa ’ino ia i te ao nei. O Ti’i ahu one.
+He was the very first man in this world. He was Ti’i, clothed in sand.
+</scripture>
+
+<p>Henry translates <em>ahu one</em> as <em>“clothed in sand,”</em> and in Aotearoa the same two words are given as <em>“earth-formed”</em>. Either way it’s the same <em>ahu one</em> as in Hine-ahu-one. In the Tahitian chant the first woman is Hina, born of Te-fatu and Faʻahotu, <em>“the first woman born in this world,”</em> and Tiʻi takes her as his wife.</p>
+
+<p>On our side, Malo wrote: <em>“In the genealogy called Kumu-lipo it is said that the first human being was a woman named La’ila’i and that her ancestors and parents were of the night (he po wale no), that she was the progenitor of the (Hawaiian) race.”</em> In the Kumulipo itself, Laʻilaʻi is born a woman, Kiʻi a man and Kāne a god, one line after another (<a href="#km-wa-08">Wā ʻEwalu</a>). So the names line up across the three: Tāne and Kāne, Tiki and Tiʻi and Kiʻi, Hine and Hina. In Aotearoa the first human is a woman made from earth. In Hawaiʻi the first human is a woman born from the night. In Tahiti the first man is made and the first woman is born. In all three, the first people come out of the same ground and the same dark as everything else. Our own story of Hāloa, the first child of Wākea’s line, buried in the earth and grown as the kalo, the elder brother of the people, is in <a href="#km-wakea">Wākea &amp; Papa</a>.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="5">Read Malo on the first human</button></p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="4">Read Henry’s Tahitian chant</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Reading it now</h4>
+
+<p>What the tellings agree on is short. The first human was made, not born. She was made from earth at Kurawaka, from Papa’s own body. Tāne searched through the whole living world first, and the trees, birds, water and stones he fathered on the way are older than people. She came to life with breath and a sneeze, and <em>tihe mauri ora</em> still remembers it. Who did the shaping, how many atua helped, and whether Io stood behind it belong to the iwi and the school that taught it.</p>
+
+<p>And the people across the ocean kept the same words. <em>Ahu one</em> in Aotearoa and Tahiti, Tāne and Kāne, Tiki and Kiʻi, Hine and Hina. Te Rangi Hīroa took that spread as the proof that the earth-formed woman is old, older than the voyages that carried her name.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the story: earth in the body</h4>
+
+<p>Two pieces of science sit next to this story, and I’ll set them side by side without making either one prove it.</p>
+
+<p>The first is what bodies are made of. The carbon, oxygen, nitrogen, calcium, iron and other elements in a person were made inside stars and scattered before the earth formed (<src ref="burbidge-1957">Burbidge et al. 1957</src>). The same elements make the soil. A body doesn’t contain anything the ground doesn’t have; it’s earth gathered up and arranged, and when it dies it goes back. The tellings put it in one act: heap up the earth, and give it breath.</p>
+
+<p>The second is about clay. Chemists studying how life might have started found that montmorillonite, a common clay, helps the building blocks of RNA link into long chains on its surface (<src ref="ferris-1996">Ferris et al. 1996</src>). The same clay speeds up the forming of tiny fatty bubbles, a first kind of cell wall, and carries RNA inside them (<src ref="hanczyc-2003">Hanczyc et al. 2003</src>). This is one idea among several about how life began. Others look to hot vents on the sea floor (<src ref="martin-2008">Martin et al. 2008</src>), and the RNA-first idea itself is still argued over (<src ref="gilbert-1986">Gilbert 1986</src>). The tellings say the first person came from red earth at Kurawaka. Some chemists say the first life may have started on wet clay. These are different claims about different things, and they sit side by side here without one proving the other.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">The making of Hineahuone is taught differently by different iwi, and parts of it belong to the whare wānanga. This writing reads what Te Rangi Hīroa published in 1949, what Shortland, Taylor and Best printed, and the Tahitian and Hawaiian records beside them. It is not an iwi teaching.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Māori voices first.</strong> <src ref="buck-1949">Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949)</src>, “The Creation of Man”, pp. 449–453: the popular version and the Matorohanga version (his reference 80, p. 138, is Smith’s edition of Whatahoro’s record), the search, the 36 atua, the breath, Tiki, the Polynesian names, the generation count. Read from the New Zealand Electronic Text Collection edition through the Internet Archive’s copy. The Māori lines of Shortland’s telling are Māori writing as printed.</p>
+    <p><strong>Beside them.</strong> <src ref="shortland-1882">Shortland, Maori Religion and Mythology (1882)</src>, pp. 20–23. <src ref="taylor-1855">Taylor, Te Ika a Maui (1855)</src>, pp. 18 and 23. <src ref="best-1922">Best, Spiritual and Mental Concepts of the Maori (1922)</src>, pp. 24–25 (the sneeze). <src ref="tregear-1891">Tregear (1891)</src> for <em>ahu</em>, <em>one</em> and <em>kura</em>. From across the ocean: <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>, pp. 402–403, and <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>, ch. III, p. 23.</p>
+    <p><strong>Reading with care.</strong> Shortland gives the woman’s parts in Māori with a Latin note and no English; this writing doesn’t translate them. Taylor’s claim that <em>pōtiki</em> means <em>“a gift of Tiki”</em> is his own etymology and isn’t used. Best wrote within the Io teaching of the Matorohanga school; Te Rangi Hīroa treats that school as one strand among Māori, not the whole. Henry’s English <em>“clothed in sand”</em> and Te Rangi Hīroa’s <em>“earth-formed”</em> are two translators’ choices for the same words. The Kumulipo line naming Laʻilaʻi, Kiʻi and Kāne is read in <a href="#km-wa-08">Wā ʻEwalu</a>.</p>
+    <p><strong>Not yet sourced here.</strong> Where Kurawaka is, if it is a place on land at all. Te Rangi Hīroa places it <em>“on the puke … of the Earth-mother.”</em> Living iwi tellings of Hineahuone.</p>
+    <p><strong>Māori scholars to read next (not consulted).</strong> S. Percy Smith (ed.), <em>The Lore of the Whare-wānanga</em> (1913), the Te Matorohanga and Nepia Pohuhu teachings as written by H. T. Whatahoro, read here only through Te Rangi Hīroa. Aroha Yates-Smith, <em>Hine! e Hine!: Rediscovering the Feminine in Māori Spirituality</em> (PhD thesis, University of Waikato, 1998). Rose Pere, <em>Te Wheke</em> (1991).</p>
+    <p><strong>The science, by how settled it is.</strong> Established: the elements in living things were made in stars (<src ref="burbidge-1957">Burbidge et al. 1957</src>). Experimental results: clay mineral surfaces helping RNA-like chains to form (<src ref="ferris-1996">Ferris et al. 1996</src>) and helping membrane sacs to form and take in RNA (<src ref="hanczyc-2003">Hanczyc et al. 2003</src>). That life began this way is a hypothesis, one of several (<src ref="gilbert-1986">Gilbert 1986</src>, <src ref="martin-2008">Martin et al. 2008</src>). All are cited from their published records; their full texts have not been read for this platform. They sit beside the story and are not evidence for it.</p>
+    <p><strong>The recorded texts.</strong> The Recorded Texts view gives Shortland’s telling with its Māori, Te Rangi Hīroa’s section, Taylor on Tiki, Henry’s Tahitian chant, Malo’s chapter and Best on the sneeze, as printed.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing was a general summary without sources. It said Tāne breathed life into her “in public tellings” without saying whose; the sources are now named. It gave a reflection on Hāloa as a comparison without a source; Hāloa is now only linked. Its reading time was too long and has been corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="Tāne and the beach at Kurawaka" cite="Edward Shortland, Maori Religion and Mythology (1882), pp. 20–23. Māori teacher not named. Read from the scanned edition; the Māori lines are as printed and are not translated by Shortland.">
+Some time after this Tane desired to have his mother Papa for his wife. But Papa said, “Do not turn your inclination towards me, for evil will come to you. Go to your ancestor Mumuhango.” So Tane took Mumuhango to wife, who brought forth the totara tree.
+
+Tane returned to his mother dissatisfied, and his mother said, “Go to your ancestor Hine-tu-a-maunga (=the mountain maid).” So Tane took Hine-tu-a-maunga to wife, who conceived, but did not bring forth a child. Her offspring was the rusty water of mountains, and the monster reptiles common to mountains.
+
+Tane was displeased, and returned to his mother. Papa said to him “Go to your ancestor Rangahore.” So Tane went, and took that female for a wife, who brought forth stone. This greatly displeased Tane, who again went back to Papa. Then Papa said “Go to your ancestor Ngaore (=the tender one).” Tane took Ngaore to wife. And Ngaore gave birth to the toetoe (a species of rush-like grass). Tane returned to his mother in displeasure. She next advised him, “Go to your ancestor Pakoti.” Tane did as he was bid, but Pakoti only brought forth [word unreadable in the scan] (=phormium tenax).
+
+Tane had a great many other wives at his mother’s bidding, but none of them pleased him, and his heart was greatly troubled, because no child was born to give birth to Man; so he thus addressed his mother — “Old lady, there will never be any progeny for me.” Thereupon Papa said, “Go to your ancestor, Ocean, who is grumbling there in the distance. When you reach the beach at Kura-waka, gather up the earth in the form of man.”
+
+So Tane went and scraped up the earth at Kura-waka. He gathered up the earth, the body was formed, and then the head, and the arms; then he joined on the legs, and patted down the surface of the belly, so as to give the form of man; and when he had done this, he returned to his mother and said, “The whole body of the man is finished.”
+
+Thereupon his mother said, “Go to your ancestor Mauhi, she will give the raho. Go to your ancestor Whete, she will give the timutimu. Go to your ancestor Taua-ki-te-marangai, she will give the paraheka. Go to your ancestor Pungaheko, she has the huruhuru.” So Tane went to these female ancestors, who gave him the things asked for. He then went to Kura-waka.
+
+Katahi ka whakanoho ia i nga raho ki roto i nga kuwha o te wahine i hanga ki te one: Ka mau era. Muri atu ka whakanoho ia ko te timutimu na Whete i homai ki waenga i nga raho; muri atu ko te paraheka na Taua-ki-te-marangai i homai ka whakanoho ki te take o te timutimu: muri iho ko te huruhuru na Pungaheko i homai ka whakanoho ki runga i te puke. Ka oti, katahi ka tapa ko Hineahuone.
+
+Then he named this female form Hine-ahu-one (=The earth formed maid).
+
+Tane took Hine-ahu-one to wife. She first gave birth to Tiki-tohua — the egg of a bird from which have sprung all the birds of the air. After that, Tiki-kapakapa was born — a female. Then first was born for Tane a human child.
+</tradition-source>
+<tradition-source title="The Creation of Man" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), pp. 449–453. Read from the New Zealand Electronic Text Collection edition; spelling as printed, without macrons.">
+A good deal of confusion and contradiction occurs in the various accounts concerning that far-off event, the creation of the first human being. The popular Maori version is that the first human was a female whose body was moulded out of earth by the god Tane. The more detailed Matorohanga account (80, p. 138) states that the sons of Rangi debated as to how the ira tangata (human life) could be produced in distinction to the ira atua (supernatural life). They decided that as they were all males, a search should be made through nature for the female element (uha) from which man could be produced.
+
+The search was led by Tane and numerous experiments were conducted by him as to the possibilities of various inanimate objects and even ideas which were personified as females but were not human. Tane tested his procreating powers on Hinewaoriki (Maid-of-small-forests) and she gave birth to twins in the form of the kahika and matai trees. Nothing daunted, Tane mated with Mumuhanga and she gave birth to the totara tree. From eight personified mates, he produced nine species of large trees and the bracken fern. It is interesting to note that, though these births took place in a distant land of myth, the nine named trees are all indigenous to New Zealand. Though an earlier account states that Rangi clothed the body of Papa with vegetation, the creator of trees is here given as Tane. In recognition of his accomplishment, he was given the titles of Tanemahuta and Tane te waotu (Tane-of-the-standing-forest).
+
+Still prosecuting his search, Tane mated with Punga who gave birth to insects and vermin. He mated with Parauri and produced the tui bird. Other matings produced a succession of other birds all of which are indigenous to New Zealand. Tane's mixed family was further increased by mating with a mountain personified as Hinetuparimaunga (Maid-of-the-mountain). She gave birth to three children, one of whom became Parawhenuamea, the classical personification of water. The other two children were personified and in turn were mated with other personifications with the result that Tane became the grandfather of monsters (taniwha), more insects, lizards, reefs, rocks, sandstone, stones, gravel, and sand. By this time it became evident that the appropriate female element did not exist in nature. Though the search had failed, it must be admitted that Tane's activities had helped materially to provide a suitable setting for man, who was yet to be created.
+
+The gods now came to the conclusion that the female element would have to be created. They decided to mould a female after their own form out of the red earth at Kurawaka on the puke (mons Veneris) of the Earth-mother. The text here departs from the popular version by stating that various parts including the blood, bones, special organs, and internal organs were supplied and arranged in position by different members of the 36 named gods who took part in assembling the various anatomical parts of the first human body. Some rationalization took place, where possible, such as the lungs being supplied by Tawhirimatea, the god of the winds. There being no goddesses at that period, the differentiation of sex to provide the female element (uha) occasioned considerable discussion among the 17 gods who took part in assembling the various parts of the female sex organ. Eleven different parts were supplied and arranged in relative position, but beyond such well-known terms as raho (labia majora) and werewere (labia minora), it is impossible to identify some of the names given. White (104, vol. 1, p. 162) made a bold attempt to identify the eleven parts given in a Ngaitahu version and he went so far into the interior as to identify kaiure as the ovaries and mokakati as the Fallopian tubes. This was crediting the composers of the myth with a knowledge of anatomy which I am sure neither they nor their followers ever possessed. The number of names given is beyond the requirements of normal anatomy. It is evident that the desire to supply quantity as well as details led the myth-makers to throw in some extra parts for good measure.
+
+The task of vivifying the inanimate form was delegated to Tane. He breathed into its nostrils, the figure drew a breath, sneezed, and came to life and so the ira tangata was created. To maintain Io's position as the real Creator of life, it is stated, the breath of life and the blood were conveyed from him by the whatukura Rehua. The first female thus created was named Hineahuone (Earth-formed-maid) and a common variation of her name is Hinehauone.
+
+The act of procreation was also delegated to Tane. After having evinced so much knowledge about sex anatomy, the gods displayed a curious ignorance concerning sex physiology. Tane applied his procreating power to various parts of the human body before he came to the part that the gods had so carefully prepared for reproduction. Tane's experiments with extraneous parts are given as the cause of the natural secretions such as wax from the ears, tears from the eyes, mucus from the nose, saliva from the mouth, and perspiration from the armpits. The concept of a state of ignorance preceding the first act of coition was used as a literary theme in other parts of Polynesia. In Mangareva and Tuamotu, long poems describe the abortive attempts on various parts of the human body before the problem was correctly solved.
+
+An alternate theory that the first human being was a male was held by some of the Maori tribes, according to White (104, vol. 1, p. 151). The Ngaitahu held that the first human was a male who was created out of earth by Tane and given the name of Tiki or Tikiauaha. The sexual parts were supplied by other gods. The Ngati Hau of Whanganui and the Ngati Tuwharetoa of Taupo say that Tiki was the first man but the brief records do not give the creator. A Ngati Awa (Whakatane) version states that the first man was made by Tiki from a mixture of his own blood and clay, and a variant Ngati Tuwharetoa version says that the first man was made by Tikiahua out of red clay. Neither of the two versions gives the name of the man. The Ngaitahu account continues that after the creation of Tiki, Tane made the first woman out of the soil of Hawaiki as a mate for Tiki and named her Iowahine. On the other hand, the Ngati Porou and Urewera tribes support the Ngati Kahungunu myth, already stated, that the first human being was a woman who was created by Tane.
+
+In Polynesia, we find that in the Marquesas, Mangareva, and Easter Island, the first woman was made out of earth or sand by Tiki. Her name in the Marquesas was Hinamataone; in Mangareva, it was Hinaone; and in Easter Island, it was Hinapopoia (Hina-the-heaped-up). A Tuamotuan poem states that Tane created a woman named Hauone but another Tuamotuan version states that Tiki married a woman named Onekura (Red-earth) who, however, was a member of a living family. Confusion thus exists between the god Tane and an interloper named Tiki.
+
+The Matorohanga school disposes of the problem very neatly. In a chant (15, p. 76) used by Tane on his union with Hineahuone, he describes his "tiki" before and during coitus, thus leaving no doubt that the term tiki was applied to his phallus. Other references support the identification and, as applied to the teaching of the Matorohanga school, Best (15, p. 81) is quite correct in his contention that Tane represents the male principle generally and Tiki personifies the male organ [ure], which name is also employed as the ordinary term for the sacerdotal recitals, as when the tiki of Tane is referred to.
+
+However, the teaching of a local Maori school cannot do away with the fact that Tiki was regarded as a definite individual, who was the first man in various parts of Polynesia, including the Society Islands ('Ti'i) and Hawaii (Ki'i). The persistence of the same concept among some of the Maori tribes shows that it was carried to New Zealand from Central Polynesia. The elimination of the man Tiki by transferring his name to the male organ, whether personified or not, would thus appear to have been a later development thought out by an inner circle of priests whose ideas had not reached or been accepted by all the Maori tribes. The creation of the first female from earth is certainly an ancient concept, as proved by its wide distribution and by the fact that in the various versions her name is a compound of one (earth or sand). Tiki as the first male is also ancient from its distribution, but which sex came first in the original story is a matter for conjecture.
+
+The union between Tane and Hineahuone (80, p. 144) resulted in the birth of a daughter who was named Hinetitama (Dawn-maid). In creation myths in which one initial pair is responsible for producing the human line of descent, incest is inevitable. The Polynesians did not have a Land of Nod to enable them to evade the problem. In the Marquesan, Mangarevan, and Easter Island myths, in which Tiki is the first man, Tiki committed incest with his own daughter. In a Tuamotuan version, the influence of an older account is evident for Tiki committed incest with his own daughter, though there were other families living at the time. In the New Zealand story, Tane took his daughter Hinetitama to wife in order that the human species might be continued. They had a daughter who was named Hinerauwharangi. She married Te Kawekairangi, but there is no explanation of how he had appeared on the scene so opportunely. Perhaps there was some adjacent Land of Nod after all. Be that as it may, the Matorohanga version gives human descent as continuing through this last pairing. A genealogical tree gives 28 generations from Hinerauwharangi to Ngatoroirangi, the priest of the Arawa canoe. Percy Smith has made the count from Tane and Hineahuone to approximately the year 1900 as 52 generations. Applying the time measure of 25 years to a generation and adding 50 years to bring it up to the present date, the genealogy reveals that the first human being was created about 1350 years ago, or in the year 600 A.D. The fact that the time is rather short does not render the genealogy less valuable to the person who can memorize and recite it.
+</tradition-source>
+<tradition-source title="Tiki and the red clay" cite="Richard Taylor, Te Ika a Maui (1855), pp. 18 and 23. Māori teachers not named. Read from the scanned edition; “Tiki-ahua” is read where the scan is unclear.">
+The first living being they produced was Tane, from whom proceeded trees and birds; what he was they do not seem clearly to know, a god, a man, or a tree; he is also called Tane Mahuta.
+
+The second was Tiki, from whom man proceeded; his wife’s name was Marikoriko, or Twilight. The first woman was not born, but formed out of the earth by the Arohi-rohi, or quivering heat of the sun and the echo. The daughter of Tiki and Marikoriko was called Kauatata.
+
+[p. 23] Of Tiki little is preserved: his great work was that of making man, which he is said to have done after his own image. One account states, that he took red clay and kneaded it with his own blood, and so formed the eyes and limbs, and then gave the image breath. Another, that man was formed of clay, and the red ochreous water of swamps, and that Tiki bestowed both his own form and name upon him, calling him Tiki-ahua, or Tiki’s likeness. The most prized ornament is an uncouth image of a man, formed of green stone, and worn round the neck as an “Heitiki” image, or remembrance of Tiki.
+
+Some traditions say that Tiki is a woman, but the general idea is the contrary.
+</tradition-source>
+<tradition-source title="Creation of Man (Tahiti)" cite="Teuira Henry, Ancient Tahiti (1928), pp. 402–403. Recited in 1822 by Mahine, chief of Mai’ao, and in 1833 by Anani, a Tahitian chief, and Tamera, a high priest. Tahitian and Henry’s English, as printed.">
+Te mata o Tû ma Ta’aroa i nana i raro i te piha taata. Ua apo’opo’o a’era raua: “Ua tupu te fenua, ua tupu te ra’i, e ua tupu te moana; ua i ana’e ia i te mea oraora. Ua api te piha atua i te atua, na hea rà te piha taata e au ai?”
+“E hamani rà i te taata!” A rahu ra Ta’aroa i raro i te aro o ha’eha’a, tu maira o Ti’i ho’e roa ra taata. O te taata matamua roa ’ino ia i te ao nei. O Ti’i ahu one. Ti’i ma’ara’a uta. Ti’i ma’ara’a i tai, Ti’i haamou-huna, Ti’i fa’aina toi.
+
+The eyes of Tû (Stability) with Ta’aroa (The-unique-one) looked down into the room for man. They consulted together: “Land has grown, the sky has grown, and the ocean has grown; all these are filled with living creatures. The room for gods is filled with gods, and now what shall be done for the room for man?”
+“We must now make man” [was the decision]. So Ta’aroa conjured up from below, and there stood forth Ti’i (Fetcher), only one man. He was the very first man in this world. He was Ti’i, clothed in sand, Ti’i the propagator inland; Ti’i, the propagator seaward; Ti’i, secret destroyer; Ti’i, the axe sharpener.
+
+A noho Te-fatu i te vahine, ia Faahotu, fanau mai ra o Hina-te-’u’uti-maha’i-tua-mea, O Hina ai tua, Hina ai aro; e mata i mua e e mata i muri to Hina, atua vahine fanau taata matamua roa i te ao nei.
+
+Te-fatu (The-lord) dwelt with his wife, Faahotu (Be-fruitful), and they begat Hina-te-’u’uti-maha’i-tua-mea (Gray-to-extract-and-mitigate-many-things), Hina who ate from before and from behind; a front face and a back face had Hina the goddess, who was the first woman born in this world.
+
+When Ti’i and Hina stood in the close sky, and turned to the earth to call to the world, it was to create common people for the world, in the department of man. Thus the room for man was filled with people, and Ta’aroa saw it and applauded.
+</tradition-source>
+<tradition-source title="The origin of the first inhabitants" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), translated by N. B. Emerson (1903), ch. III, p. 23.">
+1. In Hawaiian ancestral genealogies it is said that the earliest inhabitants of these Islands were the progenitors of all the Hawaiian people.
+
+2. In the genealogy called Kumu-lipo it is said that the first human being was a woman named La’ila’i and that her ancestors and parents were of the night (he po wale no), that she was the progenitor of the (Hawaiian) race.
+
+3. The husband of this La’ila’i was named Ke-alii-wahi-lani (the king who opens heaven); but it is not stated who were the parents of Ke-alii-wahi-lani, only that he was from the heavens; that he looked down and beheld a beautiful woman, La’ila’i, dwelling in Lalawaia; that he came down and took her to wife, and from the union of these two was begotten one of the ancestors of this race.
+
+4. And after La’ila’i and her company it is again stated in the genealogy called Lolo that the first native Hawaiian (kanaka) was a man named Kahiko. His ancestry and parentage are given, but without defining their character; it is only said he was a human being (kanaka).
+
+5. Kupulanakehau was the name of Kahiko’s wife; they begot Lihauula and Wakea. Wakea had a wife named Haumea, who was the same as Papa. In the genealogy called Pali-ku it is said that the parents and ancestors of Haumea the wife of Wakea were pali, i.e., precipices. With her the race of men was definitely established.
+</tradition-source>
+<tradition-source title="Tihe mauri ora" cite="Elsdon Best, Spiritual and Mental Concepts of the Maori (1922), pp. 24–25.">
+The expression “Tihe mauri ora,” rendered by Tylor as “Sneeze, living soul,” was repeated by a parent when a child sneezed. This phrase is a favourite one with the Maori, and is not infrequently employed to denote prosperity or welfare. A sneeze was the first sign of life that came from Hine-ahu-one, the Earth-formed Maid, when vivified by Tane; hence the above usage. The repetition of this expression when a person sneezes is said to avert misfortune and ensure the sneezer’s welfare. A lengthened form is “Tihe mauri ora ki te whai ao, ki te ao marama.”
+
+In one account of the vivifying of Hine-ahu-one occurs the sentence, “At that juncture the panting of Tane-te-waiora in the mouth and nostrils of Hine caused her to acquire the ira tangata” (human life); a sigh betokening life came from her, the mauri ora welled up, tihe mauri ora ki te whai ao, ki te ao marama (the mauri ora manifested itself by a sneeze in the broad light of day, in the world of light).
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"maori","name":"Hine-ahu-one: the woman heaped from earth","note":"Hine, woman; ahu, to heap up and to tend; one, beach, sand, soil.","refs":["buck-1949","tregear-1891"]},
+ {"kind":"maori","name":"The search through nature","note":"Tāne’s unions bring trees, birds, water, stone and grass before any human: older relatives of the people.","refs":["shortland-1882","buck-1949"]},
+ {"kind":"maori","name":"Gather up the earth at Kurawaka","note":"Papa sends Tāne to the beach; he shapes body, head, arms and legs, and pats down the belly.","refs":["shortland-1882"]},
+ {"kind":"maori","name":"Shaped from Papa’s own body","note":"In the Matorohanga version the red earth is taken from the Earth-mother, and Tāwhirimātea gives the lungs.","refs":["buck-1949"]},
+ {"kind":"maori","name":"Breath, sneeze, ira tangata","note":"Tāne breathes into her nostrils; she sneezes and lives. Human life is set apart from the life of the atua.","refs":["buck-1949","best-1922"]},
+ {"kind":"maori","name":"Tihe mauri ora","note":"Still said at a sneeze, in memory of the first woman’s first breath.","refs":["best-1922"]},
+ {"kind":"maori","name":"Tiki and the red clay","note":"Some tellings give the making of people to Tiki, kneading red clay with his blood.","refs":["taylor-1855","buck-1949"]},
+ {"kind":"maori","name":"What she bore","note":"An egg from which the birds came, then a daughter: the start of the human line.","refs":["shortland-1882","buck-1949"],"links":["mi-hinetitama","mi-whakapapa"]},
+ {"kind":"tahitian","name":"O Ti’i ahu one","note":"The first man in the Tahitian chant, made by Ta’aroa, with the same words ahu one.","refs":["henry-1928"],"links":["th-taaroa"]},
+ {"kind":"hawaiian","name":"La’ila’i, the first human","note":"Malo: in the Kumulipo the first human being was a woman whose parents were of the night.","refs":["malo-emerson-1903"],"links":["km-wa-08"]},
+ {"kind":"hawaiian","name":"Hāloa, grown from the earth","note":"Our elder brother, the kalo, grown from a child buried in the ground.","links":["km-wakea"]},
+ {"kind":"tradition","name":"An old, widespread story","note":"Hinamataone, Hinaone, Hinapopoia, Hauone: the earth-formed woman across Polynesia.","refs":["buck-1949"]},
+ {"kind":"cosmology","name":"Elements made in stars","note":"The body is built of the same elements as the soil.","refs":["burbidge-1957"]},
+ {"kind":"biology","name":"Clay and early life","note":"Clay surfaces help RNA chains and membrane sacs to form in experiments, one hypothesis among several.","refs":["ferris-1996","hanczyc-2003","gilbert-1986","martin-2008"]}
+]}</kumu-connections>
 `
             },
             {
