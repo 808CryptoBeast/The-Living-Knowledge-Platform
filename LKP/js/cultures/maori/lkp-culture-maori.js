@@ -1163,33 +1163,244 @@ In one account of the vivifying of Hine-ahu-one occurs the sentence, “At that 
               id:       'mi-hinetitama',
               num:      'MI·05',
               title:    'Hine-tītama & Hine-nui-te-pō — Dawn, Death, and Return',
-              readTime: '18 min',
+              readTime: '16 min',
               content: `
-<p class="lead"><strong>Hine-tītama</strong>, often understood as the dawn woman, stands at a profound turning point in Māori creation genealogies. After discovering hidden truth about her parentage and relation to Tāne in many public accounts, she withdraws to the realm of night and becomes <strong>Hine-nui-te-pō</strong>, the great woman of night. This is not a small episode. It establishes death, return, boundary, and care for descendants.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Māori · Whakapapa & Creation · MI·05</p>
+  <h2 class="kumu-hero__title">Hine-tītama &amp; Hine-nui-te-pō</h2>
+  <p class="kumu-hero__subtitle">Stay, and pull our children up to the day</p>
+</section>
 
-<callout type="gold">This lesson handles a sacred and sensitive story. It avoids sensational detail and focuses on the relational meaning: truth, boundary, grief, transformation, and the care of descendants through death.</callout>
+<section class="kumu-section kumu-reveal">
+<p class="lead">The one who waits at the door of death was born human. In the old tellings she is Tāne’s daughter, the first child of the earth-formed woman. When she learns who her father is, she leaves the world of light, goes down into the night, and takes a new name: <strong>Hine-nui-te-pō</strong>, great woman of the night. On her way down she calls back to Tāne that he should stay and raise their children to the day while she goes below to receive them.</p>
+</section>
 
-<h4>Dawn as Threshold</h4>
-<p>Hine-tītama's name evokes dawn or the beginning of light. She belongs to the world opened by the separation of sky and earth, but her story shows that light also reveals painful truth. Visibility is not always comfort. Sometimes light exposes disorder that must be answered with boundary and transformation.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>The Turn Toward Night</h4>
-<p>When Hine-tītama turns away from the world of light and becomes Hine-nui-te-pō, night is not simply evil or absence. Night becomes the domain that receives human beings at death. The movement returns the creation arc to Te Pō, but now Te Pō has a new role: it is not only origin before life, but also the receiving depth after life.</p>
+<p>Te Rangi Hīroa (Sir Peter Buck) leads again. He tells her flight at the end of “The Creation of Man” in <em>The Coming of the Maori</em> (1949), and later in the book he writes about death and the spirit land partly from his own family’s life. Beside him are two texts in Māori. One is Grey’s Māori volume of 1854, whose narrator ends the Māui story by saying <em>“na reira matou nga tangata maori i mau tonu ai ki enei korero o mua”</em>: that is why we, the Māori people, hold fast to these stories of old. The other is Hine’s farewell as Shortland printed it in 1882, in Māori in his footnote. Grey, Shortland, Taylor and Tregear were Pākehā, and none of them names the people who taught them these passages.</p>
+</section>
 
-<h4>Death as Relation, Not Annihilation</h4>
-<p>Hine-nui-te-pō is often described as receiving her descendants. This reframes death as return into relation rather than meaningless disappearance. The lesson is not that grief disappears. The lesson is that grief is held inside a wider genealogy where the living and the dead remain connected.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Her names</h4>
 
-<h4>Boundary as Sacred Knowledge</h4>
-<p>This story also teaches that sacred relation requires boundaries. When truth reveals harm, transformation is necessary. Hine's movement is not passive. It is an act that reorganizes the human condition and creates a place for future generations.</p>
+<p>Te Rangi Hīroa calls her <em>Hinetitama</em>, <em>“Dawn-maid”</em>, and after her flight <em>Hinenuitepo</em>, <em>“Great-lady-of-the-under-world.”</em> In Shortland’s telling she is born as Tiki-kapakapa, and when she grows up Tāne gives her a new name, Hine-a-tauira, <em>“the pattern maid.”</em> When she goes down she <em>“took the name of Hine-nui-te-Po (=great woman of Night).”</em> So she has a name for the dawn and a name for the night, and she is the same woman in both.</p>
 
-<facts>Hine-tītama::Dawn woman, threshold of light|Hine-nui-te-pō::Great woman of night, receiver of descendants|Te Pō::Origin depth and death-return depth|Boundary::Sacred protection of relation</facts>
+<p>She is also the first person in these tellings who was born. Shortland says that after the bird’s egg, Tiki-kapakapa was born, and <em>“then first was born for Tane a human child.”</em> Her mother was shaped from earth (<a href="#mi-hineahuone">MI·04</a>). She was the first to come out of a woman.</p>
+</section>
 
-<callout>The creation sequence is not only about how life begins. It is also about how life is bounded, how death is held, and how descendants remain in relation with those who came before.</callout>
+<section class="kumu-section kumu-reveal">
+<h4>“Who is my father?”</h4>
 
-<reflect>
-How does Hine-nui-te-pō change the meaning of night?
-What kind of knowledge comes only after difficult truth is faced?
-How can boundary become care rather than separation?
-</reflect>
+<p>Tāne took his daughter as his wife, and she bore him children. The tellings say it plainly and don’t defend it. Te Rangi Hīroa notes that in any story where one first pair starts the human line, the same thing happens, and that in the Marquesas, Mangareva, Rapa Nui and the Tuamotu, Tiki does the same with his own daughter.</p>
+
+<scripture title="Ask the posts of the house" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), p. 453">
+After the birth of their daughter, Hinetitama asked Tane, “Who is my father?”
+Tane evaded by telling her to ask the posts of the house.
+This idiomatic form of evasion occurs in other Polynesian stories.
+Hinetitama realized from the answer that Tane was her father.
+</scripture>
+
+<p>In Shortland’s telling she asks twice. The first time Tāne laughs. The second time he answers her without words, <em>“and the woman understood, and her heart was dark, and she gave herself up to mourning.”</em> Tregear writes that <em>“she was overcome with shame and despair.”</em> Taylor describes the wall slabs of a fine house as each <em>“carved to represent some ancestor of the family.”</em> Reading the two together, I notice that in Te Rangi Hīroa’s version Tāne sends her to the ancestors for her answer, and the whakapapa tells her.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="1">Read Te Rangi Hīroa’s telling</button> <button type="button" class="trad-goto" data-trad-goto="2">Read Shortland’s telling</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The farewell</h4>
+
+<p>She leaves at night. In Te Rangi Hīroa’s telling she goes toward Rarohenga, the underworld, and reaches the guardhouse of Poutererangi, where Te Kuwatawata keeps the entrance. <em>“Before entering, she looked back and saw her weeping husband following.”</em> She tells him, <em>“Tane, return to our family! I have severed connection with the world of light and now desire to dwell in the world of night.”</em></p>
+
+<p>Shortland gives the farewell in Māori, and it’s the heart of this writing:</p>
+
+<scripture title="Heikona, e Tane" cite="Edward Shortland, Maori Religion and Mythology (1882), p. 23. Māori as printed in his footnote; English his">
+Heikona, e Tane, hei kukume ake i a taua hua ki te Ao;
+kia haere au ki raro hei kukume iho i a taua hua ki te Po.
+Remain, O Tane, to pull up our offspring to Day;
+while I go below to drag down our offspring to Night.
+</scripture>
+
+<p>Tregear gives <em>hua</em> as <em>“fruit; to bear fruit,”</em> and <em>“hence, posterity, descendants,”</em> and his example is her own line in another telling: <em>“Ka haere tera ki te po, hei kukume i a raua nei hua,”</em> she goes to the night to pull down their offspring. She calls them <em>taua hua</em>, the fruit of the two of us. She doesn’t curse Tāne or the people. She divides the work. He draws their children up into the light, which is being born and living. She draws them down into the night, which is dying. Both of them are the parents, at both ends. The word she uses, <em>kukume</em>, which Tregear gives as to pull and to stretch by pulling, is the same in both lines.</p>
+
+<p>Tregear sums it up the same way: she is <em>“trying to drag down the souls of men to Night, while Tane strives to lead them to the light.”</em></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Her house in the night</h4>
+
+<p>Te Rangi Hīroa says she dwelt <em>“at Te Ruatuwhenua in a house named Wharaurangi. The courtyard before it was aptly named Te Tatau o te po (The Portal-of-the-Underworld).”</em> Then he says something the English word <em>goddess of death</em> hides: <em>“Though referred to as the Goddess of Death for her rightful slaying of Maui, she was really a kindly deity who was friendly to the descendants of Tane when they passed through the portal of the Underworld.”</em> Later in the book he adds that on her flight she <em>“had promised him that she would protect their descendants”</em> from Whiro, who waited below to hurt them.</p>
+
+<p>She had more children in the night. Shortland, from another source, says that after she fled <em>“she gave birth to Te Po-uriuri (=The Dark one), and to Te Po-tangotango (=The very dark), and afterwards to Pare-koritawa, who married Tawaki.”</em> And there is a saying for when the sky is covered with small clouds: <em>“Parekoritawa is tilling her garden.”</em></p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="3">Read Te Rangi Hīroa on the spirit land</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Māui at her door</h4>
+
+<p>The story of how death came to stay belongs to her too. In Grey’s telling, Māui’s father warns him that he will be beaten at last <em>“by your great ancestress, by Hine-nui-te-po, who, if you look, you may see flashing, and as it were, opening and shutting there, where the horizon meets the sky.”</em> Māui goes anyway, with the little birds, to enter her body while she sleeps and come out of her mouth, so that <em>“I shall live, and Hine-nui-te-po will die.”</em> The tīwakawaka can’t hold in its laughter. She wakes.</p>
+
+<p>Grey’s English says only that she <em>“killed Maui.”</em> His Māori text says more: <em>“ka whano ka o te uma ki roto, motu-rere mai ana te hope ki waho”</em>. As I read it, when his chest had gone in, he was cut off at the waist. Taylor, writing in the same years, has it the same way: <em>“Night closed her portals, Maui was cut in two and died!”</em></p>
+
+<p>Then the narrator gives the people’s saying, and here too the English drifts:</p>
+
+<scripture title="Ta matou nei pepeha" cite="George Grey (ed.), Ko nga Mahinga a nga Tupuna Maori (1854), p. 30, and Polynesian Mythology (1855), p. 58">
+Ko te take tenei o te mate, ki to te maori tikanga korero …
+koia ta matou nei pepeha:
+He mahi atu ta te tangata, ma Hine-nui-te-po e kukuti mai.
+Grey’s English: “Men make heirs, but death carries them off.”
+</scripture>
+
+<p>The Māori is <em>“this is the cause of death, in the Māori telling … hence our saying: people work and make, and Hine-nui-te-pō draws it in.”</em> That translation is mine. Grey’s English swaps her name for the plain word <em>death</em>. In the Māori she is named. What she does is <em>kukuti</em>, which Tregear gives as <em>“to draw tightly together, to purse up,”</em> quoting this same saying. Māui’s own story, the fire, the sun and the fish, is in <a href="#mi-maui">Māui</a>.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="4">Read Grey’s Māori and English</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>No heaven and no hell</h4>
+
+<p>What happened to people after death? Te Rangi Hīroa answers plainly:</p>
+
+<scripture title="A clean sheet" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), p. 516">
+Rewards and punishments in a future state were not known to the Maori until after the coming of the white man.
+Thus death closed the account of the body, and the soul (wairua) entered the spirit land (reinga) with a clean sheet and without apprehension.
+As there were no just and unjust, there were no heaven and hell, and the one spirit land accommodated all.
+</scripture>
+
+<p>He says the old people believed the spirit land was <em>“peopled with the souls of their relatives and ancestors,”</em> so funeral speeches told the spirit to go on and join them. He remembers the classic lament in which Peau tells his grandson’s spirit to plead the ignorance of youth if he is asked to recite his genealogy over there, and instead to recite the names of the voyaging canoes his ancestors crossed the ocean in, so he will be recognised and taken in (<a href="#mi-whakapapa">MI·03</a>).</p>
+
+<p>And he writes from his own family: <em>“An uncle of mine who visited us was afraid to go home one night because of a recent death. My mother overcame his fears by giving him a cooked potato to carry in his pocket, saying, ‘Spirits will not come near cooked food. If you see one, rub the potato on your face.’ The remedy was simple but effective.”</em> Then: <em>“I have felt at times that the feeling which an orator put into the farewell words to the dead, ‘Haere ki te Po’ (Go to the Underworld) expressed both a prayer and a command.”</em> <em>Haere ki te Pō</em>: go to the night, where she is.</p>
+
+<p>He also takes on the later Matorohanga teaching, which sorted spirits into good ones rising to Io and evil ones going down to Whiro. He says it <em>“bears all the signs of the influence of Christian teaching,”</em> and: <em>“By no stretch of imagination can I believe that the Maori who is so tolerant in this world could be so intolerant in the next.”</em></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>On our side</h4>
+
+<p>The Kumulipo begins with Pō giving birth, not swallowing (<a href="#km-wa-01">Wā ʻAkahi</a>). The night is where everything comes from before it is where anything goes. Te Rangi Hīroa notes that Miru, who keeps a house at the entrance of the Māori underworld, <em>“occurs in Maori, Hawaiian, and other regional myths.”</em> On our side that is Milu. Emerson, in his notes to Malo, calls the underworld <em>ka lua o Milu</em>, with an entrance <em>“through a pit situated in the mouth of Waipio valley.”</em> Taylor wrote in 1855 that Hine-nui-te-pō was known in Tonga, Tahiti and Hawaiʻi <em>“with a slight change of name and history,”</em> but he names no one there, so I leave it as his claim.</p>
+
+<p>She also fits my reading of the akua. In these tellings she was a woman first, a daughter, the first human child born. She went into the night by her own choice, and she came to be spoken of as an atua, the one waiting at the door to receive her own descendants. My reading is that the akua were people of higher knowledge who came to be honoured as gods. The tellings don’t say that about her. What they do say is that the guardian of the dead began as one of us.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Reading it now</h4>
+
+<p>Read together, the tellings agree on a few things. The guardian of the dead was the first human child, the daughter of the earth-formed woman. She left the light by her own choice when she learned the truth about her father. She didn’t curse anyone. She split the work with Tāne: he raises their children to the day, and she receives them in the night. Death came to stay when Māui tried to pass through her and the bird laughed. And the old people sent their dead to her with <em>Haere ki te Pō</em>, to a spirit land with no punishment, where the ancestors were waiting.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the story: dying built into living</h4>
+
+<p>Māui went to Hine-nui-te-pō to end death, and the tellings say he failed. Biology has found that dying is built into living bodies from the inside, and I’ll set that beside the story without making it prove anything.</p>
+
+<p>In 1961 Leonard Hayflick and Paul Moorhead grew ordinary human cells in the laboratory and found they stop dividing after a limited number of rounds (<src ref="hayflick-1961">Hayflick &amp; Moorhead 1961</src>). A body’s cells carry their own limit. In 1972 John Kerr, Andrew Wyllie and Alastair Currie described <em>apoptosis</em>, a way cells die on purpose, quietly, as part of the body’s normal work (<src ref="kerr-1972">Kerr, Wyllie &amp; Currie 1972</src>). A growing body shapes itself this way. Cells are cleared so the right shapes can form, and old cells keep giving way to new ones.</p>
+
+<p>Her farewell divides the work between two parents: one pulls the children up into the day, the other draws them down into the night. In the body, the making and the clearing go on together all through life. These are different kinds of claims about different things. The science doesn’t show the story is true, and the story doesn’t need it to.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Hine-nui-te-pō is spoken of differently by different iwi, and the words used at a tangi belong to the people whose loss it is. This writing reads what Te Rangi Hīroa published in 1949, Grey’s Māori text of 1854, and what Shortland, Taylor and Tregear printed. It is not an iwi teaching.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Māori voices first.</strong> <src ref="buck-1949">Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949)</src>: Hinetitama’s question and flight p. 453; “Rewards and Punishments” pp. 516–519, including his own family’s memories; Māui as a culture hero in “Culture Heroes”. The Māori narrative and proverb from <src ref="grey-1855">Grey’s Māori text, Ko nga Mahinga a nga Tupuna Maori (1854)</src>, pp. 29–30, are Māori writing as printed; the narrator is not named.</p>
+    <p><strong>Beside them.</strong> <src ref="grey-1855">Grey, Polynesian Mythology (1855)</src>, pp. 54–58. <src ref="shortland-1882">Shortland, Maori Religion and Mythology (1882)</src>, pp. 22–23, with the farewell in Māori in his footnote. <src ref="taylor-1855">Taylor, Te Ika a Maui (1855)</src>, pp. 31, 41 and 387. <src ref="tregear-1891">Tregear (1891)</src>, under Hinenuitepo, hua, kukume and kuti. Emerson’s note on Milu is in <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities (1903)</src>, ch. XXXI, note 2; it is Emerson’s, not Malo’s.</p>
+    <p><strong>Reading with care.</strong> Grey’s English renders <em>Hine-nui-te-po</em> in the proverb as “death”, and his English drops the detail that Māui was cut at the waist; this writing follows the Māori. The translations of those Māori lines are this platform’s. Tregear’s entry adds that Europeans descend from Hineahuone through a child named Te Rapuwai, which reads as a post-contact addition and isn’t used. Shortland’s footnotes on the moment Hine-a-tauira understands, and on her flight, are left in his Māori and not translated here.</p>
+    <p><strong>Not yet sourced here.</strong> Which iwi tell the flight through Poutererangi and which tell it through Rikiriki and Naonao, as in Shortland. Living tangi practice.</p>
+    <p><strong>Māori scholars to read next (not consulted).</strong> Aroha Yates-Smith, <em>Hine! e Hine!</em> (PhD thesis, University of Waikato, 1998), on Hine-nui-te-pō and atua wāhine. Ngata and Te Hurinui, <em>Ngā Mōteatea</em>, for laments like Peau’s. Smith (ed.), <em>The Lore of the Whare-wānanga</em> (1913), read here only through Te Rangi Hīroa.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: normal human cells in culture divide a limited number of times (<src ref="hayflick-1961">Hayflick &amp; Moorhead 1961</src>), and cells die by a built-in program as a normal part of shaping and keeping the body (<src ref="kerr-1972">Kerr, Wyllie &amp; Currie 1972</src>). Both are cited from their published records; their full texts have not been read for this platform. They sit beside the story and are not evidence for it.</p>
+    <p><strong>The recorded texts.</strong> Te Rangi Hīroa’s two passages, Shortland’s telling, and Grey’s Māori and English for Māui’s death, as printed.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing was a general summary without sources. It has been rewritten from the texts above, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="Hinetitama and her flight" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), pp. 452–453. Read from the New Zealand Electronic Text Collection edition; spelling as printed, without macrons.">
+The union between Tane and Hineahuone (80, p. 144) resulted in the birth of a daughter who was named Hinetitama (Dawn-maid). In creation myths in which one initial pair is responsible for producing the human line of descent, incest is inevitable. The Polynesians did not have a Land of Nod to enable them to evade the problem. In the Marquesan, Mangarevan, and Easter Island myths, in which Tiki is the first man, Tiki committed incest with his own daughter. In a Tuamotuan version, the influence of an older account is evident for Tiki committed incest with his own daughter, though there were other families living at the time. In the New Zealand story, Tane took his daughter Hinetitama to wife in order that the human species might be continued. They had a daughter who was named Hinerauwharangi. She married Te Kawekairangi, but there is no explanation of how he had appeared on the scene so opportunely. Perhaps there was some adjacent Land of Nod after all. Be that as it may, the Matorohanga version gives human descent as continuing through this last pairing. A genealogical tree gives 28 generations from Hinerauwharangi to Ngatoroirangi, the priest of the Arawa canoe. Percy Smith has made the count from Tane and Hineahuone to approximately the year 1900 as 52 generations. Applying the time measure of 25 years to a generation and adding 50 years to bring it up to the present date, the genealogy reveals that the first human being was created about 1350 years ago, or in the year 600 A.D. The fact that the time is rather short does not render the genealogy less valuable to the person who can memorize and recite it.
+
+After the birth of their daughter, Hinetitama asked Tane, "Who is my father?" Tane evaded by telling her to ask the posts of the house. This idiomatic form of evasion occurs in other Polynesian stories. Hinetitama realized from the answer that Tane was her father. During the night she fled in the direction of the approach to the Underworld of Rarohenga. She reached the guardhouse of Poutererangi and obtained an entry permit from Te Kuwatawata, the guardian of the entrance. Before entering, she looked back and saw her weeping husband following. She called back to him, "Tane, return to our family! I have severed connection with the world of light and now desire to dwell in the world of night." So saying, she passed through the guardhouse and descended to Rarohenga where she assumed the name of Hinenuitepo (Great-lady-of-the-under-world). As mistress of the Underworld, she dwelt at Te Ruatuwhenua in a house named Wharaurangi. The courtyard before it was aptly named Te Tatau o te po (The Portal-of-the-Underworld). Though referred to as the Goddess of Death for her rightful slaying of Maui, she was really a kindly deity who was friendly to the descendants of Tane when they passed through the portal of the Underworld.
+</tradition-source>
+<tradition-source title="Hine-a-tauira becomes Hine-nui-te-Po" cite="Edward Shortland, Maori Religion and Mythology (1882), pp. 22–23. Māori teacher not named. Read from the scanned edition; the farewell in Māori is from his footnote.">
+Tane took great care of Tiki-kapakapa, and when she grew up he gave her a new name, Hine-a-tauira (=the pattern maid). Then he took her to wife, and she bore a female child who was named Hine-titamauri.
+
+One day Hine-a-tauira said to Tane, “Who is my father?” Tane laughed. A second time Hine-a-tauira asked the same question. Then Tane made a sign, and the woman understood, and her heart was dark, and she gave herself up to mourning, and fled away to Rikiriki, and to Naonao, to Rekoreko, to Waewae-te-Po, and to Po. The woman fled away, hanging down her head. Then she took the name of Hine-nui-te-Po (=great woman of Night).
+
+Her farewell words to Tane were — “Remain, O Tane, to pull up our offspring to Day; while I go below to drag down our offspring to Night.”
+
+[Footnote, in Māori:] Heikona, e Tane, hei kukume ake i a taua hua ki te Ao; kia haere au ki raro hei kukume iho i a taua hua ki te Po.
+
+Tane sorrowed for his daughter-wife, and cherished his daughter Hinetitamauri; and when she grew up he gave her to Tiki to be his wife, and their first-born child was Tiki-te-pou-mua.
+
+The following narrative is a continuation of the history of Hinenuitepo from another source:
+
+After Hinenuitepo fled away to her ancestors in the realms of Night, she gave birth to Te Po-uriuri (=The Dark one), and to Te Po-tangotango (=The very dark), and afterwards to Pare-koritawa, who married Tawaki, one of the race of Rangi. Hence the proverb when the sky is seen covered with small clouds “Parekoritawa is tilling her garden.”
+</tradition-source>
+<tradition-source title="Rewards and Punishments" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), pp. 516–519.">
+Rewards and punishments in a future state were not known to the Maori until after the coming of the white man. The Maori concept did not include the reward or punishment of the soul in the next world for what its body had done in this world. The Maori gods rewarded or punished in this world and were strangely apathetic to what occurred in the next. Thus death closed the account of the body, and the soul (wairua) entered the spirit land (reinga) with a clean sheet and without apprehension. As there were no just and unjust, there were no heaven and hell, and the one spirit land accommodated all.
+
+The older Maori of fairly recent times continued to harbour the thought that their own spirit land was peopled with the souls of their relatives and ancestors. Hence, the funeral speeches directed toward the deceased exhorted the departing spirit to pass on to the spirit land to join its relatives and the multitude of the tribe. Individual ideas regarding that mysterious bourne were expressed in poetic laments such as the classic in which Peau advised the soul of his grandson to plead the ignorance of youth if asked to recite his genealogy in the other world. However, to establish favour with those who had gone before, the grandson was told to recite the names of the historic voyaging canoes in which his ancestors had crossed the great ocean of Kiwa and so be recognized and received.
+
+Though there was no organized punishment for acts of omission and commission in this life, the esoteric version states that Whiro, after his defeat at Te Paerangi, retired to the Underworld where he vowed to wreak vengeance against the descendants of Tane when they passed his way. This attitude on his part must not be interpreted as a punishment for sin, but as a continuation of the vendetta which commenced on earth. However, Hinetitama, on her flight from Tane, had promised him that she would protect their descendants from the machinations of Whiro, whatever that may mean.
+
+Another celebrity living near the entrance to the Underworld was Miru, who dwelt in a house named Te Tatau o te Po (The Portal-to-the-Underworld). This name illustrates the overlapping that exists in different stories for Te Tatau o te po was also the name given to the courtyard before the house of Hinetitama. Miru was a treacherous spirit, for Taranaki laments refer to Kewa being trapped (rorea) in Miru's house, but the rest of the visiting party, under the leadership of Rongomai, escaped. There were good and evil spirits, and evil spirits reflected the character they had been burdened with on earth.
+
+Living people were greatly afraid of the ghosts of the dead, particularly at sunset and the first night after death. People were apprehensive that the spirit of the deceased might linger about for awhile before departing on its last journey. A tardy ghost was liable to attack a relative or anyone who went out alone at night. An uncle of mine who visited us was afraid to go home one night because of a recent death. My mother overcame his fears by giving him a cooked potato to carry in his pocket, saying, "Spirits will not come near cooked food. If you see one, rub the potato on your face." The remedy was simple but effective.
+
+I have felt at times that the feeling which an orator put into the farewell words to the dead, "Haere ki te Po" (Go to the Underworld) expressed both a prayer and a command. It was advisable to get the spirits away to a concentration camp, from which they could not return except under exceptional circumstances. This fear of a lingering spirit found additional expression in the religious ritual and incantation sometimes used to prevent the spirits of the dead from returning to this earth to worry their relatives. Perhaps the fear of ghosts had a share in creating the concept of a spirit land from which no messenger returns. However, in spite of all precautions, spirits were credited with returning of their own volition at times. The story is told of a famous warrior in the spirit land who heard that the fame of his son threatened to eclipse his own record. He returned to earth fully armed, challenged his son to single combat, and defeated him. This story was obviously composed to enhance the family prestige. However, it was a diplomatic act on the part of the son to be defeated and thus effectively lay his father's ghost.
+
+Spirits were also purposely recalled by mediums, through incantations and offerings, in order to create family gods through whom they acquired power as the official mediums. The spirits of deified ancestors remained on call to occupy their material symbols or enter their human mediums when the correct ritual commanded their presence.
+
+The so-called esoteric version of the after life elaborated by the school of Te Matorohanga comes as a direct contradiction to the above statements. This astounding version (80, p. 112) states that back in the ancient land of origin, at a place named Te Honoiwairua (The Joining-of-spirits), there stood a square house named Hawaikinui with a door in each of the four walls facing out on the four cardinal points of the compass. The spirits of the dead, no matter where they became spirits, were wafted by the winds to the particular doorway which faced their way. Hawaikinui was an assembly house, and the spirits entered it. The most extraordinary part of the story now follows. Hawaikinui was also a clearing house where the spirits were divided into those who were evil and those who were not evil. The evil spirits were those who had committed murder and were guilty of bad conduct in the living world. It is not stated who separated the goats from the sheep. The spirits convicted of evil passed out through the south door, descended the Tahekeroa slope to the Underworld, and entered the dark realm of Whiro, god of evil. The souls of the righteous left the building through the east door, ascended a mountain named Tawhitinui or Maunganui, climbed up a narrow stairway named Te Aratiatia or a hanging ladder named Te Aratoihuarewa, and so entered the exalted heavens of Io. At first thought, the story arouses admiration at what appears to be a higher concept. But, is it a higher concept to punish the soul of man in the spirit world for deeds for which he has already been punished in this world? By no stretch of imagination can I believe that the Maori who is so tolerant in this world could be so intolerant in the next. The Matorohanga version bears all the signs of the influence of Christian teaching, whereby God in heaven, Satan in hell, and the system of future reward and punishment have been cleverly interpreted and recast in the language of Maori mythology.
+
+In Polynesia, the various island groups had their own theories, which differed in detail as to the disposition of the souls of the dead. In the western groups of Samoa and Tonga, the souls went to some western abode known as Pulotu, a home which they shared with the Fijians. In the rest of Polynesia, the souls went to the Po, an Underworld or a world to the west. Of the various Po, that of Mangaia is selected here for discussion because its elaboration has been wrongly regarded as showing signs of Christian influence. The souls of the Mangaian dead collected on a tree which descended to the Po like a modern lift. On arrival, the souls were caught in a net, half drowned in a fresh water lake, revived with kava beverage made by the daughters of Miru, and then cooked on the fire of Miru. This sounds like hell, but it isn't really. Miru was an underworld character who occurs in Maori, Hawaiian, and other regional myths. The Mangaians evidently devoted more attention to her; and to make her as atrocious as possible, they made her a cannibal, who preferred her meals cooked, as all cannibals did. Thus, between the punishment fire of hell and the cooking fire of Miru there is no affinity, beyond the fact that both were fires in the nether regions. All souls which went down on the lift were eaten by Miru, but they retained their identity after being digested, for the Mangaians did not attempt to destroy the concept of the immortality of the soul.
+
+The prospect which the Mangaians created for themselves was not attractive, and it may have been for that reason that they created an alternative. In Mangaian society, the warriors acquired the highest social prestige and they created a special spirit realm for themselves which they named Tiairi. It was as far removed from the realm of Miru as possible. The souls of warriors slain in battle, instead of descending to the Po, gathered on a mountain top, and leaped up into space to ascend to Tiairi. Here they retained their vigour and, garlanded with flowers, told tales of battle and danced their war dances. To gain admittance to Tiairi, however, they had to die in battle. Ikoke, a younger brother of the great Mautara, said, when he heard of the death of another brother in battle, "We shall meet later on in the warriors' resting place." To accomplish the meeting, he deliberately allowed himself to be killed in battle. Incidents such as this and references in old songs prove that the concept of Tiairi was evolved long before the first missionaries landed in Mangaia. With such an accepted concept, it is little wonder that the Mangaians were fearless fighters to whom death was not the end but the beginning.
+
+In spite of variations and elaborations, the Polynesians and the Maori believed in the immortality of the soul and in a spirit land to which the souls of the dead went as their just right, without fear of being penalized for deeds committed in their life on earth.
+</tradition-source>
+<tradition-source title="Ko te matenga o Maui" cite="George Grey (ed.), Ko nga Mahinga a nga Tupuna Maori (1854), pp. 29–30. Narrator not named. Cleaned by hand from a poor scan, without macrons; a word may be off.">
+Na, ka tae mai nga miromiro, nga pitoitoi, nga tataeko, nga koriroriro, ia manu, ia manu, me nga tirairaka, ka rupeke mai, ka tahi ratou ka haere ano, i te ahiahi, ka tae ano ki te whare o Hine-nui-te-po, rokohanga atu e moe ana.
+
+Ka mea atu a Maui ki ana hoa, e hoa ma, ki te mea ka haere ahau ki roto i te puku o te ruahine ra, kaua ahau e kataina e koutou; engari kia ngaro rawa ahau ki roto i te puku, a puta rawa i te waha, hei reira ka kata ai ahau e koutou. Ka mea atu nga hoa, e tama, ka mate koe. Ka mea atu ia ki a ratou, Ki te kata koutou i a au, i te mea ka tahi ano au ka tomo atu ki roto, ka mate rawa au, mate rawa atu; engari ki te ngaro rawa au ki roto, puta noa i te waha, ka ora ahau, ka mate a Hine-nui-te-po.
+
+Ka mea atu nga hoa, haere ra, kei a koe ano te whakaaro mou. Ka tahi te tama ka whakatika, whakawiria iho te tau o te patu ki te ringa, ka tomo atu ki te whare, ka marere nga kakahu, ano te kiri, me te anuhe-tawatawa nga mahi a te kauri, nga uhi matarau a Uetonga, ka tahi ka tomo.
+
+Ko tona upoko ki mua, ka ngaro te pane, memene noa ana nga paparinga o te tini manu ra, ka ngaro nga peke, tango atu ko te uma, ka tahi ano ka tino kata nga tiwakawaka ra. Ano te ohoreretanga o taua ruahine, ana tuwhera ana nga kanohi, kopi ana nga ngutu, rokohanga iho, ka whano ka o te uma ki roto, motu-rere mai ana te hope ki waho.
+
+He oi ka mate tenei Maui; otira mate rawa ake ia, kua tupu ona uri, kua whanau ana tama; kei Hawaiki ano etehi ona uri, kei Aotea nei etehi; ko te tini ona uri i noho atu ano i Hawaiki, ko etehi i haere mai ano ki Aotea nei. Ko te take tenei o te mate, ki to te maori tikanga korero, no te katanga a Tiwaiwaka i a Maui-tikitiki-a-Taranga i kutia ai e Hine-nui-te-po, a mate ana; koia ta matou nei pepeha: He mahi atu ta te tangata, ma Hine-nui-te-po e kukuti mai.
+
+Ka mutu nga mahi a nga tama a Makeatutara raua ko Taranga, me te mahi hoki a nga tama a Rangi raua ko Papa, ko tenei korero, no te whakatupuranga o nga tupuna o te tangata maori. A na reira matou nga tangata maori i mau tonu ai ki enei korero o mua, hei korero ake ma nga uri ki muri ake nei, i nga karakia maori, i nga whakatakoto tupuna, i nga aha, i nga aha noa iho a te maori.
+</tradition-source>
+<tradition-source title="The death of Maui (Grey’s English)" cite="George Grey, Polynesian Mythology (1855), pp. 56–58. Grey’s translation of the Māori text above.">
+Hardly was this conversation concluded with his father, when the young hero went forth to look for companions to accompany him upon this enterprise: and so there came to him for companions, the small robin, and the large robin, and the thrush, and the yellow-hammer, and every kind of little bird, and the water-wagtail, and these all assembled together, and they all started with Maui in the evening, and arrived at the dwelling of Hine-nui-te-po, and found her fast asleep.
+
+Then Maui addressed them all, and said, “My little friends, now if you see me creep into this old chieftainess, do not laugh at what you see, Nay, nay, do not I pray you, but when I have got altogether inside her, and just as I am coming out of her mouth, then you may shout with laughter if you please.” And his little friends, who were frightened at what they saw, replied, “Oh, sir, you will certainly be killed.” And he answered them, “If you burst out laughing at me as soon as I get inside her, you will wake her up, and she will certainly kill me at once, but if you do not laugh until I am quite inside her, and am on the point of coming out of her mouth, I shall live, and Hinenui-te-po will die.“And his little friends answered, “Go on then, brave sir, but pray take good care of yourself.”
+
+Then the young hero started off, and twisted the strings of his weapon tight round his wrist, and went into the house, and stripped off his clothes, and the skin on his hips looked mottled and beautiful as that of a mackerel, from the tattoo marks, cut on it with the chisel of Uetonga, and he entered the old chieftainess.
+
+The little birds now screwed up their tiny cheeks, trying to suppress their laughter; at last, the little Tiwakawaka could no longer keep it in, and laughed out loud, with its merry cheerful note; this woke the old woman up, she opened her eyes, started up, and killed Maui.
+
+Thus died this Maui we have spoken of, but before he died he had children, and sons were born to him; some of his descendants yet live in Hawaiki, some in Aotearoa (or in these islands); the greater part of his descendants remained in Hawaiki, but a few of them came here to Aotearoa. According to the traditions of the Maori, this was the cause of the introduction of death into the world (Hine-nui-te-po being the goddess of death: if Maui had passed safely through her, then no more human beings would have died, but death itself would have been destroyed), and we express it by saying, “The water-wagtail laughing at Maui-tikitiki-o-Taranga made Hine-nui-te-po squeeze him to death.” And we have this proverb, “Men make heirs, but death carries them off.”
+
+Thus end the deeds of the son of Makeatutara, and of Taranga, and the deeds of the sons of Ranginui, and of Papa-tu-a-Nuku; this is the narrative about the generations of the ancestors of the inhabitants of New Zealand, and therefore, we the people of that country, preserve closely these traditions of old times, as a thing to be taught to the generations that come after us, so we repeat them in our prayers, and whenever we relate the deeds of the ancestors from whom each family is descended, and upon other similar occasions.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"maori","name":"The first child born","note":"After the egg of the birds, the first human child born to Tāne and Hineahuone.","refs":["shortland-1882","buck-1949"],"links":["mi-hineahuone"]},
+ {"kind":"maori","name":"Dawn-maid and great woman of night","note":"Hine-tītama, Hine-a-tauira, Hine-nui-te-pō: one woman, named for the dawn and for the night.","refs":["buck-1949","shortland-1882"]},
+ {"kind":"maori","name":"Ask the posts of the house","note":"Tāne sends her to the ancestors for her answer, and she understands.","refs":["buck-1949","taylor-1855"]},
+ {"kind":"maori","name":"Heikona, e Tāne","note":"Stay and pull our offspring up to the day; I go below to draw them down to the night.","refs":["shortland-1882","tregear-1891"]},
+ {"kind":"maori","name":"A kindly guardian","note":"Te Rangi Hīroa: friendly to Tāne’s descendants at the portal, and promised to protect them from Whiro.","refs":["buck-1949"]},
+ {"kind":"maori","name":"Māui and the laughing bird","note":"Māui tries to pass through her to end death; the tīwakawaka laughs and he is cut at the waist.","refs":["grey-1855","taylor-1855"],"links":["mi-maui"]},
+ {"kind":"maori","name":"He mahi atu ta te tangata","note":"People make, and Hine-nui-te-pō draws it in. Grey’s English drops her name.","refs":["grey-1855","tregear-1891"]},
+ {"kind":"maori","name":"No heaven and no hell","note":"One spirit land for all, entered with a clean sheet; Haere ki te Pō as prayer and command.","refs":["buck-1949"]},
+ {"kind":"maori","name":"Recite the canoes","note":"Peau tells his grandson’s spirit to name the voyaging canoes so the ancestors will know him.","refs":["buck-1949"],"links":["mi-whakapapa"]},
+ {"kind":"hawaiian","name":"Pō gives birth first","note":"The Kumulipo opens with the night giving birth.","links":["km-wa-01","mi-te-po"]},
+ {"kind":"hawaiian","name":"Miru and Milu","note":"The keeper at the entrance of the underworld, in Māori and Hawaiian tellings.","refs":["buck-1949","malo-emerson-1903"]},
+ {"kind":"philosophy","name":"The guardian began as one of us","note":"A woman, a daughter, who came to be spoken of as atua: beside the platform’s reading of akua as honoured people.","refs":["shortland-1882"],"links":["pol-paao-pili"]},
+ {"kind":"biology","name":"Dying built into living","note":"Cells divide a limited number of times, and die on purpose as the body shapes and renews itself.","refs":["hayflick-1961","kerr-1972"]}
+]}</kumu-connections>
 `
             },
             {
