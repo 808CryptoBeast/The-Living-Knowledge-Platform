@@ -679,27 +679,228 @@ Then Tino-rua (Dual-body) looked from the ocean and went and struggled with the 
               title:    'Whakapapa — Genealogy as Knowledge System',
               readTime: '15 min',
               content: `
-<p class="lead"><strong>Whakapapa</strong> is often translated as genealogy, but it is more than a family tree. It is an ordering system that places people, atua, land, waters, plants, animals, and events into relation. To know whakapapa is to know where responsibilities come from.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Māori · Whakapapa & Creation · MI·03</p>
+  <h2 class="kumu-hero__title">Whakapapa</h2>
+  <p class="kumu-hero__subtitle">To lay one thing upon another</p>
+</section>
 
-<h4>Layering Relation</h4>
-<p>The word whakapapa evokes placing in layers. Knowledge is layered through descent, sequence, naming, and relation. This makes whakapapa a memory system, a political system, an ecological system, and a spiritual system at once.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead"><strong>Whakapapa</strong> is usually translated as genealogy, and that’s true as far as it goes. But the word itself says more. It means to lay one thing on top of another, in layers. And the people who explain it best are Māori themselves, starting with a man who was a doctor, a member of parliament, a soldier, and later the director of the Bishop Museum in Honolulu: Te Rangi Hīroa, Sir Peter Buck.</p>
+</section>
 
-<h4>Whakapapa as Method</h4>
-<p>Whakapapa can explain ancestry, land rights, atua domains, natural phenomena, kinship obligations, and the position of humans within the living world. It is not just content to memorize. It is a method of knowing: place something in relation, trace what it comes from, and ask what obligations follow.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>Whenua and Belonging</h4>
-<p>Whenua means land and placenta. The language itself holds the relationship between birth, body, place, nourishment, and belonging. A person is not separate from land as an owner standing outside it. Identity is grounded through relation to whenua, ancestors, and responsibility.</p>
+<p>The first two writings in this series leaned on books by Pākehā, a missionary, a doctor and a governor, who wrote down what Māori experts told them, mostly without naming them. This one starts with a Māori writer. Te Rangi Hīroa’s <em>The Coming of the Maori</em> was published in Wellington in 1949 by the Māori Purposes Fund Board. Its foreword, by the Minister of Māori Affairs, lists his life: a graduate of the Otago Medical School, Director of Māori Hygiene, second-in-command of the Māori Battalion in the First World War, six years a member of parliament, and by 1949 <em>“the Director of the Bishop Museum in Honolulu.”</em> So the man who wrote down how whakapapa works for Māori was living and working in Hawaiʻi when he did it.</p>
 
-<h4>Mauri, Tapu, and Mana</h4>
-<p>Creation and whakapapa also help orient key Māori concepts. <strong>Mauri</strong> is life force or vital essence. <strong>Tapu</strong> marks sacred restriction, potential, and protected relation. <strong>Mana</strong> includes authority, prestige, efficacy, and inherited or cultivated power. These concepts are not isolated vocabulary items; they are ways of describing how relations are protected, activated, and made accountable.</p>
+<p>Beside him I’ve kept two older sources, because they carry Māori words that matter: the Reverend Richard Taylor’s <em>Te Ika a Maui</em> (1855), and Edward Tregear’s <em>Maori-Polynesian Comparative Dictionary</em> (1891), which sets each Māori word beside examples from Māori writing, including the Māori-language volume of chants and stories Grey printed in 1854, and beside its relatives across Polynesia. Where the Pākehā writers and Te Rangi Hīroa say the same thing, I give Te Rangi Hīroa first.</p>
+</section>
 
-<callout type="bridge">Whakapapa resonates deeply with the Kumulipo because both place humans inside a larger genealogy of sky, earth, ocean, plants, animals, ancestors, and responsibility. The resonance is kin-like, but the languages, protocols, and histories remain distinct.</callout>
+<section class="kumu-section kumu-reveal">
+<h4>The word: layers</h4>
 
-<reflect>
-What changes when genealogy is treated as an ethical map, not just ancestry?
-How does whakapapa challenge the idea that land is property only?
-What obligation follows from knowing your place in a living chain?
-</reflect>
+<p>Tregear gives the root under <em>papa</em>, <em>“anything broad, flat, or hard; to lie flat,”</em> the same word as Papa the earth. Add <em>whaka-</em>, to make or cause, and you get <em>whakapapa</em>:</p>
+
+<scripture title="Whaka-papa" cite="Edward Tregear, The Maori-Polynesian Comparative Dictionary (1891), p. 314">
+Whaka-PAPA … 2. To place in layers, to stack, to lay upon one another …
+3. Genealogy, pedigree, to recite chronologically; legends, &amp;c.
+Rakau-whakapapa, notched sticks for genealogies.
+Whaka-PAPARANGA, a layer; a series of layers.
+2. A generation.
+</scripture>
+
+<p>So a generation is a layer, and a genealogy is the stack. You recite it the way you would lay down boards, one on top of the last, in order. <em>Whakapaparanga</em>, a series of layers, is also simply a generation. And there were <em>rākau whakapapa</em>, sticks notched for genealogies, something to hold in the hand while the layers were spoken.</p>
+
+<p>Taylor describes one of those boards. Each family, he says, <em>“had a curious carved board, called he waka paparanga rakau. This was made something like a saw, each tooth representing a name; and here and there where a tooth was wanting, it implied that the male line had failed, and been continued in that of a female.”</em> A gap in the teeth didn’t mean the line had ended. It meant it had passed through a woman.</p>
+
+<p>And he gives the picture Māori used for the whole thing: <em>“Their genealogical tree was compared to the hue (calabash), the main shoot or stem of which is called the tahuhu, and the branches kawae.”</em> Not a tree, a gourd vine, running along the ground, with a main stem and branches that keep putting out fruit.</p>
+
+<p>And <em>tāhuhu</em>, the main stem, is the ridgepole of a house. Tregear gives both meanings under the one word: <em>“the ridge-pole of a house … 2. A line of ancestry; to run in a continuous line,”</em> with an example from the old texts, <em>“Ko tahuhu tenei o Papa-tu-a-nuku,”</em> this is the line of Papatūānuku. The beam that holds up the roof of the house and the line that holds up a family are named the same.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="4">Read Taylor’s passage</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Whānau, hapū, iwi: birth, pregnancy, bone</h4>
+
+<p>Te Rangi Hīroa shows that the Māori words for groups of people are themselves whakapapa. Each one is named for a part of being born:</p>
+
+<scripture title="The family groups" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), pp. 333–334">
+The smallest social unit is the biological family, which the Maori termed whanau, derived from whanau, to give birth.
+With each generation, the number of families increased and reached such numbers that the restricted term of whanau could no longer be applied to the group.
+The term hapu (pregnancy) was used to denote this expanded family group for it expressed the idea of birth from common ancestors and thus stressed the blood tie which united the families …
+The term iwi (bone) was brought into current use to include all the hapu descended from common ancestors and thus related to each other by a blood tie.
+</scripture>
+
+<p><button type="button" class="trad-goto" data-trad-goto="1">Read Te Rangi Hīroa on the family groups</button></p>
+
+<p>So the family is a birth, the larger group is a pregnancy, and the whole people are bone. He adds that English calls the iwi a <em>tribe</em> and the hapū a <em>sub-tribe</em>. Those English words carry none of this. Reading the three Māori words, I notice nobody can belong to a group without being born into it.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Five layers, and a recital to settle it</h4>
+
+<p>Then he explains how any two people in an iwi find out how they’re related. <em>“All members of a Maori tribe are related to each other by blood descent, and the record of a common tie is preserved in the family genealogies which form oral registers of the births and marriages extending back to the common ancestors of the tribe … any doubt is settled by a recital of the lineages of the persons concerned.”</em></p>
+
+<p>The key is five generations, counted from the person speaking at zero. The two layers above are <em>tupuna</em> (grandparents) and <em>matua</em> (parents). At zero are <em>tuakana</em> and <em>teina</em>, senior and junior siblings and cousins of the same sex, and <em>tungāne</em> and <em>tuahine</em>, a woman’s brother and a man’s sister. Below are <em>tamaiti</em>, plural <em>tamariki</em> (children), and <em>mokopuna</em> (grandchildren). Everyone further up is tupuna, and everyone further down is mokopuna. <em>“Further detail is expressed by reciting the immediate lineage and ticking off the generations with the fingers.”</em></p>
+
+<p>When two people meet, he says, <em>“each person in turn recites his lineage from the nearest common ancestor’s family, at the same time counting the number of generations down to himself. The two totals are then subtracted and the difference in number decides the kinship terms they may use towards each other.”</em> If you’re two layers shorter, you’re tupuna to the other person. If you’re two layers longer, you’re their mokopuna. Seniority carries down too: the children of a tuakana stay tuakana to the children of a teina, even if they are younger in years.</p>
+
+<p>And then he speaks for himself, which none of the Pākehā writers can do:</p>
+
+<scripture title="My heart warmed towards him" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), pp. 342–343">
+When I was told that an aged visitor whom I had never seen before was a tipuna to me, my heart warmed towards him.
+I placed him in the same category as my other tipuna who resided in the same village and had lavished affection upon me.
+He was a member of the family.
+I believe that the kinship terms meant more to the Maori than such terms meant to Europeans.
+</scripture>
+
+<p><button type="button" class="trad-goto" data-trad-goto="2">Read Te Rangi Hīroa on kinship</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>From the nothing, the something</h4>
+
+<p>Whakapapa doesn’t stop at the oldest person anyone remembers. Taylor says <em>“very little is thought of a chief who cannot count back some twenty or thirty generations, and the high families carry their’s back even to the beginning of all things.”</em> He heard one himself: it began <em>“na te kore i ai, from the nothing the something,”</em> and went <em>“introducing name after name, and at last terminating with that of the speaker.”</em> That is the same Te Kore the first writing in this series began with (<a href="#mi-te-po">MI·01</a>). One recital ran from before the world to the man saying it.</p>
+
+<p>Shortland, writing in 1882, splits the recorded genealogies into three stretches:</p>
+
+<scripture title="Three epochs" cite="Edward Shortland, Maori Religion and Mythology (1882), pp. 10–11">
+I. That comprising the personified Powers of Nature preceding the existence of man, which Powers are regarded by the Maori as their own primitive ancestors, and are invoked in their karakia by all the Maori race …
+2. In addition to this the Maori had a religious worship peculiar to each tribe and to each family, in forms of karakia or invocation addressed to the spirits of dead ancestors of their own proper line of descent …
+3. From the time of the migration to New Zealand each tribe and each family would in addition address their invocations to their own proper line of ancestors …
+</scripture>
+
+<p>And he explains why the lines were kept so carefully. They <em>“often formed the ground-work of their religious formulas, and … to make an error or even hesitation in repeating a karakia was deemed fatal to its efficacy.”</em> A slip in the names wasn’t a small mistake. It broke the karakia.</p>
+
+<p>Shortland’s first stretch matters for how I read the akua in my own tradition. He says the powers of nature are <em>“regarded by the Maori as their own primitive ancestors.”</em> They aren’t outside the family. They sit at the top of the same line that ends with the person reciting. My reading, which I’ve given in the Kanaka writings, is that the akua were people of higher knowledge who came to be honoured as gods. Shortland doesn’t say that. What he does say is that in whakapapa there is no wall between the atua and the people: they’re layers in one stack.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="5">Read Shortland’s passage</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Whenua: the land and the afterbirth</h4>
+
+<p>The word for land in Māori is <em>whenua</em>, and it’s also the word for the afterbirth. Tregear lists both: <em>“the Earth; the whole earth … 3. The afterbirth, or placenta.”</em> His example for the second meaning comes from Grey’s Māori text: when Rupe carries his sister Hinauri and her child up to Rehua, <em>“ka taka te whenua o te tamaiti ki te moana, ka kainga e te mango,”</em> the child’s whenua fell into the sea and a shark ate it. That translation is mine.</p>
+
+<p>Te Rangi Hīroa says what was done with the whenua and the cord at a birth:</p>
+
+<scripture title="Te Iho o …" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), p. 351">
+The afterbirth (whenua) was buried where it was not likely to be walked over.
+The dried cord, after it separated from the navel (pito), was placed in the cleft of a rock or tree or buried on a boundary line or elsewhere, and the spot was marked by a stone or post.
+The place was referred to as the navel cord of whatever the name of the child (Te Iho o …).
+If a tree were used, the whole tree received the name, the well-known hinau tree named Te Iho o Kataka for instance.
+The method of disposing of the cord in the cleft of a rock or a cliff was common throughout Polynesia.
+</scripture>
+
+<p><button type="button" class="trad-goto" data-trad-goto="3">Read Te Rangi Hīroa on the whenua</button></p>
+
+<p>So the child’s whenua goes into the whenua. A boundary line, a rock or a tree on the land gets the child’s name. And he calls the first people in Aotearoa <em>tangata whenua</em>, <em>“people of the land,”</em> a name they <em>“earned … by priority of occupation.”</em> Whakapapa runs down through people, and it also runs into the ground.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Taught in the evenings, defended abroad</h4>
+
+<p>How was all this kept? Te Rangi Hīroa describes the meeting house at night. <em>“To keep their own memories green, the old people in the evenings or early mornings sang through their repertoire of songs while reclining in the tribal meeting-house and the older children learned them so as to join in with the community singing.”</em> The young heard speeches full of <em>“references to mythology, traditions, and genealogies.”</em></p>
+
+<p>It was also taught as protection. <em>“Particular attention was paid to the details of the military record of the tribe, so that if a disparaging remark were made about a defeat which had been suffered, it could be countered by drawing attention to the victory which had avenged the previous defeat … Those who showed special interest or whose birth required it, were taught not only their tribal genealogies but also the marriage connections with other tribes.”</em> The highest learning was given in houses called <em>whare wānanga</em>, to students chosen <em>“by the qualification of birth.”</em> He writes that they <em>“may be compared to universities.”</em></p>
+
+<p>The Tainui collection John White printed in 1888 has a song made for exactly that kind of argument. White’s English title is <em>“Song of Hoki: a reproof of those who teach false history,”</em> and his note says it was <em>“composed by Hoki, as a taunt in answer to false accusations regarding the history of the people.”</em> The Māori title is <em>“He waiata taunu na Hoki, mo te hunga tatai he i nga kauhau o nehe”</em>: a taunt song by Hoki, about the people who recite the old teachings wrong. Tregear gives <em>kauhau</em> as <em>“to preach, to teach orally,”</em> and his example is about Rangi and Papa. Getting the line wrong in public was something you answered with a song.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Moʻokūʻauhau</h4>
+
+<p>On our side the word is <em>moʻokūʻauhau</em>, and the Kumulipo is one long recital of it, from the slime in the dark down to the aliʻi it was composed for (<a href="#km-kumulipo">the Kumulipo</a>, <a href="#km-mookuauhau">the Moʻokūʻauhau explorer</a>). Wākea and Papa are in it, as Rangi and Papa are in Māori lines. In Tahiti a genealogy is a <em>papa tupuna</em>, a list of ancestors, with the same word <em>papa</em> in it (<a href="#th-papa-tupuna">TH·02</a>), and the land is <em>fenua</em> (<a href="#th-fenua">TH·08</a>). Te Rangi Hīroa, writing from Honolulu, followed the same terms across Polynesia: the word <em>tama</em> for a child, he says, <em>“is widely spread through Polynesia.”</em> Laying people down in layers from the beginning is something these peoples did in the same way, because they came from the same voyaging ancestors.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Reading it now</h4>
+
+<p>Put together, these sources say whakapapa is more than a list of names. The word means layers. Every group of people is named for a part of birth. Any two people can work out what they are to each other by reciting down to themselves and counting. The lines run back past people to the powers of the world and Te Kore, and they run down into the land where each child’s whenua is buried. The old people kept them by singing them at night, and they defended them in public.</p>
+
+<p>The first layer with a woman in it, the woman Tāne shaped from the earth, is in <a href="#mi-hineahuone">Tāne &amp; Hineahuone</a>.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the whakapapa: memory and the voyaging lines</h4>
+
+<p>Two kinds of research sit next to what Te Rangi Hīroa describes, and I’ll set them side by side without making either one prove the other.</p>
+
+<p>The first is about memory. David Rubin’s study of oral traditions looked at how long sung and chanted texts are kept without writing. Rhythm, sound patterns, fixed order and the meaning running through a piece all hold each other in place, so that a slip in one shows up in the others (<src ref="rubin-1995">Rubin 1995</src>). Whakapapa has those supports. It has a fixed order, from the top layer down to the speaker. It was sung at night in the meeting house. And Shortland says a hesitation in a karakia built on it was <em>“deemed fatal to its efficacy.”</em> The old people didn’t need a study to know that. The study gives the other side a way to see why it worked.</p>
+
+<p>The second is the voyaging. The Pacific rat came in the canoes, and rat-gnawed seeds and rat bones put the first people in Aotearoa at around AD 1280 (<src ref="wilmshurst-2008">Wilmshurst et al. 2008</src>). Geneticists have also traced the order the islands of Polynesia were settled by comparing the DNA of people living there now, island to island (<src ref="ioannidis-2021">Ioannidis et al. 2021</src>). That is a line of descent too, read from bodies instead of recited. Māori whakapapa counts down from the waka that each iwi came on, and the genetic work counts back toward the same voyages from the other end.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Whakapapa belongs to iwi, hapū and whānau, and much of it is tapu and isn’t spoken outside them. This writing reads what Te Rangi Hīroa published in 1949 and what three Pākehā writers printed in 1855, 1882 and 1888, and it gives no one’s actual line. It is not an iwi teaching.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Māori voices first.</strong> The main source here is <src ref="buck-1949">Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949)</src>: the family groups pp. 333–334, tangata whenua p. 332, kinship and the five generation strata pp. 338–343, whenua and pito p. 351, teaching pp. 360–363. He was Māori (Ngāti Mutunga, through his mother) and wrote from his own upbringing as well as his research. It was read from the New Zealand Electronic Text Collection’s edition, through the Internet Archive’s saved copy. The Māori words quoted from Grey’s 1854 Māori text (<src ref="grey-1855">Grey</src>) and from White’s Tainui volume (<src ref="white-1888">White, Ancient History of the Maori, vol. V (1888)</src>) are Māori writing as printed, without macrons.</p>
+    <p><strong>Beside them.</strong> <src ref="tregear-1891">Tregear, Maori-Polynesian Comparative Dictionary (1891)</src>: whakapapa and whakapaparanga p. 314, tāhuhu, whenua, kauhau. Many of his examples for these words are from the Māori Bible, not old chants. <src ref="taylor-1855">Taylor, Te Ika a Maui (1855)</src>, pp. 155–156: the hue, tāhuhu and kawae, the carved board, <em>na te kore i ai</em>. <src ref="shortland-1882">Shortland, Maori Religion and Mythology (1882)</src>, pp. 10–11: the three epochs. Taylor and Shortland don’t name the people who taught them.</p>
+    <p><strong>Reading with care.</strong> White’s Māori section is headed <em>“na Hone Waiti i mahi”</em>, and Hone Waiti is White’s own name in Māori, so the Tainui material was compiled by him; Hoki is the one named composer quoted here. The English of Hoki’s song is White’s and is loose; only its title and note are used. The translation of <em>“ka taka te whenua o te tamaiti ki te moana, ka kainga e te mango”</em> is this platform’s. Te Rangi Hīroa’s kinship list is, in his words, the terms <em>“in common use”</em>; Best gives more, and iwi differ.</p>
+    <p><strong>Not yet sourced here.</strong> That <em>tātai</em> means to recite a line of descent: the word is in Hoki’s Māori title, but Tregear’s entry couldn’t be read in the scanned copy. Whether the hinau tree Te Iho o Kataka still stands. Te Rangi Hīroa’s iwi is given from general knowledge, not from a source cited on this platform.</p>
+    <p><strong>Māori scholars to read next (not consulted).</strong> Rāwiri Taonui, “Whakapapa – genealogy”, in Te Ara, the Encyclopedia of New Zealand (the site refused automated reading). Hirini Moko Mead, <em>Tikanga Māori: Living by Māori Values</em> (2003). Apirana Ngata and Pei Te Hurinui Jones, <em>Ngā Mōteatea</em>. The teachings of Te Matorohanga and Nepia Pohuhu as written down by H. T. Whatahoro, which Te Rangi Hīroa discusses at p. 443 and treated with caution. Māori Marsden, <em>The Woven Universe</em> (2003). Ranginui Walker, <em>Ka Whawhai Tonu Matou</em> (1990).</p>
+    <p><strong>The science, by how settled it is.</strong> Well supported: settlement of Aotearoa around AD 1280 (<src ref="wilmshurst-2008">Wilmshurst et al. 2008</src>) and the order of island settlement traced in living people’s DNA (<src ref="ioannidis-2021">Ioannidis et al. 2021</src>). Established as research on oral memory: <src ref="rubin-1995">Rubin 1995</src>. All are cited from their published records; their full texts have not been read for this platform. They sit beside whakapapa; they don’t check it or replace it.</p>
+    <p><strong>The recorded texts.</strong> The Recorded Texts view gives Te Rangi Hīroa’s passages on the family groups, kinship and the whenua, and Taylor’s and Shortland’s passages, as printed.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing was a short general summary without sources. It has been rewritten from the texts above.</p>
+  </div>
+</details>
+
+<tradition-source title="The family groups: whānau, hapū, iwi" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), pp. 333–334. Read from the New Zealand Electronic Text Collection edition; spelling as printed, without macrons.">
+The smallest social unit is the biological family, which the Maori termed whanau, derived from whanau, to give birth. With each generation, the number of families increased and reached such numbers that the restricted term of whanau could no longer be applied to the group. The term hapu (pregnancy) was used to denote this expanded family group for it expressed the idea of birth from common ancestors and thus stressed the blood tie which united the families for the purpose of co-operation in active operations and in defence. If all went well, the hapu expanded still further in succeeding generations making it necessary for groups to separate from the original settlement and take up land in neighbouring localities. Thus the original hapu expanded into a number of hapu, but, as numbers were important in the frequent wars which took place, the hapu still recognized their common blood descent and united when occasion arose. The term iwi (bone) was brought into current use to include all the hapu descended from common ancestors and thus related to each other by a blood tie. To denote the groupings in English, the iwi has been termed tribe and the hapu a sub-tribe.
+</tradition-source>
+<tradition-source title="Kinship and the recital of lineages" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), pp. 338–343. The kinship table on p. 339 is summarised in the writing, not reproduced here.">
+All members of a Maori tribe are related to each other by blood descent, and the record of a common tie is preserved in the family genealogies which form oral registers of the births and marriages extending back to the common ancestors of the tribe. The kinship terms in use are capable of expressing the relationship between any two members of the tribe and any doubt is settled by a recital of the lineages of the persons concerned.
+
+In the biological family, the kinship terms cover the two preceding generations of parents and grandparents, the generation of the person concerned, and the two succeeding generations of children and grandchildren. In a genealogical count, if we place the generation of the individual concerned as zero (0), his parents are one shorter (–1) and his grandparents are two shorter (–2) whereas his children are one longer (+1) and his grandchildren two longer (+2). In the following list, the kinship terms are placed in the five generation strata described above, for it forms the key by which the relationship between any two members of a tribe may be established.
+
+The kinship terms listed in the table cover five generations which is sufficient for all practical purposes. Great grandparents and others farther back are included under the general term of tipuna, which includes all ancestors. Similarly, great grandchildren and their children are included under the general term mokopuna. However, great grandparents and great grandchildren may be designated by adding the term tuarua, as in tipuna tuarua (grandparent to the second degree) and mokopuna tuarua (grandchild to the second degree). Further detail is expressed by reciting the immediate lineage and ticking off the generations with the fingers.
+
+The question of the relationship between individuals far removed is easily decided by the lineages of the two concerned and the five-generation key of kinship terms in the table. Each person in turn recites his lineage from the nearest common ancestor's family, at the same time counting the number of generations down to himself. The two totals are then subtracted and the difference in number decides the kinship terms they may use towards each other.
+
+The use of similar kinship terms for close relatives and distant relatives had a valuable psychological effect in Maori society. When I was told that an aged visitor whom I had never seen before was a tipuna to me, my heart warmed towards him. I placed him in the same category as my other tipuna who resided in the same village and had lavished affection upon me. He was a member of the family. I believe that the kinship terms meant more to the Maori than such terms meant to Europeans. The use of the Maori kinship terms helped to keep alive the fact that all members of the tribe belonged to the same family, and the stressing of the blood tie made them stick together through fair and foul weather.
+</tradition-source>
+<tradition-source title="Whenua and pito" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), p. 351.">
+The afterbirth (whenua) was buried where it was not likely to be walked over. The dried cord, after it separated from the navel (pito), was placed in the cleft of a rock or tree or buried on a boundary line or elsewhere, and the spot was marked by a stone or post. The place was referred to as the navel cord of whatever the name of the child (Te Iho o …). If a tree were used, the whole tree received the name, the well-known hinau tree named Te Iho o Kataka for instance. The method of disposing of the cord in the cleft of a rock or a cliff was common throughout Polynesia.
+</tradition-source>
+<tradition-source title="Names, the hue, and the carved board" cite="Richard Taylor, Te Ika a Maui (1855), pp. 155–156. Māori teachers not named. Read from the scanned edition.">
+Native Names have always a signification, and are never given at random ; those of chiefs, are selected with much thought, from the waka paparanga, or genealogical tables of their ancestors, for none can exceed the natives in their pride of descent. Their genealogical tree was compared to the hue (calabash), the main shoot or stem of which is called the tahuhu, and the branches kawae. Very little is thought of a chief who cannot count back some twenty or thirty generations, and the high families carry their’s back even to the beginning of all things. I was once very much amused in obtaining a tradition of this kind, beginning with na te kore i ai, from the nothing the something, which went on gradually introducing name after name, and at last terminating with that of the speaker. The Tupunas and Arikis carefully taught their children the names of their ancestors, and to aid them in this work, each family had a curious carved board, called he waka paparanga rakau. This was made something like a saw, each tooth representing a name ; and here and there where a tooth was wanting, it implied that the male line had failed, and been continued in that of a female.
+</tradition-source>
+<tradition-source title="Three epochs of genealogy" cite="Edward Shortland, Maori Religion and Mythology (1882), pp. 10–11. Māori teachers not named. Read from the scanned edition.">
+The Genealogies recorded hereafter are divisible into three distinct epochs : —
+
+I. That comprising the personified Powers of Nature preceding the existence of man, which Powers are regarded by the Maori as their own primitive ancestors, and are invoked in their karakia by all the Maori race ; for we find the names of Rangi, Rongo, Tangaroa, &amp;c., mentioned as Atua or Gods of the Maori of the Sandwich Islands and other Islands of the Pacific inhabited by the same race. The common worship of these primitive Atua constituted the National religion of the Maori.
+
+2. In addition to this the Maori had a religious worship peculiar to each tribe and to each family, in forms of karakia or invocation addressed to the spirits of dead ancestors of their own proper line of descent.
+
+Ancestral spirits who had lived in the flesh before the migration to New Zealand would be invoked by all the tribes in New Zealand, so far as their names had been preserved, in their traditional records as mighty spirits.
+
+3. From the time of the migration to New Zealand each tribe and each family would in addition address their invocations to their own proper line of ancestors, — thus giving rise to a family religious worship in addition to the national religion.
+
+The cause of the preservation of their Genealogies becomes intelligible when we consider that they often formed the ground-work of their religious formulas, and that to make an error or even hesitation in repeating a karakia was deemed fatal to its efficacy.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"maori","name":"Whakapapa: to lay in layers","note":"Tregear: to place in layers, to stack; a generation is a whakapaparanga, a layer.","refs":["tregear-1891"]},
+ {"kind":"maori","name":"Tāhuhu: ridgepole and line of ancestry","note":"The main stem of the gourd vine, the beam of the house and the line of descent share one word.","refs":["tregear-1891","taylor-1855"]},
+ {"kind":"maori","name":"The carved board with teeth","note":"Each tooth a name; a missing tooth means the line passed through a woman.","refs":["taylor-1855"]},
+ {"kind":"maori","name":"Whānau, hapū, iwi","note":"Birth, pregnancy, bone: Te Rangi Hīroa on the family groups named for being born.","refs":["buck-1949"]},
+ {"kind":"maori","name":"Five layers and a recital","note":"Tupuna, matua, tuakana and teina, tamariki, mokopuna; recite, count and subtract to know what you are to each other.","refs":["buck-1949"]},
+ {"kind":"maori","name":"Na te kore i ai","note":"From the nothing, the something: a recital that ran from Te Kore to the man speaking.","refs":["taylor-1855"],"links":["mi-te-po"]},
+ {"kind":"maori","name":"Three epochs","note":"Shortland: powers of nature as the first ancestors, then ancestors before the voyage, then those since.","refs":["shortland-1882"]},
+ {"kind":"maori","name":"Whenua: land and afterbirth","note":"The child’s whenua is buried in the whenua; the place is named Te Iho o the child.","refs":["buck-1949","tregear-1891","grey-1855"]},
+ {"kind":"history","name":"Hoki’s taunt song","note":"A Tainui song against those who recite the old teachings wrong.","refs":["white-1888"]},
+ {"kind":"hawaiian","name":"Moʻokūʻauhau and the Kumulipo","note":"The Kumulipo is one long genealogy from the dark to the aliʻi it was made for.","links":["km-kumulipo","km-mookuauhau"]},
+ {"kind":"tahitian","name":"Papa tupuna and fenua","note":"In Tahiti a genealogy is a papa tupuna, and the land is fenua.","refs":["henry-1928"],"links":["th-papa-tupuna","th-fenua"]},
+ {"kind":"philosophy","name":"Atua as ancestors","note":"Shortland: the powers are regarded as the Māori’s own first ancestors. The platform’s reading of akua as people of higher knowledge sits beside it.","refs":["shortland-1882"],"links":["pol-paao-pili"]},
+ {"kind":"biology","name":"Memory in oral traditions","note":"Fixed order, rhythm and meaning hold long recitals in place.","refs":["rubin-1995"]},
+ {"kind":"history","name":"Lines of descent in DNA","note":"Settlement around AD 1280 and the order of island settlement traced in living people.","refs":["wilmshurst-2008","ioannidis-2021"]}
+]}</kumu-connections>
 `
             },
             {
