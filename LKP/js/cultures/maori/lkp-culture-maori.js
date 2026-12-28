@@ -1703,31 +1703,263 @@ Then this Mâ-û-i answered: “This is I, Mâ-û-i-pu-fenua (Mâ-û-i-of-the-ea
               id:       'mi-kaitiakitanga',
               num:      'MI·07',
               title:    'Kaitiakitanga — Responsibility from Creation',
-              readTime: '14 min',
+              readTime: '16 min',
               content: `
-<p class="lead">The Māori creation sequence does not end as ancient story. It becomes lived responsibility. <strong>Kaitiakitanga</strong> is often translated as guardianship or stewardship, but it is deeper than management. It arises from whakapapa: because land, waters, forests, winds, atua, ancestors, and people are related, care is not optional. It is inherited obligation.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Māori · Whakapapa & Creation · MI·07</p>
+  <h2 class="kumu-hero__title">Kaitiakitanga — Responsibility from Creation</h2>
+  <p class="kumu-hero__subtitle">Rata, the first share, rāhui and the mauri of places</p>
+</section>
 
-<h4>From Whakapapa to Conduct</h4>
-<p>If humans descend through the same relational order as forests, seas, winds, foods, and ancestors, then action must answer to that order. Kaitiakitanga is not a decorative value added after economics. It is a way of making decisions inside kinship.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead"><strong>Kaitiakitanga</strong> is guardianship: the work of a <em>kaitiaki</em>, one who <em>tiaki</em>, who guards, keeps and watches over. The old tellings don’t explain it as a rule. They show it in a story about a man who cut down a tree without asking, and in what people did with the first bird, the first fish and the first kūmara. Tāne’s children are still the trees, Tangaroa’s are still the fish, and you don’t take from family without asking.</p>
+</section>
 
-<h4>Mauri and the Health of Relation</h4>
-<p><strong>Mauri</strong> helps name the vitality or life principle of beings, places, and systems. Damage to a river, forest, or species is therefore not only loss of material utility. It is harm to mauri and to the relational field that sustains life.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>Authority Requires Accountability</h4>
-<p>Creation gives humans capacity, but not unchecked permission. Mana is strongest when it protects relation. Tapu marks what must be approached with care. Tikanga gives patterns for right conduct. Kaitiakitanga brings these into practical decisions about food, water, land, language, burial places, education, and governance.</p>
+<p>I lead with Māori writing and Māori scholarship. The story of Rata comes from Grey’s Māori volume, <em>Ko nga Mahinga a nga Tupuna Maori</em> (1854), with Grey’s English of 1855 beside it. Te Rangi Hīroa (Sir Peter Buck), Ngāti Mutunga through his mother, writes about the first-fruits offerings and the gods’ departments in <em>The Coming of the Maori</em> (1949). Elsdon Best was an outsider. His account of rāhui and of the mauri of forests and rivers names the tribes he learned it from: Ngāti Manawa, a Ngāti Porou man, Te Whānau-a-Apanui, the people of Whanganui. Tregear’s dictionary gives the words with their Māori examples. From Tahiti there is Teuira Henry’s telling of Rata, and from home there is Malo on the kapu that took turns between the aku and the ʻōpelu.</p>
 
-<h4>Modern Pressure</h4>
-<p>The crisis today is familiar: land and water can be treated as assets, data points, or development zones separated from ancestry. Kaitiakitanga interrupts that logic. It asks what a decision does to the living chain, not only what it produces in the short term.</p>
+<p>One honest note first. The word <em>kaitiakitanga</em> doesn’t appear in any of the old texts I read for this writing. They use <em>tiaki</em>, <em>rāhui</em>, <em>tapu</em> and <em>mauri</em>, and they show the practice. The abstract noun is how people speak about it today, and where that usage comes from is not yet sourced on this platform.</p>
+</section>
 
-<facts>Kaitiakitanga::Kin-based responsibility and care|Mauri::Vital force and health of relation|Tikanga::Right practice and conduct|Mana::Authority accountable to relation</facts>
+<section class="kumu-section kumu-reveal">
+<h4>Tiaki: to guard, to keep</h4>
 
-<callout>The creation story becomes complete only when it changes conduct. If whakapapa is known but not practiced, the chain has been named without being honored.</callout>
+<p>Tregear gives <em>tiaki</em> as “to guard; to keep; a guardian, a keeper; guarding, watching.” One of his examples comes straight out of the Rata story: <em>“ka tae ki te tangata tiaki o te Toi,”</em> he came to the man who kept watch at Te Toi. A kaitiaki is the one who does the keeping.</p>
 
-<reflect>
-What decision near you needs to be judged by mauri, not only profit or convenience?
-How does kaitiakitanga differ from ownership?
-What would it mean to act as a descendant of creation rather than a consumer of it?
-</reflect>
+<p>The word is ours too. Tregear sets the Hawaiian <em>kiaʻi</em> beside it, “to watch over, to guard, to take charge of,” with the line <em>“Na keiki kiai pua,”</em> the children watching the flower. The Tahitian is <em>tiai</em>, a keeper. The Rarotongan example could be about the land itself: <em>“Kia inangaro marie koe iaia, e nana koe e tiaki,”</em> love her, and she will watch over you.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Rata and the children of Tāne</h4>
+
+<p>Rata has avenged his father Wahieroa, but the keeper of the place tells him the bones are gone, carried off by a people far away. He needs a canoe to go and get them. He goes into the forest and fells a tree. In Grey’s Māori the tree doesn’t stay a thing. When Rata goes home, <em>“ka tikina mai a Tane, ka whakaarahia ki runga, ka tu”</em>: they went and fetched Tāne, lifted him up, and he stood. The tree <em>is</em> Tāne. The ones who raise it are <em>te whānau a Tāne</em>, Tāne’s family, the multitude of the Hakuturi, and they are angry, <em>“ka riri te whanau a Tane.”</em> They sing every chip back into place:</p>
+
+<scripture title="Rere mai te maramara" cite="Grey (ed.), Ko nga Mahinga a nga Tupuna Maori (1854), p. 57, cleaned by hand from the scan; Grey’s English, Polynesian Mythology (1855), p. 112">
+Rere mai te maramara
+Koi hopiri
+Koi whetau
+Torotika
+E tu te maota.
+Fly together, chips and shavings,
+Stick ye fast together,
+Hold ye fast together;
+Stand upright again, O tree!
+</scripture>
+
+<p>Rata fells it again, and again it stands. The third time he hides and catches them at it. In Grey’s English they answer him: <em>“Who gave you authority to fell the forest god to the ground? You had no right to do so.”</em> Rata <em>“was quite overcome with shame at what he had done,”</em> and Tāne’s children tell him to go home: <em>“we will make a canoe for you.”</em> That night they build it.</p>
+
+<p>Te Rangi Hīroa reads the story plainly. <em>“Before one of the tree children of Tane was felled for an important house or canoe, recognition of Tane’s parenthood had to be made by some ritual chant or an offering. Non-recognition of Tane brought punishment in some form, such as obstruction to the work.”</em> The canoe still gets made. Rata isn’t told never to cut a tree. He’s told he didn’t ask.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="1">Read Rata in Māori and English</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The first share goes back</h4>
+
+<p>Te Rangi Hīroa explains how the gods were thanked, and it is all about food. Five of the six great sons of Rangi and Papa had departments that fed people: Tāne the forest and its birds, Tangaroa the sea and its fish, Rongo the cultivated foods, Haumia-tiketike the fern root. When food was gathered, it was divided, <em>tuha</em>, among the families, and the god’s share came first:</p>
+
+<scripture title="Recognition and priority" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), p. 485">
+The gods did not have the appetite of human beings, so quantity would have been wasted upon them.
+What they did expect was recognition and priority in accordance with their status, so the first share was given to them.
+When the sweet potato crop was dug up, a tuber from the first mound was laid aside for Rongo …
+the first bird speared or snared by a fowling expedition was offered to Tane, in the firm conviction that he would repay the recognition by allowing a plentiful supply to be obtained by his loyal followers.
+The first fish caught went to Tangaroa. When fern root was dug up for food, a piece of rhizome was offered up to Haumiatiketike.
+</scripture>
+
+<p>On the Taranaki coast, he writes, the first fish caught was tapped against the canoe’s side and dropped back into the sea, <em>“e ika pōpō kia Tangaroa,”</em> and down to recent times cooked food wasn’t taken out in the fishing canoes (p. 458). Fowlers laid the first bird aside for Tāne, <em>“After that they had Tane’s tacit permission to go on catching for themselves”</em> (p. 455). Before you take, you say whose it is. That is the same lesson Rata learned.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="2">Read Te Rangi Hīroa on Tāne, Tangaroa and the first share</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Rāhui: closing a place so it can recover</h4>
+
+<p>Tregear gives <em>rāhui</em> as protection <em>“by a mark set up to prohibit persons from taking fruit, birds, &amp;c., on certain lands.”</em> Best describes how it was done. A post was set up, the <em>pou rāhui</em>, with a fern frond tied to it. The expert took away a stone and the frond and hid them, along with something that wasn’t material at all, the <em>kapu</em> of the post, plucked from its top by hand. He recited to make the rāhui protect the land or its food, and marked a line on the earth, the <em>waro rāhui</em>, for anyone who broke it.</p>
+
+<p>Then Best gives the part I think matters most. A rāhui could “go to sleep” if people broke it, and it had to be woken. And when the land, the forest or the water wasn’t giving food the way it should, when the fruit, birds or fish <em>“were in poor condition or poor supply,”</em> the kapu was taken to a sacred fire, the <em>ahi taitai</em>, and ritual was recited <em>“to make it restore the fertility or productiveness of the land, forest, &amp;c.”</em> The rāhui wasn’t only a fence around a resource. It was how people answered when the land was running low.</p>
+
+<p>The word is ours too. Tregear gives the Tahitian <em>rahui</em> as a restriction laid on pigs or fruit by a chief, and the Hawaiian <em>lāhui</em> as <em>“to prohibit, to forbid, to lay a kapu,”</em> and also as an assemblage, <em>“a union of many.”</em> In the Tahitian prayer Henry records for consecrating a marae, the <em>tuʻu rahui</em>, the ones who lay the restriction, are named beside the priests, the pig keepers and the people of the land (p. 454).</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="3">Read Best on rāhui and mauri</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Mauri: the life a place holds</h4>
+
+<p>Tregear’s first meanings for <em>mauri</em> are the heart and <em>“life; the seat of life,”</em> sometimes <em>“The Guardian of Life.”</em> Best writes that places had a mauri as well as people. For the Rangitaiki River, within the bounds of Ngāti Manawa, it was a large stone in the riverbed. A Ngāti Porou man told him that the stone mauri of a river would have ritual recited over it and be hidden near the water, <em>“The result would be that an abundance of fish would be found in such river.”</em> Lakes, forests, and the pools where pigeons were snared had mauri too. <em>“Should such a talisman be taken away by any person, then the fish or birds would become scarce; they would move away to other parts”</em> (p. 28).</p>
+
+<p>Best says the mauri of a forest <em>“was deemed a very important matter, more especially among such tribes as were unable to produce large quantities of cultivated food.”</em> The sea mauri of Te Whānau-a-Apanui was a rata tree, and the first fish of each season was laid there. Guarding the mauri is guarding the place’s ability to keep giving. That is what a kaitiaki keeps.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>At home: kapu, and the aku and ʻōpelu</h4>
+
+<p>We did this too, and Malo wrote it down. Pili came to Hawaiʻi with two schools of fish, the ʻōpelu and the aku, which calmed the sea for his canoes, <em>“On this account the opelu and the aku were subject to a tabu in ancient times”</em> (ch. IV, §12). And every year they took turns:</p>
+
+<scripture title="Thus it was every year" cite="David Malo, Hawaiian Antiquities (Emerson tr., 1903), ch. XXXVIII, §15">
+For six months of the year the opelu might be eaten and the aku was tabu, and was not to be eaten by chiefs or commoners.
+Then again, for other six months the aku might be eaten, and the opelu in turn was tabu. Thus it was every year.
+</scripture>
+
+<p>Henry’s Tahitian Rata tells the same story as Grey’s, from the other side of the ocean. Rata fells a <em>moʻi</em>, a king tree sacred to the god Ihu-ata, in a forest where no person had walked, and the god’s artisans raise it again. When he catches them, their chief Tuoi-papa-papa tells him, <em>“This is a sacred tree that you have felled, it belongs to the god, Ihu-ata; this is the first time that this recess has been trodden by the foot of man, for which reason the gods are displeased with you”</em> (pp. 485–486). Here too they build him his ship in the end. And there is something the Māori telling doesn’t have: before Rata’s men cut their first tree, they greet it, <em>“Manava no te raʻau i te hiʻoraʻa!”</em>, welcome to the tree we behold (p. 483).</p>
+
+<p>How our own land divisions held mountain, stream and sea together is in <a href="#km-ahupuaa">KM·05, the Ahupuaʻa</a>.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="4">Read Henry’s Rata</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Taking without asking</h4>
+
+<p>Here’s what I notice when I read these together. Nobody in them is told not to take. Rata gets his canoe. The fowlers keep snaring once the first bird is given. The aku is eaten half the year. What they are told is that the forest and the sea are family, Tāne’s children and Tangaroa’s, so you ask, you give the first back, and when the place is tired you close it and wake its mauri. The rule isn’t “don’t use.” It’s “don’t take from family as if they were things.”</p>
+
+<p>That fits how I read the akua, as ancestors of higher knowledge who were later honored as gods. Te Rangi Hīroa writes that the gods <em>“did not have the appetite of human beings”</em>: what they wanted was recognition. To recognize Tāne before you cut his child is to remember whose knowledge and whose line the forest belongs to. That reading is mine. The sources only describe the practice.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Reading it now</h4>
+
+<p>Rāhui are still laid today, on fishing grounds and beaches, after a drowning or when a shellfish bed is running out. These practices and the word kaitiakitanga in New Zealand law are well known, but they are not yet sourced on this platform, and I won’t cite them as if they were. For how kaitiakitanga is taught now, the people to hear are the Māori scholars listed in the research notes below. Their books are not consulted here yet.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the practice: closing the sea</h4>
+
+<p>Modern ecology has tested something close to a rāhui: closing part of the sea to fishing and watching what happens. I’ll set it beside the old practice without making either prove the other.</p>
+
+<p>When researchers pulled together studies of no-take marine reserves from around the world, they found that, on average, the reserves held more fish by weight than fished waters nearby, more animals, bigger animals, and more kinds of them (<src ref="lester-2009">Lester et al. 2009</src>). In northeastern Aotearoa, reserves showed something more. Once fishing stopped, the big predators, snapper and rock lobster, came back. They ate the kina, the kina stopped stripping the reef bare, and the kelp forest grew back (<src ref="babcock-1999">Babcock et al. 1999</src>; <src ref="shears-2002">Shears &amp; Babcock 2002</src>). Closing one place changed the whole community living there, not only the fish people wanted.</p>
+
+<p>Best wrote that if a river’s mauri was taken away, the fish would become scarce and move to other parts. The ecologists measure biomass and grazing, and the old people spoke of mauri. I won’t make the one stand in for the other. What they share is the observation that a place can run down, and that leaving it alone for a while can let it come back.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Rāhui, mauri and the rites of the first share were practised differently by every iwi, and many are living practice, not history. This writing reads Grey’s Māori text of 1854 and his English, Te Rangi Hīroa (1949), Best (1922), Tregear (1891), Henry’s Tahitian Rata and Malo. It is not an iwi teaching.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Native-language texts first.</strong> <src ref="grey-1855">Grey (ed.), Ko nga Mahinga a nga Tupuna Maori (1854)</src>, pp. 56–57, Rata: “te tangata tiaki o te Toi”, “ka riri te whanau a Tane”, “ka tikina mai a Tane, ka whakaarahia ki runga, ka tu”, and the Hakuturi chant, cleaned by hand from the scan without macrons. A letter may be off. <src ref="henry-1928">Henry, Ancient Tahiti (1928)</src>, pp. 483–486, Rata and the tree of Ihu-ata, in Tahitian with Henry’s English, no narrator named; p. 454, the marae prayer naming the tuʻu rahui. <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities</src>, ch. IV §12 (p. 25) and ch. XXXVIII §15.</p>
+    <p><strong>Māori scholarship.</strong> <src ref="buck-1949">Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949)</src>, “The Departmental Gods”, pp. 455 (Tāne, Rata, the first bird) and 458 (Tangaroa, e ika pōpō), and “Offerings and Sacrifices”, p. 485 (tuha, the first share); p. 487 notes that a stone mauri usually took the place of a sacrifice at the base of an important house.</p>
+    <p><strong>Beside them.</strong> <src ref="grey-1855">Grey, Polynesian Mythology (1855)</src>, pp. 111–114, his English of Rata. <src ref="best-1922">Best, Spiritual and Mental Concepts of the Maori (1922)</src>, pp. 18–19, rāhui, the kapu, the waro rāhui, the ahi taitai; p. 28, the mauri of rivers, forests and fishing places, from Ngāti Manawa, a Ngāti Porou informant, Te Whānau-a-Apanui and Whanganui people. <src ref="tregear-1891">Tregear, Maori-Polynesian Comparative Dictionary (1891)</src>, s.v. TIAKI, RAHUI, MAURI.</p>
+    <p><strong>Reading with care.</strong> The reproach “Who gave you authority to fell the forest god to the ground?” and Rata’s shame are in Grey’s English (p. 114). I couldn’t find them in the 1854 Māori text as scanned, where the story breaks off after a second karakia of Tāne’s children. A page may be missing from the scan, or the English may add to the Māori. Grey’s English calls the Hakuturi “insects, birds, and spirits”; the Māori names them only as Tāne’s family and the multitude of the Hakuturi. Best calls the mauri a “talisman” and the rāhui an “embargo”; those are his English words. Te Rangi Hīroa’s mention of human offerings is not used here.</p>
+    <p><strong>Not yet sourced here.</strong> The word kaitiakitanga as a term, and its use in New Zealand law. Present-day rāhui. The Hawaiian telling of Laka and the tree, which Te Rangi Hīroa calls part of a “widely spread story.”</p>
+    <p><strong>Māori scholars to read next (not consulted).</strong> Māori Marsden, <em>The Woven Universe</em> (2003), including his writing on kaitiakitanga. Hirini Moko Mead, <em>Tikanga Māori</em> (2003). Te Ara, the Encyclopedia of New Zealand, its entry on kaitiakitanga. Ranginui Walker, <em>Ka Whawhai Tonu Matou</em> (1990).</p>
+    <p><strong>The science, by how settled it is.</strong> Well supported: across many studies worldwide, no-take marine reserves hold more fish biomass and density, larger animals and more species than fished areas nearby (<src ref="lester-2009">Lester et al. 2009</src>). Well supported: in reserves in northeastern Aotearoa, predators such as snapper and rock lobster came back, kina grazing fell, and kelp forest returned (<src ref="babcock-1999">Babcock et al. 1999</src>; <src ref="shears-2002">Shears &amp; Babcock 2002</src>). All three are cited from their published records; their full texts have not been read for this platform. They sit beside the practice and are not evidence for mauri.</p>
+    <p><strong>The recorded texts.</strong> Rata in Māori and English; Te Rangi Hīroa on Tāne, Tangaroa and the first share; Best on rāhui and mauri; Henry’s Tahitian Rata.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave kaitiakitanga in general terms, with no sources, and its sections on modern pressures made claims that couldn’t be cited here. It has been rewritten from the texts above, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="Rata and the children of Tāne" cite="George Grey (ed.), Ko nga Mahinga a nga Tupuna Maori (1854), pp. 56–57, narrator not named, cleaned by hand from the scan without macrons; a letter may be off. Then Grey’s English, Polynesian Mythology (1855), pp. 111–114.">
+Ka kitea he whakaaro mana ki reira, katahi ra ka tuaina a Tane-ua-tika hei waka mona. Ka riri te whanau a Tane. Ka tuaina e ia ki raro, ka tapahia te kauru, ka hoki ia ki te kaainga. I muri ano te whanau a Tane, ka tikina mai a Tane, ka whakaarahia ki runga, ka tu.
+
+I te ata, ka hoki a Rata ki te tarai i tana rakau, tae noa atu ia, kua tu ano ki runga. Ka tuaina ano e ia, ka hinga ki raro, ka tapahia ano te kauru, ka hoki ia ki te kaainga. I muri ano i a ia, ka puta te whanau a Tane, ka whakaarahia ano ki runga, ka tu. Ka tau te tini o te Hakuturi i tana tau:
+
+Rere mai te maramara
+Koi hopiri
+Koi whetau
+Torotika
+E tu te maota.
+
+Kua mutu te karakia, kua tu ano te rakau. Ka hi te ata, ka hoki ano a Rata ki te tarei i tana rakau, rokohanga noatia atu, kua tu ano ki runga. Na ka tuaina ano e Rata, ka hinga ano ki raro. Katahi ka pehipehia mai e Rata i tahaki. Kihai i taro, ka rangona atu e Rata e karakia haere ana mai te whanau a Tane, ano ka tata tonu mai ki te rakau e takoto ra.
+
+At length he thought of an excellent plan for this purpose, so he went into the forest and having found a very tall tree, quite straight throughout its entire length, he felled it, and cut off its noble branching top, intending to fashion the trunk into a canoe; and all the insects which inhabit trees, and the spirits of the forests, were very angry at this, and as soon as Rata had returned to the village at evening when his day’s work was ended, they all came and took the tree, and raised it up again, and the innumerable multitude of insects, birds, and spirits, who are called “The offspring of Hakuturi,” worked away at replacing each little chip and shaving in its proper place, and sang aloud their incantations as they worked …
+
+Fly together, chips and shavings,
+Stick ye fast together,
+Hold ye fast together;
+Stand upright again, O tree!
+
+… he had not been hidden long, when he heard the innumerable multitude of the children of Tane approaching the spot, singing their incantations as they came along; at last they arrived close to the place where the tree was lying upon the ground. Lo, a rush upon them is made by Rata. Ha, he has seized some of them; he shouts out to them, saying, “Ha, ha, it is you, is it, then, who have been exercising your magical arts upon my tree?” Then the children of Tane all cried aloud in reply, “Who gave you authority to fell the forest god to the ground? You had no right to do so.”
+
+When Rata heard them say this, he was quite overcome with shame at what he had done.
+
+The offspring of Tane again all called out aloud to him, “Return, O Rata, to thy village, we will make a canoe for you.”
+</tradition-source>
+
+<tradition-source title="Tāne, Tangaroa and the first share" cite="Te Rangi Hīroa (Sir Peter Buck), The Coming of the Maori (1949), pp. 455, 458 (“The Departmental Gods”) and p. 485 (“Offerings and Sacrifices”).">
+Apart from classical distinctions, Tane’s practical value to the people was his position as divine head of the department of forests and their products, timber for woodwork and birds for food. Before one of the tree children of Tane was felled for an important house or canoe, recognition of Tane’s parenthood had to be made by some ritual chant or an offering. Non-recognition of Tane brought punishment in some form, such as obstruction to the work.
+
+Fowlers hunting in the forests recognized Tane as the lord of birds, and the first bird killed was laid aside, with appropriate words, as an offering to Tane. After that they had Tane’s tacit permission to go on catching for themselves.
+
+Tangaroa was the god of seafarers and fishermen. They probably had their ritual and tapu observances. The fishing grounds at sea were subject to certain restrictions and, right down to recent times, cooked food was not allowed to be taken out in the fishing canoes. Off the Taranaki coast, the head of the first fish caught was tapped (pōpō) against the gunwale of the canoe and then the fish was dropped back into the sea as an offering to Tangaroa. It was thus termed “e ika pōpō kia Tangaroa”.
+
+When food was collected by parties, it was the custom to divide (tuha) the food among the various families concerned. In such activities, gratitude to the divine head was shown by giving him a share of the products of his particular department. The gods did not have the appetite of human beings, so quantity would have been wasted upon them. What they did expect was recognition and priority in accordance with their status, so the first share was given to them.
+
+When the sweet potato crop was dug up, a tuber from the first mound was laid aside for Rongo and, cooked or uncooked, it was laid later by the priest on the tuahu with the appropriate words. Similarly, the first bird speared or snared by a fowling expedition was offered to Tane, in the firm conviction that he would repay the recognition by allowing a plentiful supply to be obtained by his loyal followers. The first fish caught went to Tangaroa. When fern root was dug up for food, a piece of rhizome was offered up to Haumiatiketike.
+</tradition-source>
+
+<tradition-source title="Rāhui and the mauri of places" cite="Elsdon Best, Spiritual and Mental Concepts of the Maori (1922), pp. 18–19 and 28, from the tribes he names. Best was an outsider; the English words “embargo” and “talisman” are his.">
+When a rahui (embargo) was instituted over land, water, path, or products in days of old, a post was often set up as a token of the prohibition. A frond of fern would be tied to this post to serve as what is termed a maro, and this, together with a stone, were then taken away and carefully concealed. With them was taken and hidden the kapu of the pou rahui, or prohibitory post. This is the aria of the post, and it does not consist of anything material.
+
+When the expert was erecting the rahui post he recited charms to render it effective in protecting the land or products, and also another to empower it to destroy any person who interfered with it. In doing this he made a pass with his hand as though marking a line on the earth. This was the waro rahui (the rahui chasm, the abyss of death) to which the offender was to be consigned for his nefarious act.
+
+Should the expert learn, in after-days, of any act of kairamua, or infringement of the rahui, he would know that the rahui had “gone to sleep”; hence he would proceed to turuki it — that is, to supplement it, to awaken it and make it exercise its powers, to re-enforce it.
+
+Another form of whakaoho, or rousing act, was performed when it was seen that the land, forest, or water was not furnishing food-supplies as well as usual — that such fruits, game, or fish were in poor condition or poor supply. The expert would convey the kapu (the immaterial, imaginary emblem of the material emblematical post) to the ahi taitai, a specially generated tapu fire. At this fire certain ritual was recited over the kapu in order to make it restore the fertility or productiveness of the land, forest, &amp;c. The mauri of the land, of man, of water, &amp;c., were included in this ceremony, presumably to render it the more effective.
+
+A Ngati-Porou native informed me that in his district the stone mauri of a river or stream would have certain ritual recited over it to endow it with the necessary powers or virtue, and would then be concealed somewhere near the stream. The result would be that an abundance of fish would be found in such river. Of a similar nature were mauri of lakes, of forests, and of pools or streams resorted to by pigeons, and where they were snared. Should such a talisman be taken away by any person, then the fish or birds would become scarce; they would move away to other parts.
+
+The sea mauri of the Whanau-a-Apanui Tribe is said to be a rata tree. The first fish caught of any season was deposited at that tree, evidently as an offering to the gods.
+
+The mauri of a forest was deemed a very important matter, more especially among such tribes as were unable to produce large quantities of cultivated food products.
+</tradition-source>
+
+<tradition-source title="Rata and the king tree of Ihu-ata (Tahiti)" cite="Teuira Henry, Ancient Tahiti (1928), pp. 483–486, Tahitian with Henry’s English; no narrator named.">
+Manava no te ra’au i te hi’ora’a!
+Manava no te tupura’a ra’au i te fenua!
+Manava no te tutonu ra’a o te ra’au!
+Manava no te hi’ara’a o te ra’au!
+Manava no te tapura’a o te ra’au!
+Manava no te tutai ra’a o te ra’au!
+
+Welcome to the tree we behold!
+Welcome to the tree growing in the ground!
+Welcome to the tree overlooking us!
+Welcome to the tree to fall!
+Welcome to the tree to be chopped!
+Welcome to the tree to be drawn away!
+
+They came to an immense tree called mao-mea, and Rata, delighted with it, was about to chop when the artisans begged him to halt, saying that it was a mo’i or king tree, sacred to the god, Ihu-ata, and that they were surrounded by the gods of the cliffs, the gods of the recesses, and the gods of the air, who would wreak vengeance upon them if they were to dare to touch it.
+
+E Ihu-ata e, e te mano o te atua!
+Te atua i te aivi e, a pou!
+Te atua i te fa’a e, a pou!
+Te atua tapotu e, a pou!
+A pou, e fa’ati’a tatou i te ra’au mo’i nei, na pohe, ua tua hia e Rata!
+
+O Ihu-ata, O, thousands of gods!
+Gods of the cliffs, come down!
+Gods of the valleys, come down!
+Gods flying over each other, come down!
+Come down, and let us raise this king tree, which is stricken, chopped down by Rata!
+
+E ra’au mo’a tena ta ’oe i tapu na te atua, na Ihu-ata; teie a ’itea teie nei vao te ta’ahi ra’a hia e te avae ta’ata, e ua riri ana’e te nu’u a te atua ia ’oe i tereira mea.
+
+This is a sacred tree that you have felled, it belongs to the god, Ihu-ata; this is the first time that this recess has been trodden by the foot of man, for which reason the gods are displeased with you.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"maori","name":"Tiaki: to guard, to keep","note":"Tregear: to guard, to keep, a guardian, a keeper. In the Rata story, “te tangata tiaki o te Toi,” the man who kept watch.","refs":["tregear-1891","grey-1855"]},
+ {"kind":"maori","name":"The tree is Tāne","note":"“Ka tikina mai a Tane, ka whakaarahia ki runga, ka tu”: Tāne’s family fetch Tāne and stand him up again.","refs":["grey-1855"],"links":["mi-hineahuone"]},
+ {"kind":"maori","name":"Who gave you authority?","note":"Tāne’s children shame Rata for felling the forest god without asking, then build his canoe themselves.","refs":["grey-1855","buck-1949"]},
+ {"kind":"maori","name":"Recognition of Tāne’s parenthood","note":"Te Rangi Hīroa: before a tree child of Tāne was felled, a chant or an offering had to recognize him.","refs":["buck-1949"]},
+ {"kind":"maori","name":"The first share","note":"The first kūmara to Rongo, the first bird to Tāne, the first fish to Tangaroa, fern root to Haumia. The gods wanted recognition, not quantity.","refs":["buck-1949"],"links":["mi-rangi-papa"]},
+ {"kind":"maori","name":"E ika pōpō kia Tangaroa","note":"On the Taranaki coast the first fish was tapped on the canoe and dropped back into the sea.","refs":["buck-1949"]},
+ {"kind":"maori","name":"Pou rāhui","note":"A post with a fern frond and a hidden stone and kapu closed land, water or food, and its line on the earth warned off those who broke it.","refs":["best-1922","tregear-1891"]},
+ {"kind":"maori","name":"Waking a tired land","note":"When the land, forest or water gave poorly, the kapu was taken to the ahi taitai to restore its fertility.","refs":["best-1922"]},
+ {"kind":"maori","name":"Mauri of rivers and forests","note":"A stone in the Rangitaiki, a rata tree for Te Whānau-a-Apanui’s sea: take the mauri away and the fish and birds move off.","refs":["best-1922"]},
+ {"kind":"tahitian","name":"Rata and the king tree","note":"Rata fells the moʻi of Ihu-ata; Tuoi-papa-papa: “this is the first time that this recess has been trodden by the foot of man.”","refs":["henry-1928"]},
+ {"kind":"tahitian","name":"Welcome to the tree","note":"Before the first cut, they greet the tree: “Manava no te raʻau i te hiʻoraʻa!”","refs":["henry-1928"]},
+ {"kind":"hawaiian","name":"Kiaʻi and lāhui","note":"Tregear sets Hawaiian kiaʻi (to watch over) beside tiaki, and lāhui (to lay a kapu; an assemblage) beside rāhui.","refs":["tregear-1891"]},
+ {"kind":"hawaiian","name":"The aku and the ʻōpelu","note":"Malo: six months the aku was kapu, six months the ʻōpelu. “Thus it was every year.”","refs":["malo-emerson-1903"],"links":["km-ahupuaa"]},
+ {"kind":"ecology","name":"No-take reserves","note":"Across studies worldwide, closed waters hold more fish, bigger fish and more kinds. Beside the practice, not proof of mauri.","refs":["lester-2009"]},
+ {"kind":"ecology","name":"Kelp comes back","note":"In northeastern Aotearoa reserves, snapper and rock lobster returned, kina grazing fell, and kelp regrew.","refs":["babcock-1999","shears-2002"]},
+ {"kind":"philosophy","name":"Not “don’t use”","note":"No one in these tellings is told not to take. They are told to ask, to give the first back, and to let a tired place rest.","refs":["buck-1949","best-1922"]}
+]}</kumu-connections>
 `
             }
 
