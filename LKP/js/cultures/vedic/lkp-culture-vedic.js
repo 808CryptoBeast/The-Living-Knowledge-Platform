@@ -19,8 +19,239 @@
               id:       'vd-nasadiya',
               num:      'VD·01',
               title:    'The Nasadiya Sukta — \"Not Then Was\"',
-              readTime: '12 min',
-              content: `\n<p class=\"lead\">The Nasadiya Sukta (Rigveda 10.129) is one of the most philosophically sophisticated creation hymns in any human tradition. Its name comes from its opening: <strong>\"Na asit\"</strong> — \"Not then was.\" What does it mean to begin a creation story by describing what did NOT exist? This single choice reveals a radically different approach to cosmology.</p>\n\n<h4>Not Being & Pure Potential</h4>\n<p>The Nasadiya begins: <em>\"Not then was nor not-was; there was no sky nor the heavens beyond. What stirred? Where? And in whose protection? What was the water, the deep and mighty water?\"</em></p>\n<p>The Nasadiya does not posit a creator god who shapes pre-existing material. It begins in a state that is neither being nor non-being — what Hindu philosophy calls <strong>Brahman</strong>, the ultimate undifferentiated reality. From this state of pure potential, without external agent or command, the universe emerges through an inherent principle of manifestation.</p>\n\n<callout>Modern quantum cosmology describes something strikingly similar: the universe may have emerged not from \"nothing\" (which itself requires definition) but from a state of quantum potential — described mathematically but not physically manifest. The Nasadiya\'s \"not-being and being\" resonates with quantum superposition: a state that is neither definitively this nor that, until the act of emergence/observation collapses potential into actual.</callout>\n\n<h4>Emergence Without External Creator</h4>\n<p>The Nasadiya concludes: <em>\"Whence this creation hath arisen, perhaps it formed itself, or perhaps it did not. The one who looks down on it in the highest heaven, only he knows, or perhaps even he does not know.\"</em></p>\n<p>This is radical philosophical honesty: the text acknowledges uncertainty at the very heart of the cosmological question. It does not claim final knowledge. It describes a process of emergence that is fundamentally self-organizing and mysterious — not reducible to simple causation by external will.</p>\n\n<reflect>\nWhat is philosophically significant about a creation hymn that begins by describing what did NOT exist — and ends by admitting even the highest observer may not know the ultimate source?\nHow does the Nasadiya\'s state of neither being nor non-being compare with Nun, Pō, and Te Kore — and where must the comparison stop?\nWhat changes when a sacred text invites honest uncertainty rather than requiring the reader to claim certainty they do not have?\n</reflect>\n`
+              readTime: '14 min',
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Vedic · Cosmology &amp; the Rigveda · VD·01</p>
+  <h2 class="kumu-hero__title">The Nāsadīya Sūkta — “Not Then Was”</h2>
+  <p class="kumu-hero__subtitle">Neither being nor non-being, darkness hidden by darkness, and who really knows</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<p class="lead">The <strong>Nāsadīya Sūkta</strong> is hymn 129 of the tenth book of the Rigveda. It is named for its first words, <em>nāsad āsīt</em>: “the non-existent was not.” In seven verses it goes back before death and deathlessness, before night and day, to a One that breathed without wind, and then it asks who really knows how any of it came to be. The old Indian teachers who read it closely didn’t agree about what that question means, and that is where this writing starts.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
+
+<p>I lead with the Sanskrit and with India’s own teachers. The hymn is given from the edition Max Müller printed in 1874 together with the commentary of <strong>Sāyaṇa</strong>, the medieval Indian scholar whose <em>Vedārthaprakāśa</em>, “the light on the meaning of the Veda,” is the great traditional commentary on the whole Rigveda. Sāyaṇa reads the hymn as a Vedāntin. Beside him is <strong>Sarvepalli Radhakrishnan</strong>, the philosopher who later became President of India, in his <em>Indian Philosophy</em> (1923), and he reads it another way. Ralph Griffith’s English of 1897 sits beside them both. He was an outsider, and in his notes he quotes “an Indian Commentator” for the hard first line.</p>
+
+<p>According to the tradition Sāyaṇa follows, the seer of the hymn is <em>Prajāpati Parameṣṭhin</em>, its metre is <em>triṣṭubh</em>, and its deity is <em>Paramātman</em>, the highest Self, because the hymn is about the making, keeping and dissolving of the worlds. The word-by-word glosses below are this platform’s; the readings are the teachers’ own.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Neither non-being nor being</h4>
+
+<scripture title="Nāsad āsīt" cite="Rigveda 10.129.1–2, Sanskrit as in Müller’s edition with Sāyaṇa (1874), pp. 463–465, transliterated without accents; Griffith’s English, The Hymns of the Rigveda (1897), p. 575">
+nāsad āsīn no sad āsīt tadānīṃ nāsīd rajo no vyomā paro yat
+kim āvarīvaḥ kuha kasya śarmann ambhaḥ kim āsīd gahanaṃ gabhīram
+Then was not non-existent nor existent: there was no realm of air, no sky beyond it.
+What covered in, and where? and what gave shelter? Was water there, unfathomed depth of water?
+na mṛtyur āsīd amṛtaṃ na tarhi na rātryā ahna āsīt praketaḥ
+ānīd avātaṃ svadhayā tad ekaṃ tasmād dhānyan na paraḥ kiṃ canāsa
+Death was not then, nor was there aught immortal: no sign was there, the day’s and night’s divider.
+That One Thing, breathless, breathed by its own nature: apart from it was nothing whatsoever.
+</scripture>
+
+<p>The hymn begins by taking away both answers. <em>Asat</em>, the non-existent, was not. <em>Sat</em>, the existent, was not either. Then it takes away the places: no <em>rajas</em>, the middle realm of air, no <em>vyoman</em>, the sky beyond. Then it asks its first questions. What covered it? Where? In whose shelter? Was there water?</p>
+
+<p>Sāyaṇa takes the first line slowly. He says the verse describes the state <em>before</em> creation, the time of <em>pralaya</em>, dissolution, when the whole spread of the world has been withdrawn. The cause of the world then was not <em>asat</em> in the sense of something utterly impossible, “like the horn of a hare,” because nothing can come from that. And it was not <em>sat</em> the way the Self is. It was <em>ubhaya-vilakṣaṇam anirvācyam</em>, different from both and impossible to put into words. Even the deep water is taken away. He answers the fourth question himself: was there water? <em>“tad api naivāsīt”</em>, that too was not.</p>
+
+<p>Griffith’s note gives the same idea in English from “an Indian Commentator”: it was <em>“an unapparent condition, which, from the absence of distinctness, was not an ‘entity,’ while from its being the source of the world’s production, it was not a ‘non-entity.’”</em> Radhakrishnan says it plainly: <em>“The first line brings out the inadequacy of our categories.”</em></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The One that breathed without wind</h4>
+
+<p>Verse two takes away time. No death, and so no deathlessness either. No <em>praketa</em>, no sign marking night off from day. And yet something was there: <em>ānīd avātaṃ svadhayā tad ekam</em>, “that One breathed, windless, by its own power.” The verb is breathing, the most alive word there is, set right beside <em>avāta</em>, without wind, without air to breathe.</p>
+
+<p>For Sāyaṇa, <em>tad ekam</em>, that One, is <em>“sakala-vedānta-prasiddhaṃ brahma-tattvam”</em>, the reality of Brahman known throughout the Upaniṣads. Radhakrishnan calls it <em>“the primal unconditioned groundwork of all being… We cannot express what it is except that it is.”</em> The hymn itself never uses the word Brahman. It just says <em>that One</em>, and stops.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="1">Read the whole hymn in Sanskrit and English</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Darkness hidden by darkness</h4>
+
+<scripture title="Tama āsīt" cite="Rigveda 10.129.3–4, Müller’s edition with Sāyaṇa (1874), pp. 466–468; Griffith (1897), p. 575">
+tama āsīt tamasā gūḷham agre ’praketaṃ salilaṃ sarvam ā idam
+tuchyenābhv apihitaṃ yad āsīt tapasas tan mahinājāyataikam
+Darkness there was: at first concealed in darkness this All was indiscriminated chaos.
+All that existed then was void and formless: by the great power of Warmth was born that Unit.
+kāmas tad agre sam avartatādhi manaso retaḥ prathamaṃ yad āsīt
+sato bandhum asati nir avindan hṛdi pratīṣyā kavayo manīṣā
+Thereafter rose Desire in the beginning, Desire, the primal seed and germ of Spirit.
+Sages who searched with their heart’s thought discovered the existent’s kinship in the non-existent.
+</scripture>
+
+<p>Verse three is where I stop every time. <em>Tama āsīt tamasā gūḷham agre</em>: darkness was, hidden by darkness, in the beginning. Everything was <em>salila</em>, Griffith’s “chaos”, though the word is the ordinary word for water, the flood. Inside it lay something covered over, <em>ābhu</em>, the coming-to-be, and it was born <em>tapasas mahinā</em>, by the greatness of <em>tapas</em>. Tapas is heat, the heat of the fire and of the body working hard, and it is also the heat a person builds by discipline and long concentration.</p>
+
+<p>Sāyaṇa reads the darkness as <em>māyā</em>, a real, positive ignorance that covers the Self the way night covers everything in it. He quotes Manu for it: <em>“āsīd idaṃ tamobhūtam aprajñātam alakṣaṇam”</em>, this was made of darkness, unknown, without marks. He reads <em>salila</em> as a comparison, like water mixed into milk: the world was there, but you couldn’t tell it apart from its cause. And he reads tapas as thought. It is the Lord <em>reflecting on what was to be created</em>, and he backs that with the Muṇḍaka Upaniṣad’s line about the one <em>“whose tapas is made of knowing.”</em></p>
+
+<p>Then verse four: <em>kāmas tad agre sam avartata</em>, desire came first, <em>manaso retaḥ prathamam</em>, the first seed of mind. For Sāyaṇa this is the Lord’s wish to create, and he quotes the Taittirīya Upaniṣad: <em>“so ’kāmayata bahu syāṃ prajāyeyeti”</em>, he wished, “may I be many, may I be born,” and he did tapas, and he made all this. Radhakrishnan reads it as the first stir of self-awareness: desire <em>“denotes intellectual stir, the sense of deficiency as well as active effort. It is the bond binding the existent to the non-existent.”</em></p>
+
+<p>And who found that bond? <em>Kavayaḥ</em>, the poet-seers, <em>hṛdi pratīṣyā… manīṣā</em>, searching in the heart, with insight. Sāyaṇa calls them <em>yogins</em> who know past, future and present. The hymn says the kinship of what is with what is not was found by looking inward, not out at the sky.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The cord stretched across</h4>
+
+<p>Verse five draws a line: <em>tiraścīno vitato raśmir eṣām</em>, their cord was stretched across. Was it below? Was it above? There were seed-placers, there were great powers, <em>svadhā</em> below and <em>prayati</em>, striving, above. Griffith’s note takes it as a line drawn to divide the upper world from the lower.</p>
+
+<p>Sāyaṇa reads <em>raśmi</em> as a ray. Creation, he says, spread <em>“like the ray of the sun which, the moment it rises, fills the whole world at once,”</em> so fast that you can’t say what came first, below, across or above. In his reading the seed-placers are the living beings who act and taste the fruit of their acts, and the great powers are the elements they live among.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Who really knows?</h4>
+
+<scripture title="Ko addhā veda" cite="Rigveda 10.129.6–7, Müller’s edition with Sāyaṇa (1874), pp. 469–471; Griffith (1897), p. 576">
+ko addhā veda ka iha pra vocat kuta ājātā kuta iyaṃ visṛṣṭiḥ
+arvāg devā asya visarjanenāthā ko veda yata ābabhūva
+Who verily knows and who can here declare it, whence it was born and whence comes this creation?
+The Gods are later than this world’s production. Who knows then whence it first came into being?
+iyaṃ visṛṣṭir yata ābabhūva yadi vā dadhe yadi vā na
+yo asyādhyakṣaḥ parame vyoman so aṅga veda yadi vā na veda
+He, the first origin of this creation, whether he formed it all or did not form it,
+Whose eye controls this world in highest heaven, he verily knows it, or perhaps he knows not.
+</scripture>
+
+<p>The gods can’t answer, because they came <em>arvāk</em>, on this side of it, after. Then the last verse: the one who oversees it in the highest heaven, <em>so aṅga veda</em>, he surely knows, <em>yadi vā na veda</em>, or else he does not know.</p>
+
+<p>This is the line most people quote today, and they usually hear doubt in it. Even the highest might not know. Sāyaṇa doesn’t hear it that way. For him it is how you say something is beyond everyone: <em>“if even he did not know, who else could know? Only the all-knowing Lord knows that creation, and no other.”</em> He reads <em>yadi vā dadhe yadi vā na</em>, whether he holds it or not, the same way. If anyone holds the world up, it is the Lord and no one else.</p>
+
+<p>Radhakrishnan stays closer to the question. <em>“The last phrase, ‘ko veda?’ (‘who knows?’) brings out the mystery of creation which has led later thinkers to call it maya.”</em> And he pushes back on reading māyā into the hymn itself. <em>“We see clearly that there is no basis for any conception of the unreality of the world in the hymns of the Rg-Veda. The world is not a purposeless phantasm, but is just the evolution of God.”</em> So the two great Indian readers here disagree. Sāyaṇa finds Vedānta’s māyā in the darkness. Radhakrishnan says the world in this hymn is real, the One unfolding.</p>
+
+<p>I don’t have to settle that, and I don’t think the hymn wants me to. It ends on a question, and the teachers who knew it best still argue over what kind of question it is.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="2">Read Sāyaṇa’s readings in English</button> <button type="button" class="trad-goto" data-trad-goto="3">Read Radhakrishnan</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside our own Pō</h4>
+
+<p>Reading this as Kanaka Maoli, I can’t miss how it sits next to the Kumulipo. Our chant also starts in darkness, <em>Pō</em>, and the first wā is a night that gives birth (<a href="#km-wa-01">Wā ʻEkahi</a>). The Māori nights before Te Ao Mārama follow <em>te kore</em>, the nothing that is full of potential (<a href="#mi-te-po">MI·01</a>), and in Kemet there is Nun, the dark water before the first land (<a href="#ke-nun">Nun</a>). Each of them begins before light, in a darkness that isn’t empty.</p>
+
+<p>But they part in a way that matters. The Kumulipo answers its darkness with a genealogy. Something is born, then the next thing, and the line comes all the way down to the chiefs it was chanted for. The Nāsadīya answers its darkness with a question. It even tells you the gods came too late to know. One tradition remembers who came from whom. The other asks who could possibly know. I hold both.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the hymn: heat, darkness and the edge of the question</h4>
+
+<p>Modern cosmology has its own account of the beginning. I’ll set it next to the hymn without making either one prove the other.</p>
+
+<p>In 1965 two scientists working with a radio antenna found a faint hiss coming from every direction in the sky (<src ref="penzias-wilson-1965">Penzias &amp; Wilson 1965</src>). It turned out to be the cooled glow of a time when the whole universe was hot and dense. The hymn’s One was born by the greatness of <em>tapas</em>, heat. The physicists found the leftover heat of the young universe. Those aren’t the same claim. Tapas in the hymn is also discipline and thought, and the physics knows nothing about desire or seers.</p>
+
+<p>Cosmologists also describe a long dark age after that heat cooled, before the first stars formed and lit the universe up (<src ref="bromm-yoshida-2011">Bromm &amp; Yoshida 2011</src>). <em>Tama āsīt tamasā gūḷham agre</em>, darkness hidden by darkness in the beginning, sits close to that picture. It sits just as close to our own Pō.</p>
+
+<p>And at the very edge, physics reaches its own <em>ko veda</em>, who knows. Some physicists have proposed ways a universe could come into being with no earlier time before it, “from nothing” in Vilenkin’s phrase, or with no boundary at the beginning at all (<src ref="vilenkin-1982">Vilenkin 1982</src>; <src ref="hartle-hawking-1983">Hartle &amp; Hawking 1983</src>). These are proposals, not settled results. The hymn and the physics both reach a place where the usual words, being and not-being, before and after, stop working. The hymn says so in its first line.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">The Rigveda is a living scripture, still recited by people who learned it by heart from their teachers. This writing reads the Sanskrit as Müller printed it with Sāyaṇa’s commentary, Radhakrishnan’s reading of 1923 and Griffith’s English. It is not a teaching from any sampradāya.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Native-language text and commentary first.</strong> <src ref="muller-sayana-1874">Müller (ed.), Rig-Veda-Sanhitā with the commentary of Sāyaṇāchārya, vol. VI (1874)</src>, pp. 463–471: the Sanskrit of 10.129 and Sāyaṇa’s <em>Vedārthaprakāśa</em> on it, read from the scan in Devanagari. The commentary is quoted in this platform’s English paraphrase, with Sāyaṇa’s own words in transliteration where given. His seer, metre and deity follow the Anukramaṇī he quotes (<em>“nāsat sapta prajāpatiḥ parameṣṭhī bhāvavṛttam”</em>).</p>
+    <p><strong>Indian scholarship.</strong> <src ref="radhakrishnan-1923">Radhakrishnan, Indian Philosophy, vol. I (1923)</src>, pp. 100–103. He quotes Max Müller’s translation of the hymn and then gives his own reading.</p>
+    <p><strong>Beside them.</strong> <src ref="griffith-1897">Griffith, The Hymns of the Rigveda, vol. II (1897)</src>, pp. 575–576, his English and notes. His note that Wilson, following Sāyaṇa, took <em>tapas</em> as “austerity” and as contemplation of what was to be created agrees with Sāyaṇa’s text.</p>
+    <p><strong>Reading with care.</strong> Griffith’s English is quoted as printed. His “chaos” for <em>salila</em> and “Spirit” for <em>manas</em> are his choices; <em>salila</em> is water, the flood, and <em>manas</em> is mind. His “Warmth” is <em>tapas</em>. Sāyaṇa reads the hymn through Advaita Vedānta, which came long after it was composed; Radhakrishnan says māyā is a later idea. Both are given, and neither is treated as the hymn’s only meaning. The old version of this writing said the hymn begins “Na asit”; it begins <em>nāsad āsīt</em>, “the non-existent was not”. It also said the hymn describes Brahman; that is Sāyaṇa’s reading, not the hymn’s word.</p>
+    <p><strong>Not yet sourced here.</strong> Sāyaṇa’s dates and his place at the Vijayanagara court. Radhakrishnan’s later life as President of India. The Taittirīya Brāhmaṇa’s repetition of this hymn. Living recitation traditions of the hymn.</p>
+    <p><strong>Indian scholars to read next (not consulted).</strong> Sri Aurobindo, <em>The Secret of the Veda</em>. Swami Dayananda Saraswati’s Rigveda commentary. The Nirukta of Yāska, which Sāyaṇa cites for <em>rajas</em> as “the worlds”.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: the universe was once hot and dense, and the cooled light of that heat still fills the sky (<src ref="penzias-wilson-1965">Penzias &amp; Wilson 1965</src>). Well supported: there was a long dark age before the first stars and galaxies lit up (<src ref="bromm-yoshida-2011">Bromm &amp; Yoshida 2011</src>). Speculative: proposals for how a universe might begin with no time before it (<src ref="vilenkin-1982">Vilenkin 1982</src>; <src ref="hartle-hawking-1983">Hartle &amp; Hawking 1983</src>). All are cited from their published records; the full texts have not been read for this platform. They sit beside the hymn and are not evidence for it.</p>
+    <p><strong>The recorded texts.</strong> The whole hymn in Sanskrit with Griffith’s English; Sāyaṇa’s readings, verse by verse, in English paraphrase; Radhakrishnan’s reading.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave the hymn’s opening wrongly, said it describes Brahman, and compared it to quantum superposition. It has been rewritten from the texts above, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="Rigveda 10.129, the Nāsadīya Sūkta" cite="Sanskrit as printed in Max Müller (ed.), Rig-Veda-Sanhitā with the commentary of Sāyaṇāchārya, vol. VI (1874), pp. 463–471, transliterated without accents; English by Ralph T. H. Griffith, The Hymns of the Rigveda, vol. II (1897), pp. 575–576.">
+nāsad āsīn no sad āsīt tadānīṃ nāsīd rajo no vyomā paro yat
+kim āvarīvaḥ kuha kasya śarmann ambhaḥ kim āsīd gahanaṃ gabhīram
+1. Then was not non-existent nor existent: there was no realm of air, no sky beyond it.
+What covered in, and where? and what gave shelter? Was water there, unfathomed depth of water?
+
+na mṛtyur āsīd amṛtaṃ na tarhi na rātryā ahna āsīt praketaḥ
+ānīd avātaṃ svadhayā tad ekaṃ tasmād dhānyan na paraḥ kiṃ canāsa
+2. Death was not then, nor was there aught immortal: no sign was there, the day’s and night’s divider.
+That One Thing, breathless, breathed by its own nature: apart from it was nothing whatsoever.
+
+tama āsīt tamasā gūḷham agre ’praketaṃ salilaṃ sarvam ā idam
+tuchyenābhv apihitaṃ yad āsīt tapasas tan mahinājāyataikam
+3. Darkness there was: at first concealed in darkness this All was indiscriminated chaos.
+All that existed then was void and formless: by the great power of Warmth was born that Unit.
+
+kāmas tad agre sam avartatādhi manaso retaḥ prathamaṃ yad āsīt
+sato bandhum asati nir avindan hṛdi pratīṣyā kavayo manīṣā
+4. Thereafter rose Desire in the beginning, Desire, the primal seed and germ of Spirit.
+Sages who searched with their heart’s thought discovered the existent’s kinship in the non-existent.
+
+tiraścīno vitato raśmir eṣām adhaḥ svid āsīd upari svid āsīt
+retodhā āsan mahimāna āsan svadhā avastāt prayatiḥ parastāt
+5. Transversely was their severing line extended: what was above it then, and what below it?
+There were begetters, there were mighty forces, free action here and energy up yonder.
+
+ko addhā veda ka iha pra vocat kuta ājātā kuta iyaṃ visṛṣṭiḥ
+arvāg devā asya visarjanenāthā ko veda yata ābabhūva
+6. Who verily knows and who can here declare it, whence it was born and whence comes this creation?
+The Gods are later than this world’s production. Who knows then whence it first came into being?
+
+iyaṃ visṛṣṭir yata ābabhūva yadi vā dadhe yadi vā na
+yo asyādhyakṣaḥ parame vyoman so aṅga veda yadi vā na veda
+7. He, the first origin of this creation, whether he formed it all or did not form it,
+Whose eye controls this world in highest heaven, he verily knows it, or perhaps he knows not.
+</tradition-source>
+
+<tradition-source title="Sāyaṇa’s readings, verse by verse" cite="Sāyaṇa, Vedārthaprakāśa on Rigveda 10.129, in Müller’s edition, vol. VI (1874), pp. 463–471. Read from the Devanagari scan. English paraphrase by this platform, with Sāyaṇa’s own words in transliteration.">
+Before the hymn. The seer is Prajāpati Parameṣṭhin, the metre triṣṭubh, and the deity the Paramātman, the highest Self, because the hymn tells of the making, keeping and dissolving of space and the other elements.
+
+Verse 1. The verses that follow, from “tapasas tan mahinājāyataikam” on, will tell of creation. This verse describes the state before it: pralaya, dissolution, when the whole spread of the world has been withdrawn. The root cause of the world then was not asat, like a hare’s horn, for nothing could come from that. Nor was it sat, as the Self is. It was “ubhaya-vilakṣaṇam anirvācyam”, different from both and not to be put into words. There were no worlds below, no middle air, no sky above. What covered, and where, and for whose experience? There was nothing to cover and no one to experience it. Was there deep water? “tad api naivāsīt”: that too was not.
+
+Verse 2. There was no death, and so no deathlessness. There was no sign of night and day, since there was no sun and moon, and so no months, seasons or years. “ānīt”: the reality of Brahman known throughout the Vedānta was, as if breathing. “avātam”: yet without breath, for the pure Brahman has no relation to breath.
+
+Verse 3. The darkness is māyā, a positive ignorance that covers the Self as night covers all things. As Manu says, “āsīd idaṃ tamobhūtam aprajñātam alakṣaṇam”: this was made of darkness, unknown, without marks. Salila: the world was there joined to its cause without division, like water mixed into milk, impossible to tell apart. Tapas is the reflection on what was to be created, as it is said of the one “whose tapas is made of knowing.”
+
+Verse 4. Before creation, desire arose in the mind of the Lord: the wish to create. Its seed was the merit made by living beings in the age before. As it is said, “so ’kāmayata bahu syāṃ prajāyeyeti”: he wished, may I be many, may I be born; he did tapas, and made all this. The kavayaḥ are yogins who know past, future and present. Searching in the heart with insight, they found in the unmanifest cause the bond of all that now exists.
+
+Verse 5. Creation spread like the ray of the sun, which the moment it rises fills the whole world at once, so fast that one cannot say whether it went first across, below or above. Some of what was made were the seed-placers, the living beings who act and taste the fruit of their acts. Others were the great powers, space and the elements, which they live among.
+
+Verse 6. Who knows truly, who could declare it here, from what material and by what cause this many-formed creation came? The gods were made after the elements, so how could they know what came before them? And if the gods do not know, what person could?
+
+Verse 7. The highest Lord, who oversees this world in the highest heaven, he knows; or if he did not know, who else could know? Only the all-knowing Lord knows that creation, and no other. In the same way, if anyone holds this world up, it is the Lord who holds it, and no one else.
+</tradition-source>
+
+<tradition-source title="Radhakrishnan on the hymn" cite="Sarvepalli Radhakrishnan, Indian Philosophy, vol. I (1923), pp. 101–103.">
+We find in this hymn a representation of the most advanced theory of creation. First of all there was no existent or non-existent. The existent in its manifested aspect was not then. We cannot on that account call it the non-existent, for it is positive being from which the whole existence arrives. The first line brings out the inadequacy of our categories. The absolute reality which is at the back of the whole world cannot be characterised by us as either existent or non-existent.
+
+The one breathed breathless by its own power. Other than that there was not anything beyond. First cause of all it is older than the whole world, with the sun, moon, sky and stars. It is beyond time, beyond space, beyond age, beyond death and beyond immortality. We cannot express what it is except that it is. Such is the primal unconditioned groundwork of all being.
+
+According to the hymn, desire constitutes the secret of the being of the world. Desire or kama is the sign of self-consciousness, the germ of the mind, manaso retah. It is the ground of all advance, the spur of progress. Desire is more than thought. It denotes intellectual stir, the sense of deficiency as well as active effort. It is the bond binding the existent to the non-existent.
+
+The last phrase, “ko veda?” (“who knows?”) brings out the mystery of creation which has led later thinkers to call it maya.
+
+The hymn tells us the how of creation, not the whence. It is an explanation of the fact of creation.
+
+We see clearly that there is no basis for any conception of the unreality of the world in the hymns of the Rg-Veda. The world is not a purposeless phantasm, but is just the evolution of God.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"vedic","name":"Nāsad āsīt","note":"The non-existent was not, and the existent was not: the hymn opens by taking both answers away.","refs":["muller-sayana-1874","griffith-1897"]},
+ {"kind":"vedic","name":"Anirvācya","note":"Sāyaṇa: the cause was not a hare’s horn and not the Self, but different from both and beyond words.","refs":["muller-sayana-1874"]},
+ {"kind":"vedic","name":"Tad ekam","note":"That One breathed, windless, by its own power. Sāyaṇa reads it as Brahman; the hymn only says “that One.”","refs":["muller-sayana-1874","radhakrishnan-1923"]},
+ {"kind":"vedic","name":"Darkness hidden by darkness","note":"Tama āsīt tamasā gūḷham agre. For Sāyaṇa the darkness is māyā, as in Manu’s “tamobhūtam.”","refs":["muller-sayana-1874"]},
+ {"kind":"vedic","name":"Tapas","note":"Heat and discipline. The One is born by its greatness; Sāyaṇa reads it as the Lord reflecting on what is to be made.","refs":["muller-sayana-1874","griffith-1897"]},
+ {"kind":"vedic","name":"Kāma, the first seed of mind","note":"Desire came first. Radhakrishnan: “the bond binding the existent to the non-existent.”","refs":["radhakrishnan-1923","muller-sayana-1874"]},
+ {"kind":"vedic","name":"Found in the heart","note":"The poet-seers found the kinship of being in non-being by searching inward with insight.","refs":["muller-sayana-1874"]},
+ {"kind":"vedic","name":"The gods came after","note":"Arvāg devāḥ: the gods are on this side of creation, so they cannot say where it came from.","refs":["griffith-1897","muller-sayana-1874"]},
+ {"kind":"philosophy","name":"Who knows? Two readings","note":"Sāyaṇa: if even he did not know, who could; only the Lord knows. Radhakrishnan: the mystery later called māyā, though the world in the hymn is real.","refs":["muller-sayana-1874","radhakrishnan-1923"]},
+ {"kind":"hawaiian","name":"Pō that gives birth","note":"The Kumulipo also begins in darkness, but answers it with a genealogy, not a question.","refs":["beckwith-1951"],"links":["km-wa-01"]},
+ {"kind":"maori","name":"Te Kore and Te Pō","note":"The Māori nothing and the nights before the world of light.","refs":["taylor-1855","shortland-1882"],"links":["mi-te-po"]},
+ {"kind":"tradition","name":"Nun, the dark water","note":"Kemet’s waters before the first land, beside the hymn’s question: was there water?","links":["ke-nun"]},
+ {"kind":"cosmology","name":"The leftover heat","note":"The glow of the hot young universe fills the sky. Beside tapas, not proof of it.","refs":["penzias-wilson-1965"]},
+ {"kind":"cosmology","name":"The cosmic dark ages","note":"A long darkness before the first stars lit up.","refs":["bromm-yoshida-2011"]},
+ {"kind":"physics","name":"Physics’ own “who knows”","note":"Speculative proposals for a universe with no time before it.","refs":["vilenkin-1982","hartle-hawking-1983"]}
+]}</kumu-connections>
+`
             },
             {
               id:       'vd-brahma-cycles',

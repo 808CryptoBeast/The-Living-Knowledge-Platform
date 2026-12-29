@@ -35,6 +35,7 @@
     hawaiian: 'Hawaiian knowledge',
     maori: 'Māori knowledge',
     tahitian: 'Tahitian knowledge',
+    vedic: 'Vedic knowledge',
     cosmology: 'Cosmology',
     physics: 'Physics',
     biology: 'Biology',
@@ -276,6 +277,20 @@
         { id: 'mi-hinetitama',    short: 'Hine-tītama',         gist: 'Dawn becomes the great woman of night' },
         { id: 'mi-maui',          short: 'Māui',                gist: 'The world shaped, and death not beaten' },
         { id: 'mi-kaitiakitanga', short: 'Kaitiakitanga',       gist: 'Care that follows from kinship' }
+      ]
+    },
+    vd: {
+      label: 'Cosmology & the Rigveda',
+      sourceTab: 'The Recorded Texts',
+      items: [
+        { id: 'vd-nasadiya',          short: 'Nāsadīya',        gist: 'Neither being nor non-being, and who knows' },
+        { id: 'vd-brahma-cycles',     short: 'Cycles of time',  gist: 'Yugas, kalpas and the days of Brahmā' },
+        { id: 'vd-vedic-astronomy',   short: 'Astronomy',       gist: 'Counting the sky for the rite' },
+        { id: 'vd-dharma-rta',        short: 'Ṛta & dharma',    gist: 'The order things keep, and the duty people keep' },
+        { id: 'vd-purusha',           short: 'Puruṣa',          gist: 'The cosmic person offered and divided' },
+        { id: 'vd-oral-transmission', short: 'Living voice',    gist: 'How the hymns were kept by mouth' },
+        { id: 'vd-yajna-fire',        short: 'Agni & yajña',    gist: 'The fire that carries the offering' },
+        { id: 'vd-yoga-cosmos',       short: 'Body & cosmos',   gist: 'The person as a small world' }
       ]
     }
   };
