@@ -969,28 +969,224 @@ IV.7–8. Whensoever, O descendant of Bharata! piety languishes, and impiety is 
               id:       'vd-purusha',
               num:      'VD·05',
               title:    'Purusha — The Cosmic Person as All That Is',
-              readTime: '11 min',
+              readTime: '12 min',
               content: `
-<p class="lead">The <strong>Purusha Sukta</strong> (Rigveda 10.90) describes the universe not as an empty container filled with matter, but as a <em>person</em> — a vast, conscious being whose body is all of existence. Sky, earth, sun, moon, directions, time, social order, fire, seasons: all emerge from the sacrifice of this primordial being. This hymn rewrites what cosmology can be.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Vedic · Cosmology & the Rigveda · VD·05</p>
+  <h2 class="kumu-hero__title">Puruṣa — The Cosmic Person as All That Is</h2>
+  <p class="kumu-hero__subtitle">The hymn of the Person, the verse that has been argued over, and Malo on one people from Wākea and Papa</p>
+</section>
 
-<h4>Purusha — The Original Thousand-Limbed Being</h4>
-<p>The Purusha Sukta opens: <em>"Purusha has a thousand heads, a thousand eyes, a thousand feet. Enveloping the earth from all sides, he stood ten finger-breadths beyond."</em> Purusha is not merely large — he exceeds the cosmos he fills. He is three-quarters immortal in the celestial realm; only one-quarter descends into the manifest world of time and matter.</p>
-<p>This image of a being who exceeds the world it generates carries an important metaphysical claim: reality is larger than what appears. The manifest world is a portion of Purusha, but Purusha overflows it. Brahman — ultimate reality — cannot be contained by its own creations.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">The Puruṣa Sūkta, Rigveda X.90, says the world was made from a person. The gods offered him up, and from his body came the moon and sun, the wind, the sky, the earth, the hymns themselves. It is one of the best-known hymns in India. It also holds the verse that names four classes of people born from four parts of his body. I read the whole hymn, and I read that verse with the Indian voices who have argued over it, with Ambedkar first among them.</p>
+</section>
 
-<h4>Sacrifice as Creation</h4>
-<p>The gods perform a sacrifice of Purusha himself — and from his sacrificed body, the entire world is constituted. From his mind comes the moon. From his eye, the sun. From his mouth, Indra and Agni. From his breath, the wind. From his navel, the sky's middle realm. From his head, the highest heaven. From his feet, the earth. From his ear, the directions.</p>
-<p>This is cosmology as anatomy: the world is a body, and each part of the world corresponds to a part of the original being. The sun is not merely a distant hot object — it is Purusha's eye, still looking. The earth is not merely ground — it is Purusha's feet, still supporting. Creation is not finished and done; it is the ongoing body of the one who generated it.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>Microcosm and Macrocosm</h4>
-<p>The Purusha Sukta establishes one of Vedic philosophy's most enduring principles: the human body recapitulates the cosmic body. The same correspondences that organize the cosmos organize the person. The sun corresponds to the eye; the moon to the mind; the wind to the breath; the directions to the ears. To know your own body is to know, in miniature, the structure of the universe. This principle becomes explicit in later Vedic philosophy: <em>Brahman</em> (the ultimate reality of the cosmos) equals <em>Atman</em> (the ultimate reality of the individual).</p>
+<p>The hymn is the Rigveda’s, in Ralph Griffith’s English (1897). His notes carry the readings of <strong>Sāyaṇa</strong>. For what the hymn means I lead with Indian voices: <strong>Sarvepalli Radhakrishnan</strong>, <em>Indian Philosophy</em> (1923), and <strong>B. R. Ambedkar</strong>, <em>Who Were the Shudras?</em> (1946). Ambedkar dedicated that book to Jotirao Phule, “the greatest Shudra of modern India,” and its opening chapter is a close examination of this hymn. For the Kanaka side I go to <strong>Davida Malo</strong>, who wrote about chiefs and common people in <em>Moʻolelo Hawaiʻi</em>.</p>
+</section>
 
-<twocol left="Purusha Sukta (Vedic)" right="Kanaka Maoli Kumulipo">The cosmos as sacrificed body — reality emerging from the offering of a primordial person, whose limbs become sky, earth, sun, moon, social order.||The Kumulipo as genealogical chant — life forms emerging in sequence from primordial Pō, each birth a line, the chant itself the living record of the descent.</twocol>
+<section class="kumu-section kumu-reveal">
+<h4>A thousand heads</h4>
 
-<reflect>
-What changes in how you relate to the sun, the wind, the earth when they are understood as parts of a living body rather than as physical forces operating mechanically?
-The Purusha exceeds the cosmos he fills — Brahman overflows its own creations. What does this claim protect against in a philosophy of the ultimate?
-The equation of Brahman (cosmic ultimate) with Atman (personal ultimate) is one of the most radical claims in human philosophy. What are its implications for how you understand your own identity?
-</reflect>
+<scripture title="The Person" cite="Rigveda X.90.1–4, tr. Griffith (1897), vol. II, pp. 517–518">
+A thousand heads hath Puruṣa, a thousand eyes, a thousand feet.
+On every side pervading earth he fills a space ten fingers wide.
+This Puruṣa is all that yet hath been and all that is to be;
+The Lord of Immortality which waxes greater still by food.
+So mighty is his greatness; yea, greater than this is Puruṣa.
+All creatures are one-fourth of him, three-fourths eternal life in heaven.
+With three-fourths Puruṣa went up: one-fourth of him again was here.
+</scripture>
+
+<p>Griffith’s note reads the “thousand” as innumerable: the Person is one with all created life. The “space ten fingers wide” he takes as the heart, where the self was thought to live. So the same Person who fills everything also fits inside a chest. And only a quarter of him is the world we see. The rest is beyond it.</p>
+
+<p>Then comes a line that turns back on itself: “From him Virāj was born; again Puruṣa from Virāj was born” (v. 5). Radhakrishnan reads this as the One dividing itself into the knower and the known. “Puruṣa is thus the begetter as well as the begotten. He is the Absolute as well as the self-conscious I” (p. 105). It sits close to the Nāsadīya, where the One stirs and desire is the first seed (<a href="#vd-nasadiya">VD·01</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Creation as a sacrifice</h4>
+
+<scripture title="The offering" cite="Rigveda X.90.6–10, tr. Griffith (1897), vol. II, pp. 518–519">
+When Gods prepared the sacrifice with Puruṣa as their offering,
+Its oil was spring, the holy gift was autumn; summer was the wood.
+From that great general sacrifice the dripping fat was gathered up.
+He formed the creatures of the air, and animals both wild and tame.
+From that great general sacrifice Ṛcas and Sāma-hymns were born:
+Therefrom were spells and charms produced; the Yajus had its birth from it.
+From it were horses born, from it all cattle with two rows of teeth.
+</scripture>
+
+<p>The seasons are the fuel. The animals come from the fat. The hymns of the Veda come out of the same fire, so the words that are chanted at the sacrifice were made by the first sacrifice. Radhakrishnan puts it plainly: the gods are the makers, the material is the body of the great Person, and “the act of creation is treated as a sacrifice in which Puruṣa is the victim” (p. 104). The fire writing comes back to this (<a href="#vd-yajna-fire">VD·07</a>).</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the whole hymn</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The world from the body</h4>
+
+<scripture title="Thus they formed the worlds" cite="Rigveda X.90.13–14, tr. Griffith (1897), vol. II, p. 519">
+The Moon was gendered from his mind, and from his eye the Sun had birth;
+Indra and Agni from his mouth were born, and Vāyu from his breath.
+Forth from his navel came mid-air; the sky was fashioned from his head;
+Earth from his feet, and from his ear the regions. Thus they formed the worlds.
+</scripture>
+
+<p>Mind to moon, eye to sun, breath to wind, head to sky, feet to earth. Every part of the world is a part of one body, and so your own body carries the pattern of the world. That is the part of this hymn I keep coming back to.</p>
+
+<p>Our tradition also tells of a body and a world, but it goes by birth, not by cutting up. In our genealogies everyone comes down from Wākea and Papa, as Malo says below, and kinship runs through birth (<a href="#km-wakea">Wākea</a>). In the Māori account, Rangi and Papa are not offered up; their children push them apart, and the world is the room between a mother and a father (<a href="#mi-rangi-papa">Rangi and Papa</a>). In the Rigveda the gods make the world out of one person. In our chants the world is born, and everything in it is related.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The verse that has been argued over</h4>
+
+<scripture title="When they divided Puruṣa" cite="Rigveda X.90.11–12, tr. Griffith (1897), vol. II, p. 519">
+When they divided Puruṣa how many portions did they make?
+What do they call his mouth, his arms? What do they call his thighs and feet?
+The Brāhmaṇa was his mouth, of both his arms was the Rājanya made.
+His thighs became the Vaiśya, from his feet the Śūdra was produced.
+</scripture>
+
+<p>Griffith’s note says this is the only passage in the Rigveda that names the four classes. Radhakrishnan says the hymn, “though a part of the Ṛg-Veda, really belongs to the age of the Brāhmaṇas,” later than most of the hymns around it (p. 132). Many scholars have called it a later addition. Ambedkar takes that view seriously but doesn’t hide behind it. Even if the hymn is a later interpolation, he says, the Rigveda names priests, rulers and common people elsewhere (pp. 139–140). His question is what this hymn did.</p>
+
+<p>His answer is hard and clear. Every society has classes, he says. What the Puruṣa Sūkta did was something else:</p>
+
+<scripture title="Graded inequality" cite="B. R. Ambedkar, Who Were the Shudras? (Bombay, 1946), ch. I, pp. 7–8">
+Though the existence of classes is the de facto condition of every society, nevertheless no society has converted this de facto state of affairs into a de jure connotation of an ideal society.
+It not only regards class composition as natural and ideal, but also regards it as sacred and divine.
+The scheme of the Puruṣa Sūkta makes the division of society into four classes a matter of dogma. According to it, there can be neither more nor less.
+It fixes a permanent warrant of precedence among the different classes, which neither time nor circumstances can alter.
+The warrant of precedence is based on the principle of graded inequality among the four classes.
+</scripture>
+
+<p>He also shows how it got that weight. Manu held that the Veda is the only and final sanction for dharma, and the Puruṣa Sūkta is part of the Veda. So the order in this one verse was given a divinity and infallibility, Ambedkar says, that it did not have before (p. 6). The dharma writing quoted Manu on dharma that protects when it is protected (<a href="#vd-dharma-rta">VD·04</a>). Ambedkar asks who that dharma was protecting.</p>
+
+<p>I put Ambedkar first here because he speaks from inside India, for the people this verse placed lowest. Hindus read the verse in many ways today, and many reject birth-ranking outright. I set out the arguments, not a verdict.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read Radhakrishnan and Ambedkar</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Malo: one people from Wākea and Papa</h4>
+
+<p>Davida Malo writes about the aliʻi and the common people, and he starts from the opposite end:</p>
+
+<scripture title="The aliʻi and the common people" cite="Davida Malo, Hawaiian Antiquities, ch. XVIII, §§1–3, tr. Emerson (1903), pp. 79–80">
+The physical characteristics of the chiefs and the common people of Hawaiʻi nei were the same; they were all of one race; alike in features and physique.
+Commoners and aliʻi were all descended from the same ancestors, Wākea and Papa. The whole people were derived from that couple.
+There was no difference between king and plebeian as to origin. It must have been after the time of Wākea that the separation of the chiefs from the people took place.
+The king was appointed that he might help the oppressed who appealed to him, that he might succor those in the right and punish severely those in the wrong.
+The king was over all the people; he was the supreme executive, so long, however, as he did right.
+</scripture>
+
+<p>Hawaiʻi had its ranks too, and its own outcast class, the kauwā, which Malo writes about with care. I don’t pretend otherwise. But the ground he stands on is different. In the hymn the classes come out of the body at the moment the world is made. In Malo everyone comes from the same two ancestors, the ranks were set up later by people, and the chief holds his place “so long as he did right.”</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Malo on the aliʻi and the people</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The first ordinances</h4>
+
+<p>The hymn closes by calling its own sacrifice the first law: “Gods, sacrificing, sacrificed the victim: these were the earliest holy ordinances” (v. 16). Everything after, the fire, the hymns, the order of the year, is a copy of that first offering. That is how the ritual tradition read it, and the fire writing picks it up from there.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the body: star-stuff and shared ancestry</h4>
+
+<p>The hymn says the world was made from a body. Science says it the other way around: the body is made from the world. Apart from hydrogen, the elements in a living body (the carbon, the oxygen, the calcium in bone, the iron in blood) were made inside stars that lived and died before the sun (<src ref="burbidge-1957">Burbidge et al. 1957</src>). Moon from mind and sun from eye is a hymn’s picture. Iron in your blood from a dead star is a measurement. I set them side by side and don’t make one stand for the other.</p>
+
+<p>The second thing is about the classes. A genetic study by Indian and American researchers together reported that the peoples of India were once widely mixed, and that the mixing slowed sharply, from roughly 1,900 to 4,200 years ago, as groups turned to marrying only within themselves (<src ref="moorjani-2013">Moorjani et al. 2013</src>). That speaks to when walls went up between groups, not to what a hymn meant. It does sit closer to Malo’s picture, one people with ranks set up later, than to classes fixed at the making of the world.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">The Puruṣa Sūkta is recited in Hindu worship today, and the varṇa verse is read in many ways, including rejection of birth-ranking by many Hindus. This writing reads the hymn in Griffith’s translation, with Radhakrishnan and Ambedkar for its meaning and Malo for the Kanaka side. It is not a teaching from any sampradāya and takes no side in present-day debates beyond quoting the voices named.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Indian texts and scholars first.</strong> <src ref="griffith-1897">The Hymns of the Rigveda, tr. Griffith (1897), vol. II</src>, X.90, pp. 517–520, with his notes (the thousand as innumerable; the ten fingers as the heart; Sāyaṇa on the Lord of Immortality; v. 12 as the only Rigvedic passage naming the four classes). <src ref="radhakrishnan-1923">Radhakrishnan, Indian Philosophy, vol. I (1923)</src>, pp. 104–105 and 131–132. <src ref="ambedkar-1946">Ambedkar, Who Were the Shudras? (1946)</src>, ch. I, pp. 6–8, and pp. 139–140.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>, ch. XVIII, §§1–3, pp. 79–80.</p>
+    <p><strong>Reading with care.</strong> Radhakrishnan explains the rise of the classes through Aryan conquest and “blood,” a framing of his time that this writing does not take up; only his dating of the hymn and his reading of verse 5 are used. Griffith’s comparison with the Norse Ymir is his, not used here. Ambedkar’s wider thesis, that the Śūdras were once Kṣatriyas, is his argument and is not tested here. Sāyaṇa’s own commentary on X.90 has not been read for this writing; his readings come through Griffith’s notes.</p>
+    <p><strong>Not yet sourced here.</strong> The idea that Brahman equals Ātman, which the old version tied to this hymn; the Upaniṣads that teach it have not yet been read for this platform. The old version’s list “from his navel, the sky’s middle realm; from his ear, the directions” is in the hymn and kept; its “ten finger-breadths beyond” is Griffith’s “a space ten fingers wide.”</p>
+    <p><strong>Indian scholars to read next (not consulted).</strong> Sāyaṇa on X.90 in Müller’s edition; the Bṛhadāraṇyaka and Aitareya Upaniṣads on the Person; Jotirao Phule’s <em>Gulamgiri</em> (1873), to which Ambedkar dedicated his book.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: the elements in a living body beyond hydrogen were made in stars (<src ref="burbidge-1957">Burbidge et al. 1957</src>). Reported from genetic data: India’s populations mixed widely and then, from roughly two to four thousand years ago, turned to marrying within groups (<src ref="moorjani-2013">Moorjani et al. 2013</src>). Neither settles what the hymn meant.</p>
+    <p><strong>The recorded texts.</strong> The whole of X.90; Radhakrishnan and Ambedkar on it; Malo on the aliʻi and the people.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing quoted the hymn loosely, left out the varṇa verse while listing “social order” among what came from the body, called the hymn a rewriting of “what cosmology can be,” and closed with reflection questions. It has been rewritten from the texts above, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="The Puruṣa Sūkta" cite="Rigveda X.90, translated by Ralph T. H. Griffith, The Hymns of the Rigveda, vol. II (1897), pp. 517–520, with his notes, shortened. Lightly cleaned from the scan.">
+1. A thousand heads hath Puruṣa, a thousand eyes, a thousand feet. On every side pervading earth he fills a space ten fingers wide.
+
+2. This Puruṣa is all that yet hath been and all that is to be; The Lord of Immortality which waxes greater still by food.
+
+3. So mighty is his greatness; yea, greater than this is Puruṣa. All creatures are one-fourth of him, three-fourths eternal life in heaven.
+
+4. With three-fourths Puruṣa went up: one-fourth of him again was here. Thence he strode out to every side over what eats not and what eats.
+
+5. From him Virāj was born; again Puruṣa from Virāj was born. As soon as he was born he spread eastward and westward o’er the earth.
+
+6. When Gods prepared the sacrifice with Puruṣa as their offering, Its oil was spring, the holy gift was autumn; summer was the wood.
+
+7. They balmed as victim on the grass Puruṣa born in earliest time. With him the Deities and all Sādhyas and Ṛṣis sacrificed.
+
+8. From that great general sacrifice the dripping fat was gathered up. He formed the creatures of the air, and animals both wild and tame.
+
+9. From that great general sacrifice Ṛcas and Sāma-hymns were born: Therefrom were spells and charms produced; the Yajus had its birth from it.
+
+10. From it were horses born, from it all cattle with two rows of teeth: From it were generated kine, from it the goats and sheep were born.
+
+11. When they divided Puruṣa how many portions did they make? What do they call his mouth, his arms? What do they call his thighs and feet?
+
+12. The Brāhmaṇa was his mouth, of both his arms was the Rājanya made. His thighs became the Vaiśya, from his feet the Śūdra was produced.
+
+13. The Moon was gendered from his mind, and from his eye the Sun had birth; Indra and Agni from his mouth were born, and Vāyu from his breath.
+
+14. Forth from his navel came mid-air; the sky was fashioned from his head; Earth from his feet, and from his ear the regions. Thus they formed the worlds.
+
+15. Seven fencing-sticks had he, thrice seven layers of fuel were prepared, When the Gods, offering sacrifice, bound, as their victim, Puruṣa.
+
+16. Gods, sacrificing, sacrificed the victim: these were the earliest holy ordinances. The Mighty Ones attained the height of heaven, there where the Sādhyas, Gods of old, are dwelling.
+
+Griffith’s notes: Puruṣa, embodied spirit, or Man personified and regarded as the soul and source of the universe, is said to have a thousand, that is, innumerable, heads, eyes, and feet, as being one with all created life. A space ten fingers wide: the heart of man, wherein the soul was supposed to reside. On v. 12: This is the only passage in the Rigveda which enumerates the four castes.
+</tradition-source>
+
+<tradition-source title="Radhakrishnan and Ambedkar on the hymn" cite="S. Radhakrishnan, Indian Philosophy, vol. I (London, 1923), pp. 104–105, 132; B. R. Ambedkar, Who Were the Shudras? (Bombay: Thacker, 1946), pp. 6–8, 139–140. Shortened.">
+Radhakrishnan: In the Puruṣa Sūkta we find that the gods are the agents of creation, while the material out of which the world is made is the body of the great Puruṣa. The act of creation is treated as a sacrifice in which Puruṣa is the victim. The supreme reality becomes the active Puruṣa, for it is said: “From the Puruṣa Virāj was born, and from Virāj again Puruṣa.” Puruṣa is thus the begetter as well as the begotten. He is the Absolute as well as the self-conscious I.
+
+Radhakrishnan: The Puruṣa Sūkta, though a part of the Ṛg-Veda, really belongs to the age of the Brāhmaṇas.
+
+Ambedkar: Bearing in mind that the Puruṣa Sūkta is a part of the Veda, it cannot be difficult to realize that Manu invested the social ideal of Chāturvarṇya contained in the Puruṣa Sūkta with a degree of divinity and infallibility which it did not have before.
+
+Ambedkar: Though the existence of classes is the de facto condition of every society, nevertheless no society has converted this de facto state of affairs into a de jure connotation of an ideal society. The scheme of the Puruṣa Sūkta is the only instance in which the real is elevated to the dignity of an ideal. The Puruṣa Sūkta is the only instance in which an attempt was made to give reality to the ideal by invoking the sanction of law. It not only regards class composition as natural and ideal, but also regards it as sacred and divine. The scheme of the Puruṣa Sūkta makes the division of society into four classes a matter of dogma. It fixes a permanent warrant of precedence among the different classes, which neither time nor circumstances can alter. The warrant of precedence is based on the principle of graded inequality among the four classes.
+
+Ambedkar: Even accepting that the Puruṣa Sūkta is a later interpolation, it is not possible to accept the statement that the Varṇa system did not exist in the time of the Rig Veda. The Rig Veda, apart from the Puruṣa Sūkta, does mention Brahmins, Kshatriyas and Vaishyas not once but many times.
+</tradition-source>
+
+<tradition-source title="Malo on the aliʻi and the people" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), ch. XVIII, “The Aliis and the Common People,” §§1–3, tr. N. B. Emerson (Honolulu, 1903), pp. 79–80. Lightly cleaned from the scan.">
+1. The physical characteristics of the chiefs and the common people of Hawaiʻi nei were the same; they were all of one race; alike in features and physique. Commoners and aliʻis were all descended from the same ancestors, Wākea and Papa. The whole people were derived from that couple. There was no difference between king and plebeian as to origin. It must have been after the time of Wākea that the separation of the chiefs from the people took place.
+
+2. It is probable that because it was impossible for all the people to act in concert in the government, in settling the difficulties, lifting the burdens, and disentangling the embarrassments of the people from one end of the land to the other that one was made king, with sole authority to conduct the government and to do all its business. This most likely was the reason why certain ones were selected to be chiefs. But we are not informed who was the first one chosen to be king; that is only a matter of conjecture.
+
+3. The king was appointed (hoʻonoho ʻia mai; set up would be a more literal translation) that he might help the oppressed who appealed to him, that he might succor those in the right and punish severely those in the wrong. The king was over all the people; he was the supreme executive, so long, however, as he did right.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"vedic","name":"A thousand heads","note":"Innumerable, Griffith says: the Person is one with all created life.","refs":["griffith-1897"]},
+ {"kind":"vedic","name":"Ten fingers wide","note":"The Person who fills the world also fits in the heart.","refs":["griffith-1897"]},
+ {"kind":"vedic","name":"One quarter here","note":"All creatures are one-fourth of him; three-fourths are beyond.","refs":["griffith-1897"]},
+ {"kind":"vedic","name":"Begetter and begotten","note":"Radhakrishnan: the Absolute as well as the self-conscious I.","refs":["radhakrishnan-1923"],"links":["vd-nasadiya"]},
+ {"kind":"vedic","name":"Creation as sacrifice","note":"Spring the oil, summer the wood, autumn the gift; the hymns born from the same fire.","refs":["griffith-1897","radhakrishnan-1923"],"links":["vd-yajna-fire"]},
+ {"kind":"vedic","name":"The world from the body","note":"Mind to moon, eye to sun, breath to wind, head to sky, feet to earth.","refs":["griffith-1897"]},
+ {"kind":"history","name":"The varṇa verse","note":"The only Rigvedic passage naming four classes; Radhakrishnan dates the hymn to the Brāhmaṇa age.","refs":["griffith-1897","radhakrishnan-1923"]},
+ {"kind":"history","name":"Graded inequality","note":"Ambedkar: the hymn made class sacred, fixed and divine, and Manu gave it the Veda’s authority.","refs":["ambedkar-1946"],"links":["vd-dharma-rta"]},
+ {"kind":"hawaiian","name":"One people from Wākea and Papa","note":"Malo: aliʻi and commoners share ancestors; ranks were set up later, and the chief ruled “so long as he did right.”","refs":["malo-emerson-1903"],"links":["km-wakea"]},
+ {"kind":"maori","name":"Rangi and Papa","note":"The world opens when the children push their parents apart, not when a body is cut up.","links":["mi-rangi-papa"]},
+ {"kind":"physics","name":"Made of star-stuff","note":"The elements of the body beyond hydrogen were forged in stars.","refs":["burbidge-1957"]},
+ {"kind":"biology","name":"Mixing, then walls","note":"India’s peoples mixed widely, then turned to marrying within groups roughly 1,900–4,200 years ago.","refs":["moorjani-2013"]}
+]}</kumu-connections>
 `
             }
           ]
