@@ -723,28 +723,246 @@ Clark, introduction: The calculations may have been made on a board ruled into c
               id:       'vd-dharma-rta',
               num:      'VD·04',
               title:    'Dharma and Ṛta — Cosmic Order and Right Action',
-              readTime: '12 min',
+              readTime: '13 min',
               content: `
-<p class="lead">Before there was Dharma, there was <strong>Ṛta</strong>. Ṛta is one of the oldest concepts in the Vedas — it is the cosmic order itself: the principle that keeps the sun rising, the seasons turning, the rivers flowing, the moral fabric of the universe intact. Dharma, which comes later in Sanskrit philosophical development, is the human application of Ṛta — the right action, right conduct, right role that aligns a person with cosmic order.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Vedic · Cosmology & the Rigveda · VD·04</p>
+  <h2 class="kumu-hero__title">Dharma and Ṛta — Cosmic Order and Right Action</h2>
+  <p class="kumu-hero__subtitle">The course of things in the hymns, dharma in Manu and the Gītā, and Malo’s na hewa me na pono</p>
+</section>
 
-<h4>Ṛta — The Rhythm Before Ethics</h4>
-<p>In the Rigveda, Ṛta is not a rule or a law in the legal sense. It is a structural reality — more like the laws of physics than the laws of a legislature. The sun follows Ṛta when it rises. The rains follow Ṛta when they come in their proper season. A person follows Ṛta when they act in accordance with their nature, their role, and their relationships.</p>
-<p>The custodians of Ṛta in the cosmic order are Varuna and Mitra — two Vedic deities who watch the moral fabric of the world with the same care that forces of nature watch the physical fabric. Violation of Ṛta — what the Vedas call <em>anṛta</em> — does not merely offend; it disrupts the cosmic order itself. Wrong action has cosmological consequences.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">Ṛta is the older word. In the Rigveda it is the course things run on: the sun keeps its path, the dawn never oversteps her bounds, and a person who keeps to the right way walks the same path. Dharma is the later word, the one Manu and the Gītā build on. Here I read both in the hymns and in Indian voices, and I set beside them a Kanaka voice that asked the same question: where do right and wrong come from?</p>
+</section>
 
-<h4>Dharma Emerging from Ṛta</h4>
-<p>Dharma carries the same root as the Sanskrit <em>dhṛ</em> — "to hold, to support, to maintain." Dharma is what holds the world together. In different contexts it means: cosmic law, individual duty, ethical conduct, the path of right living, the teaching of a tradition. Its many meanings are not contradictions — they are the same principle at different scales: cosmic, social, individual, momentary.</p>
-<p>The Bhagavad Gita — composed centuries after the Rigveda — places Dharma at the center of its ethical teaching. Arjuna hesitates before battle. Krishna's teaching is fundamentally about Dharma: about acting according to one's deepest nature and role, without attachment to results. This is not cold calculation; it is cosmic alignment.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<callout type="bridge">The concept of a natural moral order embedded in the structure of the cosmos appears across many traditions: Kemetic Maʻat, Confucian Tian-ming (Mandate of Heaven), Kānaka Maoli Ea (sovereignty/breath), Aboriginal Lore. Each tradition develops its own form of this insight. What the convergence suggests is that the intuition of cosmic moral order — that right action aligns with something larger than personal preference — is among humanity's most widely-shared philosophical discoveries.</callout>
+<p>The hymns are the Rigveda’s, given in Ralph Griffith’s English (1897). His notes keep the readings of <strong>Sāyaṇa</strong>, the great Indian commentator. The hymn to Varuṇa that asks forgiveness is one the tradition gives to the seer <strong>Vasiṣṭha</strong>, who names himself in it. For what Ṛta means I lead with <strong>Sarvepalli Radhakrishnan</strong>, <em>Indian Philosophy</em> (1923). The <strong>Bhagavad Gītā</strong> is given in the translation of <strong>Kashinath Trimbak Telang</strong> (1882). Manu is given in Georg Bühler’s English (1886). For the Kanaka side, <strong>Davida Malo</strong> wrote <em>Moʻolelo Hawaiʻi</em> in Hawaiian in the 1830s; it is given in Emerson’s English.</p>
+</section>
 
-<h4>Right Action Without Attachment</h4>
-<p>One of the Gita's most important teachings is <em>nishkama karma</em> — action without attachment to results. This is not apathy. It is the understanding that Dharma-aligned action is complete in itself, regardless of outcome. The archer who shoots correctly has fulfilled their Dharma whether the arrow lands or not. Right action is its own justification — not a means to a separate end.</p>
+<section class="kumu-section kumu-reveal">
+<h4>The course of things</h4>
 
-<reflect>
-Ṛta treats cosmic order and moral order as the same principle at different scales. What does this suggest about the relationship between physics and ethics — between how the universe works and how we ought to act?
-Dharma is often translated as "duty," but that translation is impoverished. What is lost when a concept of cosmic alignment is reduced to obligation?
-The teaching of action without attachment to results is offered to someone paralyzed by fear of consequences. What makes this teaching potentially liberating rather than merely cold?
-</reflect>
+<p>Radhakrishnan starts with the word itself. Ṛta, he writes, “literally means ‘the course of things.’” It stands for law in general and the immanence of justice, and he thinks it was first suggested by the regularity of the sun, moon and stars, the turn of day and night, and the seasons. Then it grew:</p>
+
+<scripture title="The path of Ṛta" cite="Radhakrishnan, Indian Philosophy, vol. I (1923), pp. 79–80, quoting the Rigveda">
+Ṛta originally meant the “established route of the world, of the sun, moon and stars, morning and evening, day and night.”
+Gradually it became the path of morality to be followed by man and the law of righteousness observed even by gods.
+“The dawn follows the path of Ṛta, the right path; as if she knew them before. She never oversteps the regions. The sun follows the path of Ṛta.”
+The whole universe is founded on Ṛta and moves in it.
+</scripture>
+
+<p>What I notice is how plain the start is. Before it was a moral law it was what anyone could watch: the sun coming up where it should. The last writing showed Lagadha fixing the solstice so the fire would be lit on time (<a href="#vd-vedic-astronomy">VD·03</a>). Ṛta is the older word for the order he was keeping.</p>
+
+<p>And it isn’t only a law of things. Radhakrishnan says disorder, <em>anṛta</em>, is falsehood, the opposite of truth, and that a good life is one of fixed ways, <em>vrata</em>, kept as steadily as the sun keeps its path (pp. 109–110). He goes so far as to say Ṛta anticipates the law of karma: if there is law in the world, it must work itself out. And he ends simply: “Ṛta can be trusted.”</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Truth and order, born from heat</h4>
+
+<p>One short hymn near the end of the Rigveda puts Ṛta at the very start:</p>
+
+<scripture title="Creation" cite="Rigveda X.190.1–3, tr. Griffith (1897), vol. II, p. 609">
+From Fervour kindled to its height Eternal Law and Truth were born:
+Thence was the Night produced, and thence the billowy flood of sea arose.
+From that same billowy flood of sea the Year was afterwards produced,
+Ordainer of the days and nights, Lord over all who close the eye.
+Dhātar, the great Creator, then formed in due order Sun and Moon.
+He formed in order Heaven and Earth, the regions of the air and light.
+</scripture>
+
+<p>“Law and Truth” is Griffith’s English for <em>ṛta</em> and <em>satya</em>. They come first, before night, before the sea, before the year. Griffith’s note says the “Fervour” is <em>tapas</em>, devotional ardour or austerity, according to Sāyaṇa, though he adds that here it may simply mean warmth. It is the same <em>tapas</em> the Nāsadīya used for the first stirring (<a href="#vd-nasadiya">VD·01</a>). In the Kumulipo the order runs the other way, from night and slime up through the living things. Here order and truth are there at the beginning, and the world is made in order after them.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the hymns</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Varuṇa, keeper of the course</h4>
+
+<p>In the hymns the one who keeps Ṛta is Varuṇa. Radhakrishnan calls him “the custodian of the moral order, Ṛtasya gopā,” first keeper of the physical order, then of the moral one. Rivers flow by his command; the sun, moon and stars keep their courses; by his law heaven and earth are held apart (pp. 77–80). One hymn says it this way:</p>
+
+<scripture title="A path for the sun" cite="Rigveda VII.87.1, tr. Griffith (1897), vol. II, p. 83">
+Varuṇa cut a pathway out for Sūrya, and led the watery floods of rivers onward.
+</scripture>
+
+<p>And in the hymn just before it, Vasiṣṭha comes to Varuṇa knowing he has done wrong and not knowing what:</p>
+
+<scripture title="Fain to know this my sin" cite="Rigveda VII.86.3–6, tr. Griffith (1897), vol. II, p. 82">
+Fain to know this my sin I question others: I seek the wise, O Varuṇa, and ask them.
+This one same answer even the sages gave me, Surely this Varuṇa is angry with thee.
+What, Varuṇa, hath been my chief transgression, that thou wouldst slay the friend who sings thy praises?
+Tell me, Unconquerable Lord, and quickly sinless will I approach thee with mine homage.
+Free us from sins committed by our fathers, from those wherein we have ourselves offended.
+Not our own will betrayed us, but seduction, thoughtlessness, Varuṇa! wine, dice, or anger.
+</scripture>
+
+<p>That is a person standing outside the order and asking the way back in. He asks the wise, he names what led him off, and he asks to be loosed “as from the cord a calf.” The fault here isn’t only breaking a rule. It’s stepping off the path everything else keeps.</p>
+
+<p>The hymns speak of Varuṇa as a god. My own reading, the way I read Kāne and Thoth, keeps open that those honored as gods may first have been people who held this kind of knowledge, the knowledge of how things run and how to live inside it. That is my reading beside the hymns, not something they say.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read Vasiṣṭha’s hymn and Radhakrishnan on Varuṇa</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Dharma: what protects when it is protected</h4>
+
+<p>In the later texts the weight moves to <em>dharma</em>. The last writing showed Manu’s dharma standing on four legs in the first age and losing one in each age after (<a href="#vd-brahma-cycles">VD·02</a>). Manu also says what dharma does:</p>
+
+<scripture title="Dharma preserved preserves" cite="Mānava Dharmaśāstra VIII.15–16, tr. Bühler (1886), p. 255">
+Justice, being violated, destroys; justice, being preserved, preserves:
+therefore justice must not be violated, lest violated justice destroy us.
+For divine justice is said to be a bull (vṛṣa).
+</scripture>
+
+<p>Bühler puts “justice” where the Sanskrit has <em>dharma</em>. Telang, in the Gītā, puts “piety” for the same word, and “duty” for <em>svadharma</em>. That spread is the first thing to understand about dharma: no one English word holds it. It is what keeps a person, a family, a people in the right course, the way Ṛta keeps the sun.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Your own dharma, and the work without the fruit</h4>
+
+<p>The Gītā gives Arjuna three teachings that people still live by:</p>
+
+<scripture title="Kṛṣṇa to Arjuna" cite="Bhagavadgītā II.47, III.35, IV.7–8, tr. Telang (1882), pp. 48, 56, 59">
+Your business is with action alone; not by any means with fruit. Let not the fruit of action be your motive to action. Let not your attachment be fixed on inaction.
+One’s own duty, though defective, is better than another’s duty well performed.
+Whensoever, O descendant of Bharata! piety languishes, and impiety is in the ascendant, I create myself.
+I am born age after age, for the protection of the good, for the destruction of evil-doers, and the establishment of piety.
+</scripture>
+
+<p>The first is about how to act: do the work in front of you and let go of the reward. The second is about whose work it is: your own course, even done badly, over someone else’s done well. The third ties dharma back to the cycles: when it falls, it is set up again, age after age. That is Ṛta’s steadiness carried into time.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Manu and the Gītā on dharma</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Na hewa me na pono</h4>
+
+<p>Davida Malo gives a whole chapter to wrong conduct and right conduct, <em>na hewa me na pono</em>. He doesn’t start from the sky. He starts inside the person:</p>
+
+<scripture title="Wrong conduct and right conduct" cite="Davida Malo, Hawaiian Antiquities, ch. XXI, §§1–3, tr. Emerson (1903)">
+There are many kinds of wrong committed by men, if their number were all told; but a single stem gives birth to them all.
+The thought that proceeds from the mind is the parent that begets a multitude of sins.
+When the heart proposes to do wrong then doubtless it will commit a sin; and when it purposes to do right, then no doubt, it will do right;
+because from the heart (naʻau) comes good and from the heart also comes evil.
+But some evils light down of themselves (lele wale mai), and so do some good things.
+</scripture>
+
+<p>I set this beside Vasiṣṭha. He said wrong came on him through thoughtlessness and seduction; Malo says it grows from a single stem, the thought in the naʻau, and that some things just land on you. Both look for the root. Where the Vedic texts look up to the sun’s path to see what right is, Malo looks into the naʻau. Further on he names actions that are <em>pono maoli</em>, truly right (§16). I don’t make pono and dharma the same word. They answer the same question from two places.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Malo on na hewa me na pono</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Order in other places</h4>
+
+<p>Kemet had Maʻat, one word that English has to split into truth, right and justice, the way it splits dharma, and a hall where a person was judged by it (<a href="#ke-maat">Maʻat</a>). The Māori writing on kaitiakitanga showed rāhui and the first share keeping a forest and its mauri in balance (<a href="#mi-kaitiakitanga">Kaitiakitanga</a>). The old version of this writing put many of these side by side and said they were one discovery. I’d rather let each one speak in its own words and let you see where they touch.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the order: regular nature, watched people</h4>
+
+<p>Two things science has found sit near these words, and I keep them beside them, not under them.</p>
+
+<p>The first is that nature does run on regularities, and that numbers describe them far better than anyone can fully explain. The physicist Eugene Wigner called this “the unreasonable effectiveness of mathematics” and said it borders on the mysterious (<src ref="wigner-1960">Wigner 1960</src>). The hymn says the sun keeps its path; the physics says the same and can calculate it. Neither says why there is a path at all.</p>
+
+<p>The second is about people. Studies of cooperation find that helping can be kept going by reputation: people help those known to help, so what you did travels ahead of you (<src ref="nowak-sigmund-2005">Nowak & Sigmund 2005</src>). The Atharva hymn Radhakrishnan quotes has Varuṇa as the third whenever two people plot alone. The science doesn’t need a watcher in the sky; it only needs others to know. But both say the same thing about wrong done in secret: it doesn’t stay secret, and the order answers it.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Dharma is lived today by Hindus, and also, with different meanings, by Buddhists, Jains and Sikhs. This writing reads the Rigveda, Manu and the Gītā in the translations named, with Radhakrishnan as the guide to Ṛta, and Malo for the Kanaka side. It is not a teaching from any sampradāya.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Indian texts and scholars first.</strong> <src ref="radhakrishnan-1923">Radhakrishnan, Indian Philosophy, vol. I (1923)</src>, pp. 77–81 on Varuṇa and Ṛta (quoting RV I.24.8 and IV.23.9) and pp. 109–110 on Vedic ethics. <src ref="griffith-1897">The Hymns of the Rigveda, tr. Griffith (1897), vol. II</src>: VII.86 p. 82 with notes (Sāyaṇa on “seduction” as “the settled course of fate”), VII.87 p. 83, X.190 p. 609 with the note on <em>tapas</em>. <src ref="telang-1882">Bhagavadgītā, tr. Telang (1882)</src>, II.47 p. 48, III.35 p. 56, IV.7–8 p. 59.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>, ch. XXI, “Na Hewa me na Pono,” §§1–3 and 16. Malo wrote as a Christian convert, and the English “sin” is Emerson’s word for <em>hewa</em>; the Hawaiian words he keeps in brackets are the surer guide.</p>
+    <p><strong>Beside them.</strong> <src ref="buhler-1886">Bühler (tr.), The Laws of Manu (1886)</src>, VIII.15–16, p. 255.</p>
+    <p><strong>Reading with care.</strong> That Ṛta was first suggested by the regularity of sky and seasons is Radhakrishnan’s view, given as his. His comparison of Ṛta to Plato’s universals is left with him. The English words for <em>dharma</em> (justice, piety, duty) are the translators’. That X.190’s “Law and Truth” render <em>ṛta</em> and <em>satya</em> follows the hymn’s first words, <em>ṛtaṃ ca satyaṃ ca</em>, as commonly printed; the Sanskrit has not been checked against a printed edition for this writing.</p>
+    <p><strong>Not yet sourced here.</strong> The derivation of <em>dharma</em> from the root <em>dhṛ</em>, “to hold,” which the old version gave without a source; the Mahābhārata’s line on it has not been read for this platform. The term <em>niṣkāma karma</em>, which the old version used; the Gītā verse itself is quoted above. Ea as a parallel, which the old version named without a source.</p>
+    <p><strong>Indian scholars to read next (not consulted).</strong> P. V. Kane, <em>History of Dharmaśāstra</em>; Tilak’s <em>Gītā Rahasya</em>; Sāyaṇa’s own commentary on X.190 and VII.86.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: nature runs on regularities that mathematics describes, and why it does so well is an open question Wigner named (<src ref="wigner-1960">Wigner 1960</src>). Established in models and experiments: cooperation can be kept up by reputation, by others knowing what you did (<src ref="nowak-sigmund-2005">Nowak & Sigmund 2005</src>). Neither proves Ṛta or dharma; they sit beside them.</p>
+    <p><strong>The recorded texts.</strong> The hymns (X.190, VII.86–87); Radhakrishnan on Varuṇa and Ṛta; Manu and the Gītā on dharma; Malo on na hewa me na pono.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave Ṛta, Dharma and the Gītā without any quoted text, said dharma comes from <em>dhṛ</em> without a source, compared Ṛta to “the laws of physics,” and said many traditions’ ideas of order were “among humanity’s most widely-shared philosophical discoveries.” It has been rewritten from the texts above, the reflection questions removed, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="The hymns" cite="Rigveda X.190 and VII.87.1, translated by Ralph T. H. Griffith, The Hymns of the Rigveda, vol. II (1897), pp. 609 and 83, with his note on X.190. Lightly cleaned from the scan.">
+X.190.1. From Fervour kindled to its height Eternal Law and Truth were born: Thence was the Night produced, and thence the billowy flood of sea arose.
+
+2. From that same billowy flood of sea the Year was afterwards produced, Ordainer of the days and nights, Lord over all who close the eye.
+
+3. Dhātar, the great Creator, then formed in due order Sun and Moon. He formed in order Heaven and Earth, the regions of the air and light.
+
+Griffith’s note: From Fervour: from the tapas, devotional ardour or asceticism, according to Sāyaṇa. But the meaning here may be ‘from warmth.’
+
+VII.87.1. Varuṇa cut a pathway out for Sūrya, and led the watery floods of rivers onward. The Mares, as in a race, speed on in order. He made great channels for the days to follow.
+</tradition-source>
+
+<tradition-source title="Vasiṣṭha’s hymn and Radhakrishnan on Varuṇa and Ṛta" cite="Rigveda VII.86, tr. Griffith (1897), vol. II, p. 82, with his notes; and S. Radhakrishnan, Indian Philosophy, vol. I (London, 1923), pp. 77–80 and 109–110, shortened.">
+VII.86.1. Wise, verily, are creatures through his greatness who stayed even spacious heaven and earth asunder; Who urged the high and mighty sky to motion, the Star of old, and spread the earth before him.
+
+2. With mine own heart I commune on the question how Varuṇa and I may be united. What gift of mine will he accept unangered? When may I calmly look and find him gracious?
+
+3. Fain to know this my sin I question others: I seek the wise, O Varuṇa, and ask them. This one same answer even the sages gave me, Surely this Varuṇa is angry with thee.
+
+4. What, Varuṇa, hath been my chief transgression, that thou wouldst slay the friend who sings thy praises? Tell me, Unconquerable Lord, and quickly sinless will I approach thee with mine homage.
+
+5. Free us from sins committed by our fathers, from those wherein we have ourselves offended. O King, loose, like a thief who feeds the cattle, as from the cord a calf, set free Vasiṣṭha.
+
+6. Not our own will betrayed us, but seduction, thoughtlessness, Varuṇa! wine, dice, or anger. The old is near to lead astray the younger: even sleep removeth not all evil-doing.
+
+Griffith’s note on 6: Seduction: or, as Sāyaṇa explains, ‘the settled course of fate.’
+
+Radhakrishnan: Varuṇa watches over the world, punishes the evildoers and forgives the sins of those who implore his pardon. Rivers flow by his command; the sun shines, the star and the moon are in their courses for fear of him. By his law heaven and earth are held apart. He upholds the physical and the moral order. He is no capricious god, but a dhṛtavrata, one of fixed resolve.
+
+Radhakrishnan: The law of which Varuṇa is the custodian is called the Ṛta. Ṛta literally means “the course of things.” It stands for law in general and the immanence of justice. This conception must have been originally suggested by the regularity of the movements of sun, moon and stars, the alternations of day and of night, and of the seasons.
+
+Radhakrishnan: Varuṇa, who was first the keeper of the physical order, becomes the custodian of the moral order, Ṛtasya gopā, and the punisher of sin. Whatever might happen, we feel that there is a law of righteousness in the moral world answering to the beautiful order of nature. As sure as the sun rises to-morrow virtue will triumph. Ṛta can be trusted.
+
+Radhakrishnan, on ethics: The conception of Ṛta is the anticipation of the law of karma. Disorder or an-ṛta is falsehood, the opposite of truth. The good are those who follow the path of Ṛta, the true and the ordered.
+</tradition-source>
+
+<tradition-source title="Manu and the Gītā on dharma" cite="Mānava Dharmaśāstra VIII.15–16, tr. G. Bühler, The Laws of Manu (Oxford, 1886), p. 255; Bhagavadgītā II.47, III.35, IV.7–8, tr. K. T. Telang (Oxford, 1882), pp. 48, 56, 59.">
+Manu VIII.15. Justice, being violated, destroys; justice, being preserved, preserves: therefore justice must not be violated, lest violated justice destroy us.
+
+16. For divine justice is said to be a bull (vṛṣa) … let him, therefore, beware of violating justice.
+
+Gītā II.47. Your business is with action alone; not by any means with fruit. Let not the fruit of action be your motive to action. Let not your attachment be fixed on inaction.
+
+III.35. One’s own duty, though defective, is better than another’s duty well performed. Death in performing one’s own duty is preferable; the performance of the duty of others is dangerous.
+
+IV.7–8. Whensoever, O descendant of Bharata! piety languishes, and impiety is in the ascendant, I create myself. I am born age after age, for the protection of the good, for the destruction of evil-doers, and the establishment of piety.
+</tradition-source>
+
+<tradition-source title="Na hewa me na pono" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), ch. XXI, “Wrong Conduct and Right Conduct (Na Hewa me na Pono),” §§1–3 and 16, tr. N. B. Emerson (Honolulu, 1903), shortened. Lightly cleaned from the scan.">
+1. There are many kinds of wrong committed by men, if their number were all told; but a single stem gives birth to them all. The thought that proceeds from the mind is the parent that begets a multitude of sins.
+
+2. When the heart proposes to do wrong then doubtless it will commit a sin; and when it purposes to do right, then no doubt, it will do right; because from the heart (naʻau, bowels) comes good and from the heart also comes evil. But some evils light down of themselves (lele wale mai), and so do some good things.
+
+3. If the eye sees a thing, but the heart does not covet it, no wrong is done. But if the eye observes and the heart covets a certain thing, a great many thoughts will arise within having inordinate desire (kuko) as the root, a restless yearning, a vehement desire, and a seizing; or duplicity and covetousness, which make one look upon a thing with deep longing and the purpose to take it secretly and appropriate it to one self. These faults are to be classed with theft.
+
+16. There was a large number of actions that were considered essentially good (pono maoli), and the number of persons who did them was very considerable, in spite of which there lighted down upon them the misfortune that when they looked upon the things belonging to another their heart lusted after them. The right course in such a case is to resist the temptation, not to pursue the object of one’s desire, to cease thinking about it and touch it not.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"vedic","name":"Ṛta, the course of things","note":"Radhakrishnan: law in general and the immanence of justice, first seen in the regular sky.","refs":["radhakrishnan-1923"]},
+ {"kind":"vedic","name":"The dawn keeps the path","note":"The dawn and the sun follow the path of Ṛta and never overstep their bounds (RV I.24.8, as Radhakrishnan quotes it).","refs":["radhakrishnan-1923"],"links":["vd-vedic-astronomy"]},
+ {"kind":"vedic","name":"Anṛta is falsehood","note":"Disorder is untruth; the good keep fixed ways, vrata, as steady as the sun.","refs":["radhakrishnan-1923"]},
+ {"kind":"vedic","name":"Law and Truth born from tapas","note":"RV X.190: ṛta and satya come first, then night, sea, year, sun and moon.","refs":["griffith-1897"],"links":["vd-nasadiya"]},
+ {"kind":"vedic","name":"Varuṇa, keeper of Ṛta","note":"He cuts the sun’s path and holds heaven and earth apart; Ṛtasya gopā.","refs":["griffith-1897","radhakrishnan-1923"]},
+ {"kind":"vedic","name":"Vasiṣṭha asks the way back","note":"“Fain to know this my sin I question others”: thoughtlessness, wine, dice, anger.","refs":["griffith-1897"]},
+ {"kind":"vedic","name":"Dharma preserved preserves","note":"Manu VIII.15: violated it destroys, preserved it protects.","refs":["buhler-1886"],"links":["vd-brahma-cycles"]},
+ {"kind":"vedic","name":"One word, many Englishes","note":"Justice for Bühler, piety and duty for Telang: no one word holds dharma.","refs":["buhler-1886","telang-1882"]},
+ {"kind":"vedic","name":"Action without the fruit","note":"Gītā II.47: your business is with the action, not its fruit.","refs":["telang-1882"]},
+ {"kind":"vedic","name":"Your own dharma","note":"Gītā III.35: one’s own duty, though defective, over another’s done well.","refs":["telang-1882"]},
+ {"kind":"hawaiian","name":"Na hewa me na pono","note":"Malo: wrong and right both grow from the thought in the naʻau, from a single stem.","refs":["malo-emerson-1903"]},
+ {"kind":"tradition","name":"Maʻat","note":"Another one-word order that English splits into truth, right and justice.","links":["ke-maat"]},
+ {"kind":"maori","name":"Kaitiakitanga","note":"Rāhui and the first share keep a forest’s mauri in balance.","links":["mi-kaitiakitanga"]},
+ {"kind":"physics","name":"Regular nature","note":"Wigner: the unreasonable effectiveness of mathematics in describing nature’s order.","refs":["wigner-1960"]},
+ {"kind":"biology","name":"Reputation keeps cooperation","note":"Helping is sustained when others know what you did; beside Varuṇa’s watching.","refs":["nowak-sigmund-2005"]}
+]}</kumu-connections>
 `
             },
             {
