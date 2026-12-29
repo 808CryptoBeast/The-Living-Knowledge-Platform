@@ -1201,35 +1201,198 @@ Ambedkar: Even accepting that the Puruṣa Sūkta is a later interpolation, it i
               id:       'vd-oral-transmission',
               num:      'VD·06',
               title:    'The Rigveda as Living Voice — Oral Transmission',
-              readTime: '13 min',
+              readTime: '10 min',
               content: `
-<p class="lead">The Rigveda is approximately 3,500 years old. It was transmitted orally — memorized and recited with exact pitch, rhythm, and pronunciation — for most of that time without a single written word. The manuscripts that eventually encoded it were produced centuries after the oral tradition was already ancient. That the text we have today matches those manuscripts with extraordinary precision is one of the greatest demonstrations of oral transmission in human history.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Vedic · Voice, Fire & Living Practice · VD·06</p>
+  <h2 class="kumu-hero__title">The Rigveda as Living Voice — Oral Transmission</h2>
+  <p class="kumu-hero__subtitle">The Prātiśākhya’s three accents and three ways of reciting, and Malo on memory and the mele</p>
+</section>
 
-<h4>Svara — The Three Tones</h4>
-<p>Vedic Sanskrit uses a pitch accent system with three tones: <em>udātta</em> (raised), <em>anudātta</em> (lowered), and <em>svarita</em> (falling). These tones are not ornamental — they are part of the text itself. A word chanted at the wrong pitch carries a different meaning or no meaning at all. The tradition teaches that incorrectly chanted Veda can cause harm rather than the blessing it is meant to produce. This is not superstition; it is the understanding that the precise form of the chant is what gives it its power.</p>
-<p>Every syllable's tone is specified. Every vowel's length is measured. Every consonant's point of articulation is taught. The result is a phonological system of extraordinary precision — one that linguists today use to reconstruct the sound system of Proto-Indo-European, the ancestor language of Sanskrit, Greek, Latin, and most European languages.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">The hymns in these writings were not first kept on paper. They were kept in people. Teachers sang them to students, students sang them back, and the tradition built ways of reciting that let a mistake be caught before it was passed on. The rules for that recitation are written down in a text of their own, and I read it here in an Indian scholar’s translation. Then I set beside it what Davida Malo said about how our own ancestors kept their knowledge by memory, and what that cost.</p>
+</section>
 
-<h4>Padapatha and Multiple Recitation Forms</h4>
-<p>To ensure that chanted Veda could not be corrupted over time, the tradition developed multiple recitation forms:</p>
-<ul>
-<li><strong>Saṃhitā pāṭha</strong> — the continuous, natural chant</li>
-<li><strong>Pada pāṭha</strong> — word-by-word recitation, stripping sandhi (sound-changes at word boundaries)</li>
-<li><strong>Krama pāṭha</strong> — overlapping recitation: AB, BC, CD... each pair twice</li>
-<li><strong>Jaṭā pāṭha</strong> — braided recitation: AB BA AB, BC CB BC...</li>
-<li><strong>Ghana pāṭha</strong> — the most complex, forward and backward multiple times</li>
-</ul>
-<p>A student who memorized only the saṃhitā pāṭha could, in theory, corrupt it unconsciously over generations. By also memorizing the pada pāṭha and krama pāṭha, any variation becomes detectable: the derived forms would not match. The tradition built error-correction directly into the transmission protocol.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<callout>UNESCO recognized Vedic chanting as an Intangible Cultural Heritage of Humanity in 2003. Living communities of Vedic chanters — particularly in certain regions of Kerala, Tamil Nadu, and Andhra Pradesh — still preserve these recitation forms in the same way they have been transmitted for millennia. This is not a museum artifact. It is a living transmission practice.</callout>
+<p>The rules come from the <strong>Ṛgveda-Prātiśākhya</strong>, the phonetic manual of the Rigveda, traditionally given to Śaunaka. It is read here in the English of <strong>Mangal Deva Shastri</strong> of the Government Sanskrit College, Benares (1937), who edited it with the commentary of <strong>Uvaṭa</strong>. The hymns are the Rigveda’s, in Griffith’s English. Manu is given in Bühler’s English. The present state of the tradition comes from UNESCO’s listing of Vedic chanting, illustrated by India’s national arts centres. The Kanaka voice is <strong>Davida Malo</strong>.</p>
+</section>
 
-<h4>What This Demands of a Learner</h4>
-<p>A young man beginning traditional Vedic training might spend eight to twelve years studying before being qualified to teach. He will have memorized thousands of hymns in multiple recitation forms, learned the grammar of an archaic Sanskrit that differs from the classical Sanskrit of later literature, mastered the phonological rules governing every sound change at every word boundary. This level of investment makes the transmission personal: the text lives in a body, not a book.</p>
+<section class="kumu-section kumu-reveal">
+<h4>As the learner repeats the teacher</h4>
 
-<reflect>
-The Vedic tradition built error-correction into the transmission protocol itself — memorizing multiple forms ensures that corruption would be detectable. What does this level of systematic care about precision reveal about what the tradition considered at stake?
-A text that lives in a body — that must be learned through years of physical practice, breath, and tone — has a different relationship to the people who carry it than a text that lives on a page. What is different?
-What would it mean to apply this standard of precision to any knowledge you consider important — to know it so completely that you could detect corruption by checking it against itself?
-</reflect>
+<p>The Rigveda itself has a picture of a lesson. When the rains come, the frogs start calling to each other:</p>
+
+<scripture title="The frogs" cite="Rigveda VII.103.5–6, tr. Griffith (1897), vol. II, p. 97">
+When one of these repeats the other’s language, as he who learns the lesson of the teacher,
+Your every limb seems to be growing larger as ye converse with eloquence on the waters.
+One is Cow-bellow and Goat-bleat the other, one Frog is Green and one of them is Spotty.
+They bear one common name, and yet they vary, and, talking, modulate the voice diversely.
+</scripture>
+
+<p>One voice says it and the other says it back. That was how a hymn was learned. Griffith’s note gives two readings. Max Müller thought the hymn was a joke at the priests’ expense, frogs croaking like Brahmins. Others did not. Either way, the poet expected everyone to recognize the sound of a student saying back the teacher’s words.</p>
+
+<p>Manu says how long that took: the vow to study the three Vedas under a teacher “must be kept for thirty-six years, or for half that time, or for a quarter, or until the student has perfectly learnt them” (III.1, pp. 74–75). The last clause is the real measure. You were done when you had it whole.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Three tones, carried by the body</h4>
+
+<p>What the student learned was more than words. The Prātiśākhya opens by listing what anyone studying the Veda must understand: heavy and light syllables, short, long and drawn-out vowels, sounds dropped, added and changed, and the three accents (Intro. 5–6, p. 2). Then it defines the accents:</p>
+
+<scripture title="The three accents" cite="Ṛgveda-Prātiśākhya III.1–3, tr. Mangal Deva Shastri (1937), p. 25">
+The acute, the grave and the circumflex are the three accents.
+They are uttered respectively through stretching, relaxing and carrying across of the organs.
+They belong to syllables.
+When there is a combination of the first two accents into one syllable, the resulting accent is circumflex.
+</scripture>
+
+<p>In Sanskrit these are <em>udātta</em>, <em>anudātta</em> and <em>svarita</em>. What strikes me is how bodily the description is. The tone isn’t a mark on a page. It is what the throat does: tighten, loosen, carry across. The accent belongs to each syllable, so the body has to remember each one.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the Prātiśākhya on accents and the ways of reciting</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Three ways of saying the same hymn</h4>
+
+<p>The Prātiśākhya names three forms of the text, and expects a teacher to know all three:</p>
+
+<scripture title="Saṃhitā, pada and krama" cite="Ṛgveda-Prātiśākhya, Intro. 3, 8, with Shastri’s note; X.1–2; XI.1–2, tr. Mangal Deva Shastri (1937), pp. 1–3, 74, 78">
+The turning into euphonic combination they call Nirbhuja, and the pronouncing of pure syllables, Pratṛṇṇa.
+(Shastri: The Nirbhuja is the Saṃhitā; the Pratṛṇṇa, the Pada; and the Ubhayamantareṇa, the Krama text.)
+One who knows the distinction of the Pada and the Krama text, is expert in the succession of sounds, and distinctly knows accents and quantity, will attain the perfection of a teacher.
+Having started with two words, one should, repeating the second of the same, join it to the next word and in this way conclude a hemistich.
+Now when one recites both the Pada-form and the Saṃhitā-form of two words at the same time, without the loss of the Saṃhitā text, that is krama.
+</scripture>
+
+<p>The <em>saṃhitā</em> is the hymn as it is sung, with the sounds running together at the joins between words. The <em>pada</em> takes it apart, each word on its own, pure. The <em>krama</em> walks through in overlapping pairs: one-two, two-three, three-four. Each word is said twice, once joined to the word before and once to the word after. If a sound has slipped in the flowing version, the separated version shows it, and the pairs show where it slipped. And the text says why: so the Saṃhitā isn’t lost.</p>
+
+<p>Later recitation built braided forms on top of krama, called <em>jaṭā</em> and <em>ghana</em>, that turn the words back and forth again. Those aren’t in the Prātiśākhya, and I haven’t read a source for them yet, so I only name them.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read Manu and the frogs</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Where the tradition stands now</h4>
+
+<p>UNESCO listed the tradition of Vedic chanting in 2003, inscribing it in 2008. Its listing says practitioners are taught from childhood recitation techniques based on tonal accents, a particular way of saying each letter, and set combinations of words, “to ensure that the sound of each word remains unaltered.” It also says this: “only thirteen of the over one thousand Vedic recitation branches have survived,” and schools in Maharashtra, Kerala, Karnataka and Orissa “are considered under imminent threat.” So a system built so nothing would be lost is itself losing branches. It lives in families and schools, and it needs them.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Malo: memory, and what it cost</h4>
+
+<p>Davida Malo opens his whole book with how our ancestors kept what they knew:</p>
+
+<scripture title="Memory was the only means" cite="Davida Malo, Hawaiian Antiquities, ch. I, §§4–8, tr. Emerson (1903), pp. 19–20">
+Memory was the only means possessed by our ancestors of preserving historical knowledge; it served them in place of books and chronicles.
+No doubt this fact explains the vagueness and uncertainty of the more ancient traditions, of which some are handed down correctly, but the great mass incorrectly.
+When traditions are carried in the memory it leads to contradictory versions. One set think the way they heard the story is the true version; another set think theirs is the truth.
+The same cause no doubt produced contradictions in the genealogies (moʻokūʻauhau). The initial ancestor in one genealogy differed from that in another, the advocate of each genealogy claiming his own version to be the correct one.
+</scripture>
+
+<p>Malo wrote this after he had learned to read and write, and he is hard on memory. I read him honestly. He saw the different versions of the genealogies and the chants and called that a weakness. The Prātiśākhya’s answer to the same danger was to make the reciting itself catch the errors. Our ancestors had their own way of holding a text fast: the mele was given to trained people to learn. Malo describes it for a chief not yet born. The <em>haku mele</em>, the weavers of song, composed a <em>mele inoa</em> for the child, and when it was done, “they were imparted to the hula dancers to be committed to memory,” who also set the gestures and taught the chorus (ch. XXXV, §§7–8). The word Emerson gives for committing to memory is <em>hoʻopaʻa naʻau</em>, to make fast in the naʻau (ch. I, note). The same naʻau Malo says right and wrong grow from (<a href="#vd-dharma-rta">VD·04</a>).</p>
+
+<p>The Kumulipo itself lived that way, in memory and voice, before Kalākaua had it printed in 1889 (<a href="#km-kumulipo">the Kumulipo</a>). And hula still carries chant in the body today (<a href="#km-hula">Hula</a>). The Vedic way made the throat hold the tones. Ours made the whole body hold the words, in gesture as well as voice.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Malo on memory and the mele</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the voice: what memory work does to a brain</h4>
+
+<p>One brain-imaging study compared professional Vedic pandits in India with people who hadn’t had that training. The researchers reported anatomical differences in parts of the brain tied to language, memory and vision (<src ref="hartzell-2016">Hartzell et al. 2016</src>).</p>
+
+<p>I keep this beside the practice, not under it. It doesn’t tell us why the tradition chose three tones or the krama. It tells us that a lifetime of reciting leaves a mark in the body that does it, which is what the Prātiśākhya already assumed when it described the accents as stretching and relaxing of the organs, and what Malo’s <em>hoʻopaʻa naʻau</em> says too: knowledge made fast inside the person.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Vedic recitation is a living practice, taught in families and schools across India, and many of its branches are endangered. This writing reads the Ṛgveda-Prātiśākhya, the Rigveda and Manu in the translations named, and UNESCO’s listing for the present. It is not a teaching from any recitation lineage.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Indian texts and scholars first.</strong> <src ref="shastri-1937">Ṛgveda-Prātiśākhya with Uvaṭa’s commentary, vol. III, tr. Mangal Deva Shastri (1937)</src>: introductory stanzas 3–8 with his note, pp. 1–3; III.1–3, p. 25; X.1–2, p. 74; XI.1–2, p. 78. <src ref="griffith-1897">The Hymns of the Rigveda, tr. Griffith (1897), vol. II</src>, VII.103, p. 97, with his note (Müller’s reading of the hymn as satire; Griffith: “but see Oldenberg”). <src ref="buhler-1886">Bühler (tr.), The Laws of Manu (1886)</src>, III.1, pp. 74–75. <src ref="unesco-vedic-chanting">UNESCO, Tradition of Vedic Chanting</src>.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>, ch. I, §§2–8, pp. 19–20, with Emerson’s note on <em>hoʻopaʻa naʻau</em>; ch. XXXV, §§7–8.</p>
+    <p><strong>Reading with care.</strong> The UNESCO page also says the Vedas were composed “by Aryans over 3,500 years ago,” mentions zero, and calls Vedic “derived from classical Sanskrit”; those statements are not used here (Vedic is older than classical Sanskrit, and the dating is argued, see <a href="#vd-vedic-astronomy">VD·03</a>). Malo wrote as a Christian convert and literate scholar; his judgment of memory is his, quoted as his. Emerson’s comparison of Kumulipo to the “nebular hypothesis” in the same notes is his and not used.</p>
+    <p><strong>Not yet sourced here.</strong> The jaṭā and ghana recitations; the teaching that a mantra recited with the wrong accent can harm the reciter (Pāṇinīya Śikṣā); how many years training takes today; how the Rigveda’s sound system is used to reconstruct older languages; the claim that the hymns were transmitted “without a single written word.”</p>
+    <p><strong>Indian scholars to read next (not consulted).</strong> The Pāṇinīya Śikṣā in Manmohan Ghosh’s edition (1938); the Taittirīya Prātiśākhya; present-day pāṭhaśālās in their own words.</p>
+    <p><strong>The science, by how settled it is.</strong> Reported from brain imaging: the brains of professional Vedic pandits differ from controls in regions tied to memory and language (<src ref="hartzell-2016">Hartzell et al. 2016</src>). One study, beside the practice; it doesn’t explain it.</p>
+    <p><strong>The recorded texts.</strong> The Prātiśākhya on accents and on saṃhitā, pada and krama; Manu III.1 and the frogs hymn; Malo on memory and the mele inoa.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave the age of the Rigveda as a settled 3,500 years, said it was kept “without a single written word,” described jaṭā and ghana and the harm of wrong accents without sources, gave a training length without one, and tied the accents to reconstructing Proto-Indo-European. It has been rewritten from the texts above, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="The Prātiśākhya on accents and the ways of reciting" cite="Ṛgveda-Prātiśākhya with the commentary of Uvaṭa, vol. III, English translation by Mangal Deva Shastri (Lahore: Motilal Banarsi Das, 1937), introductory stanzas 3–8, pp. 1–3; III.1–3, p. 25; X.1–2, p. 74; XI.1–2, p. 78. Shortened and lightly cleaned from the scan.">
+Intro. 3. The turning into euphonic combination they call Nirbhuja, and the pronouncing of pure syllables, Pratṛṇṇa.
+
+Shastri’s note: The Nirbhuja is the Saṃhitā; the Pratṛṇṇa, the Pada; and the Ubhayamantareṇa, the Krama text.
+
+5–6. Heaviness, lightness, homogeneousness of sounds; short, long, and prolated syllables; dropping, insertion, and modification; natural state, the unchanged Visarjanīya, and duplication; the quality of the circumflex, acute, and grave accents; breath, voice, and both: all this must be understood by one studying the Vedic speech.
+
+8. One who knows the distinction of the Pada and the Krama text, is expert in the succession of sounds (i.e., in the Saṃhitā text), and distinctly knows accents and quantity, will attain the perfection of a teacher.
+
+III.1. The acute, the grave and the circumflex are the three accents. They are uttered respectively through stretching, relaxing and carrying across of the organs.
+
+2. They belong to syllables.
+
+3. When there is a combination of the first two accents (i.e., of the acute and the grave) into one syllable, the resulting accent is circumflex.
+
+X.1. Now begins the krama.
+
+2. Having started with two words, one should, repeating the second of the same, join it to the next word and in this way conclude a hemistich.
+
+XI.1. Now when one recites both the Pada-form and the Saṃhitā-form of two words at the same time, without the loss of the Saṃhitā text, that is krama.
+
+2. Again the krama sometimes consists of many (i.e., more than two) words in order to prevent the loss of the Saṃhitā text.
+</tradition-source>
+
+<tradition-source title="Manu and the frogs" cite="Mānava Dharmaśāstra III.1, tr. G. Bühler, The Laws of Manu (Oxford, 1886), pp. 74–75; Rigveda VII.103, tr. Griffith (1897), vol. II, p. 97, with his note, shortened.">
+Manu III.1. The vow of studying the three Vedas under a teacher must be kept for thirty-six years, or for half that time, or for a quarter, or until the student has perfectly learnt them.
+
+RV VII.103.1. They who lay quiet for a year, the Brāhmaṇs who fulfil their vows, the Frogs have lifted up their voice, the voice Parjanya hath inspired.
+
+5. When one of these repeats the other’s language, as he who learns the lesson of the teacher, your every limb seems to be growing larger as ye converse with eloquence on the waters.
+
+6. One is Cow-bellow and Goat-bleat the other, one Frog is Green and one of them is Spotty. They bear one common name, and yet they vary, and, talking, modulate the voice diversely.
+
+7. As Brāhmaṇs, sitting round the brimful vessel, talk at the Soma-rite of Atirātra, so, Frogs, ye gather round the pool to honour this day of all the year, the first of Rain-time.
+
+Griffith’s note: Professor F. Max Müller remarks: ‘The hymn, which is called a panegyric of the frogs, is a satire on the priests.’ But see Oldenberg, Die Religion des Veda, p. 70. The hymn evidently belongs to a late period of Vedic poetry.
+</tradition-source>
+
+<tradition-source title="Malo on memory and the mele" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), ch. I, §§2, 4–8, pp. 19–20, with Emerson’s note; ch. XXXV, §§7–8; tr. N. B. Emerson (Honolulu, 1903). Lightly cleaned from the scan.">
+I.2. The reason for this obscurity and vagueness is that the ancients were not possessed of the art of letters, and thus were unable to record the events they witnessed, the traditions handed down to them from their forefathers and the names of the lands in which their ancestors were born.
+
+4. Memory was the only means possessed by our ancestors of preserving historical knowledge; it served them in place of books and chronicles.
+
+5. No doubt this fact explains the vagueness and uncertainty of the more ancient traditions, of which some are handed down correctly, but the great mass incorrectly. It is likely there is greater accuracy and less error in the traditions of a later date.
+
+7. When traditions are carried in the memory it leads to contradictory versions. One set think the way they heard the story is the true version; another set think theirs is the truth; a third set very likely purposely falsify.
+
+8. The same cause no doubt produced contradictions in the genealogies (moʻokūʻauhau). The initial ancestor in one genealogy differed from that in another, the advocate of each genealogy claiming his own version to be the correct one.
+
+Emerson’s note: Naʻau, literally bowels, is the word used for heart or moral nature. To commit to memory was hoʻopaʻa naʻau.
+
+XXXV.7. Then those who composed meles (haku mele) were sent for to compose a mele inoa that should eulogise and blazon the ancestry of the new chief to-be, in order to add distinction to him when he should be born.
+
+8. And when the bards had composed their meles satisfactorily, they were imparted to the hula dancers to be committed to memory. It was also their business to decide upon the attitudes and gestures, and to teach the inoa to the men and women of the hula (i.e. the chorus).
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"vedic","name":"As the learner repeats the teacher","note":"RV VII.103: one frog says it back like a student; read by some as satire on priests.","refs":["griffith-1897"]},
+ {"kind":"vedic","name":"Until perfectly learnt","note":"Manu III.1: thirty-six years, or half, or a quarter, or until the Vedas are whole in the student.","refs":["buhler-1886"]},
+ {"kind":"vedic","name":"Three accents in the body","note":"Acute, grave, circumflex: stretching, relaxing and carrying across of the organs.","refs":["shastri-1937"]},
+ {"kind":"vedic","name":"Saṃhitā, pada, krama","note":"The joined text, the separated words, and the overlapping pairs.","refs":["shastri-1937"]},
+ {"kind":"vedic","name":"So the Saṃhitā isn’t lost","note":"Krama recites pada and saṃhitā together “without the loss of the Saṃhitā text.”","refs":["shastri-1937"]},
+ {"kind":"history","name":"Thirteen of a thousand","note":"UNESCO: only thirteen of over a thousand recitation branches survive; some schools under threat.","refs":["unesco-vedic-chanting"]},
+ {"kind":"hawaiian","name":"Memory in place of books","note":"Malo: memory kept our ancestors’ knowledge, and he blamed it for contradictory versions.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"Hoʻopaʻa naʻau","note":"To commit to memory: to make fast in the naʻau.","refs":["malo-emerson-1903"],"links":["vd-dharma-rta"]},
+ {"kind":"hawaiian","name":"The mele inoa and the hula","note":"Haku mele composed the name chant; hula dancers committed it to memory with its gestures.","refs":["malo-emerson-1903"],"links":["km-hula"]},
+ {"kind":"hawaiian","name":"The Kumulipo in voice","note":"Lived in memory and voice before it was printed in 1889.","links":["km-kumulipo"]},
+ {"kind":"biology","name":"Memory leaves a mark","note":"Vedic pandits’ brains differ in memory and language regions.","refs":["hartzell-2016"]}
+]}</kumu-connections>
 `
             },
             {
