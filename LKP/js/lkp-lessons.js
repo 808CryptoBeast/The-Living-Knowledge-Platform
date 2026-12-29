@@ -323,6 +323,48 @@
       credit: 'Kaitiakitanga — Responsibility from Creation'
     },
 
+    /* Vedic */
+    'vd-nasadiya': {
+      url: 'assets/images/vedic/vd-nasadiya.png',
+      pos: 'center center',
+      credit: 'The Nāsadīya Sūkta — Not Then Was'
+    },
+    'vd-brahma-cycles': {
+      url: 'assets/images/vedic/vd-brahma-cycles.png',
+      pos: 'center center',
+      credit: 'Brahma Cycles — Time at Cosmic Scale'
+    },
+    'vd-vedic-astronomy': {
+      url: 'assets/images/vedic/vd-vedic-astronomy.png',
+      pos: 'center center',
+      credit: 'Vedic Mathematics & Astronomy — Numbers of the Gods'
+    },
+    'vd-dharma-rta': {
+      url: 'assets/images/vedic/vd-dharma-rta.png',
+      pos: 'center center',
+      credit: 'Dharma and Ṛta — Cosmic Order and Right Action'
+    },
+    'vd-purusha': {
+      url: 'assets/images/vedic/vd-purusha.png',
+      pos: 'center center',
+      credit: 'Puruṣa — The Cosmic Person as All That Is'
+    },
+    'vd-oral-transmission': {
+      url: 'assets/images/vedic/vd-oral-transmission.png',
+      pos: 'center center',
+      credit: 'The Rigveda as Living Voice — Oral Transmission'
+    },
+    'vd-yajna-fire': {
+      url: 'assets/images/vedic/vd-yajna-fire.png',
+      pos: 'center center',
+      credit: 'Agni and the Sacred Fire — Yajña'
+    },
+    'vd-yoga-cosmos': {
+      url: 'assets/images/vedic/vd-yoga-cosmos.png',
+      pos: 'center center',
+      credit: 'Yoga — The Stilled Mind and the Self'
+    },
+
     /* Dreamtime */
     'dt-songlines-intro': {
       url: 'assets/images/dreamtime/dreamtime-culture.png',
