@@ -501,8 +501,223 @@ Telang’s note: Śaṅkara says that this explains why the abodes of Brahmā an
               id:       'vd-vedic-astronomy',
               num:      'VD·03',
               title:    'Vedic Mathematics & Astronomy — Numbers of the Gods',
-              readTime: '10 min',
-              content: `\n<p class=\"lead\">Ancient Indian civilization developed mathematics and astronomy of stunning sophistication. The Vedas contain astronomical data — observations of planetary motion, predictions of eclipses, descriptions of the structure of the cosmos in terms of mathematical relationships.</p>\n\n<h4>Decimal Mathematics & the Zero</h4>\n<p>Indian mathematicians developed the decimal system and the concept of <strong>zero</strong> as a number, not merely a placeholder. This innovation — which seems obvious now — was revolutionary. It enabled calculation at scales that were practically impossible with Roman or Greek numerals. The very concept of zero required philosophical sophistication: the recognition that non-being (zero) could be a mathematical entity with computational reality.</p>\n\n<callout>The term \"zero\" comes from the Sanskrit <em>sunya</em>, meaning \"empty\" or \"void.\" This carries philosophical weight: zero is not nothing in the sense of annihilation. It is the fertile emptiness — like the Brahman of the Nasadiya Sukta. From zero (potential), calculations unfold, structures emerge. The mathematics of the Vedas and the metaphysics of the Nasadiya teach the same lesson: potential is real, void is generative.</callout>\n\n<h4>Astronomical Precision</h4>\n<p>Vedic texts contain descriptions of planetary positions and motions with precision that matches modern observation. The Aryabhata, composed around 500 CE, describes the cosmos as heliocentric — the Sun at the center, planets orbiting. This description predates Copernicus by 1,000 years. Whether this was theoretical model or observational discovery remains debated — but the sophistication of Vedic astronomy is beyond question.</p>\n\n<reflect>\nWhat does the zero — rooted in Sanskrit sunya, meaning fertile emptiness — reveal about the philosophical depth embedded in mathematical innovation?\nHow does placing Aryabhata\'s heliocentric model a thousand years before Copernicus change the conventional history of astronomical knowledge?\nWhere do you see mathematical precision and metaphysical insight arising from the same source in any tradition you have studied?\n</reflect>\n`
+              readTime: '12 min',
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Vedic · Cosmology & the Rigveda · VD·03</p>
+  <h2 class="kumu-hero__title">Vedic Mathematics & Astronomy — Numbers of the Gods</h2>
+  <p class="kumu-hero__subtitle">Lagadha’s time for the sacrifice, the solstice that dates the Veda, and Āryabhaṭa’s turning Earth</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<p class="lead">In India the sky was watched first for the sake of the sacrifice. The Vedāṅga Jyotiṣa, the oldest Indian text on astronomy, says plainly that the Vedas were given for sacrifices, sacrifices are fixed by time, and so whoever knows time knows the sacrifices. Later Indian scholars used the stars it records to argue over how old the Veda is. And a thousand years after it, Āryabhaṭa said the Earth turns. His own commentators argued about that too.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
+
+<p>I lead with Indian texts and Indian scholars. The <strong>Vedāṅga Jyotiṣa</strong> is the teaching of <strong>Lagadha</strong>, set down by someone who calls himself Suchi. It is given here in the English of <strong>R. Shamasastry</strong> of Mysore (1936), with his own notes. The dating arguments come from <strong>L. D. Swamikannu Pillai</strong>, whom Shamasastry quotes, and from <strong>Bal Gangadhar Tilak</strong>’s <em>Orion</em> (1893). <strong>Āryabhaṭa</strong> wrote the <em>Āryabhaṭīya</em> in 499 CE. He is given in Walter Eugene Clark’s English (1930). Clark was an outsider, but his notes report what Indian astronomers after Āryabhaṭa said about him: Brahmagupta, Pṛthūdaka, Bhaṭṭotpala and Parameśvara.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Whoever knows time knows the sacrifice</h4>
+
+<p>The text opens by bowing to Prajāpati as the body of time itself:</p>
+
+<scripture title="The opening of the Vedāṅga Jyotiṣa" cite="Vedāṅga Jyotiṣa (Ṛg recension) 1–4, tr. R. Shamasastry (1936), pp. 1–2">
+Having made salutations to Prajāpati, the Lord of the cycle, which consists of five years, him who has the days, the seasons, the Ayanas, and the months as parts of his body,
+I, Suchi by name, shall speak of the meritorious movements of Lights in order, for the realisation of the sacrificial times.
+
+The Vedas are revealed for the sake of performing sacrifices; the sacrifices are laid down in the order of time;
+hence he who knows this Jyotiṣa-śāstra on the knowledge of time knows the sacrifices.
+
+Just as the crest is to the peacocks, and just as the head-gem is to the snakes,
+so arithmetic among the Vedāṅga-śāstras stands at the head.
+</scripture>
+
+<p>What I notice first is the reason. The stars are watched because the rite has to fall on the right day. Astronomy here is how you serve, not something separate from the prayer. And counting is the peacock’s crest, the top of the six limbs of the Veda.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the opening of the Vedāṅga Jyotiṣa</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>A five-year age, starting at the winter solstice</h4>
+
+<p>Lagadha’s <em>yuga</em> is not the great age of millions of years from the last writing (<a href="#vd-brahma-cycles">VD·02</a>). It is five years, long enough for the sun and the moon to come back into step:</p>
+
+<scripture title="Where the cycle begins" cite="Vedāṅga Jyotiṣa 5–6, tr. Shamasastry (1936), p. 2">
+They teach the knowledge of the time of the cycle of five years which begins with the white half of the month Māgha.
+When the sun and the moon arrive together with the Dhaniṣṭhā nakṣatra, then is the beginning of the cycle; the first day of the white half of Māgha is the day of the winter solstice.
+The sun and the moon proceed on their northern journey at the beginning of Dhaniṣṭhā; the sun proceeds to the south in the middle of Āśleṣā.
+</scripture>
+
+<p>That is an observation you can check. It says where among the stars the sun stood on the shortest day of the year. Shamasastry’s note on the next verse describes how the day itself was measured: a thin cup of brass or copper with a hole in the bottom, floated in a larger vessel, filling and sinking with a sound. He adds that a day and night as unequal as the text describes happen only in north-western India, somewhere near Kashmir. So the text even hints at where it was observed.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Dating the Veda by the sky</h4>
+
+<p>The solstice doesn’t stay put. Over the centuries it slides backward through the stars, one degree in about seventy-two years. Indian scholars saw that this turns the Jyotiṣa’s observation into a clock. Shamasastry quotes Swamikannu Pillai’s working. Today the summer solstice is at the beginning of Ārdrā; in the Jyotiṣa it was in the middle of Āśleṣā. The gap is about 45 degrees, which comes to about 3,300 years before 1916, or around 1400 BCE.</p>
+
+<p>Then Pillai tests his own method. Dated the same way, Varāhamihira would have lived around 300 CE, but he actually wrote around 550 CE. The old observers were off by a margin, so Pillai shrinks the Jyotiṣa’s date by the same proportion, to about 850 BCE. Shamasastry calls this “a fair estimate.”</p>
+
+<p>Tilak went further back. In <em>Orion</em> he reads older Vedic texts as remembering earlier positions of the spring equinox, and he sets out periods:</p>
+
+<scripture title="Tilak’s periods" cite="B. G. Tilak, The Orion (1893), ch. VIII, pp. 206–207">
+The oldest period may be called the Aditi or the pre-Orion period, and we may roughly assign 6000–4000 B.C. as its limits.
+We next come to the Orion period, which, roughly speaking, extended from 4000 B.C. to 2500 B.C., from the time when the vernal equinox was in the asterism of Ārdrā to the time when it receded to the asterism of the Kṛttikās.
+This was pre-eminently the period of the hymns.
+The Kṛttikā period commences with the vernal equinox in the asterism of the Kṛttikās and extends up to the period recorded in the Vedāṅga Jyotiṣa, from 2500 B.C. to 1400 B.C.
+</scripture>
+
+<p>Pillai, quoted by Shamasastry, says Tilak and Hermann Jacobi reached the Orion date at the same time, about 3500 BCE, and that it too may have to come down, to around 2500 BCE. These are Indian scholars arguing with each other from the same sky, and I set them out as arguments. Tilak writes in the “Aryan” language of his time; I keep his dates and leave that framing with him.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read Pillai and Tilak on the dates</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The Kṛttikās, the mouth of the nakṣatras</h4>
+
+<p>Tilak quotes the Taittirīya Brāhmaṇa: “one should consecrate the sacred fire in the Kṛttikās; the Kṛttikās are the mouth of the nakṣatras” (p. 40). The list of lunar mansions began with them. In a note on p. 56 he records al-Bīrūnī’s remark that other nations also begin their asterisms with the Pleiades. The Kṛttikās are the Pleiades.</p>
+
+<p>The Kumulipo opens at the same cluster: <em>“O ke au o Makaliʻi ka po,”</em> the time of the rise of Makaliʻi, the Pleiades (<a href="#km-wa-01">Wā ʻEkahi</a>), and in the fourteenth wā every star is fastened with it (<a href="#km-wa-14">Wā ʻUmikūmāhā</a>). Two peoples who never met started their counting of the sky from the same small cluster. I don’t make more of that than it is. The Pleiades are easy to see and easy to name. But both kept time by them, and both tied that time to the sacred: the fire consecrated in the Kṛttikās, the season of Lono opened by Makaliʻi.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Āryabhaṭa: the Earth turns</h4>
+
+<p>Āryabhaṭa used a picture anyone who has been on the water knows:</p>
+
+<scripture title="The boat" cite="Āryabhaṭīya IV.9, tr. Clark (1930), p. 64">
+As a man in a boat going forward sees a stationary object moving backward,
+just so at Laṅkā a man sees the stationary asterisms moving backward (westward) in a straight line.
+</scripture>
+
+<p>The stars stand still. The Earth turns east, and so they seem to go west. Clark says other verses (I.1, I.4, III.5, IV.48) and the astronomers who quoted Āryabhaṭa prove he believed in the rotation of the Earth.</p>
+
+<p>His own tradition didn’t all accept it. Pṛthūdaka, commenting on Brahmagupta, quotes a verse that Clark prints in Sanskrit: <em>bhapañjaraḥ sthiro bhūr evāvṛtyāvṛtya prātidaivasikau udayāstamayau sampādayati nakṣatragrahāṇām</em>. Roughly, the cage of the stars is fixed, and it is the Earth, turning again and again, that brings about the daily rising and setting of stars and planets. A later commentary on Bhāskara, Clark says, quotes the same verse and sums up Āryabhaṭa’s view: the stars are fixed and the Earth turns east. Bhaṭṭotpala quoted the verse and then argued against it. Parameśvara, who commented on the Āryabhaṭīya itself, read it as describing an illusion, and Clark thinks he got Āryabhaṭa wrong. Even the next verse, IV.10, speaks of the stars being driven west by a wind, and Clark admits the two are hard to bring into agreement. This is a real argument inside Indian astronomy, carried on for centuries.</p>
+
+<p>One thing the old version of this writing said I have to take back. It said Āryabhaṭa put the sun at the center. Clark answers that directly: whether Āryabhaṭa meant the Earth going around the sun “is out of the question.” Clark points to Āryabhaṭa’s own words for the Earth standing in the middle of space (III.15, IV.6). His Earth sits at the center and turns. The turning Earth is his own claim, and it doesn’t need the sun at the center to be remarkable.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Āryabhaṭa and his commentators</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>From place to place, ten times</h4>
+
+<p>In the mathematics chapter Āryabhaṭa names the places of a number:</p>
+
+<scripture title="The names of the places" cite="Āryabhaṭīya II.2, tr. Clark (1930), p. 21">
+The numbers eka [one], daśa [ten], śata [hundred], sahasra [thousand], ayuta [ten thousand], niyuta [hundred thousand], prayuta [million], koṭi [ten million], arbuda [hundred million], and vṛnda [thousand million]
+are from place to place each ten times the preceding.
+</scripture>
+
+<p>That is place value: a sign means more or less depending on where it stands. Clark, in his introduction (p. 7), thinks it “certain” that Āryabhaṭa could write numbers this way. He also guesses that the work may have been done on a board ruled into columns, where a blank column may have served for zero. That is his guess, and I leave it as one. The old version of this writing said zero came from <em>śūnya</em> and carried the same lesson as the Nāsadīya’s void. I haven’t read a source for that on this platform yet, so I’ve taken it out rather than repeat it.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Āryabhaṭa’s place names</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Stars to sail by, stars to sacrifice by</h4>
+
+<p>Our navigators held the rising and setting points of the stars in a compass in their heads (<a href="#km-starcompass">the Star Compass</a>). Lagadha’s people fixed the solstice in Dhaniṣṭhā so the fire would be lit on the right day. Different uses, the same patience: watching the same lights come up in the same places year after year until you could build on them.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the sky: the slow wobble</h4>
+
+<p>The reason a solstice can date a text is a motion modern astronomy measures closely. The Earth spins like a top, and its axis slowly circles, so the points where the sun stands at the equinoxes and solstices creep backward along the stars. Today’s measured rate is about 50.3 seconds of arc a year (<src ref="capitaine-2003">Capitaine, Wallace & Chapront 2003</src>). That is one degree in about 72 years, the same figure Pillai and Tilak worked with, and a full circle in about 26,000 years.</p>
+
+<p>The rate is settled. What stays argued is the other half of the sum: how exactly an old observer placed the sun among the stars. Pillai saw that himself when he checked his method against Varāhamihira and found it two and a half centuries off. The science gives the clock. It doesn’t tell you how carefully the first person read it.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Jyotiṣa is a living tradition in India, used today for calendars, festivals and rites. This writing reads the Vedāṅga Jyotiṣa, Āryabhaṭa and the Indian scholars named, in the translations named. The dates for the Veda are still argued, and nothing here settles them.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Indian texts and scholars first.</strong> <src ref="shamasastry-1936">R. Shamasastry (tr.), Vedāṅga Jyotiṣa (Mysore, 1936)</src>, verses 1–8 and his notes, pp. 1–3, and his introduction pp. ii–iii quoting L. D. Swamikannu Pillai, Indian Ephemeris, vol. I, pt. I, p. 448. <src ref="tilak-1893">B. G. Tilak, The Orion (1893)</src>, p. 40 (the Kṛttikās as the mouth of the nakṣatras, quoting the Taittirīya Brāhmaṇa), p. 56 note (al-Bīrūnī on the Pleiades) and ch. VIII pp. 206–207. <src ref="clark-1930">Āryabhaṭīya, tr. Clark (1930)</src>, II.2 p. 21; IV.9–10 pp. 64–67 with notes on Brahmagupta, Pṛthūdaka (as quoted by Colebrooke; the English rendering of his Sanskrit verse is this platform’s, rough), Bhaṭṭotpala and Parameśvara; introduction p. 7 on place value.</p>
+    <p><strong>Beside them.</strong> Clark, an American Sanskritist, is used for his translation and for his report of the Indian commentators. Jacobi appears only as Pillai reports him.</p>
+    <p><strong>Reading with care.</strong> The page numbers of Shamasastry’s translation are read from a scan whose page marks are faint; the verse numbers are the surer guide. Pillai’s figures are his own (45 degrees, 3,300 years before 1916, reduced to about 850 BCE), quoted by Shamasastry. Tilak’s “Aryan” framing belongs to the scholarship of his time and is not taken up here. The Kṛttikās are named as the Pleiades from Tilak’s own discussion.</p>
+    <p><strong>Not yet sourced here.</strong> That zero comes from <em>śūnya</em> as a philosophical idea; the history of the zero sign; any eclipse predictions in the Vedas themselves. Shamasastry’s and Pillai’s lives.</p>
+    <p><strong>Indian scholars to read next (not consulted).</strong> Tilak’s later <em>Vedic Chronology and Vedāṅga Jyotiṣa</em> (1925, downloaded, not yet read for this writing); Sudhakara Dvivedi’s edition of the Jyotiṣa; K. V. Sarma’s edition of Lagadha with Somākara’s commentary.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: the equinoxes and solstices precess, about 50.3 seconds of arc a year, or one degree in about 72 years (<src ref="capitaine-2003">Capitaine, Wallace & Chapront 2003</src>). Argued: how precisely old observations can be dated by it, which is exactly the argument between Pillai and Tilak.</p>
+    <p><strong>The recorded texts.</strong> The opening of the Vedāṅga Jyotiṣa with Shamasastry’s notes; Pillai and Tilak on the dates; Āryabhaṭa IV.9–10 with his commentators; Āryabhaṭa II.2.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing said the Vedas contain eclipse predictions and planetary data “with precision that matches modern observation,” called Āryabhaṭa heliocentric, and gave an unsourced account of zero. It has been rewritten from the texts above, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="The opening of the Vedāṅga Jyotiṣa" cite="Vedāṅga Jyotiṣa (Ṛg recension) 1–8, translated by R. Shamasastry, Vedāṅga Jyotiṣa (Mysore, 1936), pp. 1–3, with his note on verse 7. Lightly cleaned from the scan.">
+1–2. Having made salutations to Prajāpati, the Lord of the cycle, which consists of five years, him who has the days, the seasons, the Ayanas, and the months as parts of his body, I, Suchi by name, or being pure, shall speak of the meritorious movements of Lights in order, it being acceptable to the best of the Brahmans for the realisation of the sacrificial times. Having bowed down to Time, and having made salutations to Sarasvatī, the Goddess of Speech, I shall relate of the means of ascertainment of time taught by the magnanimous Lagadha.
+
+3. The Vedas are revealed for the sake of performing sacrifices; the sacrifices are laid down in the order of time; hence he who knows this Jyotiṣa-śāstra on the knowledge of time knows the sacrifices.
+
+4. Just as the crest is to the peacocks, and just as the head-gem is to the snakes, so arithmetic among the Vedāṅga-śāstras stands at the head.
+
+5. They teach (in this treatise) the knowledge of the time of the cycle of five years which begins with the white half of the month Māgha, and terminates with the dark half of the month Pauṣa.
+
+6. When the sun and the moon arrive together with the Dhaniṣṭhā nakṣatra, then is the beginning of the cycle; the first day of the white half of Māgha, called Tapas, is the day of the winter solstice (Uttarāyaṇa). The sun and the moon proceed on their northern journey at the beginning of Dhaniṣṭhā; the sun proceeds to the south in the middle of Āśleṣā; the beginning of these two movements is always in the month of Māgha and Śrāvaṇa respectively.
+
+8. The increase of the day and the decrease of the night during the northern progress of the sun is one prastha of water; the reverse is the case during the southern progress; a period of six muhūrtas is the result as the difference between the day and the night during one progress.
+
+Shamasastry’s note on verse 7: it refers to a cup of a thin plate of brass or copper with a small hole at the bottom, through which water entered when it was floated on water in a bigger vessel. When the cup was filled, it sank, making a noise. Thus it was easy for the people of those days to find the longest day and the shortest day; such difference in the length of day and night occurs only in the north-western parts of India, somewhere near Kashmir.
+</tradition-source>
+
+<tradition-source title="Pillai and Tilak on the dates" cite="L. D. Swamikannu Pillai, Indian Ephemeris, vol. I, pt. I, p. 448, as quoted in Shamasastry, Vedāṅga Jyotiṣa (1936), pp. ii–iii; and B. G. Tilak, The Orion (1893), p. 40 and ch. VIII, pp. 206–207. Lightly cleaned and shortened from the scans.">
+Pillai: The location of the summer and winter solstices in the middle of Āśleṣā and the beginning of Dhaniṣṭhā referred to by Varāhamihira is evidently that recorded in the Vedāṅga Jyotiṣa. It is known from modern astronomy that the movement of the precession is one degree for every 72 years. The distance of the summer solstice at the beginning of Ārdrā at the present time from that in the middle of Āśleṣā at the time of the Vedāṅga Jyotiṣa is about 45 degrees, which gives roughly 3,300 years before A.D. 1916, that is, about B.C. 1400.
+
+Pillai: If we base the date of Varāhamihira on the solstitial point recorded in his works, it would place him in A.D. 300, whereas he actually lived and wrote about A.D. 550. The error is evidently due to the error made in observing the exact position of the solstice. Allowing the same proportion of error for previous epochs, the antiquity of the Vedāṅga Jyotiṣa observation may have to be reduced from B.C. 1400 to B.C. 850.
+
+Pillai: Mr. Tilak in his Orion, and Professor Jacobi, simultaneously declared that there was a still earlier period when correct astronomic observations had been made in India, when the vernal equinox was in Mṛgaśiras, about B.C. 3500. This period also may have to be cut down, the Vedic antiquity brought down from B.C. 3500 to the region of B.C. 2500.
+
+Shamasastry: This is a fair estimate of the date of the Vedāṅga Jyotiṣa and there is no reason why it should not be accepted.
+
+Tilak, quoting the Taittirīya Brāhmaṇa: One should consecrate the (sacred) fire in the Kṛttikās; the Kṛttikās are the mouth of the Nakṣatras.
+
+Tilak: The oldest period may be called the Aditi or the pre-Orion period, and we may roughly assign 6000–4000 B.C. as its limits. We next come to the Orion period which, roughly speaking, extended from 4000 B.C. to 2500 B.C., from the time when the vernal equinox was in the asterism of Ārdrā to the time when it receded to the asterism of the Kṛttikās. This was pre-eminently the period of the hymns. The Kṛttikā period commences with the vernal equinox in the asterism of the Kṛttikās and extends up to the period recorded in the Vedāṅga Jyotiṣa, from 2500 B.C. to 1400 B.C. It was the period of the Taittirīya Saṃhitā and several of the Brāhmaṇas.
+</tradition-source>
+
+<tradition-source title="Āryabhaṭa and his commentators on the turning Earth" cite="Āryabhaṭīya IV.9–10, translated by Walter Eugene Clark, The Āryabhaṭīya of Āryabhaṭa (Chicago, 1930), pp. 64–67, with his notes, shortened.">
+IV.9. As a man in a boat going forward sees a stationary object moving backward just so at Laṅkā a man sees the stationary asterisms moving backward (westward) in a straight line.
+
+Clark: The natural interpretation of this stanza seems to be that an observer at the Equator of the Earth, which rotates toward the East, sees the stationary celestial objects as though moving westward. But Parameśvara explains that whereas the Earth does not really move, it appears to move toward the east because of the westward movement of the asterisms. It seems that Parameśvara completely misrepresents the opinion of Āryabhaṭa, as clearly stated in several places in the text, and as described by Brahmagupta and other critics of Āryabhaṭa.
+
+Clark: Bhaṭṭotpala quotes this stanza and then refutes it. Pṛthūdaka the commentator on Brahmagupta is quoted: bhapañjaraḥ sthiro bhūr evāvṛtyāvṛtya prātidaivasikau udayāstamayau sampādayati nakṣatragrahāṇām. The Vāsanāvārttika to Bhāskara’s Grahagaṇita quotes this stanza and remarks that according to Āryabhaṭa the planets move toward the east, the asterisms are stationary, and the Earth rotates eastward.
+
+IV.10. The cause of their rising and setting is due to the fact that the circle of the asterisms, together with the planets, driven by the provector wind, constantly moves straight westward at Laṅkā.
+
+Clark: If the readings of our text are correct it is difficult to see how the two stanzas can be brought into agreement. But since several other stanzas (I.1; I.4; III.5; IV.48) and the testimony of later writers who quote Āryabhaṭa prove that Āryabhaṭa believed in the rotation of the Earth, it is impossible to follow Parameśvara.
+
+Clark, on whether Āryabhaṭa meant the heliocentric motion of the Earth: The latter is out of the question. Compare III.15, bhūmir medhībhūtā khamadhyasthā, and IV.6, khamadhyagataḥ.
+</tradition-source>
+
+<tradition-source title="Āryabhaṭa’s place names" cite="Āryabhaṭīya II.2, translated by Clark (1930), p. 21, and Clark’s introduction, p. 7, shortened.">
+II.2. The numbers eka [one], daśa [ten], śata [hundred], sahasra [thousand], ayuta [ten thousand], niyuta [hundred thousand], prayuta [million], koṭi [ten million], arbuda [hundred million], and vṛnda [thousand million] are from place to place each ten times the preceding.
+
+Clark: The names for classes of numbers are given only to ten places, although I.2 describes a notation which reaches at least to the eighteenth place.
+
+Clark, introduction: The calculations may have been made on a board ruled into columns. Only nine symbols may have been in use and a blank column may have served to represent zero. There is no evidence to indicate the way in which the actual calculations were made, but it seems certain to me that Āryabhaṭa could write a number in signs which had no absolutely fixed values in themselves but which had value depending on the places occupied by them (mounting by powers of 10).
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"vedic","name":"Time for the sacrifice","note":"The Vedas are for sacrifices, sacrifices go by time, so whoever knows time knows the sacrifices.","refs":["shamasastry-1936"]},
+ {"kind":"vedic","name":"Counting at the head","note":"Like the peacock’s crest and the snake’s jewel, arithmetic stands at the head of the Vedāṅgas.","refs":["shamasastry-1936"]},
+ {"kind":"vedic","name":"A five-year yuga","note":"Lagadha’s cycle begins when sun and moon meet in Dhaniṣṭhā at the winter solstice, in Māgha.","refs":["shamasastry-1936"],"links":["vd-brahma-cycles"]},
+ {"kind":"vedic","name":"The water clock","note":"A pierced brass cup that fills and sinks measures the day; the day lengths point to north-western India.","refs":["shamasastry-1936"]},
+ {"kind":"history","name":"Dating by the solstice","note":"Swamikannu Pillai: about 1400 BCE, corrected for observers’ error to about 850 BCE.","refs":["shamasastry-1936"]},
+ {"kind":"history","name":"Tilak’s Orion period","note":"4000–2500 BCE, “pre-eminently the period of the hymns”; argued, not settled.","refs":["tilak-1893","shamasastry-1936"]},
+ {"kind":"vedic","name":"The Kṛttikās, mouth of the nakṣatras","note":"The fire is consecrated in the Kṛttikās, the Pleiades, where the list of lunar mansions began.","refs":["tilak-1893"]},
+ {"kind":"hawaiian","name":"Makaliʻi","note":"The Kumulipo opens in the time of Makaliʻi, the Pleiades, and fastens the stars with it in the fourteenth wā.","refs":["beckwith-1951"],"links":["km-wa-01","km-wa-14"]},
+ {"kind":"vedic","name":"The boat","note":"Āryabhaṭa: as from a moving boat, the fixed stars seem to go west because the Earth turns east.","refs":["clark-1930"]},
+ {"kind":"tradition","name":"An argument among commentators","note":"Pṛthūdaka repeats the turning Earth; Bhaṭṭotpala refutes it; Parameśvara reads it as illusion.","refs":["clark-1930"]},
+ {"kind":"history","name":"Not heliocentric","note":"Clark: a sun-centered reading is “out of the question”; the Earth sits in the middle of space and turns.","refs":["clark-1930"]},
+ {"kind":"vedic","name":"From place to place, ten times","note":"Āryabhaṭa names ten places of number, each ten times the one before.","refs":["clark-1930"]},
+ {"kind":"hawaiian","name":"The star compass","note":"Navigators held the rising and setting places of stars, as Lagadha held the solstice in Dhaniṣṭhā.","links":["km-starcompass"]},
+ {"kind":"physics","name":"Precession of the equinoxes","note":"About 50.3″ a year, one degree in about 72 years: the clock Pillai and Tilak used.","refs":["capitaine-2003"]}
+]}</kumu-connections>
+`
             },
             {
               id:       'vd-dharma-rta',
