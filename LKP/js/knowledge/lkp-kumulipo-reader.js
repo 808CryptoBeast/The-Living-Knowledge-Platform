@@ -290,7 +290,7 @@
         { id: 'vd-purusha',           short: 'Puruṣa',          gist: 'The cosmic person offered and divided' },
         { id: 'vd-oral-transmission', short: 'Living voice',    gist: 'How the hymns were kept by mouth' },
         { id: 'vd-yajna-fire',        short: 'Agni & yajña',    gist: 'The fire that carries the offering' },
-        { id: 'vd-yoga-cosmos',       short: 'Body & cosmos',   gist: 'The person as a small world' }
+        { id: 'vd-yoga-cosmos',       short: 'Yoga & the self', gist: 'The stilled mind and the seer' }
       ]
     }
   };

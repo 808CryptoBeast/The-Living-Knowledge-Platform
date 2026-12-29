@@ -1623,28 +1623,206 @@ XXXVIII.18–19. Next the king made an unu o Lono, and each of the chiefs erecte
             {
               id:       'vd-yoga-cosmos',
               num:      'VD·08',
-              title:    'The Body as Universe — Yoga and Microcosm',
-              readTime: '11 min',
+              title:    'Yoga — The Stilled Mind and the Self',
+              readTime: '10 min',
               content: `
-<p class="lead">One of the most distinctive and enduring contributions of Vedic and later Hindu philosophy is the insistence that the body and the cosmos are structured by the same principles. This is not metaphor. It is a knowledge claim: to know your own body deeply — through practice, through breath, through sustained attention — is to know the structure of the universe. <strong>Yoga</strong> is the technology through which this knowledge is accessed.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Vedic · Voice, Fire & Living Practice · VD·08</p>
+  <h2 class="kumu-hero__title">Yoga — The Stilled Mind and the Self</h2>
+  <p class="kumu-hero__subtitle">Patañjali with Vyāsa and Vācaspati, the Gītā’s lamp, That art thou, and Malo on the ʻuhane made akua</p>
+</section>
 
-<h4>Brahman = Atman</h4>
-<p>The Upanishads — the philosophical texts that elaborate and develop Vedic thought — state this principle with extraordinary directness: <em>Brahman</em> (the ultimate reality of the cosmos, the source behind all appearances) equals <em>Atman</em> (the ultimate reality of the individual self, the witnessing awareness behind all thought). These are not two things that are similar. They are one thing seen from two directions.</p>
-<p>This equation is one of the most radical claims in human philosophy. It dissolves the distinction between observer and observed, between self and universe, between personal liberation and cosmic realization. To know your own deepest nature is to know the deepest nature of reality itself. The two inquiries — "Who am I?" and "What is the cosmos?" — arrive at the same answer.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">The last of these writings turns inward. The hymns looked up at the sky, out at the fire and back to the first darkness. Yoga looks at the mind. Patañjali’s Yoga Sūtra defines it in one line, the Gītā shows a person sitting still like a flame out of the wind, and the Upaniṣads say the self you find there is the ground of everything. I read them in Indian voices, and I set beside them what Davida Malo says about how a person’s spirit could become an akua.</p>
+</section>
 
-<h4>The Subtle Body — Prāṇa and the Chakras</h4>
-<p>Vedic and tantric philosophy describes a <em>subtle body</em> that underlies and interpenetrates the physical body. This subtle body is composed of prāṇa — life force, breath, the animating current — organized through channels (nāḍīs) and centers (chakras). The chakras correspond to levels of cosmic reality as well as to psychological and physiological functions. The base chakra relates to earth and physical survival; the crown chakra relates to pure awareness and the unmanifest source; the chakras between organize the full range of human experience in a map that is simultaneously anatomical and cosmological.</p>
-<p>This is the Purusha principle applied inward: if the cosmos is a body, then the body is a cosmos. Every organ, every breath, every posture is a cosmological statement.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>Yoga as Epistemic Practice</h4>
-<p><em>Yoga</em> means "union" — from the same root as the English word "yoke." It is the practice of unifying the individual with the cosmic, the personal with the universal, the moving with the still. In its many forms — asana (posture), pranayama (breath), dhyana (meditation), jnana (inquiry), bhakti (devotion) — yoga is not primarily exercise or relaxation. It is an epistemological practice: a method for arriving at direct knowledge of the nature of the self and the cosmos.</p>
-<p>This is why Vedic philosophy is not merely theoretical. It demands practice. The texts describe the terrain; the practice navigates it. A philosopher who reads about Atman but does not practice has knowledge about something. The practitioner who reaches Atman in direct experience has knowledge of something. The Vedic tradition consistently distinguishes between these two kinds of knowing.</p>
+<p>The <strong>Yoga Sūtra</strong> of <strong>Patañjali</strong> is given in the translation of <strong>Rama Prasada</strong> (Allahabad, 1912), with the two oldest Indian commentaries: <strong>Vyāsa</strong>’s and the gloss of <strong>Vācaspati Miśra</strong>. The <strong>Gītā</strong> is in <strong>K. T. Telang</strong>’s English. For the Upaniṣads’ teaching I go to <strong>Sarvepalli Radhakrishnan</strong>. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
 
-<reflect>
-If Brahman equals Atman — if the ultimate reality of the cosmos is identical to the ultimate reality of the self — what becomes possible in how you conduct the inquiry "Who am I?"?
-The subtle body maps cosmological principles onto physical anatomy. What does it mean to inhabit a body that is also a cosmological argument?
-Yoga distinguishes between knowing about and knowing directly through practice. Where in your own life have you experienced this distinction — where did understanding shift from intellectual to something more immediate?
-</reflect>
+<section class="kumu-section kumu-reveal">
+<h4>What yoga means</h4>
+
+<scripture title="The first sūtras" cite="Yoga Sūtra I.1–4, tr. Rama Prasada (1912), pp. 1–10">
+Now a revised text of Yoga.
+Yoga is the restraint of mental modifications.
+Then the seer stands in his own nature.
+Identification with modifications elsewhere.
+</scripture>
+
+<p>Four short lines. Yoga is stilling the movements of the mind, the <em>vṛtti</em>, the constant turning of thought. When they are stilled, the one who sees, the <em>draṣṭṛ</em>, rests in what it really is. The rest of the time it takes itself to be whatever the mind is doing.</p>
+
+<p>The old version of this writing said yoga means “union,” from the same root as the English “yoke.” The commentators say otherwise. Vyāsa opens: “Yoga is contemplation (samādhi).” Vācaspati explains why: the word comes “from the root yuj, to contemplate, and not from the root yujir, to join, in which latter case it would mean conjunction” (pp. 2–3). Both roots exist in Sanskrit. For Patañjali’s own commentators, yoga here is a stilling, not a joining.</p>
+
+<p>Vyāsa describes the seer this way: “The power of consciousness changes not. It goes not from object to object. The objects are shown to it. It is pure and infinite” (p. 6). Thoughts come and go in front of it. It doesn’t move.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the first sūtras with Vyāsa and Vācaspati</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Eight limbs, a seat and a breath</h4>
+
+<scripture title="The practice" cite="Yoga Sūtra II.29, 46, 48–49, tr. Rama Prasada (1912), pp. 155, 169–171">
+Restraint, Observance, Posture, Regulation of breath, Abstraction, Concentration, Meditation and Trance are the eight accessories of Yoga.
+Posture is steadily easy.
+Thence cessation of disturbance from the pairs of opposites.
+Regulation of breath (prāṇāyāma) is the stoppage of the inspiratory and expiratory movements of breath which follows, when that has been secured.
+</scripture>
+
+<p>The order matters. It starts with how you treat others, the restraints (<em>yama</em>, which begin with not harming) and your own observances. Only then the seat, and the seat asks for only two things: steady and easy. Then the breath. Then the inward steps. Posture is one limb of eight. It is not the whole thing, though that is what most of the world now calls yoga.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>A flame out of the wind</h4>
+
+<p>The Gītā gives the same practice as a picture:</p>
+
+<scripture title="The lamp in a windless place" cite="Bhagavadgītā VI.13–19, tr. Telang (1882), p. 69">
+Holding his body, head, and neck even and unmoved, remaining steady, looking at the tip of his own nose, and not looking about in all directions, with a tranquil self, devoid of fear,
+he should restrain his mind, and sit down engaged in devotion.
+Devotion is not his, O Arjuna! who eats too much, nor his who eats not at all; not his who is addicted to too much sleep, nor his who is ever awake.
+As a light standing in a windless place flickers not, that is declared to be the parallel for a devotee, whose mind is restrained.
+</scripture>
+
+<p>Not too much food and not none. Not too much sleep and not none. The middle, and then stillness. The flame still burns. It just isn’t blown around. That is the same fire from the last writing (<a href="#vd-yajna-fire">VD·07</a>), now inside a person.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read the eight limbs and the Gītā’s lamp</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>That art thou</h4>
+
+<p>The old version of this writing said yoga teaches that Brahman, the ground of the cosmos, equals Ātman, the self. That teaching is real, but it belongs to the Upaniṣads and to Vedānta, not to the Yoga Sūtra. Patañjali’s school keeps two: the seer, <em>puruṣa</em>, and nature, <em>prakṛti</em>, and the goal is to tell them apart. Vedānta says that at the bottom they are one. Indian philosophers argued this for centuries, and I don’t want to blur it.</p>
+
+<p>Radhakrishnan gives the Upaniṣads’ side:</p>
+
+<scripture title="Tat tvam asi" cite="Radhakrishnan, Indian Philosophy, vol. I (1923), pp. 169–170">
+From the beginning of reflection this oneness of subject and object, the existence of one central reality, pervading and embracing all, has been the doctrine of the devout.
+Religious mysticism and deep piety witness to the truth of the great saying, “That art thou,” Tat tvam asi.
+We may not understand it, but that does not give us a sufficient right to deny it.
+The highest Brahman which is ānanda is just Ātman, as realised in the fourth or the turīya state. There the object and the subject are one.
+</scripture>
+
+<p>Vācaspati, explaining the very first sūtra, reaches for the same Upaniṣads: “Therefore let him see the self in the self,” after controlling the mind and senses (Bṛhadāraṇyaka IV.4, as he quotes it). So even the Yoga commentators lean on the Upaniṣads. The Puruṣa Sūkta said the Person fills the world and also fits in a space ten fingers wide (<a href="#vd-purusha">VD·05</a>). The Upaniṣads turn that into a teaching: what is in the heart is what is everywhere.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Radhakrishnan on Ātman and Brahman</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Malo: when a person’s spirit became an akua</h4>
+
+<p>Malo describes what was done when a great chief died. After the rites for the bones, they were set in the shape of a man and prayed over by the kahuna, and then:</p>
+
+<scripture title="Akua maoli" cite="Davida Malo, Hawaiian Antiquities, ch. XXIX, §§12–14, tr. Emerson (1903), pp. 142–143">
+The apotheosis of the dead king being accomplished, he was worshipped as a real god (akua maoli).
+His successor then built for the reception of the bones a new heiau, in which the bones, being placed in an upright position, as if they had been a man, were enshrined as a god.
+After this these bones continued to be a god demanding worship, and such a deity was called an ʻaumakua. Common people were sometimes deified, but not in the same manner as were kings.
+It was believed that it was the gods who led and influenced the souls of men. This was the reason why a real god, an akua maoli, was deemed to be a spirit, an ʻuhane; this is the reason why it was said that the soul of the king was changed into a real god.
+</scripture>
+
+<p>This is the closest our own written record comes to the way I read akua. People became akua. A chief’s ʻuhane was made a real god, and common people were sometimes honored the same way. The ʻaumakua Malo names here is a person who died. That is how I read Kāne and the others too: people who held a higher knowledge, later honored as gods. Malo doesn’t say that about Kāne. He says it about how the dead were made akua. I put my reading beside his words, not in them.</p>
+
+<p>The Vedic answer to “what is the self?” is a seer that never changes, or a self that is the ground of everything. Ours, in Malo, is an ʻuhane that carries on, honored by the living until it is an ʻaumakua. Different answers. Both say the self is more than the body it rides in.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Malo on the ʻuhane and the akua maoli</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Where the eight writings end</h4>
+
+<p>These Vedic writings began with a hymn that asked who knows how the world began, and answered, maybe even he does not know (<a href="#vd-nasadiya">VD·01</a>). They end with a practice for sitting still long enough to see what is doing the asking. The Kumulipo began in Pō and ended with a living chief. The Rigveda began with fire and ends, here, with the self. Both start in the dark and come round to a person.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the stillness: a quieter wandering mind</h4>
+
+<p>When people aren’t doing any task, a set of brain regions called the default mode network becomes active. It is tied to mind-wandering, to thinking about yourself and drifting from thought to thought. One brain-imaging study found that experienced meditators showed less activity in this network than beginners while meditating (<src ref="brewer-2011">Brewer et al. 2011</src>).</p>
+
+<p>That sits interestingly near Patañjali’s first definition, the stilling of the mind’s turnings, and near Vyāsa’s seer that “goes not from object to object.” I keep it beside them and no more. A scan can show a busy brain getting quieter. It can’t say whether there is a seer behind it that never changes, or whether that seer is the ground of everything. Those were the questions the Indian schools argued, and they are still theirs.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Yoga is a living practice in Hindu, Jaina and Buddhist traditions and is taught today by many lineages, each with its own understanding. This writing reads the Yoga Sūtra with Vyāsa and Vācaspati, the Gītā and Radhakrishnan in the translations named, and Malo for the Kanaka side. It is not a teaching from any lineage, and the chakra systems of later tantra are not covered here.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Indian texts and scholars first.</strong> <src ref="ramaprasada-1912">Rama Prasada (tr.), Patañjali’s Yoga Sūtras with Vyāsa and Vācaspati Miśra (1912)</src>: I.1–4, pp. 1–10 (Vyāsa on yoga as samādhi; Vācaspati on <em>yuj</em> “to contemplate” and his quotation of the Bṛhadāraṇyaka; Vyāsa on unchanging consciousness, p. 6); II.29–30, p. 155; II.46, 48–49, pp. 169–171. <src ref="telang-1882">Bhagavadgītā, tr. Telang (1882)</src>, VI.13–19, p. 69. <src ref="radhakrishnan-1923">Radhakrishnan, Indian Philosophy, vol. I (1923)</src>, pp. 169–170.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>, ch. XXIX, §§12–14, pp. 142–143. Malo wrote as a Christian convert; “apotheosis” and “god” are Emerson’s English for <em>akua</em> and the rites he describes.</p>
+    <p><strong>Reading with care.</strong> Radhakrishnan’s page 170 opens with a quotation from the German scholar Paul Deussen; only Radhakrishnan’s own sentences are quoted here. The Sāṃkhya-Yoga dualism of puruṣa and prakṛti and the Vedānta identity of Ātman and Brahman are different schools; this writing keeps them apart. The reading of akua as people of higher knowledge later honored as gods is the author’s own, set beside Malo, who describes the deifying of the dead but does not say this of the great akua.</p>
+    <p><strong>Not yet sourced here.</strong> The chakras and nāḍīs, which come from later tantric texts; the Upaniṣads themselves in translation (Chāndogya VI for “tat tvam asi”); the claim that yoga is an “epistemological practice” distinguishing knowing about from knowing.</p>
+    <p><strong>Indian scholars to read next (not consulted).</strong> The Chāndogya and Bṛhadāraṇyaka Upaniṣads in an Indian scholar’s translation; Śaṅkara on “tat tvam asi”; Swami Vivekananda’s <em>Rāja Yoga</em> (1896).</p>
+    <p><strong>The science, by how settled it is.</strong> Reported from brain imaging: experienced meditators showed less activity in the brain’s default mode network, linked to mind-wandering, than novices (<src ref="brewer-2011">Brewer et al. 2011</src>). One study, beside the practice.</p>
+    <p><strong>The recorded texts.</strong> The first sūtras with Vyāsa and Vācaspati; the eight limbs and the Gītā’s lamp; Radhakrishnan on Ātman and Brahman; Malo on the ʻuhane and the akua maoli.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing said yoga means “union” from the root of “yoke,” assigned Brahman = Ātman to yoga, described chakras and nāḍīs as Vedic without a source, and closed with reflection questions. It has been rewritten from the texts above, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="The first sūtras with Vyāsa and Vācaspati" cite="Yoga Sūtra I.1–4, translated by Rama Prasada, Patañjali’s Yoga Sūtras with the Commentary of Vyāsa and the Gloss of Vācaspati Miśra, Sacred Books of the Hindus vol. IV (Allahabad: Panini Office, 1912), pp. 1–10, shortened. Lightly cleaned from the scan.">
+I.1. Now a revised text of Yoga.
+
+Vyāsa: Yoga is contemplation (samādhi, trance), and it is a characteristic of the mind pervading all its planes.
+
+Vācaspati: The Commentator now removes the doubt as to the meaning of the word ‘Yoga,’ which arises from its ordinary connotation. Thus says he, “Yoga is contemplation.” The word ‘Yoga’ is derived from the root Yuj, to contemplate, and not from the root Yujir, to join, in which latter case it would mean conjunction.
+
+Vācaspati: As says the Veda: ‘Therefore let him see the self in the self,’ after having controlled the mind and the senses and become desireless, enduring and contemplative (Bṛhadāraṇyaka Upaniṣad IV.4).
+
+I.2. Yoga is the restraint of mental modifications.
+
+Vyāsa: The power of consciousness changes not. It goes not from object to object. The objects are shown to it. It is pure and infinite. In that state it is possessed of residual potencies alone. That is the seedless trance. It is called the ultra-cognitive because nothing is cognized in that state. This is the two-fold Yoga, the restraint of mental modifications.
+
+I.3. Then the seer stands in his own nature.
+
+I.4. Identification with modifications elsewhere.
+</tradition-source>
+
+<tradition-source title="The eight limbs and the Gītā’s lamp" cite="Yoga Sūtra II.29–30, 46, 48–49, tr. Rama Prasada (1912), pp. 155, 169–171; Bhagavadgītā VI.13–19, tr. K. T. Telang (Oxford, 1882), p. 69. Shortened.">
+YS II.29. Restraint, Observance, Posture, Regulation of breath (Prāṇāyāma), Abstraction, Concentration, Meditation and Trance are the eight accessories of Yoga.
+
+30. Of these the restraints are: Abstinence from injury (Ahiṃsā); Veracity; Abstinence from theft; Continence; Abstinence from avariciousness.
+
+46. Posture is steadily easy.
+
+48. Thence cessation of disturbance from the pairs of opposites.
+
+49. Regulation of breath (Prāṇāyāma) is the stoppage of the inspiratory and expiratory movements of breath which follows, when that has been secured.
+
+Gītā VI.13–19. Holding his body, head, and neck even and unmoved, remaining steady, looking at the tip of his own nose, and not looking about in all directions, with a tranquil self, devoid of fear, and adhering to the rules of Brahmacārins, he should restrain his mind, and concentrate it on me, and sit down engaged in devotion. Devotion is not his, O Arjuna! who eats too much, nor his who eats not at all; not his who is addicted to too much sleep, nor his who is ever awake. That devotion which destroys all misery is his, who takes due food and exercise, who toils duly in all works, and who sleeps and awakes in due time. As a light standing in a windless place flickers not, that is declared to be the parallel for a devotee, whose mind is restrained, and who devotes his self to abstraction.
+</tradition-source>
+
+<tradition-source title="Radhakrishnan on Ātman and Brahman" cite="S. Radhakrishnan, Indian Philosophy, vol. I (London, 1923), pp. 169–170, shortened. The page opens with a quotation from Paul Deussen, not given here.">
+This identity of subject and object is not a vague hypothesis, but the necessary implication of all relevant thinking, feeling and willing.
+
+From the beginning of reflection this oneness of subject and object, the existence of one central reality, pervading and embracing all, has been the doctrine of the devout. Religious mysticism and deep piety witness to the truth of the great saying, “That art thou,” Tat tvam asi. We may not understand it, but that does not give us a sufficient right to deny it.
+
+The different conceptions of Brahman correspond to the different ideas of the Ātman, and vice versa. The highest Brahman which is ānanda is just Ātman, as realised in the fourth or the turīya state. There the object and the subject are one. The seer, the seeing eye and the object seen merge together in one whole.
+</tradition-source>
+
+<tradition-source title="Malo on the ʻuhane and the akua maoli" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), ch. XXIX, “Concerning the Ceremonies on the Death of a King,” §§12–14, tr. N. B. Emerson (Honolulu, 1903), pp. 142–143. Lightly cleaned from the scan.">
+12. After this was accomplished, the bones were put in position and arranged to resemble the shape of a man, being seated in the house until the day of prayer, when their deification would take place and they would be addressed in prayer by the kahunas of the mua. The period of defilement was then at an end; consequently the king’s successor was permitted to return, and the apotheosis of the dead king being accomplished, he was worshipped as a real god (akua maoli).
+
+13. His successor then built for the reception of the bones a new heiau, which was called a hale poki, for the reason that in it was constructed a net-work to contain the bones, which, being placed in an upright position, as if they had been a man, were enshrined in the heiau as a god.
+
+14. After this these bones continued to be a god demanding worship, and such a deity was called an ʻaumakua. Common people were sometimes deified, but not in the same manner as were kings. It was believed that it was the gods who led and influenced the souls of men. This was the reason why a real god, an akua maoli, was deemed to be a spirit, an ʻuhane; this is the reason why it was said that the soul of the king was changed into a real god (oia ka mea e olelo ai ka uhane i akua maoli).
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"vedic","name":"The restraint of the mind’s turnings","note":"Yoga Sūtra I.2: yoga is stilling the vṛtti.","refs":["ramaprasada-1912"]},
+ {"kind":"vedic","name":"Contemplation, not conjunction","note":"Vācaspati: yoga from yuj “to contemplate,” not yujir “to join.”","refs":["ramaprasada-1912"]},
+ {"kind":"vedic","name":"The seer in its own nature","note":"Vyāsa: consciousness changes not; objects are shown to it.","refs":["ramaprasada-1912"]},
+ {"kind":"vedic","name":"Eight limbs","note":"Restraint and observance first; posture is one limb of eight.","refs":["ramaprasada-1912"]},
+ {"kind":"vedic","name":"Steady and easy","note":"Posture asks for two things; then the breath.","refs":["ramaprasada-1912"]},
+ {"kind":"vedic","name":"A flame out of the wind","note":"Gītā VI: the still mind is a lamp in a windless place; not too much food, not none.","refs":["telang-1882"],"links":["vd-yajna-fire"]},
+ {"kind":"vedic","name":"Tat tvam asi","note":"Radhakrishnan: the highest Brahman is just Ātman; Vedānta, not the Yoga Sūtra.","refs":["radhakrishnan-1923"],"links":["vd-purusha"]},
+ {"kind":"philosophy","name":"Two or one?","note":"Yoga keeps puruṣa and prakṛti apart; Vedānta makes the self and the ground one.","refs":["ramaprasada-1912","radhakrishnan-1923"]},
+ {"kind":"hawaiian","name":"The ʻuhane made akua maoli","note":"Malo: a dead king was worshipped as a real god, an ʻaumakua; common people were sometimes deified.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"People honored as gods","note":"The author’s reading of akua, set beside Malo’s account.","refs":["malo-emerson-1903"],"links":["vd-yajna-fire"]},
+ {"kind":"cosmology","name":"From the dark to a person","note":"The Vedic writings end where the Nāsadīya’s question meets the one asking it.","links":["vd-nasadiya","km-kumulipo"]},
+ {"kind":"biology","name":"A quieter wandering mind","note":"Experienced meditators showed less default-mode activity.","refs":["brewer-2011"]}
+]}</kumu-connections>
 `
             }
           ]
