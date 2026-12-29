@@ -257,8 +257,245 @@ We see clearly that there is no basis for any conception of the unreality of the
               id:       'vd-brahma-cycles',
               num:      'VD·02',
               title:    'Brahma Cycles — Time at Cosmic Scale',
-              readTime: '11 min',
-              content: `\n<p class=\"lead\">Hindu cosmology structures time in cycles within cycles — a nested hierarchy of temporal organization. The smallest unit is the <strong>paramanu</strong> (smallest particle), and time scales up through increasingly vast cycles called <strong>yugas</strong> (ages) and <strong>kalpas</strong> (cosmic days).</p>\n\n<h4>The Four Yugas — Cosmic Ages</h4>\n<p>A full cosmic cycle consists of four yugas:</p>\n<ul>\n<li><strong>Satya Yuga</strong> — The Age of Truth. Dharma (cosmic order) is perfect. Humans live in harmony. Duration: 1,728,000 years.</li>\n<li><strong>Treta Yuga</strong> — The Age of Ritual. Dharma begins to decline. Humans must work. Duration: 1,296,000 years.</li>\n<li><strong>Dvapara Yuga</strong> — The Age of Doubt. Dharma erodes further. Conflict increases. Duration: 864,000 years.</li>\n<li><strong>Kali Yuga</strong> — The Age of Darkness/Conflict. Dharma nearly disappears. Humanity struggles. Duration: 432,000 years.</li>\n</ul>\n<p>One complete cycle of four yugas = 4,320,000 years = one <strong>Mahayuga</strong> (great age). One thousand Mahayugas = one Kalpa (cosmic day). One Brahman lifetime = 311 trillion years, then the universe collapses into chaos, and the cycle begins anew.</p>\n\n<callout type=\"bridge\">Modern cosmology describes the universe as approximately 13.8 billion years old, with a finite lifespan measured in trillions of years before heat death. The Hindu model posits a similar vastness and cyclical renewal. While the exact numbers differ, the structural intuition is the same: the universe is old beyond human comprehension, operates in grand cycles, and will eventually return to primal state before beginning again.</callout>\n\n<h4>Dharma — The Principle of Order</h4>\n<p>Crucial to this cosmology is the concept of <strong>Dharma</strong> — cosmic order, ethics, righteousness, the natural law that maintains the universe\'s function. As the universe ages through the yugas, Dharma naturally declines. This is not moralistic judgment — it is structural inevitability, like entropy. The cycle must complete itself; a new cycle must begin.</p>\n\n<reflect>\nHow does understanding time as vast, cyclical, and eventually self-renewing change your relationship with urgency, failure, or loss in daily life?\nWhat does the natural decline of Dharma through the yugas teach about the nature of order — that it requires active maintenance, not passive assumption?\nHow do Hindu cosmological timescales compare structurally with modern science\'s timeline for the universe — what does the convergence reveal?\n</reflect>\n`
+              readTime: '13 min',
+              content: `
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Vedic · Cosmology &amp; the Rigveda · VD·02</p>
+  <h2 class="kumu-hero__title">Brahma Cycles — Time at Cosmic Scale</h2>
+  <p class="kumu-hero__subtitle">A breath, a day of the gods, a day of Brahmā, and the four legs of Dharma</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<p class="lead">In the Indian tradition time runs in nested cycles. Four ages make a great age, a thousand great ages make one day of Brahmā, and his night is just as long. At night the worlds dissolve, and in the morning they are made again. Manu gives these numbers, the Gītā gives them, and India’s astronomers built their calculations on them. They didn’t all agree on the count, and that disagreement is part of the story.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
+
+<p>I lead with Indian texts and Indian voices. The <strong>Sūrya Siddhānta</strong>, the classic astronomical text, is given here in the 1861 translation by <strong>Pundit Bapu Deva Sastri</strong>, who added his own notes. <strong>Āryabhaṭa</strong> wrote the <em>Āryabhaṭīya</em> and tells us how old he was when he wrote it, which his translator Clark works out as 499 CE. <strong>Bhāskara’s</strong> <em>Siddhānta Śiromaṇi</em> is given in Wilkinson’s English as revised by Bapu Deva Sastri. The <strong>Bhagavad Gītā</strong> is given in the translation of <strong>Kashinath Trimbak Telang</strong>, whose notes quote Śaṅkara and Śrīdhara. The <strong>Mānava Dharmaśāstra</strong>, the Laws of Manu, is given in Georg Bühler’s English of 1886. Bühler was an outsider, but his notes keep the readings of Manu’s Indian commentators, Medhātithi, Kullūka, Nārāyaṇa and Nandana.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Two kinds of time</h4>
+
+<p>The Sūrya Siddhānta opens its count of time with a distinction I keep coming back to:</p>
+
+<scripture title="Time is of two kinds" cite="Sūrya Siddhānta I.10–11, tr. Bapu Deva Sastri (1861), p. 2">
+Time is of two kinds; the first is continuous and endless, which destroys all animate and inanimate things, which is also the cause of creation and preservation;
+the second is that which can be known.
+This latter kind of time is also of two kinds; the one is called mūrta, measurable, and the other is amūrta, immeasurable, by reason of bulkiness and smallness respectively.
+The time called mūrta begins with prāṇa, a portion of time which contains four seconds, and the time called amūrta begins with truṭi, a very small portion of time.
+</scripture>
+
+<p>A <em>prāṇa</em> is a breath, about four seconds. Six of them make a <em>pala</em>, sixty palas a <em>ghaṭikā</em>, and sixty ghaṭikās a day and night. Your own breathing is the first unit of the time you can count. Āryabhaṭa says the same thing another way. Six prāṇas, or sixty long syllables spoken aloud, make a <em>vināḍikā</em> (III.2). The smallest piece of countable time is the length of a breath, or of a word said aloud.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The day of the gods, the day of Brahmā</h4>
+
+<p>Then the scale changes. A solar year, the sun’s whole circle through the twelve signs, is <em>a day of the gods</em>. Their day is the half of the year when the sun moves north, and their night is the half when it moves south (Manu I.67). Twelve thousand of those divine years make one <em>caturyuga</em>, the four ages together, which the Sūrya Siddhānta puts at <strong>4,320,000</strong> solar years:</p>
+
+<scripture title="The four ages" cite="Sūrya Siddhānta I.15–17, tr. Bapu Deva Sastri (1861), p. 3, with his note">
+The time containing twelve thousand years of the Gods is called a Chaturyuga, the aggregate of the four yugas, Krita, Tretā, Dwāpara and Kali.
+These four yugas including their Sandhyā and Sandhyānśa contain 4,320,000 solar years.
+The tenth part of 4,320,000, multiplied by 4, 3, 2, 1 respectively, make up the years of each of the four yugas, Krita and others.
+It is stated that Dharma stands with four legs in the Krita, with three legs in the Tretā, with two legs in the Dwāpara and with one leg in the Kali. Therefore the number of the years of the Krita, Tretā, Dwāpara and Kali are proportional to 4, 3, 2 and 1 respectively. (B. D.)
+</scripture>
+
+<p>So the Kṛta age is 1,728,000 years, the Tretā 1,296,000, the Dvāpara 864,000 and the Kali 432,000. Each begins and ends with a twilight, a <em>sandhyā</em>. Seventy-one great ages make the reign of one Manu, a <em>manvantara</em>. Fourteen Manus, with fifteen joining-twilights each as long as a Kṛta age, make a <em>kalpa</em>: a thousand great ages, <em>“a day of the God Brahmā, and his night is equal to his day”</em> (I.20). That works out to 4,320,000,000 years for the day alone. Brahmā lives a hundred years of such days and nights, and the Sūrya Siddhānta says half of his life has already gone by (I.21).</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="1">Read the Sūrya Siddhānta’s count of time</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Dharma on four legs</h4>
+
+<p>Manu gives the same frame as law and teaching, not as astronomy. He counts in years of the gods: the Kṛta age is four thousand of them, with twilights of four hundred before and after, and each later age is one thousand shorter, with twilights one hundred shorter (I.69–70). And he says why the ages are unequal:</p>
+
+<scripture title="Dharma is four-footed" cite="Mānava Dharmaśāstra I.81–86, tr. Bühler, The Laws of Manu (1886), pp. 22–24">
+In the Krita age Dharma is four-footed and entire, and so is Truth; nor does any gain accrue to men by unrighteousness.
+In the other three ages, by reason of unjust gains, Dharma is deprived successively of one foot, and through the prevalence of theft, falsehood, and fraud the merit gained by men is diminished by one fourth in each.
+Men are free from disease, accomplish all their aims, and live four hundred years in the Krita age, but in the Treta and in each of the succeeding ages their life is lessened by one quarter.
+One set of duties is prescribed for men in the Krita age, different ones in the Treta and in the Dvapara, and again another set in the Kali age, in proportion as those ages decrease in length.
+In the Krita age the chief virtue is declared to be the performance of austerities, in the Treta divine knowledge, in the Dvapara the performance of sacrifices, in the Kali liberality alone.
+</scripture>
+
+<p>The four-to-one ratio isn’t arbitrary arithmetic. Bühler calls it the picture of Dharma “as a four-footed animal,” losing its legs one at a time. Bapu Deva Sastri says so plainly in his note: the years of the ages are proportional to the legs of Dharma.</p>
+
+<p>Manu’s Indian commentators didn’t agree on what the four legs are, and Bühler records all their answers. They might be the four chief priests at the sacrifice (Medhātithi), or the four varṇas (Medhātithi, Nandana), or the four ways of gaining merit named in verse 86, austerity, knowledge, sacrifice and giving (Medhātithi, Kullūka, Nārāyaṇa), or the four kinds of speech in Rigveda I.164.45 (Medhātithi). I notice the last verse. Each age gets its own duty, and in the hardest age the duty that’s left is <em>dāna</em>, giving. Nobody says the Kali age has no path. Its path is generosity.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="2">Read Manu with his commentators</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The astronomers didn’t all agree</h4>
+
+<p>These numbers weren’t only for reciting. The astronomers used the great age as a calculating period, a span over which every planet’s circuits could be counted. Bapu Deva’s note to Bhāskara explains it: from observing how many days and months pass in a known number of years, <em>“ancient Astronomers found out the number of lunar and terrestrial days in a Kalpa”</em> by proportion, and from the planets’ daily motions, <em>“the numbers of their revolutions in a Kalpa are known.”</em> The kalpa was a number you could work with.</p>
+
+<p>And they argued over it. Āryabhaṭa counted <em>“a thousand and eight yugas”</em> to a day of Brahmā, not a thousand (III.8). Brahmagupta criticized him for it (Brahmasphuṭasiddhānta I.12, as Clark notes). Āryabhaṭa also called the first half of a yuga <em>utsarpiṇī</em>, ascending, and the second <em>avasarpiṇī</em>, descending, which his translator notes are Jaina terms. Then he dated his own life by the yugas:</p>
+
+<scripture title="When I was twenty-three" cite="Āryabhaṭīya III.10, tr. Clark (1930), p. 54">
+When three yugapādas and sixty times sixty years had elapsed from the beginning of the yuga, then twenty-three years of my life had passed.
+</scripture>
+
+<p>The man was measuring himself against the great age. On the scale of Brahmā’s day, a person’s twenty-three years are nothing. He wrote them down anyway, in the same units.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="4">Read Āryabhaṭa’s reckoning</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Brahmā sleeps, and the worlds go dark</h4>
+
+<p>What happens at night? Manu says that at the end of his night Brahmā wakes and creates mind, and from mind, moved by the desire to create, come ether, wind, light, water and earth (I.74–78). And then: <em>“The Manvantaras, the creations and destructions of the world, are numberless; sporting, as it were, Brahman repeats this again and again”</em> (I.80). Bhāskara gives an astronomer’s reason for the length of the day. Brahmā, being so far from the earth, always sees the sun until the dissolution, and then sleeps for as long (VII.15).</p>
+
+<p>The Gītā turns it into a teaching about what lasts:</p>
+
+<scripture title="Those who know day and night" cite="Bhagavadgītā VIII.17–19, tr. Telang (1882), pp. 79–80">
+Those who know a day of Brahman to end after one thousand ages, and the night to terminate after one thousand ages, are the persons who know day and night.
+On the advent of day, all perceptible things are produced from the unperceived; and on the advent of night they dissolve in that same principle called the unperceived.
+This same assemblage of entities, being produced again and again, dissolves on the advent of night, and issues forth on the advent of day, without a will of its own.
+</scripture>
+
+<p>Telang quotes Śaṅkara on why the verse is there. It explains why even the worlds of Brahmā are not lasting: <em>“They are limited by time.”</em> And he quotes Śrīdhara: Brahmā has a hundred years of such days and nights to live, and <em>“at the close of his life, the universe is destroyed.”</em> The Gītā goes on to name something that doesn’t dissolve when the worlds do, the unperceived beyond the unperceived. The huge numbers aren’t there to make you feel small. They show that even the longest life in the universe ends, and they point past it.</p>
+
+<p><button type="button" class="trad-goto" data-trad-goto="3">Read the Gītā and its commentators</button></p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside our own night and day</h4>
+
+<p>Reading this as Kanaka Maoli, I hear the Kumulipo. Our chant runs through seven wā that each close <em>“Pō—nō,”</em> still it is night, and then at the eighth, <em>“Ua ao,”</em> it is day, and people are born (<a href="#km-wa-08">Wā ʻEwalu</a>). Brahmā’s day and night is a night that gives way to a day, then a day that falls back into night, again and again. The Kumulipo counts its night once, as a genealogy that ends in a living chief. The Indian count goes around without end. Sāyaṇa read the Nāsadīya’s darkness as exactly this night between creations (<a href="#vd-nasadiya">VD·01</a>).</p>
+
+<p>The old version of this writing said the yugas decline “like entropy.” I don’t find that in these texts. Manu’s reason is moral: theft, falsehood and fraud take away Dharma’s legs. And the cycle turns back. After the Kali age comes the Kṛta again.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the count: the ages science measures</h4>
+
+<p>Modern science has its own long numbers, and I’ll set them beside the Indian count without making one prove the other.</p>
+
+<p>The universe, measured from the light left over from its hot beginning, is about 13.8 billion years old (<src ref="planck-2018">Planck 2018</src>). The Earth, dated from the lead in meteorites, is about 4.55 billion (<src ref="patterson-1956">Patterson 1956</src>). A day of Brahmā in the Sūrya Siddhānta is 4.32 billion years. That is close to the Earth’s age, and I notice it, but it is a coincidence of numbers. The astronomers used the kalpa to count the planets’ circuits; they weren’t dating rocks.</p>
+
+<p>What the two share is the willingness to think on that scale at all. Bapu Deva’s note says the astronomers found the number of days in a kalpa by observing and then working out the proportion. Patterson found the Earth’s age by measuring lead and working out the decay. Both started from something they could measure and reasoned out to a span of time no one could live through.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">The yugas, kalpas and the life of Brahmā are taught differently across Hindu, Jaina and astronomical traditions, and they are part of living practice. This writing reads the Sūrya Siddhānta, Āryabhaṭa, Bhāskara, Manu and the Gītā in the translations named. It is not a teaching from any sampradāya.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Indian texts and translators first.</strong> <src ref="bapudeva-1861">Bapu Deva Sastri (tr.), The Sūrya Siddhānta (1861)</src>, I.10–24, pp. 1–4, with his notes; and Bhāskara’s Siddhānta Śiromaṇi, Golādhyāya, tr. Wilkinson, revised by Bapu Deva Sastri (bound with it), II.3 note p. 108 and VII.15 pp. 163–164. <src ref="clark-1930">Āryabhaṭīya, tr. Clark (1930)</src>, III.1–10, pp. 51–55. <src ref="telang-1882">Bhagavadgītā, tr. Telang (1882)</src>, VIII.17–19, pp. 79–80, with his notes quoting Śaṅkara and Śrīdhara.</p>
+    <p><strong>Beside them.</strong> <src ref="buhler-1886">Bühler (tr.), The Laws of Manu (1886)</src>, I.64–86, pp. 19–24, with the commentators’ readings he records.</p>
+    <p><strong>Reading with care.</strong> Manu counts the ages in years “of the gods”; the conversion to 4,320,000 human years is the Sūrya Siddhānta’s, and the old version of this writing mixed the two. The names Satya, “Age of Truth,” “Age of Doubt” and the smallest unit “paramāṇu” in the old version are not in these texts, which use Kṛta and begin countable time with the prāṇa. The old version also said “one Brahman lifetime”; the lifetime is Brahmā’s, a different word from Brahman. Brahmā’s hundred years come to about 311 trillion years by the Sūrya Siddhānta’s numbers (this platform’s arithmetic: 4,320,000,000 × 2 × 360 × 100). Bühler’s English and Clark’s are quoted as printed, lightly standardized.</p>
+    <p><strong>Not yet sourced here.</strong> The Viṣṇu Purāṇa’s account of the yugas. Telang’s and Bapu Deva Sastri’s lives. Present-day reckonings of the Kali age.</p>
+    <p><strong>Indian scholars to read next (not consulted).</strong> Brahmagupta’s Brahmasphuṭasiddhānta in translation. Sudhakara Dvivedi’s edition of the Sūrya Siddhānta (1911). Śaṅkara’s full commentary on the Gītā.</p>
+    <p><strong>The science, by how settled it is.</strong> Established: the universe is about 13.8 billion years old (<src ref="planck-2018">Planck 2018</src>), and the Earth about 4.55 billion (<src ref="patterson-1956">Patterson 1956</src>). Both are cited from their published records. The closeness of a day of Brahmā (4.32 billion years) to the Earth’s age is a coincidence of numbers, and this writing does not treat it as more.</p>
+    <p><strong>The recorded texts.</strong> The Sūrya Siddhānta’s count of time; Manu I.64–86 with his commentators; the Gītā VIII.17–19 with Telang’s notes; Āryabhaṭa III.7–10.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave the yuga names and lengths without sources, mixed divine and human years, spelled Brahmā as Brahman, compared the decline to entropy, and said the Hindu model and modern cosmology share the “same structural intuition.” It has been rewritten from the texts above, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="The Sūrya Siddhānta’s count of time" cite="Sūrya Siddhānta I.10–24, translated by Pundit Bapu Deva Sastri, Translation of the Sūrya Siddhānta (Calcutta, 1861), pp. 2–4, with his notes marked B. D. Lightly cleaned from the scan.">
+10. Time is of two kinds; the first is continuous and endless, which destroys all animate and inanimate things, which is also the cause of creation and preservation; the second is that which can be known. This latter kind of time is also of two kinds; the one is called Mūrta, measurable, and the other is Amūrta, immeasurable, by reason of bulkiness and smallness respectively.
+
+11. The time called Mūrta begins with Prāṇa, a portion of time which contains four seconds, and the time called Amūrta begins with Truṭi, a very small portion of time. The time which contains six Prāṇas is called a Pala, and that which contains sixty Palas is called a Ghaṭikā.
+
+12. The time which contains sixty Ghaṭikās is called a Nākshatra Ahorātra, a sidereal day and night, and a Nākshatra Māsa, a sidereal month, consists of thirty Nākshatra Ahorātras. Thirty Sāvana, terrestrial, days, a terrestrial day being reckoned from sun-rise to sun-rise, make a Sāvana month.
+
+13. Thirty lunar days make a lunar month, and a solar month is the time which the Sun requires to move from one sign of the Zodiac to the next. A solar year consists of twelve solar months; and this is called a day of the Gods.
+
+14. An Ahorātra, day and night, of the Gods and of Demons are mutually the reverse of each other. Sixty Ahorātras, multiplied by six, make a year of the Gods and demons.
+
+15 and 16. The time containing twelve thousand years of the Gods is called a Chaturyuga, the aggregate of the four yugas, Krita, Tretā, Dwāpara and Kali. These four yugas including their Sandhyā and Sandhyānśa contain 4,320,000 solar years. The numbers of years included in these four small yugas are proportional to the numbers of the legs of Dharma.
+
+Note (B. D.): It is stated that Dharma stands with four legs in the Krita, with three legs in the Tretā, with two legs in the Dwāpara and with one leg in the Kali. Therefore the number of the years of the Krita, Tretā, Dwāpara and Kali are proportional to 4, 3, 2 and 1 respectively.
+
+17. The tenth part of 4,320,000, the number of years in a great yuga, multiplied by 4, 3, 2, 1 respectively, make up the years of each of the four yugas, Krita and others; the years of each yuga include their own sixth part, which is collectively the number of years of Sandhyā and Sandhyānśa, the periods at the commencement and expiration of each yuga.
+
+18. 71 great yugas, containing 306,720,000 solar years, constitute a Manwantara, a period from the beginning of a Manu to its end, and at the end of it, 1,728,000, the whole number of the solar years of the Krita, is called its Sandhi, and it is the time when a universal deluge happens.
+
+19. Fourteen such Manus with their Sandhis constitute a Kalpa, at the beginning of which is the fifteenth Sandhi which contains as many years as a Krita does.
+
+20. Thus a thousand of the great yugas make a Kalpa, a period which destroys the whole world. It is a day of the God Brahmā, and his night is equal to his day.
+
+21. And the age of Brahmā consists of a hundred years, according to the enumeration of day and night mentioned in the preceding śloka. One half of his age has elapsed, and this present Kalpa is the first in the remaining half of his age.
+
+22. Out of this present Kalpa six Manus with their Sandhis, and twenty-seven yugas of the seventh Manu called Vaivaswata have passed away.
+
+23. Of the twenty-eighth great yuga, the Krita Yuga has passed away.
+</tradition-source>
+
+<tradition-source title="Manu on the ages, with his commentators" cite="Mānava Dharmaśāstra I.64–86, translated by Georg Bühler, The Laws of Manu (1886), pp. 19–24; the last paragraph summarizes Bühler’s note to I.81 on the Indian commentators.">
+64. Eighteen nimeshas, twinklings of the eye, are one kāshṭhā, thirty kāshṭhās one kalā, thirty kalās one muhūrta, and as many muhūrtas one day and night.
+
+67. A year is a day and a night of the gods; their division is as follows: the half year during which the sun progresses to the north will be the day, that during which it goes southwards the night.
+
+69. They declare that the Krita age consists of four thousand years of the gods; the twilight preceding it consists of as many hundreds, and the twilight following it of the same number.
+
+70. In the other three ages with their twilights preceding and following, the thousands and hundreds are diminished by one in each.
+
+71. These twelve thousand years which thus have been just mentioned as the total of four ages, are called one age of the gods.
+
+72. But know that the sum of one thousand ages of the gods makes one day of Brahman, and that his night has the same length.
+
+74. At the end of that day and night he who was asleep, awakes and, after awaking, creates mind, which is both real and unreal.
+
+79. The before-mentioned age of the gods, or twelve thousand of their years, being multiplied by seventy-one, constitutes what is here named the period of a Manu, Manvantara.
+
+80. The Manvantaras, the creations and destructions of the world, are numberless; sporting, as it were, Brahman repeats this again and again.
+
+81. In the Krita age Dharma is four-footed and entire, and so is Truth; nor does any gain accrue to men by unrighteousness.
+
+82. In the other three ages, by reason of unjust gains, Dharma is deprived successively of one foot, and through the prevalence of theft, falsehood, and fraud the merit gained by men is diminished by one fourth in each.
+
+83. Men are free from disease, accomplish all their aims, and live four hundred years in the Krita age, but in the Treta and in each of the succeeding ages their life is lessened by one quarter.
+
+86. In the Krita age the chief virtue is declared to be the performance of austerities, in the Treta divine knowledge, in the Dvapara the performance of sacrifices, in the Kali liberality alone.
+
+The commentators on the four feet of Dharma: the four principal priests at the sacrifice (Medhātithi); or the four chief castes (Medhātithi, Nandana); or the four chief means of gaining merit, austerities, knowledge, sacrifices and liberality, as in verse 86 (Medhātithi, Kullūka, Nārāyaṇa); or the four kinds of speech of Rigveda I.164.45 (Medhātithi). All agree that Truth, though part of Dharma, is named separately to show its importance.
+</tradition-source>
+
+<tradition-source title="The day and night of Brahmā in the Gītā" cite="Bhagavadgītā VIII.17–20, translated by Kashinath Trimbak Telang (1882), pp. 79–80, with his note.">
+Those who know a day of Brahman to end after one thousand ages, and the night to terminate after one thousand ages, are the persons who know day and night.
+
+On the advent of day, all perceptible things are produced from the unperceived; and on the advent of night they dissolve in that same principle called the unperceived. This same assemblage of entities, being produced again and again, dissolves on the advent of night, and issues forth on the advent of day, without a will of its own.
+
+But there is another entity, unperceived and eternal, and distinct from this unperceived principle, which is not destroyed when all entities are destroyed. It is called the unperceived, the indestructible; they call it the highest goal. Attaining to it, none returns. That is my supreme abode.
+
+Telang’s note: Śaṅkara says that this explains why the abodes of Brahmā and others are said to be not lasting. They are limited by time. As to ages, Śrīdhara says, a human year is a day and night of the gods. Twelve thousand years made of such days and nights make up the four ages; one thousand such quaternions of ages make up a day, and another thousand a night of Brahmā. Of such days and nights Brahmā has a hundred years to live. At the close of his life, the universe is destroyed.
+</tradition-source>
+
+<tradition-source title="Āryabhaṭa’s reckoning" cite="Āryabhaṭīya III.2, 7–10, translated by Walter Eugene Clark (1930), pp. 51–54.">
+2. Sixty long letters or six prāṇas make a sidereal vināḍikā. This is the division of time.
+
+7. A solar year is a year of men. Thirty of these make a year of the Fathers. Twelve years of the Fathers make a year of the gods.
+
+8. Twelve thousand years of the gods make a yuga of all the planets. A thousand and eight yugas of the planets make a day of Brahman.
+
+9. The first half of a yuga is called utsarpiṇī, ascending. The latter half is called avasarpiṇī, descending. The middle part of a yuga is called suṣamā. The beginning and the end are called duṣṣamā.
+
+10. When three yugapādas and sixty times sixty years had elapsed from the beginning of the yuga, then twenty-three years of my life had passed.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"vedic","name":"Two kinds of time","note":"Endless time that destroys and creates, and time that can be known: measurable from the breath (prāṇa), immeasurable down to the truṭi.","refs":["bapudeva-1861"]},
+ {"kind":"vedic","name":"A year is a day of the gods","note":"The sun’s northward half of the year is their day, the southward half their night.","refs":["bapudeva-1861","buhler-1886"]},
+ {"kind":"vedic","name":"The great age","note":"Twelve thousand divine years: 4,320,000 solar years in the Sūrya Siddhānta, split 4:3:2:1 into Kṛta, Tretā, Dvāpara and Kali.","refs":["bapudeva-1861"]},
+ {"kind":"vedic","name":"Dharma on four legs","note":"Dharma stands on four legs in the Kṛta age and loses one in each age after, through theft, falsehood and fraud.","refs":["buhler-1886","bapudeva-1861"]},
+ {"kind":"vedic","name":"What are the four legs?","note":"Priests, varṇas, the four ways of merit, or the four kinds of speech: Manu’s commentators disagreed.","refs":["buhler-1886"]},
+ {"kind":"vedic","name":"In the Kali age, giving","note":"Austerity, knowledge, sacrifice, and in the last age liberality alone.","refs":["buhler-1886"]},
+ {"kind":"vedic","name":"Day and night of Brahmā","note":"A thousand great ages each. All things come forth from the unperceived at his dawn and dissolve into it at his night.","refs":["telang-1882","bapudeva-1861","buhler-1886"]},
+ {"kind":"vedic","name":"Limited by time","note":"Śaṅkara: even the worlds of Brahmā do not last; the Gītā points to what does not dissolve.","refs":["telang-1882"]},
+ {"kind":"history","name":"1,000 or 1,008?","note":"Āryabhaṭa counted 1,008 yugas to Brahmā’s day; Brahmagupta criticized him.","refs":["clark-1930"]},
+ {"kind":"history","name":"Twenty-three years of my life","note":"Āryabhaṭa dated his own age by the yugas, which Clark works out as 499 CE.","refs":["clark-1930"]},
+ {"kind":"hawaiian","name":"Pō, then Ao","note":"The Kumulipo’s seven night-wā give way to day at the eighth; Brahmā’s night and day turn again and again.","refs":["beckwith-1951"],"links":["km-wa-08"]},
+ {"kind":"vedic","name":"The night between creations","note":"Sāyaṇa reads the Nāsadīya’s darkness as pralaya, the dissolution.","refs":["muller-sayana-1874"],"links":["vd-nasadiya"]},
+ {"kind":"cosmology","name":"The age of the universe","note":"About 13.8 billion years. Beside the count, not proof of it.","refs":["planck-2018"]},
+ {"kind":"cosmology","name":"A coincidence of numbers","note":"A day of Brahmā is 4.32 billion years; the Earth is about 4.55 billion.","refs":["patterson-1956","bapudeva-1861"]}
+]}</kumu-connections>
+`
             },
             {
               id:       'vd-vedic-astronomy',
