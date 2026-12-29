@@ -1398,35 +1398,226 @@ XXXV.7. Then those who composed meles (haku mele) were sent for to compose a mel
             {
               id:       'vd-yajna-fire',
               num:      'VD·07',
-              title:    'Agni and the Sacred Fire — Yajna as Cosmic Maintenance',
-              readTime: '12 min',
+              title:    'Agni and the Sacred Fire — Yajña',
+              readTime: '11 min',
               content: `
-<p class="lead"><strong>Agni</strong> is the first word of the Rigveda. The Vedas open not with cosmology or abstract philosophy but with fire — the domestic, sacrificial, digestive, celestial fire that connects all realms of existence. Agni is not simply a deity of fire. He is fire as cosmic principle: the force of transformation, the carrier between worlds, the tongue that receives offerings and transmits them to the divine.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Vedic · Voice, Fire & Living Practice · VD·07</p>
+  <h2 class="kumu-hero__title">Agni and the Sacred Fire — Yajña</h2>
+  <p class="kumu-hero__subtitle">The first hymn, the Gītā’s wheel, Manu’s five daily offerings, Radhakrishnan’s critique, and Malo at the kuahu</p>
+</section>
 
-<h4>Agni in All Fires</h4>
-<p>In Vedic understanding, every fire is Agni. The cooking fire in every home is Agni. The digestive fire in every stomach is Agni. The lightning that strikes from cloud to earth is Agni. The sun is Agni in his celestial form. This is not poetic metaphor — it is an ontological claim: fire, wherever it appears, is a single principle expressing itself at different scales and in different contexts.</p>
-<p>This makes Agni intimate in a way that distant cosmic deities are not. He is present at every meal, at every sunrise, at every fever, at every moment of digestion and transformation. The sacred fire of the yajna is not importing something foreign into domestic life; it is making visible the cosmic force already present in it.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">The Rigveda’s very first word is Agni, fire. The first hymn praises the fire as the priest who carries the offering to the gods and brings the gods down to the offering. From that fire grew the whole practice of <em>yajña</em>, sacrifice. In the Gītā it turns the wheel of rain and food. In Manu it becomes five small offerings a household makes every day. And Indian thinkers also argued over it, Radhakrishnan among the sharpest. Here I read the fire in their words, and beside it Malo on the offerings our own people made at the kuahu and for the rain.</p>
+</section>
 
-<h4>Yajna — The Mechanics of Offering</h4>
-<p>The <em>yajna</em> is the Vedic fire sacrifice — the central ritual practice of the Vedic tradition. At its most basic: a fire is built according to precise specifications, priests chant hymns, offerings (grain, ghee, soma, wood) are placed into the fire at specific moments in the chant, and Agni receives them and carries them to the appropriate deities and cosmic forces. The cosmos is maintained by this exchange.</p>
-<p>The cosmological logic of yajna is explicit in the texts: the gods maintain cosmic order; the gods are sustained by offerings; offerings are carried by Agni; therefore, performing yajna correctly maintains the cosmos. This is not magical thinking — it is a cosmological ecology, a model of reciprocal maintenance in which humans are participants rather than passive beneficiaries.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>Three Sacred Fires</h4>
-<p>Traditional Vedic householders maintained three sacred fires at all times:</p>
-<ul>
-<li><strong>Gārhapatya</strong> — the householder's fire, perpetual, lit from the original family lineage fire</li>
-<li><strong>Āhavanīya</strong> — the offering fire, built facing east, used for oblations</li>
-<li><strong>Dakṣiṇāgni</strong> — the southern fire, facing ancestral spirits, used for protection</li>
-</ul>
-<p>These three fires triangulate the ritual space. The householder lives and works within this triangulation — surrounded by fire that marks the boundary between ordinary space and sacred space. This is not occasional ceremony. It is the permanent structure of a life lived as cosmic participation.</p>
+<p>The first hymn is given to the seer <strong>Madhucchandas</strong>, of the line of Viśvāmitra, as Griffith’s note records. It is given in Griffith’s English (Benares, 1896), with notes that keep <strong>Sāyaṇa</strong>’s readings. The <strong>Bhagavad Gītā</strong> is in <strong>K. T. Telang</strong>’s translation. Manu is in Bühler’s English with the readings of Manu’s Indian commentators. <strong>Sarvepalli Radhakrishnan</strong> gives a critical Indian view of where sacrifice went. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
 
-<callout type="bridge">The principle of fire as transformative intermediary — connecting the human world to the divine through sacrifice and offering — appears across many traditions: Kemetic incense and offering ritual, Aboriginal fire ceremony, Hawaiian imu preparation as sacred act, Christian Eucharist as transformative consumption. Each tradition develops its own form. What they share is the understanding that transformation — not merely transmission — is what makes offering sacred.</callout>
+<section class="kumu-section kumu-reveal">
+<h4>I laud Agni</h4>
 
-<reflect>
-If Agni is the same principle in the cooking fire, the digestive fire, and the sacrificial fire, what does this say about the relationship between the sacred and the everyday?
-Yajna is cosmic maintenance — humans participate in sustaining the order they benefit from. How does this change the meaning of gratitude, offering, and reciprocity?
-The householder's fire is lit from an ancestral lineage fire and must never go out. What is being protected and transmitted in that unbroken flame?
-</reflect>
+<scripture title="The first hymn of the Rigveda" cite="Rigveda I.1.1–2, 4, 7–9, tr. Griffith (1896), vol. I, pp. 1–2">
+I laud Agni, the chosen Priest, God, minister of sacrifice, the Hotar, lavishest of wealth.
+Worthy is Agni to be praised by living as by ancient seers: he shall bring hitherward the Gods.
+Agni, the perfect sacrifice which thou encompassest about verily goeth to the Gods.
+To thee, dispeller of the night, O Agni, day by day with prayer bringing thee reverence, we come;
+Ruler of sacrifices, guard of Law eternal, radiant One, increasing in thine own abode.
+Be to us easy of approach, even as a father to his son.
+</scripture>
+
+<p>Griffith’s note says what Agni does here: he is “the messenger and mediator between earth and heaven,” announcing the hymns to the gods and carrying them the offerings, calling them “with the sound of his crackling flames.” He is the <em>Hotar</em>, the priest who calls. Everything else in the hymn depends on that: the offering only reaches the gods because the fire surrounds it and carries it.</p>
+
+<p>Two small things I notice. Agni is called “guard of Law eternal,” the keeper of Ṛta, the same order Varuṇa keeps (<a href="#vd-dharma-rta">VD·04</a>). And the hymn asks Agni to be “easy of approach, even as a father to his son.” The fire is high and it is also close, in the house.</p>
+
+<p>The hymn praises Agni as worthy “by living as by ancient seers.” Sāyaṇa names those ancient seers as Bhṛgu, Aṅgiras and others. Griffith says the Aṅgirases seem to have been thought of as “a race of higher beings between Gods and men, the typical first sacrificers, whose ritual is the pattern which later priests must follow.” I read that beside my own view, that those later honored as gods were often first people who held a higher knowledge. Here the hymn itself remembers a line of first teachers of the fire.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the first hymn with Griffith’s notes</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The wheel</h4>
+
+<p>The Gītā takes the sacrifice and makes it the turning of the world:</p>
+
+<scripture title="Pleasing each other" cite="Bhagavadgītā III.10–16, tr. Telang (1882), pp. 53–54">
+The Creator, having in olden times created men together with the sacrifice, said: “Propagate with this. May it be the giver to you of the things you desire.
+Please the gods with this, and may those gods please you. Pleasing each other, you will attain the highest good.
+And he who enjoys himself without giving them what they have given, is, indeed, a thief.”
+The good, who eat the leavings of a sacrifice, are released from all sins. But the unrighteous ones, who prepare food for themselves only, incur sin.
+From food are born all creatures; from rain is the production of food; rain is produced by sacrifices; sacrifices are the result of action.
+He who in this world does not turn round the wheel revolving thus, is of sinful life, and lives in vain.
+</scripture>
+
+<p>“Pleasing each other.” It is an exchange, and it runs in a circle: food, rain, sacrifice, action, and back. Someone who takes and gives nothing back “is, indeed, a thief.” The one who cooks only for himself breaks the wheel.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read the Gītā and Manu on sacrifice</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Five offerings every day</h4>
+
+<p>Manu brings the sacrifice into the kitchen. A house, he says, does harm just by running:</p>
+
+<scripture title="The five great sacrifices" cite="Mānava Dharmaśāstra III.68–72, tr. Bühler (1886), pp. 87–88">
+A householder has five slaughter-houses, as it were: the hearth, the grinding-stone, the broom, the pestle and mortar, the water-vessel, by using which he is bound.
+In order to successively expiate the offences committed by means of all these, the great sages have prescribed for householders the daily performance of the five great sacrifices.
+Teaching and studying is the sacrifice offered to Brahman, the offerings of water and food called Tarpaṇa the sacrifice to the manes, the burnt oblation the sacrifice offered to the gods, the Bali offering that offered to the Bhūtas, and the hospitable reception of guests the offering to men.
+But he who does not feed these five, the gods, his guests, those whom he is bound to maintain, the manes, and himself, lives not, though he breathes.
+</scripture>
+
+<p>The hearth and the broom kill small lives without meaning to. So every day you give back five ways: you learn and teach, you give water to your ancestors, you put an offering in the fire, you scatter food for the other living beings, and you feed whoever comes to your door. Bühler’s note shows the commentators already disagreed about the <em>bhūtas</em>: Medhātithi took them as spirits, others as all living creatures. Either way, only one of the five goes into the fire. The yajña has become a whole way of keeping a house.</p>
+
+<p>That rings close to the Māori writing on kaitiakitanga, where you give back the first share before you take (<a href="#mi-kaitiakitanga">Kaitiakitanga</a>). You don’t only take from the world; you owe it something every day.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>An Indian critic of the fire</h4>
+
+<p>Not every Indian thinker praised where sacrifice went. Radhakrishnan writes of the Brāhmaṇa period, when the rite grew larger than the hymn:</p>
+
+<scripture title="Without them, the sun would not rise" cite="Radhakrishnan, Indian Philosophy, vol. I (1923), pp. 126–127">
+All are subject to the influence of sacrifices. Without them, the sun would not rise.
+The sacrifices please the gods and profit men. Through them the gods become the friends of men.
+A rigid soul-deadening, commercialist creed based on a contractual motive took the place of the simple devout religion of the Vedas.
+The ṛṣi of the Vedic hymns, the inspired singer of truth, becomes now the possessor of a revealed scripture, the repeater of a magical formula.
+</scripture>
+
+<p>He is describing a belief he doesn’t share: that the rite keeps the sun on its course. The old version of this writing called that “cosmic maintenance” and praised it. Radhakrishnan calls it a contract that lost the heart of the hymns. I put both on the table. The Gītā’s wheel is about giving back; Radhakrishnan warns what happens when giving back becomes a trade. The Gītā itself, in the same chapter, says act “casting off attachment” (<a href="#vd-dharma-rta">VD·04</a>).</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Radhakrishnan on the Brāhmaṇas</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Malo: the kuahu and the rain</h4>
+
+<p>Our people had offering too, and Malo writes it down plainly. When a boy was taken from his mother to the men’s house:</p>
+
+<scripture title="The offering for the child" cite="Davida Malo, Hawaiian Antiquities, ch. XXIV, §§3–7, tr. Emerson (1903)">
+A pig was offered up by the father to the deity as a ransom (mohai panai) for the child, in order to propitiate the favor of the deity for the little one.
+The pig that was used as an offering was baked in an oven in the presence of the worshipping assembly, and being sacred, only those who went in to take part in the ceremony ate of it.
+Its head was cut off and set apart for the deity, though still it was eaten by the people, being placed on the altar or kuahu, where always stood images in the likeness of the gods.
+This image had suspended from its neck a gourd, which was called ipu o Lono, or Lono’s gourd.
+The ear of the pig was now cut off and placed in the gourd, and at the same time a prayer was recited.
+This prayer was committed to memory, as if it had been a mele, a song or poem.
+</scripture>
+
+<p>The offering is cooked in the imu, shared by the people, set before the akua, and carried with a prayer learned by heart, the way the Vedic hymns were (<a href="#vd-oral-transmission">VD·06</a>). And in the chapter on the government of the land Malo tells how, in a bad season, the king built a heiau to bring rain, and “a light was kept burning all night in the house of the king while prayers were constantly recited to the gods,” until the land put out its buds again and “the offering of the first fruits” could be made (ch. XXXVIII, §§18–19). Rain from offering, food from rain, the first of the food given back. That is close to the Gītā’s wheel, said in our own way and on our own ground.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Malo on the kuahu and the rain</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the fire: a million years of hearths</h4>
+
+<p>Fire is older than any hymn. In Wonderwerk Cave in South Africa, archaeologists found burned bone and ash from plants in layers about a million years old, burned where they lay, inside the cave, not blown in from a wildfire (<src ref="berna-2012">Berna et al. 2012</src>). People were keeping fire long before anyone sang to it.</p>
+
+<p>I set that beside the first hymn without making one explain the other. What the excavation shows is how long the hearth has been at the center of human life. What the hymn shows is a people who looked at that same hearth and saw a messenger. The Gītā’s wheel and Manu’s five offerings start from the kitchen fire, the oldest tool we have.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Fire offerings are still performed in Hindu homes and temples today, from the daily agnihotra to great public rites. This writing reads the Rigveda, the Gītā and Manu in the translations named, with Radhakrishnan’s critique beside them and Malo for the Kanaka side. It is not a teaching from any ritual tradition.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Indian texts and scholars first.</strong> <src ref="griffith-1896">The Hymns of the Rigveda, tr. Griffith (2nd ed., 1896), vol. I</src>, I.1, pp. 1–2, with notes (the seer Madhucchandas; Agni as messenger and mediator; Sāyaṇa on the ancient seers; the Aṅgirases). <src ref="telang-1882">Bhagavadgītā, tr. Telang (1882)</src>, III.8–16, pp. 53–54. <src ref="radhakrishnan-1923">Radhakrishnan, Indian Philosophy, vol. I (1923)</src>, pp. 126–127 on the religion of the Brāhmaṇas.</p>
+    <p><strong>Beside them.</strong> <src ref="buhler-1886">Bühler (tr.), The Laws of Manu (1886)</src>, III.67–74, pp. 87–88, with the commentators he records.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>, ch. XXIV, §§3–7, and ch. XXXVIII, §§18–19. Malo wrote as a Christian convert, and his English “God” in the first-fruits line is Emerson’s rendering of a Christian-era text; the practices he describes are older than that word.</p>
+    <p><strong>Reading with care.</strong> Radhakrishnan’s judgment of the Brāhmaṇas is his own and strongly put; many in the ritual tradition would not share it. His remark that the occupational classes became hereditary in this period is not used here (see <a href="#vd-purusha">VD·05</a>). That the Gītā’s rain and Malo’s rain-heiau are alike is this platform’s reading.</p>
+    <p><strong>Not yet sourced here.</strong> The three household fires (gārhapatya, āhavanīya, dakṣiṇāgni) and their directions, given in the old version without a source; Agni as the digestive fire, the lightning and the sun; the claim that every fire is Agni. The Śatapatha Brāhmaṇa and the Agnihotra have not been read for this platform.</p>
+    <p><strong>Indian scholars to read next (not consulted).</strong> Sāyaṇa’s own commentary on I.1; the Śatapatha Brāhmaṇa in an Indian scholar’s translation; P. V. Kane, <em>History of Dharmaśāstra</em>, on the pañca-mahāyajña.</p>
+    <p><strong>The science, by how settled it is.</strong> Established by excavation: people have kept fires for about a million years; one of the earliest clear records of fire burning in place is in the Acheulean layers of Wonderwerk Cave, South Africa (<src ref="berna-2012">Berna et al. 2012</src>). Beside the hymn, not proof of it.</p>
+    <p><strong>The recorded texts.</strong> The first hymn; the Gītā and Manu on sacrifice; Radhakrishnan on the Brāhmaṇas; Malo on the kuahu and the rain.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing described the three fires and Agni “in all fires” without sources, called yajña “not magical thinking” but “cosmological ecology,” and compared many traditions as one principle. It has been rewritten from the texts above, the reflection questions removed, and the reading time corrected.</p>
+  </div>
+</details>
+
+<tradition-source title="The first hymn of the Rigveda" cite="Rigveda I.1, translated by Ralph T. H. Griffith, The Hymns of the Rigveda, vol. I, 2nd ed. (Benares, 1896), pp. 1–2, with his notes, shortened. Lightly cleaned from the scan.">
+1. I laud Agni, the chosen Priest, God, minister of sacrifice, The Hotar, lavishest of wealth.
+
+2. Worthy is Agni to be praised by living as by ancient seers: He shall bring hitherward the Gods.
+
+3. Through Agni man obtaineth wealth, yea, plenty waxing day by day, Most rich in heroes, glorious.
+
+4. Agni, the perfect sacrifice which thou encompassest about Verily goeth to the Gods.
+
+5. May Agni, sapient-minded Priest, truthful, most gloriously great, The God, come hither with the Gods.
+
+6. Whatever blessing, Agni, thou wilt grant unto thy worshipper, That, Aṅgiras, is indeed thy truth.
+
+7. To thee, dispeller of the night, O Agni, day by day with prayer Bringing thee reverence, we come;
+
+8. Ruler of sacrifices, guard of Law eternal, radiant One, Increasing in thine own abode.
+
+9. Be to us easy of approach, even as a father to his son: Agni, be with us for our weal.
+
+Griffith’s notes: The first two hymns of this Book are ascribed to the Ṛṣi or seer Madhucchandas Vaiśvāmitra, a son or descendant of the famous Viśvāmitra. Agni is the messenger and mediator between earth and heaven, announcing to the Gods the hymns, and conveying to them the oblations, of their worshippers, inviting them with the sound of his crackling flames and bringing them down to the place of sacrifice. He is a Hotar, an invoking priest, a herald who calls the Gods to enjoy the offering. Ancient seers: said by Sāyaṇa to be Bhṛgu, Aṅgiras, and others. The expression indicates the existence of earlier hymns. The Aṅgirases appear to have been regarded as a race of higher beings between Gods and men, the typical first sacrificers, whose ritual is the pattern which later priests must follow.
+</tradition-source>
+
+<tradition-source title="The Gītā and Manu on sacrifice" cite="Bhagavadgītā III.8–16, tr. K. T. Telang (Oxford, 1882), pp. 53–54; Mānava Dharmaśāstra III.67–74, tr. G. Bühler (Oxford, 1886), pp. 87–88, with his notes, shortened.">
+Gītā III.8–9. Do you perform prescribed action, for action is better than inaction. This world is fettered by all action other than action for the purpose of the sacrifice. Therefore, O son of Kuntī! do you, casting off attachment, perform action for that purpose.
+
+10–13. The Creator, having in olden times created men together with the sacrifice, said: ‘Propagate with this. May it be the giver to you of the things you desire. Please the gods with this, and may those gods please you. Pleasing each other, you will attain the highest good. For pleased with the sacrifices, the gods will give you the enjoyments you desire. And he who enjoys himself without giving them what they have given, is, indeed, a thief.’ The good, who eat the leavings of a sacrifice, are released from all sins. But the unrighteous ones, who prepare food for themselves only, incur sin.
+
+14–16. From food are born all creatures; from rain is the production of food; rain is produced by sacrifices; sacrifices are the result of action; know that action has its source in the Vedas; the Vedas come from the Indestructible. He who in this world does not turn round the wheel revolving thus, is of sinful life, indulging his senses, and, O son of Pṛthā! he lives in vain.
+
+Manu III.67. With the sacred fire, kindled at the wedding, a householder shall perform according to the law the domestic ceremonies and the five great sacrifices, and with that he shall daily cook his food.
+
+68. A householder has five slaughter-houses, as it were, viz. the hearth, the grinding-stone, the broom, the pestle and mortar, the water-vessel, by using which he is bound with the fetters of sin.
+
+69. In order to successively expiate the offences committed by means of all these five, the great sages have prescribed for householders the daily performance of the five great sacrifices.
+
+70. Teaching and studying is the sacrifice offered to Brahman, the offerings of water and food called Tarpaṇa the sacrifice to the manes, the burnt oblation the sacrifice offered to the gods, the Bali offering that offered to the Bhūtas, and the hospitable reception of guests the offering to men.
+
+71–72. He who neglects not these five great sacrifices, while he is able to perform them, is not tainted by the sins committed in the five places of slaughter. But he who does not feed these five, the gods, his guests, those whom he is bound to maintain, the manes, and himself, lives not, though he breathes.
+
+Bühler’s note on 70: By Bhūtas either ‘the goblins’ or ‘the living creatures’ may be understood. Medhātithi takes it in the former sense.
+</tradition-source>
+
+<tradition-source title="Radhakrishnan on the Brāhmaṇas" cite="S. Radhakrishnan, Indian Philosophy, vol. I (London, 1923), pp. 126–127, shortened.">
+The religion of the Brāhmaṇas was purely formal. The poetic fire and the heartiness of the Vedic hymns are no more. Prayer comes to mean the muttering of mantras, or the utterance of sacred formulas.
+
+The one ambition was to become immortal like the gods, who attained that status by performing sacrifices. All are subject to the influence of sacrifices. Without them, the sun would not rise. The sacrifices please the gods and profit men. Through them the gods become the friends of men.
+
+A rigid soul-deadening, commercialist creed based on a contractual motive took the place of the simple devout religion of the Vedas. Every act done, every syllable uttered at the ceremony is important.
+
+The ṛṣi of the Vedic hymns, the inspired singer of truth, becomes now the possessor of a revealed scripture, the repeater of a magical formula.
+</tradition-source>
+
+<tradition-source title="Malo on the kuahu and the rain" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), ch. XXIV, “Religious Observances Relating to Children,” §§3–7, and ch. XXXVIII, “The Civil Polity,” §§18–19, tr. N. B. Emerson (Honolulu, 1903), shortened. Lightly cleaned from the scan.">
+XXIV.3. When the child was separated from its mother, a pig was offered up by the father to the deity as a ransom (mohai panai) for the child, in order to propitiate the favor of the deity for the little one. The pig that was used as an offering was baked in an oven in the presence of the worshipping assembly, and being sacred, only those who went in to take part in the ceremony ate of it.
+
+4. When the pig had been consecrated, its head was cut off and set apart for the deity, though still it was eaten by the people, being placed on the altar or kuahu where always stood images in the likeness of the gods.
+
+5. This image had suspended from its neck a gourd, ipu, which was perforated to receive a wooden bail. This was called ipu o Lono, or Lono’s gourd.
+
+6. The ear of the pig was now cut off and placed in the gourd that hung from the neck of the image, and at the same time a prayer was recited.
+
+7. This prayer was not an extemporaneous supplication, but was committed to memory, as if it had been a mele, a song or poem.
+
+XXXVIII.18–19. Next the king made an unu o Lono, and each of the chiefs erected an eweai, which was a heiau to bring rain. At this time a light was kept burning all night in the house of the king while prayers were constantly recited to the gods, beseeching that the misfortunes of the land might be relieved and averted, that it might be cleansed from pollution, the blight and mildew that affected it removed, that it might be protected from decay, destruction and barrenness. Then instead one might see the shooting forth of the buds, the weeding of the ground, the earth covered with the growing vines, the offering of the first fruits to God.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"vedic","name":"Agni, the first word","note":"“I laud Agni, the chosen Priest”: the Rigveda opens with fire.","refs":["griffith-1896"]},
+ {"kind":"vedic","name":"Messenger between worlds","note":"Agni carries the offerings up and calls the gods down with his crackling flames.","refs":["griffith-1896"]},
+ {"kind":"vedic","name":"Guard of Law eternal","note":"The fire keeps Ṛta, the same order Varuṇa keeps.","refs":["griffith-1896"],"links":["vd-dharma-rta"]},
+ {"kind":"vedic","name":"The Aṅgirases","note":"Higher beings between gods and people, the first sacrificers whose rite is the pattern.","refs":["griffith-1896"]},
+ {"kind":"vedic","name":"Pleasing each other","note":"Gītā III: whoever enjoys without giving back is a thief.","refs":["telang-1882"]},
+ {"kind":"vedic","name":"The wheel of rain and food","note":"Food from rain, rain from sacrifice, sacrifice from action.","refs":["telang-1882"]},
+ {"kind":"vedic","name":"Five offerings a day","note":"Manu III.70: study, water to the ancestors, fire, food for all beings, and guests.","refs":["buhler-1886"]},
+ {"kind":"vedic","name":"Lives not, though he breathes","note":"The house that feeds no one but itself.","refs":["buhler-1886"]},
+ {"kind":"tradition","name":"A contract that lost its heart","note":"Radhakrishnan on the Brāhmaṇas: “without them, the sun would not rise.”","refs":["radhakrishnan-1923"]},
+ {"kind":"hawaiian","name":"The kuahu and ipu o Lono","note":"Malo: an offering for a child, cooked, shared, placed on the kuahu with a prayer learned by heart.","refs":["malo-emerson-1903"],"links":["vd-oral-transmission"]},
+ {"kind":"hawaiian","name":"A light all night for rain","note":"Malo: heiau for rain, prayers through the night, and the first fruits given back.","refs":["malo-emerson-1903"]},
+ {"kind":"maori","name":"The first share","note":"Give back before you take, as in kaitiakitanga.","links":["mi-kaitiakitanga"]},
+ {"kind":"history","name":"A million years of hearths","note":"Fire burned in place in Wonderwerk Cave about a million years ago.","refs":["berna-2012"]}
+]}</kumu-connections>
 `
             },
             {
