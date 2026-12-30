@@ -36,6 +36,7 @@
     maori: 'Māori knowledge',
     tahitian: 'Tahitian knowledge',
     vedic: 'Vedic knowledge',
+    yoruba: 'Yoruba knowledge',
     cosmology: 'Cosmology',
     physics: 'Physics',
     biology: 'Biology',
@@ -291,6 +292,19 @@
         { id: 'vd-oral-transmission', short: 'Living voice',    gist: 'How the hymns were kept by mouth' },
         { id: 'vd-yajna-fire',        short: 'Agni & yajña',    gist: 'The fire that carries the offering' },
         { id: 'vd-yoga-cosmos',       short: 'Yoga & the self', gist: 'The stilled mind and the seer' }
+      ]
+    },
+    yo: {
+      label: 'Ifẹ̀, Ifá & the Òrìṣà',
+      sourceTab: 'The Recorded Texts',
+      items: [
+        { id: 'yo-ile-ife', short: 'Ilé-Ifẹ̀',       gist: 'Earth spread on the water' },
+        { id: 'yo-ase',     short: 'Àṣẹ',           gist: 'The power that makes things happen' },
+        { id: 'yo-ifa',     short: 'Ifá, Orí & Èṣù', gist: 'Destiny, choice and the crossroads' },
+        { id: 'yo-ogun',    short: 'Ògún',          gist: 'Iron and the cleared path' },
+        { id: 'yo-osun',    short: 'Ọṣun',          gist: 'Sweet water and the one left out' },
+        { id: 'yo-sango',   short: 'Ṣàngó',         gist: 'A king become thunder' },
+        { id: 'yo-egun',    short: 'Eégún',         gist: 'The ancestors come back to speak' }
       ]
     }
   };
