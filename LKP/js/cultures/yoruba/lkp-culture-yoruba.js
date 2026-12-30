@@ -256,18 +256,194 @@ Ch. III, 5–6. Wakea had a wife named Haumea, who was the same as Papa. … Wit
             {
               id:       'yo-ase',
               num:      'YO·02',
-              title:    'Àṣẹ — The Power That Makes Things Happen',
-              readTime: '11 min',
+              title:    'Àṣẹ — A Word That Comes to Pass',
+              readTime: '10 min',
               content: `
-<p class="lead"><strong>Àṣẹ</strong> is the power of realization: the force by which words, rituals, choices, blessings, curses, art, and divine command become effective. It is often translated as power, authority, command, or "so may it be," but those translations only point toward it.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Yoruba · Creation, Ifá &amp; Àṣẹ · YO·02</p>
+  <h2 class="kumu-hero__title">Àṣẹ — A Word That Comes to Pass</h2>
+  <p class="kumu-hero__subtitle">Command, power and curse in one word, and the ʻaha held whole</p>
+</section>
 
-<h4>Speech and Consequence</h4>
-<p>Àṣẹ teaches that speech is not neutral. Words can bless, bind, open, distort, heal, or harm. This places language inside ethics. To speak without care is to act without care.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">Àṣẹ is the word people reach for when they want to say that Yoruba speech has power. I wanted to know what the word meant when a Yoruba man first wrote it down in a dictionary, what his countrymen said about words, and how far that goes before it becomes someone else’s idea. Then I set it beside our own ʻaha, the prayer that had to go unbroken for it to come true.</p>
+</section>
 
-<h4>Embodied Power</h4>
-<p>Àṣẹ moves through Òrìṣà, elders, ritual specialists, artists, medicines, drums, praise poetry, and everyday conduct. Power is not abstract. It must be carried, disciplined, and aligned.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<callout>Àṣẹ resonates with other traditions where word, chant, name, and breath are world-shaping. The resonance is real, but Yoruba àṣẹ remains grounded in Yoruba language, ritual, and Òrìṣà practice.</callout>
+<p><strong>Samuel Ajayi Crowther</strong> was born in Yorubaland, taken as a boy in the slave trade, freed by a British ship, and came home as a missionary. In 1852 he published <em>A Vocabulary of the Yoruba Language</em>, a language that, as the book’s own preface says, had “till within the last ten years” never been written down, and filled it with sayings “taken down by him from the lips of his countrymen in the course of common conversation” (p. iv). The essay at the front is by an Englishman, O. E. Vidal; the sayings are Crowther’s people’s. <strong>Samuel Johnson</strong> (1921) is here again for how a king receives his authority. <strong>A. B. Ellis</strong>, an outsider, gives one name of Ọbàtálá. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What the word meant in 1852</h4>
+
+<scripture title="Àṣẹ" cite="Samuel Crowther, A Vocabulary of the Yoruba Language (1852), p. 46">
+Aṣẹ, s. a coming to pass; law, commandment; virtue; effect; imprecation.
+</scripture>
+
+<p>Five meanings in one line, and they all hang together. <strong>A coming to pass</strong>: the thing said actually happens. <strong>Law, commandment</strong>: the word of someone whose word has to happen. <strong>Virtue</strong>: in the old sense, the power in a thing to do what it does, the way we say a medicine has virtue. <strong>Effect</strong>: what follows. And <strong>imprecation</strong>: a curse, words spoken so that harm will come. In the verbs, Crowther gives <em>pa àṣẹ</em>, “to give law, command, make proclamation” (p. 241).</p>
+
+<p>So before anyone wrote an essay about it, àṣẹ already meant the power of a word to come true, for good or for harm. It isn’t only blessing. Crowther put the curse in the same line.</p>
+
+<p>One thing that isn’t there: “so be it.” Today people answer a prayer with “àṣẹ” the way others say amen. Crowther lists <em>Amin</em> separately, “Amen, so be it” (p. 32), and doesn’t give that sense under àṣẹ. I haven’t found the “so be it” use in a source I’ve read for this platform yet, so I note it and leave it there.</p>
+
+<p>Ellis, writing in 1894, gives a name of Ọbàtálá built on the same word: <em>Alabalese</em> (his spelling), which he breaks down as “One who overtakes the coming to pass,” the one who is there before what is going to happen (p. 39).</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read Crowther’s entry and the sayings</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What his countrymen said about words</h4>
+
+<p>Crowther’s sayings don’t use the word àṣẹ, but they are full of what it points at. On the mouth:</p>
+
+<scripture title="Sayings on words" cite="Crowther, A Vocabulary of the Yoruba Language (1852), pp. 26, 32–33">
+Mouth keeping to mouth, lip keeping to lip, bring trouble to the jaws.
+He who injures another, injures himself.
+The time may be very long, but a lie will be detected at last.
+Ear, hear the other side of the question before you decide.
+Anger does nobody good; patience is the father of dispositions. Anger draws arrows from the quiver; good words draw kola-nuts from the bag.
+</scripture>
+
+<p>Gossip passed lip to lip comes back on the jaw that started it. A lie outlasts its teller and still gets found. You hear both sides before you speak a judgement. And the last one I like most: angry words draw arrows, good words draw kola-nuts, the nut you share with a guest. The same mouth can arm a quarrel or open hospitality. That is àṣẹ’s “for good or for harm,” said by ordinary people in ordinary conversation.</p>
+
+<p>Vidal, the Englishman, praised these sayings and in the same pages wrote of the people as living in “a state of barbarism” (p. 33). I keep the sayings and leave him his opinions.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Authority handed down</h4>
+
+<p>Àṣẹ also means law and command, so I looked at how a king got the right to command. Johnson describes the crowning of the Aláàfin at Ọ̀yọ́. He doesn’t use the word àṣẹ here, but what he describes is authority passed along a line:</p>
+
+<scripture title="The crowning" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 44–45">
+At the Bara he worships at the tombs of his fathers. He invokes the blessings of his deceased fathers and is hereby said to receive authority to wear the crown.
+The visit to the Bara then is for the purpose of receiving authority or permission from his deceased ancestors to wear the crown, hence it is spoken of as the coronation.
+On the fifth day after this, he proceeds to the shrine of Oranyan, here the Great Sword or Sword of Justice brought from Ile Ife is placed in his hands, without which he can have no authority to order an execution.
+</scripture>
+
+<p>The authority doesn’t start with the king. He goes to the graves of his fathers and receives it from them. Then he goes to Oranyan, the one from the last writing who spread the earth on the water (<a href="#yo-ile-ife">YO·01</a>), and takes a sword that came from Ifẹ̀. Without that sword his word can’t take a life. Power comes down the genealogy and from the first place, and it has limits built in.</p>
+
+<p>Malo says of our own kings that one was set up “that he might help the oppressed who appealed to him, that he might succor those in the right and punish severely those in the wrong,” and that he was over all the people “so long, however, as he did right” (ch. XVIII, §3, p. 79). Different rites, same idea: a word of command that isn’t the speaker’s alone. In Yoruba it rests on the ancestors and on Ifẹ̀. In Malo it rests on doing right.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read Johnson on the crowning</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Malo: when the ʻaha was good</h4>
+
+<p>Malo describes a prayer in the building of a luakini that only worked if it went unbroken. The priest stood at the tree that would become the image, the king stood with the pig, and the people stood back, commanded to keep silent:</p>
+
+<scripture title="The ʻaha" cite="Davida Malo, Hawaiian Antiquities, ch. XXXVII, §§38–39, tr. Emerson (1903), p. 218">
+The kahuna now stood forth and offered the aha prayer called Mau haalelea.
+On the completion of the prayer the king uttered the word amana (equivalent to amen), and then killed the pig by dashing it against the ground; after which he offered the pig as a sacrifice.
+This done, the kahuna inquired of the king, “How was this aha of ours?”
+If no noise or voice, no disturbance made by the people had been heard, the king answered, “The aha is good.”
+Then the kahuna declared: “To-morrow your adversary will die. The incantation — aha — we have just performed for your god was a success.”
+</scripture>
+
+<p>The prayer had to go from start to finish with no other voice breaking it. If it did, the king said <em>amana</em>, and the priest could say what would come to pass. If someone coughed, called out, made a sound, the ʻaha was broken and it wouldn’t. The word’s power depended on everyone holding it together.</p>
+
+<p>Crowther’s first meaning was “a coming to pass.” Malo’s ʻaha is that same idea in our own temple: a word, spoken whole, that makes something happen. And like Crowther’s “imprecation,” this one was aimed at an enemy. In both, a word that can bless can also kill. Malo also writes of deaths blamed on ʻanāʻanā, “being prayed to death,” and the kuni rite done in answer (ch. XXVIII, §1).</p>
+
+<p>Where they differ: the ʻaha needed silence from everyone else. The Yoruba sayings are about everyone’s own mouth, every day. Àṣẹ in Crowther isn’t only for priests and kings. It is in the gossip, the lie, the angry word and the good one.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Malo on the ʻaha</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What I take from it</h4>
+
+<p>The old version of this writing said àṣẹ moves through Òrìṣà, elders, drums, medicines and art. Yoruba scholars do write that, and I want to read them in their own words before I repeat it (see the notes). What I can say from what I have read is smaller and, to me, stronger: in 1852 a Yoruba man wrote that àṣẹ meant a word coming to pass, a law, a power in a thing, an effect, and a curse. His countrymen’s sayings say the mouth arms quarrels or opens hospitality, and lies get found. A king’s authority comes from his dead fathers and a sword from Ifẹ̀.</p>
+
+<p>Our kūpuna said it too, in a prayer that had to be held whole. The next writing goes to the one who carries words between people and the Òrìṣà, Èṣù, and to Ifá, where the words of the Odù decide a path (<a href="#yo-ifa">YO·03</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the word: sentences that do things</h4>
+
+<p>In 1955 the English philosopher J. L. Austin gave lectures, later printed as <em>How to Do Things with Words</em>, about sentences that don’t describe something but do it. “I promise.” “I name this ship.” “I now pronounce you married.” He called them performatives (<src ref="austin-1962">Austin 1962</src>). Saying them, in the right setting, by the right person, is the act. Crowther’s “a coming to pass” and “law, commandment” were already there a century before, and the Yoruba idea goes further than Austin’s: not only that saying is doing, but that some words carry a power to come true.</p>
+
+<p>Medicine has its own version. Researchers on the nocebo effect study how negative words and expectations can make pain and symptoms worse; one review is titled “When words are painful” (<src ref="benedetti-2007">Benedetti et al. 2007</src>). I keep this beside Crowther’s “imprecation” and Malo’s ʻanāʻanā, and no more. A lab can measure what a frightening word does to a patient’s pain. It can’t say what àṣẹ is.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Àṣẹ is a living word and a living practice in Yoruba religion, art and daily speech, in Nigeria, Benin and the diaspora. This writing reads it in Crowther’s 1852 dictionary and the sayings he gathered, in Johnson on the crowning of the Aláàfin, and in Malo for the Kanaka side. It is not the teaching of any priest, babaláwo or artist, and it leaves the fuller meanings of àṣẹ to the Yoruba scholars named in the notes.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Yoruba writers first.</strong> <src ref="crowther-1852">Samuel Crowther, A Vocabulary of the Yoruba Language (1852)</src>: the sayings “taken down … from the lips of his countrymen,” p. iv; àṣẹ, p. 46; <em>pa àṣẹ</em>, p. 241; <em>Amin</em>, p. 32; sayings in the introduction, pp. 26, 32–33. <src ref="johnson-1921">Samuel Johnson, The History of the Yorubas (1921)</src>, the crowning of the Aláàfin, pp. 44–45.</p>
+    <p><strong>Outsiders, beside.</strong> The introduction to Crowther’s vocabulary is by O. E. Vidal, who praises the sayings and calls the people barbarous; only the sayings are used. <src ref="ellis-1894">Ellis (1894)</src>, p. 39 and note, the name Alabalese.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>, ch. XVIII, §3, p. 79; ch. XXXVII, §§38–39, p. 218; ch. XXVIII, §1, pp. 135–136, on ʻanāʻanā and the kuni. The rite in ch. XXXVII goes on to a human sacrifice (§40), which is not quoted here.</p>
+    <p><strong>Reading with care.</strong> The scan of Crowther drops the tone marks and dots, so <em>àṣẹ</em> (command, coming to pass) and <em>àṣe</em> (a deed, from <em>ṣe</em>, to do) look alike; only the entry whose meanings are plainly àṣẹ is used, not the compounds around it. Johnson does not use the word àṣẹ in the crowning; the link is this writing’s.</p>
+    <p><strong>Not yet sourced here.</strong> Àṣẹ said as “so be it” after prayer; àṣẹ as the power carried by Òrìṣà, drums, medicines and art; àṣẹ in Ifá verses.</p>
+    <p><strong>Yoruba scholars to read next (not consulted).</strong> Rowland Abíọ́dún, “Understanding Yoruba Art and Aesthetics: The Concept of Àṣẹ,” <em>African Arts</em> 27(3), 1994 (doi:10.2307/3337203), and his <em>Yoruba Art and Language</em> (2014); Wándé Abímbọ́lá on àṣẹ in Ifá.</p>
+    <p><strong>The science, by how settled it is.</strong> Philosophy: J. L. Austin named “performative” utterances, sentences that do what they say (<src ref="austin-1962">Austin 1962</src>). Reported from neuroscience: negative words and expectations can make pain worse, the nocebo effect (<src ref="benedetti-2007">Benedetti et al. 2007</src>, title only).</p>
+    <p><strong>The recorded texts.</strong> Crowther’s entry and the sayings; Johnson on the crowning; Malo on the ʻaha and the king who did right.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave àṣẹ as “so may it be,” said it moves through drums, medicines and art, and compared it to word and breath in other traditions, all without a source. It has been rewritten from the texts above.</p>
+  </div>
+</details>
+
+<tradition-source title="Crowther’s entry and the sayings" cite="Samuel Crowther, A Vocabulary of the Yoruba Language, with introductory remarks by O. E. Vidal (London: Seeleys, 1852), pp. iv, 26, 32–33, 46, 241 (vocabulary pages 32 and 46). Tone marks and dots are lost in the scan and restored only on àṣẹ.">
+From the preface: The materials were collected by Mr. Crowther since his return to his native land, and the proverbial and idiomatic sayings interspersed throughout the book were taken down by him from the lips of his countrymen in the course of common conversation.
+
+Aṣẹ, s. a coming to pass; law, commandment; virtue; effect; imprecation.
+
+Pa, followed by Aṣẹ (law), v. n. to give law, command, make proclamation.
+
+Amin, s. Amen, so be it.
+
+Ennu imo ’nnu, ete imo ete, ni iko oran ba ereke.
+“Mouth keeping to mouth, lip keeping to lip, bring trouble to the jaws.”
+
+Enniti o se ibaje enia, o se ibaje ara re.
+“He who injures another, injures himself.”
+
+Pipe ni yio pe eke ko mu ra.
+“The time may be very long, but a lie will be detected at last.”
+
+Eti, gbo ekeji ki o to dajo.
+“Ear, hear the other side (of the question) before you decide.”
+
+Ibino ko se nkan fu ’ni, suru babba iwa: ibino ni iyo offa li apo, ohun rere ni iyo obi li apo.
+“Anger does nobody good, patience is the best (lit., father) of dispositions: anger draws arrows from the quiver, good words draw kola-nuts from the bag.”
+</tradition-source>
+
+<tradition-source title="Johnson on the crowning" cite="Samuel Johnson, The History of the Yorubas (Lagos: C.M.S. Bookshops, 1921), pp. 44–45. Shortened.">
+At the Bara he worships at the tombs of his fathers, a horse, a cow, and a ram being offered at each tomb. He invokes the blessings of his deceased fathers and is hereby said to receive authority to wear the crown. The visit to the Bara then is for the purpose of receiving authority or permission from his deceased ancestors to wear the crown, hence it is spoken of as the coronation.
+
+On the fifth day after this he proceeds to Koso, the shrine of Sango, for the actual crowning. … The great crown is placed on his head with much ceremony. The royal robes are put on him, the Ejigba round his neck, the staff and the Sword of Mercy are placed in his hands.
+
+On the fifth day after this, he proceeds to the shrine of Oranyan, here the Great Sword or Sword of Justice brought from Ile Ife is placed in his hands, without which he can have no authority to order an execution.
+</tradition-source>
+
+<tradition-source title="Malo on the king and the ʻaha" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), translated by Nathaniel B. Emerson (Honolulu, 1903), ch. XVIII, §§1–3, pp. 78–79; ch. XXXVII, §§38–39, p. 218. Shortened.">
+Ch. XVIII. 1. Commoners and aliis were all descended from the same ancestors, Wakea and Papa. … There was no difference between king and plebeian as to origin.
+
+3. The king was appointed (hoonoho ia mai; set up would be a more literal translation) that he might help the oppressed who appealed to him, that he might succor those in the right and punish severely those in the wrong. The king was over all the people; he was the supreme executive, so long, however, as he did right.
+
+Ch. XXXVII. 38. The kahuna having the axe, and the king the pig, the people remained at a respectful distance, having been commanded to preserve strict silence. The kahuna now stood forth and offered the aha prayer called Mau haalelea.
+
+39. On the completion of the prayer the king uttered the word amana (equivalent to amen), and then killed the pig by dashing it against the ground; after which he offered the pig as a sacrifice. This done, the kahuna inquired of the king, “How was this aha of ours?” If no noise or voice, no disturbance made by the people had been heard, the king answered, “The aha is good.” Then the kahuna declared: “To-morrow your adversary will die. The incantation — aha — we have just performed for your god was a success.”
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"yoruba","name":"A coming to pass","note":"Crowther 1852: àṣẹ is a coming to pass; law, commandment; virtue; effect; imprecation.","refs":["crowther-1852"]},
+ {"kind":"yoruba","name":"For good or for harm","note":"The same entry holds command and curse.","refs":["crowther-1852"]},
+ {"kind":"yoruba","name":"Good words draw kola-nuts","note":"Anger draws arrows from the quiver; good words open hospitality.","refs":["crowther-1852"]},
+ {"kind":"yoruba","name":"Mouth to mouth","note":"Gossip passed lip to lip brings trouble to the jaws.","refs":["crowther-1852"]},
+ {"kind":"yoruba","name":"A lie found at last","note":"The time may be long, but a lie will be detected.","refs":["crowther-1852"]},
+ {"kind":"yoruba","name":"Authority from the ancestors","note":"The Aláàfin receives authority to wear the crown at the tombs of his fathers.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"The sword from Ifẹ̀","note":"Without Oranyan’s Sword of Justice the king cannot order an execution.","refs":["johnson-1921"],"links":["yo-ile-ife"]},
+ {"kind":"tradition","name":"One who overtakes the coming to pass","note":"A name of Ọbàtálá recorded by Ellis.","refs":["ellis-1894"]},
+ {"kind":"hawaiian","name":"The ʻaha held whole","note":"Malo: a prayer unbroken by any voice; the king says amana; then it comes to pass.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"So long as he did right","note":"Malo: the king was set up to help the oppressed, over all only while he did right.","refs":["malo-emerson-1903"],"links":["vd-dharma-rta"]},
+ {"kind":"hawaiian","name":"Prayed to death","note":"Malo: deaths blamed on ʻanāʻanā; the word that kills.","refs":["malo-emerson-1903"]},
+ {"kind":"philosophy","name":"Performatives","note":"Austin: sentences that do what they say.","refs":["austin-1962"]},
+ {"kind":"biology","name":"When words are painful","note":"The nocebo effect: negative words and expectations can worsen pain.","refs":["benedetti-2007"]}
+]}</kumu-connections>
 `
             },
             {
