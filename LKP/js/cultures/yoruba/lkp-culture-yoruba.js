@@ -449,21 +449,225 @@ Ch. XXXVII. 38. The kahuna having the axe, and the king the pig, the people rema
             {
               id:       'yo-ifa',
               num:      'YO·03',
-              title:    'Ifá, Orí & Èṣù — Destiny, Choice, and the Crossroads',
+              title:    'Ifá, Orí & Èṣù — Reading the Unseen',
               readTime: '13 min',
               content: `
-<p class="lead"><strong>Ifá</strong> is a divination, wisdom, literary, and ethical system associated with Òrúnmìlà. It preserves vast bodies of verse called <strong>Odù</strong>, which guide interpretation, ritual, character, and decision-making.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Yoruba · Creation, Ifá &amp; Àṣẹ · YO·03</p>
+  <h2 class="kumu-hero__title">Ifá, Orí &amp; Èṣù — Reading the Unseen</h2>
+  <p class="kumu-hero__subtitle">A broken world mended by a whole person, a head of your own, and a helper renamed Satan</p>
+</section>
 
-<h4>Orí and Destiny</h4>
-<p><strong>Orí</strong> means head, inner head, destiny, and personal spiritual orientation. Yoruba thought often frames a person's life as a negotiation between chosen destiny, character, community, and action. Destiny is not passive. It must be cultivated.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">Ifá is how Yoruba people asked what to do. Orí is the head, the part of you that carries your fortune. Èṣù stands where the roads cross and takes the first share. All three have been badly translated, Èṣù worst of all, and some of that bad translation came from Yoruba Christians themselves. So this writing reads the earliest Yoruba writers carefully, including where they got it wrong, and sets our own kāula beside them.</p>
+</section>
 
-<h4>Èṣù at the Crossroads</h4>
-<p><strong>Èṣù</strong> is a messenger, opener of roads, tester, translator, and guardian of thresholds. Reducing Èṣù to "devil" is a colonial distortion. Èṣù teaches that every path has consequence and that communication must be interpreted with care.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<reflect>
-Where do you stand at a crossroads right now?
-What would change if destiny meant disciplined alignment rather than fixed fate?
-</reflect>
+<p><strong>J. O. George</strong> was a Yoruba Christian in Lagos. His <em>Historical Notes on the Yoruba Country</em> (1895) began as a lecture in 1884, and in it he printed something rare: a whole Ifá verse in Yoruba, given to him by <strong>Phillip José Meffre</strong>, “who was once a famous Ifa Divine,” with notes by <strong>E. H. Oke</strong> of Lagos (pp. 57–66). <strong>Samuel Crowther</strong>’s 1852 dictionary and <strong>Samuel Johnson</strong>’s history (1921) are here again. The outsider <strong>A. B. Ellis</strong> (1894) recorded how Ifá was cast and one story of how it began, and I mark him when he speaks. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Ifá: the way the mind of the Unseen is known</h4>
+
+<p>George, writing as a Christian at Lagos about how to preach to his own people, still put the heart of it plainly:</p>
+
+<scripture title="Ifá" cite="J. O. George, Historical Notes on the Yoruba Country (1895), p. 57">
+In preaching the Gospel to our people, they need not be taught to acknowledge God as the Supreme Being; this is no new doctrine to them for they all in their worship acknowledge Him as such.
+Our people adore Orunmila or Ifa in all their divers worships; Ifa is the only medium by which the mind of the Great Invisible is made known and this is acknowledged all over the Land.
+The chapters are called Odu in Ifa.
+</scripture>
+
+<p>“Our people.” He was Yoruba. One God, too high to reach directly, the way Johnson said in the first writing (<a href="#yo-ile-ife">YO·01</a>). And Ọ̀rúnmìlà, Ifá, as the way that God’s mind becomes known. The teachings come in chapters, the Odù.</p>
+
+<p>Ellis, the outsider, saw how it was cast: sixteen palm-nuts thrown from one hand to the other, marks of one or two lines made for what remained, and the marks read by the <em>babaláwo</em>, which he translates “Father who has the secret” (pp. 57–60). He adds that people “never undertake anything of importance without consulting the god, and always act in accordance with the answer returned.”</p>
+
+<p>Today’s record, from UNESCO’s listing of Ifá in 2008, fills in what the old writers left out: the Odù are 256, each made of verses called <em>ẹsẹ</em> that are chanted in poetic language, around 800 to an Odù and still growing. The sign is cast with sacred palm-nuts or a divination chain. And Ifá “does not rely on a person having oracular powers but rather on a system of signs that are interpreted by a diviner” (<src ref="unesco-ifa">UNESCO</src>). The babaláwo isn’t a seer. He is a reader of a very large book he carries in his head.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>An Odù: when the world of Ifẹ̀ broke</h4>
+
+<p>The verse Meffre gave George is the Odù called <strong>Òfún Ṣá</strong>. George prints it in Yoruba and gives its meaning in English. Its refrain keeps coming back: <em>tún ayé Ifẹ̀ ṣe bí igbá</em>, which I read as “mend the world of Ifẹ̀ like a calabash.” George gives no word-for-word English, so that reading is mine. Here is his summary:</p>
+
+<scripture title="Odù Òfún Ṣá" cite="J. O. George, Historical Notes on the Yoruba Country (1895), pp. 57–63; verse given by Phillip José Meffre, notes by E. H. Oke">
+At a very remote time of Ife history, there was once a universal calamity on all living creatures. … There was no rain; consequently famine paralysed all creatures.
+At this crisis, a general consultation was held. Men of wisdom were resorted to … Men of great renown who had achieved great deeds … Each came and tried to remove the evil, but all were unsuccessful.
+Lastly, Ọtọtọ Enia was sent for; he was called on to blow a trumpet so as to summon Ajalaiye, Ajalorun and my lord Agirilogbon. …
+He … blew the trumpet, at the time of which appeared Ajalaiye, Ajalorun and my lord Agirilogbon born in the east, who said that the leaf of a tree called Ewe Alasuwalu, a leaf that is capable of remodelling a man’s evil character, must be sought for and brought.
+The people having failed to find out the leaf, Agirilogbon took it out of the bag of Egede, the bag of deep mystery, healed all the people and stopped the calamity.
+</scripture>
+
+<p>The world breaks. The famous ones all try and fail, one after another, among them Ògún of Ire (<a href="#yo-ogun">YO·04</a>). Then they send for <strong>Ọ̀tọ́tọ́ Ènìyàn</strong>, which Oke explains as “a whole or perfect man.” A whole person is the one who can call down help. And what heals the world is a leaf that remakes a person’s bad character. Ifẹ̀ is mended when people are.</p>
+
+<p>That stopped me. In the first writing the sky and earth were two calabashes shut together. Here the world is a calabash that broke and has to be mended, and the mending starts with character.</p>
+
+<p>Oke’s notes say something else about the famous ones who tried and failed: “The above names and many others not occurring here are now enrolled in the pantheon of the Yoruba Country” (p. 64). People of great deeds, remembered, and later counted among the Òrìṣà. That is the same thing Johnson said of Odùduwà and Ṣàngó, and it is how I read our own akua: people who held a higher knowledge, later honored as gods. Oke’s words, my reading beside them.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the Odù as George printed it</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Orí: the head you carry</h4>
+
+<scripture title="Orí" cite="Crowther, Vocabulary (1852), p. 222; Johnson, History (1921), p. 27; Ellis (1894), p. 126, an outsider’s record">
+Crowther: Ori, head, faculty, talent; highest point of any thing, termination.
+Johnson: The Ori (head) is the universal household deity worshipped by both sexes as the god of fate. It is believed that good or ill fortune attends one, according to the will or decree of this god.
+The representing image is 41 cowries strung together in the shape of a crown. … After the death of its owner, the image of Ori with the coffer is destroyed, and the cowries spent.
+Ellis: Olori (owner, or lord, of the head), sometimes called Ori, is the protector, guardian, and guide. Olori brings good fortune, whence the proverb, “Olori causes the owner of the head to prosper, and not the crab on the bank of the river.”
+</scripture>
+
+<p>Crowther’s dictionary doesn’t say destiny. It says head, faculty, talent, highest point. Johnson says Orí is the god of fate, kept in the house by everyone, women and men, as a crown of cowries, and destroyed when its owner dies. Nobody inherits your Orí. Ellis heard it as the guardian of the head, the one that makes its owner prosper.</p>
+
+<p>Put together: your head is your gift and your fortune at once, it is yours alone, and it is looked after like an Òrìṣà. The well-known teaching that each person chooses their Orí before birth, kneeling in heaven, isn’t in anything I have read for this platform yet. I leave it for the Yoruba scholars named in the notes.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read Crowther, Johnson and Ellis on Orí and Èṣù</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Èṣù: what the dictionaries did to him</h4>
+
+<p>Here is the part I most wanted to get right. Johnson calls Èṣù “Satan, the Evil One, the author of all evil” (p. 28). George’s notes call Elegbara “the devil.” These were Yoruba Christians. So where did it come from? Look at Crowther’s dictionary, the first one, made while he was translating the Bible:</p>
+
+<scripture title="Three entries" cite="Samuel Crowther, A Vocabulary of the Yoruba Language (1852), pp. 86, 93–94">
+Eṣu, s. devil; Satan. — “As the devil has no (kindliness of) disposition, his house is made for him in the street (by itself).”
+Elegba, s. saviour, helper, succourer.
+Elegbara, s. god of mischief, Satan.
+</scripture>
+
+<p>Three entries, a few pages apart. <em>Elegba</em>, “saviour, helper, succourer.” Then <em>Elegbara</em> and <em>Èṣù</em>, “Satan.” Crowther was translating the Bible into Yoruba at the same time; the book’s preface lists Luke, Acts and Romans already printed. The Bible needed a word for Satan, and the dictionary gives Èṣù. Once it was there, Yoruba Christians writing in English used it. Johnson and George were reading their own tradition through that word.</p>
+
+<p>Even the proverb Crowther gives under Èṣù tells you more than “devil” does. Èṣù’s house is built in the street, outside, by itself. He belongs at the road, not inside. Ellis says the same: an image of Elegba “is found in front of almost every house” (p. 65).</p>
+
+<p>And Ellis, the outsider, gives the story of how Ifá began, and Èṣù is in the middle of it. When the gods were hungry, Elegba told Ifá he would teach him to read the future with sixteen palm-nuts, if Elegba could have the first share of every offering. Ifá agreed. Orungan, a man, and his wife Òrìṣàbí gathered the nuts, and Ifá taught Orungan, “who thus became the first babalawo.” To this day, Ellis was told, a babaláwo begins by saying, “Orungan, I hold you in grateful remembrance. Orisha-bi, I hold you in grateful remembrance” (pp. 58–59). Ellis even notes that the belief in “Elegba’s malevolence” was growing in his own time (p. 65).</p>
+
+<p>In that story Èṣù is the one who opened the way between people and the Unseen, and who gets fed first for it. A go-between at the crossroads who has to be paid. Sometimes tricky, the sources agree on that. Not the Satan of the Bible.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Malo: the kāula and the kilokilo</h4>
+
+<p>We had people who read what was coming, too, and nothing was begun without them:</p>
+
+<scripture title="Kilokilo and kāula" cite="Davida Malo, Hawaiian Antiquities, ch. XXXI, §§14, 18–19, tr. Emerson (1903), pp. 152–153">
+House-building was a matter that was largely decided by incantation (hooiloilo ia), there were also many other matters that were controlled by the same superstition, enterprises that could not succeed without the approval of kilokilo.
+The kaulas, prophets or foretellers of future events, were supposed to possess more power than other class of kahunas. It was said that Kane-nui-akea was the deity who forewarned the kaulas of such important events as the death of a king (alii ai aupuni), or of the overthrow of a government. These prophesies were called wanana.
+The kaulas were a very eccentric class of people. They lived apart in desert places, and did not associate with people or fraternize with any one. Their thoughts were much taken up with the deity.
+</scripture>
+
+<p>“Superstition” is Malo the convert’s word. What he describes: nothing important was begun without the kilokilo’s approval, the same thing Ellis heard about Ifá. And the kāula, the prophets, lived apart and were told what was coming by Kāne-nui-ākea, the way the babaláwo reads what Ọ̀rúnmìlà knows.</p>
+
+<p>The difference I notice is where the knowing lives. The kāula lived alone in desert places and spoke what he was given. The babaláwo, as UNESCO puts it, doesn’t rely on oracular powers. He works from a body of verses, the Odù, learned and handed on and recited, like the Odù George printed. Ifá is closer to our chant keepers than to our kāula: a library carried in memory, opened by a throw of the nuts.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Malo on the kāula and the kilokilo</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What I take from it</h4>
+
+<p>Ifá, in a Yoruba man’s words, is how the mind of the Great Invisible becomes known, and it comes in chapters people carry in memory. One of those chapters says the broken world is mended by a whole person and a leaf that remakes character. Orí is your own head, your talent and your fortune, kept like an Òrìṣà and not passed on. And Èṣù was a helper and an opener of the way before a dictionary made him Satan.</p>
+
+<p>The next four writings go to the Òrìṣà one by one, starting with Ògún, who tried to mend the world of Ifẹ̀ in this Odù and couldn’t (<a href="#yo-ogun">YO·04</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the throw: sixteen, 256, and a coin</h4>
+
+<p>The marks in Ifá are of two kinds, one line or two, and from them come the sixteen figures Ellis was told were the “mothers” (p. 60). Two kinds of mark in four places make exactly sixteen, and sixteen times sixteen is 256, the number of the Odù in UNESCO’s record. That is the same counting a computer does with ones and zeros. I keep it as arithmetic and no more: the numbers say how many signs there can be, not what any of them means. The meaning is in the ẹsẹ, and those are the babaláwo’s.</p>
+
+<p>There is also a study about what happens when people let chance help them choose. In a large experiment, people stuck on a hard decision flipped a coin. On important decisions, like quitting a job, those the coin told to make a change were more likely to do it, more satisfied, and happier six months later (<src ref="levitt-2021">Levitt 2021</src>). Ifá isn’t a coin toss; the sign only opens the verse, and the verse and the babaláwo do the counselling. But it is worth noticing that something outside your own worrying can help you move.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Ifá is a living practice, kept by babaláwo and their students in Nigeria, Benin and across the diaspora, and was inscribed by UNESCO on its list of the world’s intangible heritage in 2008. This writing reads one Odù as J. O. George printed it in 1895 from the babaláwo Phillip José Meffre, with Crowther, Johnson and the outsider Ellis, and Malo for the Kanaka side. It is not a reading from any babaláwo, and the full body of Odù is theirs to teach.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Yoruba writers first.</strong> <src ref="george-1895">J. O. George, Historical Notes on the Yoruba Country (1895)</src>, pp. 57–66: Ifá as the medium of the Great Invisible; Odù Òfún Ṣá in Yoruba from Phillip José Meffre, with E. H. Oke’s summary and notes (Ọ̀tọ́tọ́ Ènìyàn, “a whole or perfect man”; the names “now enrolled in the pantheon,” p. 64). <src ref="crowther-1852">Crowther (1852)</src>: Èṣù p. 86; Elegba p. 93; Elegbara p. 94; Ifá p. 128; Odù p. 206; Orí p. 222; babaláwo p. 58. <src ref="johnson-1921">Johnson (1921)</src>: Orí p. 27; Èṣù p. 28.</p>
+    <p><strong>Today’s record.</strong> <src ref="unesco-ifa">UNESCO, Ifa divination system (inscribed 2008)</src>: 256 Odù, ẹsẹ verses, palm-nuts and chain, a system of signs rather than oracular powers; its photographs credit the Yoruba scholar Wándé Abímbọ́lá.</p>
+    <p><strong>Outsiders, beside.</strong> <src ref="ellis-1894">Ellis (1894)</src>: Ifá, the palm-nuts and the babaláwo, pp. 56–60; how Elegba taught Ifá and Orungan became the first babaláwo, pp. 58–59; Elegba, pp. 64–66; Olori, p. 126.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>, ch. XXXI, §§14, 18–19, pp. 152–153.</p>
+    <p><strong>Reading with care.</strong> George, Oke, Johnson and Crowther were Yoruba Christians; their words “devil,” “Satan” and “superstition” and George’s theories that Ifá came from the Koran or the Bible are theirs and are not followed. The Yoruba of the Odù is printed in the scan without word-for-word English; the reading of its refrain, “mend the world of Ifẹ̀ like a calabash,” is the author’s. Crowther’s scan drops tone marks. Ellis also writes of sacrifices that are not repeated here.</p>
+    <p><strong>Not yet sourced here.</strong> The choosing of Orí before birth; the full order of the sixteen principal Odù from a Yoruba writer; Èṣù as the messenger who carries offerings, in a Yoruba writer’s words;</p>
+    <p><strong>Yoruba scholars to read next (not consulted).</strong> Wándé Abímbọ́lá, <em>Ifá: An Exposition of Ifá Literary Corpus</em> (1976) and <em>Sixteen Great Poems of Ifá</em> (1975); E. Bọlájí Ìdòwú, <em>Olódùmarè</em> (1962), on Orí and Èṣù; E. M. Lijadu’s Yoruba writings on Ifá and Ọ̀rúnmìlà.</p>
+    <p><strong>The science, by how settled it is.</strong> Mathematics: two kinds of mark in four places make sixteen figures, the sixteen “mothers” of Ellis, p. 60; sixteen times sixteen is 256. Reported from one field experiment: people stuck on a hard choice who let a coin decide, and were told to make a change, were happier six months later (<src ref="levitt-2021">Levitt 2021</src>, abstract).</p>
+    <p><strong>The recorded texts.</strong> Odù Òfún Ṣá as George printed it; Crowther, Johnson and Ellis on Orí and Èṣù; Malo on the kāula and the kilokilo.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing gave Orí as chosen destiny, Èṣù as translator and tester, and Odù as vast bodies of verse, without a source, and closed with reflection questions. It has been rewritten from the texts above.</p>
+  </div>
+</details>
+
+<tradition-source title="Odù Òfún Ṣá, as George printed it" cite="J. O. George, Historical Notes on the Yoruba Country and Its Tribes (Lagos, 1895), pp. 57–66. Verse contributed by Phillip José Meffre, “once a famous Ifa Divine”; summary and notes by E. H. Oke. The Yoruba is given only in part, as it reads in a damaged scan; the English is Oke’s summary, shortened.">
+George: Our people adore Orunmila or Ifa in all their divers worships; Ifa is the only medium by which the mind of the Great Invisible is made known and this is acknowledged all over the Land. The chapters are called Odu in Ifa.
+
+From the opening of the verse (Yoruba, as printed): Nigba aiye Ife fọ b’igba … Ki o wa ba ni tun aiye Ife ṣọ b’igba. O de, ko le ṣe e.
+
+Oke’s summary: At a very remote time of Ife history, there was once a universal calamity on all living creatures. This was believed to be a national visitation from Heaven in consequence of the sin of the human race. There was no rain; consequently famine paralysed all creatures.
+
+At this crisis, a general consultation was held. Men of wisdom were resorted to; every antidote that was believed able to relieve the sufferings was tried. Men of great renown who had achieved great deeds, comprising all the leading personages of the world … Ogun of Ire … Each came and tried to remove the evil, but all were unsuccessful.
+
+Lastly, at the advice of Akọnilọgbọn and Afọnahanni, Ọtọtọ Enia was sent for; he was called on to blow a trumpet so as to summon Ajalaiye, Ajalọrun and my lord Agirilọgbọn. But Ọtọtọ Enia refused the offer. He was reminded that from the beginning at the creation of the world, this duty of trumpeter to the man from heaven was specially laid on him. At this, he accepted the offer and blew the trumpet, at the time of which appeared Ajalaiye, Ajalọrun and my lord Agirilọgbọn born in the east, who said that the leaf of a tree called Ewe-Alaṣuwalu (a leaf that is capable of remodelling a man’s evil character) must be sought for and brought. The people having failed to find out the leaf, Agirilọgbọn took it out of the bag of Egede (bag of deep mystery), healed all the people and stopped the calamity.
+
+Oke’s notes: The above names and many others not occurring here are now enrolled in the pantheon of the Yoruba Country.
+
+Akọnilọgbọn and Afọnahanni: a teacher of wisdom and one who shows the way.
+
+Ọtọtọ Enia: a whole or perfect man.
+
+Ajalaiye and Ajalọrun are supposed to be interested in all human affairs; they attend on all persons in every good undertakings, hence the people always wish blessings on one another from them: “Ajalaiye on Ajalọrun yio gba ọ.” “May you be blessed by Ajalaiye and Ajalọrun.”
+
+Agirilọgbọn: the term is untranslatable. The probable meaning is “a man of perfect wisdom.”
+</tradition-source>
+
+<tradition-source title="Crowther, Johnson and Ellis on Orí and Èṣù" cite="Samuel Crowther, A Vocabulary of the Yoruba Language (1852), pp. 58, 86, 93–94, 128, 222; Samuel Johnson, The History of the Yorubas (1921), pp. 27–28; A. B. Ellis, The Yoruba-Speaking Peoples (1894), pp. 57–59, 65, 126, an outsider’s record. Shortened.">
+Crowther: Babbalawo (babba-ni-awo), s. a priest of Ifa.
+
+Ifa, s. … the god of palm-nuts.
+
+Ori, s. head, faculty, talent; highest point of any thing, termination.
+
+Eṣu, s. devil; Satan. — “As the devil has no (kindliness of) disposition, his house is made for him in the street (by itself).”
+
+Elegba, s. saviour, helper, succourer.
+
+Elegbara, s. god of mischief, Satan.
+
+Johnson: The Ori (head) is the universal household deity worshipped by both sexes as the god of fate. It is believed that good or ill fortune attends one, according to the will or decree of this god. The representing image is 41 cowries strung together in the shape of a crown. … After the death of its owner, the image of Ori with the coffer is destroyed, and the cowries spent.
+
+Johnson: Esu or Elegbara. Satan, the Evil One, the author of all evil is often and specially propitiated. [Johnson’s Christian judgement, kept as his.]
+
+Ellis: Elegba replied that if he could only obtain the sixteen palm-nuts … he would show Ifa how to forecast the future; and that he could then use his knowledge in the service of mankind. He stipulated that in return for instructing Ifa in the art of divination, he should always be allowed the first choice of all offerings made. … Elegba kept his promise and taught Ifa the art of divination, and Ifa in his turn taught Orungan, who thus became the first babalawo. … The babalawo, before consulting the god, always says, “Orungan, ajuba oh. Orisha-bi, ajuba oh.” (“Orungan, I hold you in grateful remembrance. Orisha-bi, I hold you in grateful remembrance.”)
+
+Ellis: Olori (owner, or lord, of the head), sometimes called Ori (head, faculty, talent), is the protector, guardian, and guide. Olori brings good fortune, whence the proverb, “Olori causes the owner of the head to prosper, and not the crab on the bank of the river.”
+</tradition-source>
+
+<tradition-source title="Malo on the kāula and the kilokilo" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), translated by Nathaniel B. Emerson (Honolulu, 1903), ch. XXXI, §§14, 18–20, pp. 152–153. Shortened.">
+14. House-building was a matter that was largely decided by incantation (hooiloilo ia), there were also many other matters that were controlled by the same superstition, enterprises that could not succeed without the approval of kilokilo.
+
+18. The kaulas, prophets or foretellers of future events, were supposed to possess more power than other class of kahunas. It was said that Kane-nui-akea was the deity who forewarned the kaulas of such important events as the death of a king (alii ai aupuni), or of the overthrow of a government. These prophesies were called wanana.
+
+19. The kaulas were a very eccentric class of people. They lived apart in desert places, and did not associate with people or fraternize with any one. Their thoughts were much taken up with the deity.
+
+20. It was thought that people in delirium, frenzy, trance, or those in ecstacy (poe hewahewa) were inspired and that they could perceive the souls or spirits of men the same as did the kaulas or the makaulas, i.e., prophets and soothsayers. Their utterances also were taken for prophesies the same as were those of the kaula.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"yoruba","name":"The mind of the Great Invisible","note":"George: Ifá is the only medium by which it is made known; the chapters are called Odù.","refs":["george-1895"]},
+ {"kind":"yoruba","name":"256 Odù and their verses","note":"Each Odù made of ẹsẹ chanted in poetic language; signs read, not oracular powers.","refs":["unesco-ifa"]},
+ {"kind":"yoruba","name":"Mend the world like a calabash","note":"Odù Òfún Ṣá: the world of Ifẹ̀ broke; the famous failed; a whole person called down help.","refs":["george-1895"],"links":["yo-ile-ife"]},
+ {"kind":"yoruba","name":"The leaf that remakes character","note":"Ewé Alásùwàlú from the bag of deep mystery heals the people.","refs":["george-1895"]},
+ {"kind":"yoruba","name":"Enrolled in the pantheon","note":"Oke: the famous ones in the Odù are now counted among the Òrìṣà.","refs":["george-1895"],"links":["yo-sango"]},
+ {"kind":"yoruba","name":"Orí, head and fortune","note":"Crowther: head, faculty, talent; Johnson: the god of fate, a crown of 41 cowries, destroyed at death.","refs":["crowther-1852","johnson-1921"]},
+ {"kind":"yoruba","name":"Elegba, helper","note":"Crowther 1852: Elegba, saviour, helper, succourer; Èṣù and Elegbara glossed Satan.","refs":["crowther-1852"]},
+ {"kind":"yoruba","name":"A house in the street","note":"Èṣù’s house is built outside, at the road.","refs":["crowther-1852","ellis-1894"]},
+ {"kind":"tradition","name":"The first share","note":"Ellis: Elegba taught Ifá divination for the first share of every offering; Orungan the first babaláwo.","refs":["ellis-1894"]},
+ {"kind":"hawaiian","name":"Nothing begun without kilokilo","note":"Malo: enterprises could not succeed without the approval of kilokilo.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"The kāula","note":"Malo: prophets forewarned by Kāne-nui-ākea, living apart; their sayings were wānana.","refs":["malo-emerson-1903"],"links":["km-kumulipo"]},
+ {"kind":"cosmology","name":"Two marks, four places","note":"Sixteen figures, 256 pairs: the arithmetic of the signs.","refs":["ellis-1894","unesco-ifa"]},
+ {"kind":"biology","name":"Letting chance help","note":"People who let a coin push them to change were happier six months later.","refs":["levitt-2021"]}
+]}</kumu-connections>
 `
             }
 
