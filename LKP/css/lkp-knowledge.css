@@ -381,7 +381,7 @@ body[data-theme="light"] .cv-thread { background: rgba(255, 255, 255, .9); color
 .kumu-arc--compact.kumu-arc--tradition .kumu-arc__close { position: static; width: auto; height: auto; clip: auto; overflow: visible; white-space: normal; font-size: .66rem; line-height: 1.3; text-align: center; opacity: .62; max-width: 7rem; }
 .kumu-arc--compact.kumu-arc--tradition .kumu-arc__wa.is-current .kumu-arc__close { opacity: 1; color: #f0c96a; }
 .trad-goto { appearance: none; background: none; border: 0; padding: 0; color: #f0c96a; font: inherit; font-size: .85rem; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
-.kumu-conn__kind--maori, .kumu-conn__kind--tahitian, .kumu-conn__kind--vedic, .kumu-conn__kind--yoruba { color: #f0c96a; }
+.kumu-conn__kind--maori, .kumu-conn__kind--tahitian, .kumu-conn__kind--vedic, .kumu-conn__kind--yoruba, .kumu-conn__kind--chinese { color: #f0c96a; }
 
 .kumu-conn__group { margin: 0 0 2.4rem; }
 .kumu-conn__group h3 { font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; opacity: .7; margin: 0 0 1rem; }

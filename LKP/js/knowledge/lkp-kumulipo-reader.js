@@ -37,6 +37,7 @@
     tahitian: 'Tahitian knowledge',
     vedic: 'Vedic knowledge',
     yoruba: 'Yoruba knowledge',
+    chinese: 'Chinese knowledge',
     cosmology: 'Cosmology',
     physics: 'Physics',
     biology: 'Biology',
@@ -305,6 +306,19 @@
         { id: 'yo-osun',    short: 'Ọṣun',          gist: 'Sweet water and the one left out' },
         { id: 'yo-sango',   short: 'Ṣàngó',         gist: 'A king become thunder' },
         { id: 'yo-egun',    short: 'Eégún',         gist: 'The ancestors come back to speak' }
+      ]
+    },
+    zh: {
+      label: 'The Dao, Heaven & the Sages',
+      sourceTab: 'The Recorded Texts',
+      items: [
+        { id: 'zh-dao',         short: 'Dao',            gist: 'The way before naming' },
+        { id: 'zh-yinyang',     short: 'Yin-yang',       gist: 'Change as a pattern' },
+        { id: 'zh-pangu-nuwa',  short: 'Pangu & Nüwa',   gist: 'A body become the world, and a sky mended' },
+        { id: 'zh-confucius',   short: 'Kǒngzǐ & rén',   gist: 'Becoming humane among people' },
+        { id: 'zh-iching',      short: 'Yìjīng',         gist: 'The book of changes' },
+        { id: 'zh-qi',          short: 'Qì',             gist: 'Breath that fills the body' },
+        { id: 'zh-tianming',    short: 'Tiān mìng',      gist: 'Heaven sees as the people see' }
       ]
     }
   };
