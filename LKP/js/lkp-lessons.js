@@ -365,6 +365,43 @@
       credit: 'Yoga — The Stilled Mind and the Self'
     },
 
+    /* Yoruba */
+    'yo-ile-ife': {
+      url: 'assets/images/yoruba/yo-ile-ife.png',
+      pos: 'center center',
+      credit: 'Ilé-Ifẹ̀ — Earth on the Water'
+    },
+    'yo-ase': {
+      url: 'assets/images/yoruba/yo-ase.png',
+      pos: 'center center',
+      credit: 'Àṣẹ — A Word That Comes to Pass'
+    },
+    'yo-ifa': {
+      url: 'assets/images/yoruba/yo-ifa.png',
+      pos: 'center center',
+      credit: 'Ifá, Orí & Èṣù — Reading the Unseen'
+    },
+    'yo-ogun': {
+      url: 'assets/images/yoruba/yo-ogun.png',
+      pos: 'center center',
+      credit: 'Ògún — Iron, and Peace Asked of It'
+    },
+    'yo-osun': {
+      url: 'assets/images/yoruba/yo-osun.png',
+      pos: 'center center',
+      credit: 'Ọṣun — The River and the Women Who Keep It'
+    },
+    'yo-sango': {
+      url: 'assets/images/yoruba/yo-sango.png',
+      pos: 'center center',
+      credit: 'Ṣàngó — The King Who Reached for Lightning'
+    },
+    'yo-egun': {
+      url: 'assets/images/yoruba/yo-egun.png',
+      pos: 'center center',
+      credit: 'Eégún — The Dead Come Home'
+    },
+
     /* Dreamtime */
     'dt-songlines-intro': {
       url: 'assets/images/dreamtime/dreamtime-culture.png',
