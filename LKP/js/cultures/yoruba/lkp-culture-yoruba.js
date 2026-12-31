@@ -1118,21 +1118,234 @@ Ch. XXXIII, §§27–28: Water, which was one of the essentials of a meal … wa
             {
               id:       'yo-sango',
               num:      'YO·06',
-              title:    'Ṣàngó — Lightning, Justice, and Royal Memory',
-              readTime: '12 min',
+              title:    'Ṣàngó — The King Who Reached for Lightning',
+              readTime: '13 min',
               content: `
-<p class="lead"><strong>Ṣàngó</strong> is the Òrìṣà of lightning, thunder, fire, justice, and royal power. He is also remembered as a historical king of Ọ̀yọ́ who became deified — a figure where political history, sacred memory, and living force converge.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Yoruba · Òrìṣà, the Living Divine · YO·06</p>
+  <h2 class="kumu-hero__title">Ṣàngó — The King Who Reached for Lightning</h2>
+  <p class="kumu-hero__subtitle">A king, his own burned house, and the friends who made him òrìṣà</p>
+</section>
 
-<h4>Lightning as Judgment</h4>
-<p>The bolt does not negotiate. Ṣàngó's lightning strikes where it strikes. In Yoruba thought, this is not cruelty — it is a model of clear, undeniable judgment. Ṣàngó is invoked against liars, the unjust, and the arrogant. His fire reveals what is hidden.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">Ṣàngó was a king before he was thunder. Johnson says it plainly in the first line he gives him: “the fourth King of the Yorubas, and was deified by his friends after his death.” This is the clearest case in all these sources of what I’ve been saying about akua, that people of great power and knowledge were later honored as gods, and here a Yoruba writer tells us how it happened, step by step. It isn’t a clean story. The king who became thunder burned down his own house.</p>
+</section>
 
-<h4>Royal Power and Its Limits</h4>
-<p>The stories of Ṣàngó as king include his errors, his pride, and his eventual departure from Ọ̀yọ́. He is not remembered as perfect. He is remembered as powerful, real, and transformed. This honesty — that sacred figures carry human complexity — is itself a teaching.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>The Ọ̀yọ́ Legacy</h4>
-<p>Ṣàngó's influence spread with the Ọ̀yọ́ Empire and traveled across the Atlantic through the slave trade. In Cuba he is Changó; in Brazil he is Xangô; in Trinidad he is Shango. The force did not disappear under colonial pressure — it moved and adapted.</p>
+<p><strong>Samuel Johnson</strong>’s history (1921) gives Ṣàngó twice, once among the òrìṣà and once among the kings. <strong>M. I. Ogumefu</strong> (1929) tells the same story as a tale for children. <strong>Samuel Crowther</strong>’s dictionary (1852) gives the words. <strong>A. B. Ellis</strong> (1894), the outsider, wrote down what the priests chanted. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
 
-<callout>The survival of Ṣàngó worship across centuries of suppression is a testament to the resilience of Yoruba sacred knowledge in the face of colonization and forced displacement.</callout>
+<section class="kumu-section kumu-reveal">
+<h4>The fourth king</h4>
+
+<scripture title="Ṣàngó, son of Oranyan" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 149–150">
+Sango son of Oranyan, and brother of Ajaka was the fourth King of Yoruba. He was of a very wild disposition, fiery temper, and skilful in sleight of hand tricks.
+He had a habit of emitting fire and smoke out of his mouth, by which he greatly increased the dread his subjects had of him.
+Sango pushed on his advantage, and with every fresh victory he was the more firmly established on the throne; he thereby became elated and was tyrannical.
+</scripture>
+
+<p>His father was Oranyan, the youngest who got the rag of soil and the cock (<a href="#yo-ile-ife">YO·01</a>). His mother was a Nupe princess, the daughter of King Elempe. Johnson tells a tender thing about him before the hard ones: Ṣàngó wanted to worship at his mother’s grave, but she had died when he was a baby and he didn’t know her name. So he sent two messengers to his grandfather’s country with a horse and a cow, and told them to listen for the first name the priest called out at the grave. One listened. The priest said, “Torosi, Iya gbodo, listen to us, thy son Sango is come to worship thee” (pp. 149–150). A king who had to send someone to learn his own mother’s name.</p>
+
+<p>The other messenger was drunk and missed it, and Ṣàngó had him cut 122 times. The king’s wives thought the scars made him handsome, and that, Johnson says, is where the royal marks on the arms of the Aláàfin’s family come from (p. 150). Ogumefu tells it too, as the story of how tribal marks came to be used (pp. 2–3). Then Ṣàngó used the marks as a trick to take Ọ̀yọ́-kòrò: he talked its prince and chiefs into being marked, attacked them on the third day while they were too sore to fight, and “shamefully and brutally he put to death the prince and his chiefs” (p. 150). That is Johnson, a Yoruba writer, on the king his people worship. He doesn’t hide it.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The lightning on his own house</h4>
+
+<scripture title="Okè Àjàká" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 150–151">
+Sango reigned for seven years, the whole of which period was marked by his restlessness. He fought many battles and was fond of making charms.
+He was said to have the knowledge of some preparation by which he could attract lightning.
+He was minded to try the preparation he had in hand; thinking it might have been damp and useless, he first made the experiment on his own house.
+But it took effect, a storm was immediately raised and the lightning had struck the palace before they came down the hill, and the buildings were on fire. Many of Sango’s wives and his children perished in this catastrophe.
+Sango who was the author of his own misfortunes became alarmed and dismayed at what had happened and from a broken heart he was resolved to abdicate the throne.
+</scripture>
+
+<p>He went up the hill above his palace to test it, and it worked, on his own family. “The author of his own misfortunes.” Ogumefu has the same in fewer words: he “foolishly decided to try the effect of the charm first of all on his own palace” (p. 7).</p>
+
+<p>Then Johnson stops and gives the reason Yoruba people tell this story, and to me it’s the center of the whole writing:</p>
+
+<scripture title="Why a king must not make lightning" cite="Samuel Johnson, The History of the Yorubas (1921), p. 151">
+According to other accounts, he did not abdicate of his own freewill, but was asked to do so by a strong party in the state.
+Both accounts may be true, there may have been two parties, for to this day, Yorubas have an abhorence of a King given to making deadly charms;
+because for one who already has absolute power invested in him by law, this strange power can only be used spitefully, so that no one near him would be safe.
+</scripture>
+
+<p>A king already has all the power the law gives. A king who also reaches for the lightning has more than anyone can live beside. The people didn’t want that, and either he left or they made him leave.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read Johnson and Ogumefu on the king</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Kòso</h4>
+
+<p>The people of Ọ̀yọ́ begged him to stay. They promised to rebuild the palace and to give him new wives so he could have children again. He wouldn’t hear it, and Johnson says he used his sword on some who tried to stop him. He set out for his mother’s country with a few followers. Biri, his favourite, turned back first, then Omiran, and Ṣàngó was left alone. “He could not proceed alone, and for shame he could not return home,” and at Kòso he took his own life. His friends buried him under the same tree. Then those closest to him followed him in death, each in a different place, and Ọya, his wife, at her home town of Ira (pp. 151–152).</p>
+
+<p>It is a sad ending, and Johnson tells it that way: “Thus ended the life of this remarkable personage, who once ruled over all the Yorubas and Popos. He was afterwards deified” (p. 152).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>How a king became òrìṣà</h4>
+
+<scripture title="Deified by his friends" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 34, 37">
+Sango was the fourth King of the Yorubas, and was deified by his friends after his death.
+His tragic end became a proverb and a by-word, and his faithless friends were ashamed on account of the taunts cast upon the name and fame of the unfortunate King.
+Being appealed to, to propitiate the offended King in order that he may stay his vengeance upon the land, his friends offered sacrifices to him as god, and hence these intercessors became the “Mogba” (advocate) and priests of Sango; and to this day their descendants hold the same office.
+Oya wole ni ile Ira, Sango wole ni Koso. (Oya disappeared in the town of Ira, Sango disappeared at Koso.)
+</scripture>
+
+<p>Johnson’s religion chapter tells how the worship started. People mocked his name after he died, and the friends who had left him were ashamed. When fires and lightning strikes came, they said it was the dead king avenging himself, and when they were asked to calm him, they offered to him as a god. The ones who spoke for him became his priests, and their families still held that office in Johnson’s day (p. 34). Johnson, a Christian pastor, says the friends had gone to learn lightning-charms in the Bariba country and were setting the fires themselves. That is his reading. What I take from it is the part every account agrees on: a man, his friends, his shame and theirs, and a line of priests whose ancestors knew him.</p>
+
+<p>And the old saying doesn’t say he died. Deified heroes, Johnson writes, “are never spoken of as dead, but as having disappeared” (p. 37). Crowther, fifty years earlier, gives the name <em>Obba-kuso</em> as “the king of Kuso, the spot where Sango is said to have descended alive into the ground, and whence the worship of Sango took its origin” (p. 226).</p>
+
+<p>That is exactly how I understand our akua. Not a god who came down, but a person of great power who was remembered so strongly that the memory became worship. Here a Yoruba writer gives the names of the friends, the place, and the families who kept it.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read Johnson and Crowther on how Ṣàngó became òrìṣà</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The stones and the cry</h4>
+
+<p>“The emblems of worship representing Sango are certain smooth stones shaped like an axe head commonly taken for thunder bolts” (Johnson, p. 34). Ellis, the outsider, gives the name <em>Jàkúta</em>, “Hurler of stones,” and notes that these are stone tools no longer used in West Africa (p. 46). Crowther has the <em>oṣé</em>, “club of Sango” (p. 224), and the <em>ayan</em> tree it is cut from (p. 55).</p>
+
+<p>Johnson says when the god strikes, it is aimed: “This ‘descent of Sango’ on earth is never done but with a view to show his displeasure on persons who are guilty of perjury and lies” (p. 36). Lightning is for the one who swore falsely. The chant Ellis heard from Ṣàngó’s priests says the same: “Thou takest in thy hand thy fiery stones, to punish the guilty” (p. 48).</p>
+
+<p>And this, which I love. When lightning flashes and thunder follows, Johnson says, in every Yoruba town people shout <em>Ka wo o, ka biye si</em>, “welcome to your majesty, long live the King” (p. 152). Ogumefu gives a whole tale to it: people see the flash and hear the roar, “remember Sango’s rage after the destruction of his palace, and exclaim: ‘Long live the King!’” (p. 9). Those are words for a king. In a storm, the people greet the one who was king.</p>
+
+<p>Ṣàngó also stays in the crowning. After the graves at Bara, a new Aláàfin goes to Kòso, “the shrine of Sango, for the actual crowning,” and the great crown is put on his head there (Johnson, p. 44), before the Sword of Justice at Oranyan’s shrine and the peace asked of Ògún (<a href="#yo-ase">YO·02</a>, <a href="#yo-ogun">YO·04</a>). Every king is crowned where the king who reached too far disappeared.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Johnson, Ellis and Ogumefu on the stones and the cry</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>In our islands</h4>
+
+<scripture title="Kings and the people" cite="Davida Malo, Hawaiian Antiquities, ch. XVIII, §§64–65, p. 87; ch. XXXVIII, §§67, 70–71, p. 258, tr. Emerson (1903)">
+The people held the chiefs in great dread and looked upon them as gods.
+Only a small portion of the kings and chiefs ruled with kindness; the large majority simply lorded it over the people.
+It is the king’s duty to seek the welfare of the common people, because they constitute the body politic. Many kings have been put to death by the people because of their oppression of the makaainana.
+Lono-i-ka-makahiki was a king who was banished by the people of Kona.
+It was for this reason that some of the ancient kings had a wholesome fear of the people.
+</scripture>
+
+<p>Malo says two things side by side that the Ṣàngó story says too. People looked on their chiefs as gods, out of dread. And a king who oppressed the people could be put down or sent away, and so the wise ones kept “a wholesome fear of the people.” Ṣàngó breathed fire to make his people fear him, and in the end the people, or a strong party of them, wanted him gone. Malo names some of them: Hakau put to death by ʻUmi, Lono-i-ka-makahiki banished by the people of Kona.</p>
+
+<p>Our thunder had a place too. When the clouds were “exceedingly black it was thought that Ku-lani-ha-koi was in them, the place whence came thunder, lightning, wind, rain, violent storms” (ch. VI, §8, p. 33), and Malo lists among the stones “a stone that is cast down from heaven by lightning” (ch. VIII, p. 41). A thunderstone, like Ṣàngó’s.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Malo on kings, the people and the thunder</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What I take from it</h4>
+
+<p>Ṣàngó, in Yoruba writers’ words, was a real king of Ọ̀yọ́, Oranyan’s son by a Nupe princess, brave and cruel, who made his people fear him with fire. He reached for the lightning, and it struck his own house. A king with all the law’s power and the lightning too was more than his people would live beside, and he left, alone, and disappeared at Kòso. His friends, ashamed, made offerings to him, and their families became his priests. Now his stones are the thunderbolts, his lightning is for the liar, every new king is crowned at his shrine, and in every storm the people greet the king. In our islands, too, the people looked on chiefs as gods out of dread, and a king who oppressed them could be put down.</p>
+
+<p>The last writing is about the ones who come back after death to speak, the Eégún (<a href="#yo-egun">YO·07</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the storm: fire from the sky and fire at will</h4>
+
+<p>Long before anyone made fire, it came from the sky. “Natural fires caused overwhelmingly by lightning are highly evident on many landscapes,” and early humans would have known them, as savanna chimpanzees do now. What set people apart was learning “to control it and to make it at will” (<src ref="gowlett-2016">Gowlett 2016</src>).</p>
+
+<p>I keep that beside Ṣàngó and no more. The archaeology is about how people learned to hold fire. The Ṣàngó story is about a king who wanted to hold the lightning, and what that did to his house. One tells how; the other tells what it costs when one person holds too much.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Ṣàngó is honored today across Yorubaland and the Republic of Benin, and in the diaspora as Xangô in Brazil, Changó in Cuba and Shango in Trinidad. This writing reads him in Johnson, Ogumefu and Crowther, with the outsider Ellis marked beside them, and Malo for the Kanaka side. It is not the teaching of any priest of Ṣàngó, and his oríkì and the <em>ṣàngó pípè</em> chants of his devotees are not yet read here.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Yoruba writers first.</strong> <src ref="johnson-1921">Johnson (1921)</src>: Ṣàngó among the òrìṣà, pp. 34–37 (deified by his friends, the Mogba, the stones, perjury and lies, “disappeared”); the crowning at Kòso, p. 44; his reign, pp. 149–152. <src ref="ogumefu-1929">Ogumefu (1929)</src>: “How Tribal Marks Came to Be Used,” pp. 2–3; “Why People Cry ‘Long Live the King!’ When Thunder Follows Lightning,” pp. 7–9. <src ref="crowther-1852">Crowther (1852)</src>: ayan, p. 55; oṣé, p. 224; Obba-kuso, p. 226; Ṣàngó, p. 260.</p>
+    <p><strong>Outsiders, beside.</strong> <src ref="ellis-1894">Ellis (1894)</src>, pp. 46–48: Jàkúta, the stones, the priests’ chant and the street cry. Ellis’s comparisons with Zeus, Jupiter and Indra, and his idea that the iron chains are borrowed, are his own and are not used.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>: ch. VI, §8, p. 33; ch. VIII, p. 41; ch. XVIII, §§64–65, p. 87; ch. XXXVIII, §§67–71, p. 258. Emerson’s own note that a thunderstorm was a sign of royalty (notes to ch. LXVII, p. 346) is his, not Malo’s, and is not used above.</p>
+    <p><strong>Reading with care.</strong> Johnson writes as a Christian pastor and calls the Ṣàngó priests’ finding of the thunderstone a trick and their god “heartless” (pp. 35–36); he also describes the heavy fines laid on a house struck by lightning. Those are his judgments, kept here as his. Johnson gives two accounts of the leaving, by choice or by a party in the state, and says both may be true. The story of Ṣàngó’s death is told the way Johnson and Ogumefu tell it, without more detail than they give.</p>
+    <p><strong>Not yet sourced here.</strong> Ṣàngó’s wars and the double-headed axe (<em>oṣé</em>) as a symbol of balanced justice; the saying “Ọba kò so,” the king did not hang, as an answer to the story (Crowther gives a different meaning for Kòso); Ṣàngó across the Atlantic.</p>
+    <p><strong>Yoruba scholars to read next (not consulted).</strong> J. A. Atanda, <em>The New Oyo Empire</em> (1973), on the Aláàfin; the Ṣàngó pípè and oríkì collected by Yoruba scholars.</p>
+    <p><strong>The science, by how settled it is.</strong> Settled: natural fires are caused overwhelmingly by lightning, and humans alone learned to make fire at will (<src ref="gowlett-2016">Gowlett 2016</src>, abstract). The “thunderstones” are stone axe heads, which Johnson and Ellis both describe.</p>
+    <p><strong>The recorded texts.</strong> Johnson and Ogumefu on the king; Johnson and Crowther on how Ṣàngó became òrìṣà; Johnson, Ellis and Ogumefu on the stones and the cry; Malo on kings, the people and the thunder.</p>
+    <p><strong>Corrections.</strong> The earlier version described Ṣàngó’s lightning as “a model of clear, undeniable judgment,” his fire as revealing what is hidden, and his survival across the Atlantic, all without a source. It has been rewritten from the texts above. Johnson does say the lightning is for perjury and lies, and that is now quoted.</p>
+  </div>
+</details>
+
+<tradition-source title="Johnson and Ogumefu on the king" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 149–152; M. I. Ogumefu, Yoruba Legends (1929), pp. 2–3, 7–9. Shortened.">
+Johnson, p. 149: Sango son of Oranyan, and brother of Ajaka was the fourth King of Yoruba. He was of a very wild disposition, fiery temper, and skilful in sleight of hand tricks. He had a habit of emitting fire and smoke out of his mouth, by which he greatly increased the dread his subjects had of him.
+
+Johnson, pp. 149–150: Sango was now possessed with a desire of performing an act of filial piety. He wished to worship at the grave of his dead mother, but he did not so much as remember her name for she died when he was but a babe. … At the time of the sacrifice, the priest said at the grave “Torosi, Iya gbodo, listen to us, thy son Sango is come to worship thee.”
+
+Johnson, p. 150: Sango reigned for seven years, the whole of which period was marked by his restlessness. He fought many battles and was fond of making charms. He was said to have the knowledge of some preparation by which he could attract lightning.
+
+Johnson, p. 151: He was minded to try the preparation he had in hand; thinking it might have been damp and useless, he first made the experiment on his own house. But it took effect, a storm was immediately raised and the lightning had struck the palace before they came down the hill, and the buildings were on fire. Many of Sango’s wives and his children perished in this catastrophe. Sango who was the author of his own misfortunes became alarmed and dismayed at what had happened and from a broken heart he was resolved to abdicate the throne.
+
+Johnson, p. 151: According to other accounts, he did not abdicate of his own freewill, but was asked to do so by a strong party in the state. Both accounts may be true, there may have been two parties, for to this day, Yorubas have an abhorence of a King given to making deadly charms; because for one who already has absolute power invested in him by law, this strange power can only be used spitefully, so that no one near him would be safe.
+
+Johnson, pp. 151–152: He could not proceed alone, and for shame he could not return home. … His friends hearing of this tragedy went immediately and performed for him the last act of kindness, by burying his remains under the same tree. … Thus ended the life of this remarkable personage, who once ruled over all the Yorubas and Popos. He was afterwards deified, and is still worshipped by all of the Yoruba race as the god of thunder and lightning.
+
+Ogumefu, pp. 2–3: The King therefore rewarded the first with high honours, and commanded the second to receive a hundred and twenty-two razor cuts all over his body. … Sango therefore decided that cuts should in future be given, not as punishment, but as a sign of royalty.
+</tradition-source>
+
+<tradition-source title="Johnson and Crowther on how Ṣàngó became òrìṣà" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 34, 36–37; Samuel Crowther, A Vocabulary of the Yoruba Language (1852), pp. 226, 260. Shortened.">
+Johnson, p. 34: Sango was the fourth King of the Yorubas, and was deified by his friends after his death. Sango ruled over all the Yorubas including Benin, the Popos and Dahomey, for the worship of him has continued in all these countries to this day.
+
+Johnson, p. 34: His tragic end became a proverb and a by-word, and his faithless friends were ashamed on account of the taunts cast upon the name and fame of the unfortunate King. … Being appealed to, to propitiate the offended King in order that he may stay his vengeance upon the land, his friends offered sacrifices to him as god, and hence these intercessors became the “Mogba” (advocate) and priests of Sango; and to this day their descendants hold the same office.
+
+Johnson, p. 37: Deified heroes and heroines are never spoken of as dead, but as having disappeared. Thus the saying: “Oya wole ni ile Ira, Sango wole ni Koso.” (Oya disappeared in the town of Ira, Sango disappeared at Koso.)
+
+Crowther, p. 226: Obba-kuso, s. god of thunder and lightning (lit. the king of Kuso, the spot where Sango is said to have descended alive into the ground, and whence the worship of Sango took its origin).
+
+Crowther, p. 260: Sango, s. the god of thunder and lightning.
+</tradition-source>
+
+<tradition-source title="Johnson, Ellis and Ogumefu on the stones and the cry" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 34, 36, 44, 152; A. B. Ellis, The Yoruba-Speaking Peoples (1894), pp. 46–48, an outsider’s record; M. I. Ogumefu, Yoruba Legends (1929), p. 9; Samuel Crowther, A Vocabulary of the Yoruba Language (1852), pp. 55, 224. Shortened.">
+Johnson, p. 34: The emblems of worship representing Sango are certain smooth stones shaped like an axe head commonly taken for thunder bolts. They are supposed to be hurled down from the heavens when the god would kill any one who has incurred his displeasure.
+
+Johnson, p. 36: This “descent of Sango” on earth is never done but with a view to show his displeasure on persons who are guilty of perjury and lies.
+
+Johnson, p. 152: In every Yoruba and Popo town to this day, whenever there is a flash of lightning followed by a peal of thunder, it is usual to hear from the populace shouts of “Ka wo o,” “ka biye si” (welcome to your majesty, long live the King).
+
+Johnson, p. 44: On the fifth day after this he proceeds to Koso, the shrine of Sango, for the actual crowning. … The great crown is placed on his head with much ceremony.
+
+Ogumefu, p. 9: So, among all the Yorubas, when people see the flash of lightning followed by the sullen roar of thunder, they remember Sango’s rage after the destruction of his palace, and exclaim: “Long live the King!”
+
+Crowther: Oṣe, s. club of Sango (p. 224). Ayan, s. a tree, from which the club of Sango (the god of thunder and lightning) is made (p. 55).
+
+Ellis, p. 46: He has the epithet of Jakuta, “Hurler of stones,” or “Fighter with stones”; and stone implements, which have long ceased to be used in West Africa, are believed to be his thunderbolts.
+
+Ellis, p. 48: A chant of the Oni-Shango very commonly heard is, “Oh, Shango, thou art the master. Thou takest in thy hand thy fiery stones, to punish the guilty and satisfy thine anger.” And the lay-worshippers of Shango flock into the streets during a thunderstorm crying, “Shango, Shango, great King! Shango is the lord and master.”
+</tradition-source>
+
+<tradition-source title="Malo on kings, the people and the thunder" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), translated by Nathaniel B. Emerson (Honolulu, 1903), ch. VI, §8, p. 33; ch. VIII, p. 41; ch. XVIII, §§63–65, p. 87; ch. XXXVIII, §§67–71, p. 258. Shortened.">
+Ch. XVIII, §§64–65: For such reasons as this and because of the oppressive exactions made upon them, the people held the chiefs in great dread and looked upon them as gods. Only a small portion of the kings and chiefs ruled with kindness; the large majority simply lorded it over the people.
+
+Ch. XXXVIII, §67: It is the king’s duty to seek the welfare of the common people, because they constitute the body politic. Many kings have been put to death by the people because of their oppression of the makaainana.
+
+§70: King Hakau was put to death by the hand of Umi at Waipio valley in Hamakua, Hawaii. Lono-i-ka-makahiki, was a king who was banished by the people of Kona.
+
+§71: It was for this reason that some of the ancient kings had a wholesome fear of the people. But the commoners were sure to be defeated when the king had right on his side.
+
+Ch. VI, §8: If the clouds that covered the sky were exceedingly black it was thought that Ku-lani-ha-koi was in them, the place whence came thunder, lightning, wind, rain, violent storms.
+
+Ch. VIII: There is also a stone that is cast down from heaven by lightning.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"yoruba","name":"The fourth king","note":"Johnson: Ṣàngó, Oranyan’s son by a Nupe princess, the fourth king of the Yorubas.","refs":["johnson-1921"],"links":["yo-ile-ife"]},
+ {"kind":"yoruba","name":"Deified by his friends","note":"His ashamed friends offered to him as god and became the Mogba, his priests; their descendants kept the office.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"Lightning on his own house","note":"He tested a lightning charm on his own palace; his wives and children died; “the author of his own misfortunes.”","refs":["johnson-1921","ogumefu-1929"]},
+ {"kind":"yoruba","name":"Too much power for one person","note":"Johnson: Yorubas abhor a king who makes deadly charms, since he already holds absolute power by law.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"Disappeared at Kòso","note":"Deified heroes are said to have disappeared, not died; Crowther: Obba-kuso, where he descended alive into the ground.","refs":["johnson-1921","crowther-1852"],"links":["yo-osun"]},
+ {"kind":"yoruba","name":"For perjury and lies","note":"Johnson: the descent of Ṣàngó is only for those guilty of perjury and lies.","refs":["johnson-1921"],"links":["yo-ase"]},
+ {"kind":"yoruba","name":"Long live the King","note":"At thunder, people shout “Ka wo o, ka biye si,” welcome your majesty, long live the King.","refs":["johnson-1921","ogumefu-1929"]},
+ {"kind":"yoruba","name":"Crowned at Kòso","note":"A new Aláàfin receives the great crown at Ṣàngó’s shrine, before Oranyan’s sword and Ògún.","refs":["johnson-1921"],"links":["yo-ogun"]},
+ {"kind":"tradition","name":"Jàkúta, hurler of stones","note":"Ellis: old stone axe heads taken as his thunderbolts; the priests’ chant of fiery stones for the guilty.","refs":["ellis-1894"]},
+ {"kind":"hawaiian","name":"Chiefs looked on as gods","note":"Malo: out of dread, the people looked upon the chiefs as gods.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"A wholesome fear of the people","note":"Malo: many kings put to death or banished for oppressing the makaʻāinana.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"Kū-lani-hā-koʻi and the thunderstone","note":"Malo: thunder from the black clouds; a stone cast down by lightning.","refs":["malo-emerson-1903"]},
+ {"kind":"history","name":"Fire from the sky, fire at will","note":"Natural fires come overwhelmingly from lightning; humans alone learned to make fire.","refs":["gowlett-2016"]}
+]}</kumu-connections>
 `
             },
             {
