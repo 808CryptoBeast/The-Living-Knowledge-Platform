@@ -1351,24 +1351,223 @@ Ch. VIII: There is also a stone that is cast down from heaven by lightning.
             {
               id:       'yo-egun',
               num:      'YO·07',
-              title:    'Eégún & the Ancestors — Memory, Return, and the Living Community',
-              readTime: '12 min',
+              title:    'Eégún — The Dead Come Home',
+              readTime: '13 min',
               content: `
-<p class="lead">In Yoruba thought, the dead do not simply leave. <strong>Eégún</strong> (also Egúngún) refers to the collective ancestral force and to the masquerade tradition through which ancestors return, speak, counsel, and bless the community of the living.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Yoruba · Òrìṣà, the Living Divine · YO·07</p>
+  <h2 class="kumu-hero__title">Eégún — The Dead Come Home</h2>
+  <p class="kumu-hero__subtitle">Father comes again, a night of kneeling, and the ones under the cloth</p>
+</section>
 
-<h4>The Ancestral Community</h4>
-<p>Yoruba cosmology understands the living, the dead, and the unborn as one community across time. Ancestors who lived well continue to be sources of guidance, protection, and àṣẹ. They are not gone — they have changed address.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">Eégún, or Egúngún, are the dead who come back to walk in the town. A person covered from head to foot in cloth, face behind a net, voice changed, dances through the streets, and for those days the family’s dead are among them again. The old version of this writing called it memory, return and the living community, which is right as far as it goes. What the Yoruba writers add is how close it was: a child named “Father comes again,” a whole night kneeling in the grove, and a masked boy greeting the parents of the one he stands for.</p>
+</section>
 
-<h4>The Masquerade as Return</h4>
-<p>The Egúngún masquerade embodies the return of ancestors in physical form. The masked figure is not a symbol — within the ritual frame, it is the ancestor. The community participates in something real: the compression of past into present, of lineage into voice.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>Memory as Responsibility</h4>
-<p>To remember the dead well is a moral act. Orúkọ — names, praise-poems, and genealogies — are how the community keeps the ancestors alive in speech. Forgetting is not passive. It is a severing. Remembering is not nostalgia. It is maintenance of the living web.</p>
+<p><strong>Samuel Johnson</strong>’s history (1921) is the main Yoruba voice. <strong>E. A. Ajisafe Moore</strong>, an Ẹ̀gbá writer who gathered his people’s laws from 1906 and published them in 1924, gives the rules. <strong>Samuel Crowther</strong>’s dictionary (1852) gives the word. Two outsiders, <strong>A. B. Ellis</strong> (1894) and <strong>Leo Frobenius</strong> (1913), saw the funerals and are marked when they speak. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
 
-<reflect>
-Who are the ancestors — biological, cultural, intellectual — whose memory you carry?
-What does remembering them well require of you?
-</reflect>
+<section class="kumu-section kumu-reveal">
+<h4>Those who are not gone</h4>
+
+<scripture title="A future state" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 26, 81">
+They also believe in a future state, hence the worship of the dead, and invocation of spirits as observed in the Egugun festival, a festival in which masked individuals personate dead relatives.
+“Ohungbogbo ti a se l’aiye, li a o de idena Orun ka” (Whatever we do on earth we shall give an account thereof at the portals of heaven).
+After a period of time, deceased parents are born again into the family of their surviving children.
+Babatunde means “father comes again,” a name given to a male child born soon after the death of its grandfather. The sire is supposed to re-appear in the newly born.
+Yetunde means “mother comes again,” a name given to a female child born soon after the death of its grandmother.
+</scripture>
+
+<p>Johnson starts with what Yoruba people believe about death, and it is three things at once. The dead go on, and you will answer at heaven’s gate for what you did here. The dead come back as children: a boy born just after his grandfather dies is <em>Babátúndé</em>, Father comes again, a girl after her grandmother <em>Yétúndé</em>, Mother comes again. And once a year they come back another way, in cloth, as Egúngún.</p>
+
+<p>The name says it for the child his whole life: the grandfather came back through him.</p>
+
+<p>Crowther’s dictionary gives <em>egun, egungun</em> as “bone” (p. 79), and Ellis says the masquerade’s name “really means ‘bone,’ hence ‘skeleton,’” a man risen from the dead (p. 107). The scan has lost the tones, so I can’t tell you whether the two words sound the same. Keep it in mind for when we get to Malo.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read Johnson and Crowther on the dead who return</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The festival</h4>
+
+<scripture title="Ikunle, the kneeling" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 30–31">
+This anniversary is the time of reunion among absent friends and relatives. The town then puts on its best appearance, the streets are everywhere cleaned and put under repairs, and the citizens appear abroad in their holiday dress.
+The celebration is usually preceded on the eve of the festival by a vigil termed in Yoruba “Ikunle” or the kneeling, because the whole night is spent in kneeling and praying in the grove set apart for Egugun worship, invoking the blessings and the aid of the departed parent.
+On the morning of the festival the whole of the Eguguns … form a procession to the residence of the chief ruler of the town; they there receive the homage of the chief, and in turn give him and the other chiefs and the whole town their blessings.
+</scripture>
+
+<p>The night before, people kneel all night in the grove and ask their mother or father for blessing and help. In the morning the dead come out and go first to the ruler, and the ruler pays them homage, and then they bless him and the whole town. For seven days they play in their own quarters, and on the eighth they gather and go (p. 31). Johnson, who was a pastor, compares the zeal to Christmas and Easter. And he gives the line I keep: it is “the time of reunion among absent friends and relatives,” the living who come home and the dead who come back, in the same week.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read Johnson on the festival</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The cloth and the voice</h4>
+
+<scripture title="Under the cloth" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 29–30; E. A. Ajisafe Moore, The Laws and Customs of the Yoruba People (1924), p. 82">
+Johnson: The dress of the Egugun consists of cloths of various colours or the feathers of different kinds of birds, or the skins of different animals. The whole body from head to foot is concealed from view; the Egugun seeing only from the meshes of a species of network covering the face, and speaking in a sepulchral tone of voice.
+Johnson: It is considered a crime to touch an Egugun dress in public, and disrespectful to pass him by with the head uncovered. Even a boy Egugun is considered worthy of being honoured by his (supposed) surviving parents, he salutes them as elderly people would do, and promises the bestowal of gifts on the family.
+Ajisafe: The Egungun or the Adamorisha. These are believed to be the spirits of departed souls and must be regarded as such. It is death for an Egungun or Adamorisha to expose his face to view.
+</scripture>
+
+<p>No part of the person shows. The voice is not his own. Ajisafe, writing the law, puts it as a rule: they “must be regarded as” the spirits of the departed. That is the whole meaning of the cloth. While it is on, nobody is to say who is inside.</p>
+
+<p>The line that stopped me is the boy. A young boy in the cloth goes to the parents of the one he stands for, and greets them the way an elder does, and promises the family gifts. The child is the parent for a while, and the old people are the children. Johnson puts “supposed” in brackets, his pastor’s doubt. The family isn’t supposed to doubt.</p>
+
+<p>Johnson gives the order of the priests too. The Alágbà is the head, and people say <em>Egúngún baba Alágbà, Alágbà baba Egúngún</em>, “the Egugun is the father of the Alagba, the Alagba the father of the Egugun” (p. 29). The dead are the elder of the living priest, and the living priest is the elder who brings the dead out. Each is the other’s parent.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The woman who calls the kings</h4>
+
+<p>Johnson is plain that “no woman may know these mysteries on pain of death” (p. 29), and Ajisafe gives the laws that kept it so (pp. 30–31). That is how it was, and I won’t pretend otherwise. But in the Aláàfin’s palace Johnson names one office that sits right against it:</p>
+
+<scripture title="The Iyamode" cite="Samuel Johnson, The History of the Yorubas (1921), p. 65">
+Her office is to worship the spirits of the departed Kings, calling out their Eguguns in a room in her apartments set aside for that purpose, being screened off from view with a white cloth.
+The King looks upon her as his father, and addresses her as such, being the worshipper of the spirits of his ancestors.
+He kneels in saluting her, and she also returns the salutation kneeling. The King kneels for no one else but her.
+</scripture>
+
+<p>A woman calls out the dead kings, behind a white cloth. The living king calls her “father,” because she is the one who speaks with his fathers, and she is the only one in the kingdom he kneels to. In <a href="#yo-osun">YO·05</a> women kept the king’s Orí and his Ifá. Here a woman keeps his ancestors.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Johnson and Ajisafe on the cloth and the Iyamode</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>News from the dead</h4>
+
+<p>Two outsiders saw Egúngún at funerals, and what they saw is gentler than the festival. Frobenius: when a person is buried, one of the mourners puts on a mask, wraps the shroud around himself, “dances among the relatives, speaks to them in the piping treble of the dead so represented, consoles, exhorts and talks with them concerning work and so on” (p. 198). Ellis: a few days after the funeral an Egúngún calls the dead person by name through the town at night, and later comes to the house “and brings to the relatives news of the deceased, usually that he has arrived in Deadland safely, and is quite well,” and the family gives him messages to take back (pp. 108–109).</p>
+
+<p>So the dead one comes back to say: I made it. I’m well. And to talk about the work. Ellis also notes that Yoruba people freed from slave ships and landed at Sierra Leone kept Egúngún in the streets of Freetown (p. 109). They carried their dead with them.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>In our islands</h4>
+
+<scripture title="The hale poki" cite="Davida Malo, Hawaiian Antiquities, ch. XXIX, §§3, 12–14, tr. Emerson (1903), pp. 141–143">
+The body was then taken … in the presence of the multitude and laid in the heiau, that it might be deified and transformed into an au-makua.
+The bones were put in position and arranged to resemble the shape of a man … the apotheosis of the dead king being accomplished, he was worshipped as a real god (akua maoli).
+His successor then built for the reception of the bones a new heiau, which was called a hale poki, for the reason that in it was constructed a net-work to contain the bones, which, being placed in an upright position, as if they had been a man, were enshrined in the heiau as a god.
+After this these bones continued to be a god demanding worship, and such a deity was called an au-makua. Common people were sometimes deified, but not in the same manner as were kings.
+</scripture>
+
+<p>Here is the bone. When one of our kings died, Malo says, the bones were cleaned and set up “to resemble the shape of a man,” held upright in a net-work in the hale poki “as if they had been a man,” and worshipped as akua maoli, a real god, an ʻaumakua. Common people too were sometimes made ʻaumakua, in a humbler way. Malo adds that the king’s soul was said to be “changed into a real god” (p. 143).</p>
+
+<p>The Egúngún is a person standing in cloth, face behind a net, as the dead one. Our ali‘i stood in a net as himself, in his own bones. Two peoples who never met stood their dead up again so they could be spoken to. And Malo is saying in his own words what I have been saying about akua: the honored dead became our gods, and he tells you how.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Malo on the hale poki and the ʻaumakua</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What I take from it</h4>
+
+<p>Eégún, in Yoruba writers’ words, is how the dead stay in the family. They go on, and you will answer to heaven for this life. They come back as grandchildren, Father comes again, Mother comes again. And once a year they come back in cloth, after a night of kneeling in the grove, to receive the ruler’s homage, bless the town, and greet their own parents and children. At the funeral the dead one comes to say they arrived safely and to talk about the work. In the palace a woman calls out the dead kings and the king kneels to her. In our islands the bones of a king were stood upright as a man and became ʻaumakua, a real god.</p>
+
+<p>That ends the Yoruba writings. They began on the water at Ilé-Ifẹ̀ (<a href="#yo-ile-ife">YO·01</a>) and end with the ancestors walking in the town. Over and over, Yoruba writers said what I have been saying about our akua: Odùduwà “died in peace and was deified,” Ṣàngó was “deified by his friends,” and the dead come back as the ones we kneel to.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the masks: bonds that don’t end</h4>
+
+<p>Grief researchers have written about the dead staying close too. In 1996 a group of them published a book called <em>Continuing Bonds: New Understandings of Grief</em>, with chapters titled “Grief That Does Not End” and “Grief in an Eastern Culture: Japanese Ancestor Worship” (<src ref="klass-1996">Klass, Silverman &amp; Nickman 1996</src>; I have read only the record, not the book). Yoruba families didn’t need that book. The dead came home every year.</p>
+
+<p>And there is a plain sense in which a grandfather does come again. A child gets half its DNA from each parent, and so on average about a quarter from each grandparent. A Babátúndé carries some of his grandfather in every cell.</p>
+
+<p>I keep both beside Egúngún and no more. Psychology can describe the bond, and genetics can count what is inherited. Neither says whether the dead one is really there under the cloth. That is the family’s to know.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Egúngún is still kept across Yorubaland and the Republic of Benin, and in Brazil, Cuba and Sierra Leone. This writing reads it in Johnson, Ajisafe and Crowther, with the outsiders Ellis and Frobenius marked beside them, and Malo for the Kanaka side. It is not the teaching of any Alágbà or Egúngún society, and their mysteries are theirs; nothing here claims to know them.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Yoruba writers first.</strong> <src ref="johnson-1921">Johnson (1921)</src>: the future state, the adage of heaven’s gate, and rebirth, p. 26; Egúngún, pp. 29–31; the Iyamode, p. 65; Babátúndé and Yétúndé, p. 81. <src ref="ajisafe-1924">Ajisafe Moore (1924)</src>: laws on the Egúngún clothes, pp. 30–31; a child born at the festival, p. 78; the Egúngún as spirits of the departed, p. 82. <src ref="crowther-1852">Crowther (1852)</src>, p. 79 (egun, egungun, bone).</p>
+    <p><strong>Outsiders, beside.</strong> <src ref="ellis-1894">Ellis (1894)</src>, pp. 107–109: the funeral calling and the news from Deadland; Freetown. <src ref="frobenius-1913">Frobenius (1913)</src>, p. 198: the mourner in the shroud who consoles the family. Ellis calls Egúngún a “bogey” for scaring women and busybodies; that is his reading.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>: ch. XXIX, §§3, 8–14, pp. 141–143.</p>
+    <p><strong>Reading with care.</strong> Johnson writes as a pastor: he puts “supposed” before the parents, says women only “feign to believe,” and calls the feasting a benefit to the men; those are his views, kept as his. He also writes that one Egúngún, the Agan, carried out the sentence on women accused of witchcraft and on those found guilty of murder or arson (p. 29); that is recorded here and not described further. The exclusion of women from the mysteries is stated as Johnson and Ajisafe give it. Whether <em>egúngún</em> the masquerade and <em>egungun</em> “bone” sound alike cannot be told from Crowther’s scan, which drops tones. Some Malo details of the king’s death rites are left out.</p>
+    <p><strong>Not yet sourced here.</strong> The origin stories of Egúngún told by its own priests; the oríkì of families sung by the masks; Egúngún in Brazil and Cuba.</p>
+    <p><strong>Yoruba scholars to read next (not consulted).</strong> S. O. Babayemi, <em>Egungun among the Oyo Yoruba</em> (1980); Bolaji Idowu, <em>Olódùmarè: God in Yoruba Belief</em> (1962), on the ancestors.</p>
+    <p><strong>The science, by how settled it is.</strong> Studied, not settled: grief research on continuing bonds with the dead (<src ref="klass-1996">Klass, Silverman &amp; Nickman 1996</src>, recorded by title, not yet read). Settled: each child carries half its DNA from each parent and on average a quarter from each grandparent.</p>
+    <p><strong>The recorded texts.</strong> Johnson and Crowther on the dead who return; Johnson on the festival; Johnson and Ajisafe on the cloth and the Iyamode; Malo on the hale poki and the ʻaumakua.</p>
+    <p><strong>Corrections.</strong> The earlier version spoke generally of memory, return and the living community without a source. It has been rewritten from the texts above.</p>
+  </div>
+</details>
+
+<tradition-source title="Johnson and Crowther on the dead who return" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 26, 81; Samuel Crowther, A Vocabulary of the Yoruba Language (1852), p. 79. Shortened; tone marks are lost in Crowther’s scan.">
+Johnson, p. 26: They also believe in a future state, hence the worship of the dead, and invocation of spirits as observed in the Egugun festival, a festival in which masked individuals personate dead relatives.
+
+Johnson, p. 26: They have a belief also in a future judgment as may be inferred from the following adage, “Ohungbogbo ti a se l’aiye, li a o de idena Orun ka” (Whatever we do on earth we shall give an account thereof at the portals of heaven).
+
+Johnson, p. 26: They also believe in the doctrine of metempsychosis, or transmigration of souls, hence they affirm that after a period of time, deceased parents are born again into the family of their surviving children. It is from this notion that some children are named “Babatunde,” i.e., father comes again. “Yetunde,” i.e., mother comes again.
+
+Johnson, p. 81: Babatunde means “father comes again,” a name given to a male child born soon after the death of its grandfather. The sire is supposed to re-appear in the newly born. … Yetunde means “mother comes again,” a name given to a female child born soon after the death of its grandmother. The granny is supposed to re-appear in the newly born.
+
+Crowther, p. 79: Egun, Egungun, s. bone.
+</tradition-source>
+
+<tradition-source title="Johnson on the festival" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 29–31. Shortened.">
+In these later times, the Egugun worship has become a national religious institution, and its anniversaries are celebrated with grand festivities.
+
+In every town there are several Alagbas or head priests of Egugun; out of them a president is elected, at whose house all the others meet on special occasions. The individual who fills the highest rank in the Egugun worship is the Alapini, one of the seven great noble men of Oyo (the Oyo Mesi).
+
+This anniversary is the time of reunion among absent friends and relatives. The town then puts on its best appearance, the streets are everywhere cleaned and put under repairs, and the citizens appear abroad in their holiday dress.
+
+The celebration is usually preceded on the eve of the festival by a vigil termed in Yoruba “Ikunle” or the kneeling, because the whole night is spent in kneeling and praying in the grove set apart for Egugun worship, invoking the blessings and the aid of the departed parent. The blood of fowls and animals offered in sacrifice is also poured on the graves of the ancestors.
+
+On the morning of the festival the whole of the Eguguns, including all the principal forms accompanied by the Alagbas and minor priests form a procession to the residence of the chief ruler of the town; they there receive the homage of the chief, and in turn give him and the other chiefs and the whole town their blessings.
+
+The festival is continued for seven days, and on the eighth day, there is another gathering at the Chief Alagba’s and the festivities are brought to a close.
+</tradition-source>
+
+<tradition-source title="Johnson and Ajisafe on the cloth and the Iyamode" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 29–30, 65; E. A. Ajisafe Moore, The Laws and Customs of the Yoruba People (1924), pp. 78, 82. Shortened.">
+Johnson, p. 29: The dress of the Egugun consists of cloths of various colours or the feathers of different kinds of birds, or the skins of different animals. The whole body from head to foot is concealed from view; the Egugun seeing only from the meshes of a species of network covering the face, and speaking in a sepulchral tone of voice.
+
+Johnson, p. 29: The high priest of the Egugun is called the Alagba … hence the common saying: “Egugun baba Alagba, Alagba baba Egugun” (The Egugun is the father of the Alagba, the Alagba the father of the Egugun).
+
+Johnson, p. 30: It is considered a crime to touch an Egugun dress in public, and disrespectful to pass him by with the head uncovered. Even a boy Egugun is considered worthy of being honoured by his (supposed) surviving parents, he salutes them as elderly people would do, and promises the bestowal of gifts on the family.
+
+Johnson, p. 65: The Iyamode. … Her office is to worship the spirits of the departed Kings, calling out their Eguguns in a room in her apartments set aside for that purpose, being screened off from view with a white cloth. The King looks upon her as his father, and addresses her as such, being the worshipper of the spirits of his ancestors. He kneels in saluting her, and she also returns the salutation kneeling. … The King kneels for no one else but her.
+
+Ajisafe, p. 82: The Egungun or the Adamorisha. These are believed to be the spirits of departed souls and must be regarded as such. They go about in masks and are covered from head to foot. … It is death for an Egungun or Adamorisha to expose his face to view.
+
+Ajisafe, p. 78: A child born during Egungun or any other festival is regarded or said to be two years old on living to see the celebration of the next Egungun festival.
+</tradition-source>
+
+<tradition-source title="Malo on the hale poki and the ʻaumakua" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), translated by Nathaniel B. Emerson (Honolulu, 1903), ch. XXIX, §§3, 8–9, 12–14, pp. 141–143. Shortened.">
+§3: The body was then taken … in the presence of the multitude and laid in the heiau, that it might be deified and transformed into an au-makua.
+
+§8: By that time the body had gone into decay and that night the bones were separated from the flesh and worship was performed to secure their deification.
+
+§9: The bones were … arranged in order, those of the right side in one place, those of the left side in another, and, the skull-bones being placed on top, they were all made up into a bundle and wrapped in tapa.
+
+§12: After this was accomplished, the bones were put in position and arranged to resemble the shape of a man, being seated in the house until the day of prayer, when their deification would take place and they would be addressed in prayer by the kahunas of the mua. … The apotheosis of the dead king being accomplished, he was worshipped as a real god (akua maoli).
+
+§13: His successor then built for the reception of the bones a new heiau, which was called a hale poki, for the reason that in it was constructed a net-work to contain the bones, which, being placed in an upright position, as if they had been a man, were enshrined in the heiau as a god.
+
+§14: After this these bones continued to be a god demanding worship, and such a deity was called an au-makua. Common people were sometimes deified, but not in the same manner as were kings. … It was believed that it was the gods who led and influenced the souls of men. … This is the reason why it was said that the soul of the king was changed into a real god.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"yoruba","name":"A future state","note":"Johnson: the dead go on; whatever we do on earth we account for at heaven’s gate.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"Father comes again","note":"Babátúndé and Yétúndé: a grandparent returns in a child born soon after the death.","refs":["johnson-1921"],"links":["yo-ifa"]},
+ {"kind":"yoruba","name":"The kneeling night","note":"Ikunle: a whole night kneeling in the grove, asking the departed parent for blessing and aid.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"The time of reunion","note":"The festival gathers absent friends and relatives; the dead receive the ruler’s homage and bless the town.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"The boy who greets his parents","note":"A boy Egúngún salutes the dead one’s parents as an elder and promises the family gifts.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"Regarded as the departed","note":"Ajisafe: the Egúngún are believed to be the spirits of departed souls and must be regarded as such.","refs":["ajisafe-1924"]},
+ {"kind":"yoruba","name":"The woman who calls the kings","note":"The Iyamode calls out the dead kings’ Egúngún behind white cloth; the king kneels to no one else.","refs":["johnson-1921"],"links":["yo-osun"]},
+ {"kind":"yoruba","name":"Egungun, bone","note":"Crowther gives egungun as bone; tones lost, so the link to the masquerade is uncertain.","refs":["crowther-1852"]},
+ {"kind":"tradition","name":"News from Deadland","note":"Ellis: after a funeral an Egúngún brings word the dead arrived safely and takes messages back.","refs":["ellis-1894"]},
+ {"kind":"tradition","name":"The mourner in the shroud","note":"Frobenius: a masked mourner speaks as the dead, consoles the family and talks about the work.","refs":["frobenius-1913"]},
+ {"kind":"hawaiian","name":"The hale poki","note":"Malo: a king’s bones stood upright in a net-work as if a man, enshrined as a god.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"Becoming ʻaumakua","note":"Malo: the king worshipped as akua maoli; common people sometimes deified too.","refs":["malo-emerson-1903"],"links":["yo-sango"]},
+ {"kind":"biology","name":"A quarter from each grandparent","note":"Each child carries on average about a quarter of each grandparent’s DNA.","refs":[]},
+ {"kind":"philosophy","name":"Continuing bonds","note":"Grief research on keeping a bond with the dead.","refs":["klass-1996"]}
+]}</kumu-connections>
 `
             }
           ]
