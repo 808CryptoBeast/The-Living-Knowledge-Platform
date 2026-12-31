@@ -902,24 +902,217 @@ Ch. XXXIV. 2. The building of a canoe was an affair of religion.
             {
               id:       'yo-osun',
               num:      'YO·05',
-              title:    'Ọṣun — Water, Beauty, and Sacred Feminine Power',
-              readTime: '13 min',
+              title:    'Ọṣun — The River and the Women Who Keep It',
+              readTime: '12 min',
               content: `
-<p class="lead"><strong>Ọṣun</strong> is the Òrìṣà of sweet water, love, beauty, fertility, healing, and abundance. She is associated with the Ọṣun River in present-day Nigeria and with the knowledge that the deepest power often moves quietly.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Yoruba · Òrìṣà, the Living Divine · YO·05</p>
+  <h2 class="kumu-hero__title">Ọṣun — The River and the Women Who Keep It</h2>
+  <p class="kumu-hero__subtitle">A king for the fish, a woman turned away, and the grove every town had</p>
+</section>
 
-<h4>Water as Living Intelligence</h4>
-<p>Ọṣun's domain is not simply emotion or romance. Sweet water is life itself — the force that cleanses, nourishes, and carries things forward. To honor Ọṣun is to honor the intelligence in tenderness, in patience, and in care.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">Ọṣun is a river first. It rises in Ijẹ̀ṣà country and runs south past Òṣogbo toward the lagoon, and the òrìṣà and the water share one name. The old version of this writing called her the power of sweet water, love and beauty, and told how the male Òrìṣà tried to act without her and failed. That story is told, but I don’t have a Yoruba source for it in front of me yet, so it waits below. What the sources I do have gave me was a king whose whole job was the fish in her river, women who kept the òrìṣà inside the palace, and a woman whose knowledge was turned away at the city gate and came back.</p>
+</section>
 
-<h4>Beauty as a Form of Knowledge</h4>
-<p>In Yoruba tradition, beauty is not decoration. It is a sign of alignment. The adorned, the graceful, the well-made carry àṣẹ. Ọṣun teaches that beauty in a person, a place, or an action reflects inner coherence. To tend beauty is to tend the world.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>Ọṣun and the Councils of the Òrìṣà</h4>
-<p>Sacred accounts describe a time when the male Òrìṣà attempted to act without Ọṣun. Their efforts failed. Only when she was included did the work succeed. This is a teaching about completeness: power without the feminine principle is incomplete power.</p>
+<p><strong>Samuel Johnson</strong>’s history (1921) is the Yoruba voice through most of this. <strong>M. I. Ogumefu</strong> (1929) tells one of the same stories. The record of the sacred grove at Òṣogbo comes from <strong>UNESCO</strong>’s World Heritage listing. Two outsiders, <strong>A. B. Ellis</strong> (1894) and <strong>Leo Frobenius</strong> (1913), are marked when they speak. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
 
-<reflect>
-Where in your life do you treat tenderness as weakness rather than intelligence?
-What would it mean to treat beauty and care as forms of serious knowledge?
-</reflect>
+<section class="kumu-section kumu-reveal">
+<h4>The river and the fish</h4>
+
+<scripture title="The kinglet at Òṣogbo" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 156, 83">
+The Owa of Ilesa imitating the same appointment, posted an opposition kinglet at Osogbo named Atawoja; but his chief duty was to worship the fish in the river Osun.
+Osuntoki: Osun is worthy of praise or honour.
+Omi yale: The god of streams visits the house.
+</scripture>
+
+<p>Johnson tells it almost in passing. The Aláàfin had put a famous archer at Ede to stop raiders, and the Ọwá of Iléṣà answered by putting a ruler of his own at Òṣogbo. The archer’s work was arrows. The Àtáọ́jà’s chief duty was the fish in the river. A town and its king defined by keeping a river.</p>
+
+<p>And she is in the names, like Ògún was. A child called <em>Ọ̀ṣuntókì</em> carries “Ọṣun is worthy of praise.” <em>Omíyalé</em>, “the god of streams visits the house,” says a child arrived the way water does (p. 83).</p>
+
+<p>Ellis, the outsider, gives the river’s course: Ọṣun “rises in Ijesa and flows into the water-way between Lagos and the Lekki lagoon” (p. 48), and he heard that “crocodiles which bear certain marks are sacred to her, and are considered her messengers” (pp. 76–77). In his account she is Ṣàngó’s wife, one of three rivers who go out with him, Ọṣun and Ọba “carrying his bow and sword” (p. 48). I hold that lightly. It is what he was told, and Ṣàngó gets his own writing next.</p>
+
+<p>The grove UNESCO describes is where Johnson’s line still lives. The river Ọṣun runs through the forest at Òṣogbo, “the spiritual abode of the river goddess Osun,” with “forty shrines, sculptures and art works,” “nine worship points strung along the river banks with designated priests and priestesses,” and a festival each year “over twelve days in July and August” to “re-establish the mystic bonds between the goddess and the people of the town.” And this: “A century ago there were many sacred groves in Yorubaland: every town had one.” Òṣogbo’s is the largest that survived, and the record still speaks of “the bond between people, their ruler and the Osun goddess.” It doesn’t name him, but I hear Johnson’s Àtáọ́jà and his fish in it.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read Johnson, Ellis and UNESCO on the river</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Women who keep the òrìṣà</h4>
+
+<scripture title="The priestesses of the palace" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 64–65">
+The Priestesses: Iya’le Ori, Iyale Mole, Iya Orisanla, Iya Yemaja, Iya Olosun, Iyafin Osun, Iyafin Eri, Iyafin-Orunfumi.
+Iya le Ori is the priestess of the god Ori or god of fate. In her apartment is the King’s Ori and she is the one to propitiate it for him.
+(3)–(8) As their names denote, are priestesses of the gods indicated by the title.
+</scripture>
+
+<p>Inside the Aláàfin’s palace, Johnson lists eight priestesses, and two of them are Ọṣun’s. The king’s own Orí, his head and fate from <a href="#yo-ifa">YO·03</a>, is kept in a woman’s apartment, and she is the one who speaks to it for him. The woman over his Ifá is, Johnson says, “the head of all the Babalawos (Ifa priests) in the city” (p. 65). So the king’s fate and the king’s divination were held by women.</p>
+
+<p>Frobenius, the outsider, wrote that “Oshun, are said not to have had a priesthood” (p. 193). Johnson’s palace list says otherwise, and so does the grove today with its priests and priestesses. I set them side by side because it shows how much an outsider can miss. Frobenius did see something else, though: the small round shrines in the compounds “are erected by the women who have married into the families and mostly by those who have gained influence in the clan,” and he saw one “outside a compound sacred to Oshun” (p. 195). Women coming into a family and building the shrine.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read Johnson and Frobenius on the women who keep the shrines</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The one turned away</h4>
+
+<p>Here is the story that answered the gist of this writing for me, “the one left out,” from a Yoruba writer and not from the story I couldn’t source. It is about Ifá, and Ọṣun is in the company.</p>
+
+<scripture title="Arugba-ifa at the gate of Ọ̀yọ́" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 158–159">
+Wishing her son to have a long and prosperous reign, she advised him to introduce the worship of Ifa into Oyo as a national deity.
+The Oyo citizens answered that they were prepared to give the offerings, but they could not worship palm nuts. Thus the advice of the King’s mother was rejected.
+When Aruigba-ifa was going to Oyo she was accompanied by the personification of several common objects used in fetish worship e.g. Aje, Opon, Ajere, Osun, Elegbara, and Iroke.
+When the citizens of Oyo rejected her god, she returned on her way to Ota with all her followers, weeping as they went.
+The Alado came out and invited the party to lodge with him … Arugba not only initiated him into the mysteries, but also conferred upon him the right of initiating others.
+Hence in the subsequent reign when the Oyos decided to adopt Ifa worship, it was this Alado who went to the city to initiate them.
+</scripture>
+
+<p>A woman from Ọ̀tà, the king’s mother, carries Ifá to the capital. The city says no, they won’t worship palm nuts. She goes home weeping, and Ọṣun walks with her. At the foot of a hill a woman, the Alado’s wife, comes out to ask why they are crying. The Alado takes them in, and the mother gives him the whole of it and the right to pass it on. One reign later Ọ̀yọ́ changes its mind, and the teacher it has to send for is the man she taught.</p>
+
+<p>Johnson calls her “a very superstitious woman” (p. 158). That is his CMS pen. The story he records says something else: the knowledge was hers, the city refused it, a stranger’s house kept it, and it came back to the city through him.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Johnson on Arugba-ifa</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>A vow at the stream</h4>
+
+<p>Johnson has another, “told by an Ife” (p. 146), and Ogumefu tells it too. Ifẹ̀ is raided again and again by people who look like gods, and the sacrifices don’t help. Moremi, a woman of Ifẹ̀, goes to a stream called Esinmirin and makes a vow to its deity, and lets herself be taken: “if I perish, I perish.” Among the raiders she learns they are men in grass and bamboo fibre who can’t stand fire. She escapes, and Ifẹ̀ drives them off with torches (pp. 147–148).</p>
+
+<p>Then the stream asks for more than lambs and a bullock. The diviners say it wants her only son, and she gives him. The people of Ifẹ̀ “promised to be to her sons and daughters,” and the son, “but half dead,” revived and climbed a rope into heaven, and Ifẹ̀ waits for him to come back (p. 148). Johnson reads it as a confused memory of the Bible. I read a woman who went to the water first, kept her word to it at the hardest cost, and a whole city who became her children.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Heroines who disappeared</h4>
+
+<p>Johnson doesn’t tell us who Ọṣun was before she was the river. But he says plainly that “heroes are venerated and deified,” and he names a woman among the first: Ọya, Ṣàngó’s wife. “She also was deified. The river Niger is sacred to her, and hence that river is called all over Yoruba land Odo Oya after her name” (p. 36). And then: “Deified heroes and heroines are never spoken of as dead, but as having disappeared” (p. 37). Erinle was a poor hunter who lived by a river and drowned in it, and that river, named for him, flows into the Ọṣun (p. 37).</p>
+
+<p>That is close to how I read our akua: people of higher knowledge, later honored, and here the rivers carry their names. I’m careful to say Johnson says this about Ọya and Erinle, not about Ọṣun.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>In our islands</h4>
+
+<scripture title="The female deities" cite="Davida Malo, Hawaiian Antiquities, ch. XXIII, §§2, 4, 8, 11, tr. Emerson (1903), pp. 112–113">
+The women were a further source of disagreement; they addressed their worship to female deities, and the god of one was different from the god of another.
+The names of the male deities worshipped by the Hawaiians were Ku, Lono, Kane, and Kanaloa … But the names of the female deities were entirely different.
+Lea, though a female deity, was worshipped alike by women and canoe-makers.
+Hina-hele was a female deity worshipped both by women and fishermen.
+</scripture>
+
+<p>Malo says our women had their own akua, with names entirely apart from Kū, Lono, Kāne and Kanaloa. And two of them crossed over: Lea for the canoe-makers in the mountains, Hina-hele for the fishermen. Like the woman’s round shrine Frobenius saw, the knowledge came in through the women and the work honored it.</p>
+
+<p>And water, for us, was named with care. A stream is a <em>kahawai</em>, its source the <em>kumuwai</em>, its mouth the <em>nukuwai</em>, the ditch that waters the loʻi an <em>auwai</em>, and where it meets the sea a <em>muliwai</em> (ch. VII, §21, p. 39). “Vegetables, animal food, salt and water — these are the essentials for the support of man’s system” (ch. XXXIII, §28, p. 162).</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Malo on the female akua and the water</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What I take from it</h4>
+
+<p>Ọṣun, in these sources, is a river with a name, a king at Òṣogbo whose duty was its fish, children named for her praise, and a grove where priests and priestesses still keep her festival with the town and its ruler. Inside the palace, women held the king’s fate and his Ifá. A woman carried Ifá to Ọ̀yọ́ with Ọṣun beside her, was turned away, and the knowledge came back through the house that took her in. Another woman kept her vow to a stream and a city became her children. In our islands the women had akua of their own names, and the canoe-makers and fishermen honored them too.</p>
+
+<p>The next writing is Ṣàngó, the king who became thunder, and Ọya and Ọṣun go with him (<a href="#yo-sango">YO·06</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the river: a forest kept by keeping it sacred</h4>
+
+<p>UNESCO’s record says the forest of the Ọṣun grove is “some of the last remnants of primary high forest in southern Nigeria,” and that it is “a natural herbal pharmacy containing over 400 species of plants, some endemic, of which more than 200 species are known for their medicinal uses.” Every town once had a grove like it; most are gone or shrunk (<src ref="unesco-osun-osogbo">UNESCO, Osun-Osogbo</src>). Ecologists have written about the potential of sacred groves for keeping biodiversity (<src ref="bhagwat-2006">Bhagwat &amp; Rutte 2006</src>).</p>
+
+<p>I keep that beside Ọṣun and no more. The forest is still there because people kept it for her. Ecology can count what lives there. It doesn’t say why it is holy.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Ọṣun is honored today at Òṣogbo and across Yorubaland, and in the diaspora as Oxum in Brazil and Ochún in Cuba. This writing reads her in Johnson and Ogumefu and in UNESCO’s record of the grove, with the outsiders Ellis and Frobenius marked beside them, and Malo for the Kanaka side. It is not the teaching of any priestess of Ọṣun, and her oríkì and the Ifá verses about her are not yet read here.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Yoruba writers first.</strong> <src ref="johnson-1921">Johnson (1921)</src>: the palace priestesses, pp. 64–65; names, p. 83; Ọya and Erinle deified, pp. 36–37; Moremi, told by an Ifẹ̀ man, pp. 146–148; the Àtáọ́jà at Òṣogbo, p. 156; Arugba-ifa, pp. 158–159. <src ref="ogumefu-1929">Ogumefu (1929)</src>, “Moremi,” pp. 14–16. <src ref="unesco-osun-osogbo">UNESCO World Heritage, Osun-Osogbo Sacred Grove</src> (inscribed 2005).</p>
+    <p><strong>Outsiders, beside.</strong> <src ref="ellis-1894">Ellis (1894)</src>, p. 48 (the river’s course; Ọṣun as Ṣàngó’s wife) and pp. 76–77 (the marked crocodiles). Ellis also writes of sacrifices that are not repeated here. <src ref="frobenius-1913">Frobenius (1913)</src>, p. 193 (his claim that Ọṣun had no priesthood, which Johnson’s list contradicts) and p. 195 (the women’s round shrines).</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>: ch. VII, §21, p. 39; ch. XXIII, §§2, 4, 8, 11, pp. 112–113; ch. XXXIII, §§27–28, p. 162.</p>
+    <p><strong>Reading with care.</strong> Johnson calls Arugba-ifa “very superstitious” and reads Moremi as a garbled Bible story; those are his Christian readings, not the tellers’. In the Arugba story Ọṣun is one of the “personified objects” in the company, not the one who carries Ifá. Johnson does not say Ọṣun was once a person; what he says of Ọya and Erinle is not carried over to her. Diacritics on some names (Esinmirin, Arugba, Alado) are left as Johnson spelled them.</p>
+    <p><strong>Not yet sourced here.</strong> The story of the male Òrìṣà acting without Ọṣun and failing until she was included (told in the Ifá corpus; to be read in a Yoruba source); Ọṣun as òrìṣà of love, beauty and fertility in Yoruba-authored texts; the founding of Òṣogbo by Láròóyè and the fish; Ọṣun’s oríkì; Ọṣun in Brazil and Cuba.</p>
+    <p><strong>Yoruba scholars to read next (not consulted).</strong> Wándé Abímbọ́lá, <em>Ifá: An Exposition of Ifá Literary Corpus</em> (1976); Diedre L. Badejo, <em>Ọ̀ṣun Ṣẹ̀ẹ̀gẹ̀sí</em> (1996); Joseph M. Murphy and Mei-Mei Sanford (eds.), <em>Ọ̀ṣun across the Waters</em> (2001).</p>
+    <p><strong>The science, by how settled it is.</strong> From the UNESCO record: the grove is among the last primary high forest in southern Nigeria, with over 400 plant species, more than 200 known for medicinal uses. Ecologists have written about the potential of sacred groves for keeping biodiversity (<src ref="bhagwat-2006">Bhagwat &amp; Rutte 2006</src>, recorded, not yet read).</p>
+    <p><strong>The recorded texts.</strong> Johnson, Ellis and UNESCO on the river; Johnson and Frobenius on the women who keep the shrines; Johnson on Arugba-ifa; Malo on the female akua and the water.</p>
+    <p><strong>Corrections.</strong> The earlier version described Ọṣun as “water as living intelligence,” beauty as a sign of alignment carrying àṣẹ, and the council story, all without a source. It has been rewritten from the texts above.</p>
+  </div>
+</details>
+
+<tradition-source title="Johnson, Ellis and UNESCO on the river" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 83, 156; A. B. Ellis, The Yoruba-Speaking Peoples (1894), pp. 48, 76–77, an outsider’s record; UNESCO World Heritage Centre, Osun-Osogbo Sacred Grove. Shortened.">
+Johnson, p. 156: The Owa of Ilesa imitating the same appointment, posted an opposition kinglet at Osogbo named Atawoja; but his chief duty was to worship the fish in the river Osun.
+
+Johnson, p. 83: Omi yale: The god of streams visits the house. Osuntoki: Osun is worthy of praise or honour.
+
+Ellis, p. 48: Oshun, the river of the same name, which rises in Ijesa and flows into the water-way between Lagos and the Lekki lagoon … Oshun and Oba carrying his bow and sword.
+
+Ellis, pp. 76–77: Oshun, goddess of the river of the same name, which is the sacred river of Jebu Ode, is the second wife of Shango. Crocodiles which bear certain marks are sacred to her, and are considered her messengers.
+
+UNESCO: A century ago there were many sacred groves in Yorubaland: every town had one. Most of these groves have now been abandoned or have shrunk to quite small areas. Osun-Osogbo … is the largest sacred grove to have survived and one that is still revered. Through the forest meanders the river Osun, the spiritual abode of the river goddess Osun. Set within the forest sanctuary are forty shrines, sculptures and art works erected in honour of Osun and other Yoruba deities … and nine worship points strung along the river banks with designated priests and priestesses.
+
+UNESCO: The Grove is an active religious site where daily, weekly and monthly worship takes place. In addition, an annual processional festival to re-establish the mystic bonds between the goddess and the people of the town occurs every year over twelve days in July and August.
+</tradition-source>
+
+<tradition-source title="Johnson and Frobenius on the women who keep the shrines" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 64–65; Leo Frobenius, The Voice of Africa (1913), vol. I, pp. 193, 195, an outsider’s record. Shortened.">
+Johnson: The Priestesses. 1. Iya’le Ori. 2. Iyale Mole. 3. Iya Orisanla. 4. Iya Yemaja. 5. Iya Olosun. 6. Iyafin Osun. 7. Iyafin Eri. 8. Iyafin-Orunfumi.
+
+Johnson: Iya le Ori is the priestess of the god Ori or god of fate. In her apartment is the King’s Ori and she is the one to propitiate it for him.
+
+Johnson: Iya’le mole has in her keeping the King’s Ifa god … She is the head of all the Babalawos (Ifa priests) in the city.
+
+Johnson: (3)–(8) As their names denote, are priestesses of the gods indicated by the title.
+
+Frobenius, p. 193: Other Gods, such as, e.g., Oshun, are said not to have had a priesthood.
+
+Frobenius, p. 195: These round temples are erected by the women who have married into the families and mostly by those who have gained influence in the clan … I once saw, at a spot outside a compound sacred to Oshun, a small circular temple dedicated to Shango.
+</tradition-source>
+
+<tradition-source title="Johnson on Arugba-ifa" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 158–159. Shortened.">
+Onigbogi was one of the sons of Oluaso by Aruigba-ifa an Ota woman. She had left Oyo during the previous reign for her own native town, but on hearing that her son ascended the throne, she returned to Oyo in order to assist him in his government by her advice.
+
+Wishing her son to have a long and prosperous reign, she advised him to introduce the worship of Ifa into Oyo as a national deity. The Oyo citizens asked the King and his mother what offerings are required with which to propitiate Ifa. She replied, 16 rats, 16 bags of cowries, 16 fishes, 16 fowls, 16 arm lengths of cloth and 16 ground pigs. The Oyo citizens answered that they were prepared to give the offerings, but they could not worship palm nuts.
+
+When Aruigba-ifa was going to Oyo she was accompanied by the personification of several common objects used in fetish worship e.g. Aje, Opon, Ajere, Osun, Elegbara, and Iroke. When the citizens of Oyo rejected her god, she returned on her way to Ota with all her followers, weeping as they went. On reaching the foot of the Ado hill, the Alado’s wife came out to see the cause of a company of people weeping and wailing, saying “We are driven out of the country.”
+
+The Alado came out and invited the party to lodge with him … Arugba not only initiated him into the mysteries, but also conferred upon him the right of initiating others. Hence in the subsequent reign when the Oyos decided to adopt Ifa worship, it was this Alado who went to the city to initiate them into all the mysteries, rites and ceremonies of Ifa worship.
+</tradition-source>
+
+<tradition-source title="Malo on the female akua and the water" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), translated by Nathaniel B. Emerson (Honolulu, 1903), ch. VII, §21, p. 39; ch. XXIII, §§2, 4, 8, 11, pp. 112–113; ch. XXXIII, §§27–28, p. 162. Shortened.">
+Ch. XXIII, §2: The women were a further source of disagreement; they addressed their worship to female deities, and the god of one was different from the god of another. Then too the gods of the female chiefs of a high rank were different from the gods of those of a lower rank.
+
+§4: The names of the male deities worshipped by the Hawaiians, whether chiefs or common people, were Ku, Lono, Kane, and Kanaloa … But the names of the female deities were entirely different.
+
+§8: Lea, though a female deity, was worshipped alike by women and canoe-makers.
+
+§11: Hina-hele was a female deity worshipped both by women and fishermen.
+
+Ch. VII, §21: A (natural) water-course or a stream of water was called a kahawai (scratch of water); its source or head was called kumu-wai; its outlet or mouth was called nuku-wai. An (artificial) ditch or stream of water for irrigating land is called auwai. When a stream mingles with sea water it is termed a muli-wai.
+
+Ch. XXXIII, §§27–28: Water, which was one of the essentials of a meal … was generally obtained from streams (and springs), and sometimes by digging wells. Vegetables, animal food, salt and water — these are the essentials for the support of man’s system.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"yoruba","name":"A king to keep the fish","note":"Johnson: the Àtáọ́jà of Òṣogbo’s chief duty was to worship the fish in the river Ọṣun.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"Ọṣun in names","note":"Ọ̀ṣuntókì, Ọṣun is worthy of praise; Omíyalé, the god of streams visits the house.","refs":["johnson-1921"],"links":["yo-ogun"]},
+ {"kind":"yoruba","name":"Priestesses in the palace","note":"Johnson: Iya Olosun and Iyafin Osun among eight priestesses; women keep the king’s Orí and Ifá.","refs":["johnson-1921"],"links":["yo-ifa"]},
+ {"kind":"yoruba","name":"The one turned away","note":"Arugba-ifa brought Ifá to Ọ̀yọ́ with Ọṣun in her company; refused, she taught the Alado, who later taught Ọ̀yọ́.","refs":["johnson-1921"],"links":["yo-ifa"]},
+ {"kind":"yoruba","name":"Moremi’s vow at the stream","note":"A woman of Ifẹ̀ vows to a stream, learns the raiders’ secret, and the city becomes her children.","refs":["johnson-1921","ogumefu-1929"],"links":["yo-ile-ife"]},
+ {"kind":"yoruba","name":"Heroines who disappeared","note":"Johnson: Ọya deified and the Niger named for her; deified heroes and heroines are said to have disappeared.","refs":["johnson-1921"],"links":["yo-sango"]},
+ {"kind":"yoruba","name":"The grove every town had","note":"UNESCO: Osun-Osogbo, the largest sacred grove left; priests and priestesses, a twelve-day festival.","refs":["unesco-osun-osogbo"]},
+ {"kind":"tradition","name":"Marked crocodiles, her messengers","note":"Ellis: crocodiles with certain marks are sacred to Ọṣun.","refs":["ellis-1894"]},
+ {"kind":"tradition","name":"Women build the round shrines","note":"Frobenius: small round shrines raised by women who married into the family.","refs":["frobenius-1913"]},
+ {"kind":"hawaiian","name":"Female akua, names apart","note":"Malo: women worshipped female deities whose names were entirely different from Kū, Lono, Kāne and Kanaloa.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"Lea and Hina-hele","note":"Malo: honored by women and by canoe-makers and fishermen.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"Kumuwai to muliwai","note":"Malo: the names of a stream from its source to where it meets the sea.","refs":["malo-emerson-1903"]},
+ {"kind":"biology","name":"A forest kept sacred","note":"Over 400 plant species in the grove, 200+ medicinal; sacred groves and biodiversity.","refs":["unesco-osun-osogbo","bhagwat-2006"]}
+]}</kumu-connections>
 `
             },
             {
