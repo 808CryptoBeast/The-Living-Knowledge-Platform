@@ -683,21 +683,220 @@ Ellis: Olori (owner, or lord, of the head), sometimes called Ori (head, faculty,
             {
               id:       'yo-ogun',
               num:      'YO·04',
-              title:    'Ògún — Iron, Labor, and the Path That Must Be Cleared',
-              readTime: '12 min',
+              title:    'Ògún — Iron, and Peace Asked of It',
+              readTime: '11 min',
               content: `
-<p class="lead"><strong>Ògún</strong> is the Òrìṣà of iron, roads, labor, war, craft, hunting, and clearing. Where paths are blocked, Ògún cuts through. Every forge, every blade, every tool that shapes the world carries something of Ògún's principle.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Yoruba · Òrìṣà, the Living Divine · YO·04</p>
+  <h2 class="kumu-hero__title">Ògún — Iron, and Peace Asked of It</h2>
+  <p class="kumu-hero__subtitle">The god over every blade, the king’s last stop, and the jetsam iron our chiefs gave the gods</p>
+</section>
 
-<h4>Iron as Sacred Force</h4>
-<p>In Yoruba thought, iron is not merely a material. It is the substance of decisive action. Blacksmiths, hunters, soldiers, surgeons, and farmers all work with Ògún's energy. To use iron carelessly is to misuse a living force.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">Ògún is iron. The hunter’s blade, the farmer’s hoe, the smith’s hammer and the soldier’s sword are all his. The old version of this writing called him the one who clears the road and talked about the ethics of the knife. Some of that may be true, but I couldn’t find it in the sources I have. What I did find is more surprising: a king can’t enter his own palace until he has stopped at Ògún’s shrine to ask for peace. And in Hawaiʻi, before the foreigners came, the chiefs declared the first iron sacred to the gods.</p>
+</section>
 
-<h4>Clearing and Consequence</h4>
-<p>Ògún teaches that progress requires clearing, and clearing carries responsibility. A road must be opened — but to where, and at what cost? This Òrìṣà holds the ethics of action in the world: the knife that heals and the knife that harms are the same knife.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>The Forest and Withdrawal</h4>
-<p>Ògún is also associated with the forest and with voluntary withdrawal. There are moments when the force that clears must rest. The one who acts most powerfully sometimes knows when to put down the blade and return to the deep.</p>
+<p><strong>Samuel Crowther</strong>’s dictionary (1852), <strong>Samuel Johnson</strong>’s history (1921) and <strong>J. O. George</strong>’s notes (1895) are the Yoruba writers here. <strong>A. B. Ellis</strong> (1894), the outsider, adds what he was told about oaths and offerings. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
 
-<callout type="gold">Ògún is honored by those who work with iron and roads across West Africa and the diaspora — in Nigeria, Cuba, Haiti, Brazil, and Trinidad — a testament to the reach and vitality of Yoruba sacred knowledge.</callout>
+<section class="kumu-section kumu-reveal">
+<h4>The one over iron</h4>
+
+<scripture title="Ògún" cite="Crowther, Vocabulary (1852), p. 209; Johnson, History (1921), pp. 27–28">
+Crowther: Ogun, the god supposed to preside over iron, implements of war, and hunting.
+Johnson: Ogun. This is the god of war, and all instruments made of iron are consecrated to it, hence Ogun is the blacksmiths’ god.
+The representing image is the silk cotton tree specially planted, beneath which is placed a piece of granite on which palm oil is poured.
+</scripture>
+
+<p>Iron, war and hunting, in Crowther. Every iron tool, in Johnson, and so the smiths. His place is a tree planted on purpose with a stone at its foot. Not a temple. A tree and a stone.</p>
+
+<p>Crowther’s page around that entry is worth reading too. The same sound, <em>ogún</em> or <em>ògùn</em> with different tones, is also “that which is obtained by inheritance,” “medicine; poison,” “sweat,” and “army, war, battle.” The scan has lost the tone marks, so I can’t tell you which ones were said alike. But a Yoruba ear hears them near each other: what you inherit, what heals or kills, the sweat of work, and war.</p>
+
+<p>Ellis, the outsider, heard what iron meant in people’s hands: “when swearing by Ogun it is usual to touch an iron implement with the tongue,” “any piece of iron can be used as a symbol of Ogun, and the ground is sacred to him because iron ore is found in it” (p. 67). And a saying: “An old dog must be sacrificed to Ogun,” which he explains as Ògún claims the best (p. 68). To swear on Ògún is to swear on the metal itself.</p>
+
+<p>Johnson also tells us Ògún was the grandchild of Odùduwà and Olókun, land and ocean (p. 143; <a href="#yo-ile-ife">YO·01</a>). The iron came out of the ground Oranyan spread on the water, the twenty-one pieces under the soil.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read Crowther, Johnson and Ellis on Ògún</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Peace asked of the god of war</h4>
+
+<p>In the last writing I followed a new Aláàfin to his fathers’ graves and to Oranyan’s sword (<a href="#yo-ase">YO·02</a>). Johnson goes on:</p>
+
+<scripture title="The last stop" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 45, 47–48">
+After another interval of five days, he proceeds to the shrine of Ogun the god of war, and there offers a propitiatory sacrifice for a peaceful reign.
+From the shrine of Ogun, the procession goes straight on to the palace, entering now for the first time by the main gate opened for him. Thus he enters the palace proper as The King.
+These festivals have certain features in common … They are all preceded by the worship of Ogun.
+</scripture>
+
+<p>The last place a king goes before he is king is Ògún, and what he asks for there is peace. Every festival of the year starts the same way. The god of war is the one you go to so there won’t be war. That turned the old idea around for me. It isn’t that Ògún is violent and has to be kept away. He is the one who holds the iron, so he is the one you ask to keep it in its place.</p>
+
+<p>George’s note on the Odù in the last writing says it the other way: “Sending for Ogun’s assistance means deciding for war” (p. 64). In Òfún Ṣá, when the world of Ifẹ̀ broke, Ògún of Ire came to mend it and couldn’t (<a href="#yo-ifa">YO·03</a>). Iron can’t mend a world that needs a change of character.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read Johnson on the shrine of Ògún</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Ògún in a family’s name</h4>
+
+<p>Johnson lists Yoruba names that carry the Òrìṣà of the family (p. 83):</p>
+
+<scripture title="Names and lines" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 83, 86">
+Ogundipe: Ogun (the god of war) consoles me with this.
+Ogunseye: Ogun has done the becoming thing.
+Ogun, the god of war, the totem of the original line of the Basoruns.
+Both were merged in King Abiodun, who chose to adopt his mother’s totem, the Basoruns being pre-eminent in those days. Hence the present line of Alafins is Ogun.
+</scripture>
+
+<p>A child named Ògúndípẹ̀ is a comfort from Ògún. Ògúnṣẹ̀yẹ: Ògún did the fitting thing. And Ògún isn’t only a god you pray to; he is a line you belong to. The Basọ̀rún, the noble whose “voice is paramount to accept or to reject” a new king (p. 42), came from the Ògún line, and a king, Abíọ́dún, took his mother’s line instead of his father’s, so the kings after him were Ògún too. That is moʻokūʻauhau. Who you come from decides which power you belong to, and it can run through your mother.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Johnson on the names and the lines</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Malo: stone axes, and the first iron</h4>
+
+<p>We had no iron mines. Malo begins with our ax:</p>
+
+<scripture title="The stone ax and the new ax" cite="Davida Malo, Hawaiian Antiquities, ch. XVII, §§1, 6–7, tr. Emerson (1903), pp. 76–77">
+The ax of the Hawaiians was of stone. The art of making it was handed down from remote ages. Ax-makers were a greatly esteemed class in Hawaii nei. Through their craft was obtained the means of felling trees and of cutting and hewing all kinds of timber used in every sort of wood-work.
+There were a few axes made from (scraps of) iron, but the amount of iron in their possession was small. … The ax was by the ancients reckoned an article of great value.
+Now come new kinds of axes from the lands of the white man. But iron had reached Hawaii before the arrival of the foreigner, a jetsam iron which the chiefs declared sacred to the gods.
+</scripture>
+
+<p>Iron came to us on the sea before any ship did. And the chiefs did with it what the Yoruba did with all iron: they gave it to the gods. <em>He hao pae</em>, iron washed ashore, sacred. Two peoples with no contact, and both looked at that metal and said it doesn’t belong to us first.</p>
+
+<p>What we had instead of Ògún was Kū, in many forms. Malo names the gods of the people who went up into the mountains to hew canoes, Kū-pulupulu, Kū-ala-na-wao, Kū-moku-haliʻi, Kū-ka-ʻōhiʻa-laka and others, with Lea, a female deity worshipped by women and canoe-makers alike (ch. XXIII, §8, p. 112). And at the tree, the kahuna took up the ax and called them:</p>
+
+<scripture title="Listen to the ax" cite="Davida Malo, Hawaiian Antiquities, ch. XXXIV, §§2, 7, tr. Emerson (1903), pp. 164, 168–169">
+The building of a canoe was an affair of religion.
+Then the kahuna took the ax of stone and called upon the gods: “O Ku-pulupulu, Ku-ala-na-wao, Ku-moku-halii, Ku-ka-ieie, Ku-palalake, Ku-ka-ohia-laka.” These were the male deities. Then he called upon the female deities:
+“O Lea and Ka-pua-o-alakai, listen now to the ax. This is the ax that is to fell the tree for the canoe.”
+</scripture>
+
+<p>“Listen now to the ax.” The tool is introduced to the gods before it touches the tree. That is close to Johnson’s “all instruments made of iron are consecrated” to Ògún, and to Ellis’s oath on the blade. A tool that cuts is not just a tool. It answers to someone.</p>
+
+<p>The difference is where the god lives. Kū-pulupulu is in the forest and the canoe; the koa is his, and the ax asks his leave. Ògún is in the iron itself. Any piece of it is his sign. For us the sacred thing was the tree the ax went into. For the Yoruba it is the blade.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Malo on the ax and the canoe</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What I take from it</h4>
+
+<p>Ògún, in Yoruba writers’ words, is the power over iron, war and hunting. Every iron tool is his, his shrine is a planted tree and a stone, and you swear on him by touching the blade. A new king makes Ògún his last stop and asks him for peace, and every festival begins with him. He runs in families, in names and in the line of kings. In our islands the first iron came in on the tide and the chiefs gave it straight to the gods, and our kahuna introduced the stone ax to Kū before it touched the koa.</p>
+
+<p>The next writing turns from iron to sweet water, to Ọṣun (<a href="#yo-osun">YO·05</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the blade: iron from the stars and from the furnace</h4>
+
+<p>Iron is made in stars. Big stars build heavier and heavier elements by fusion in their cores, and iron is near where that chain ends; the iron in the Earth’s core, in a hoe and in our blood was made that way and scattered when stars died (<src ref="burbidge-1957">Burbidge et al. 1957</src>). So the iron Oranyan’s story puts under the ground, and the jetsam iron our chiefs gave to the gods, are older than the Earth. I keep that beside Ògún and no more. The physics says where iron came from. It doesn’t say whose it is.</p>
+
+<p>How people first learned to smelt it in Africa is still argued. Some archaeologists, among them the Senegalese scholar Hamady Bocoum, argue that iron-working was invented in Africa itself, with very early dates; others doubt it. One long review of the debate is <src ref="alpern-2005">Alpern 2005</src>. However it began, by the time Johnson wrote, smiths were among Ògún’s own people.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Ògún is honored today by smiths, hunters, drivers, soldiers and many others in Nigeria, Benin and across the diaspora. This writing reads him in Crowther, Johnson and George, with the outsider Ellis marked beside them, and Malo for the Kanaka side. It is not the teaching of any priest of Ògún, and his oríkì, the praise poems that are his fullest description, are not yet read here.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Yoruba writers first.</strong> <src ref="crowther-1852">Crowther (1852)</src>, p. 209 (Ògún and the words that sound like it). <src ref="johnson-1921">Johnson (1921)</src>: Ògún’s tree and stone, pp. 27–28; the Basọ̀rún’s voice in choosing a king, p. 42; the shrine of Ògún at the crowning, p. 45; festivals preceded by Ògún, pp. 47–48; names, p. 83; the Ògún line, p. 86; Ògún grandchild of Odùduwà, p. 143. <src ref="george-1895">George (1895)</src>, Oke’s note 3, p. 64.</p>
+    <p><strong>Outsiders, beside.</strong> <src ref="ellis-1894">Ellis (1894)</src>, pp. 67–68: the oath on iron, iron and the ground as his, the saying of the old dog. Ellis also describes sacrifices that are not repeated here.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>: ch. XVII, §§1, 6–7, pp. 76–77; ch. XXIII, §8, p. 112; ch. XXXIV, §§2, 7, pp. 164, 168–169.</p>
+    <p><strong>Reading with care.</strong> Johnson’s word “totem” is his English for the family lines (orílẹ̀). Crowther’s scan drops tone marks, so the words spelled “ogun” on p. 209 may not all sound alike. The story told in Ogumefu’s <em>Yoruba Legends</em> of the hunter Ogunfunminire who became a boa and was lost in the forest (pp. 42–43) carries Ògún’s name but is not about Ògún, and is not used.</p>
+    <p><strong>Not yet sourced here.</strong> Ògún as the one who cleared the first road for the Òrìṣà; Ògún as king of Ìrẹ̀ and his withdrawal into the earth; Ògún in the Americas (Cuba, Brazil, Haiti, Trinidad); his oríkì.</p>
+    <p><strong>Yoruba scholars to read next (not consulted).</strong> Wole Soyinka, <em>Myth, Literature and the African World</em> (1976), on Ògún; the oríkì Ògún gathered by Yoruba scholars; Sandra T. Barnes (ed.), <em>Africa’s Ogun: Old World and New</em> (1989).</p>
+    <p><strong>The science, by how settled it is.</strong> Settled: iron is made inside stars, near the end of the fusion chain (<src ref="burbidge-1957">Burbidge et al. 1957</src>). Still argued: whether iron smelting south of the Sahara was invented there or learned; African archaeologists such as Hamady Bocoum argue for invention, and the debate is reviewed in <src ref="alpern-2005">Alpern 2005</src>.</p>
+    <p><strong>The recorded texts.</strong> Crowther, Johnson and Ellis on Ògún; Johnson on the shrine at the crowning; Johnson on the names and the lines; Malo on the ax and the canoe.</p>
+    <p><strong>Corrections.</strong> The earlier version of this writing described Ògún as the one who clears blocked paths, the ethics of the knife, voluntary withdrawal into the forest, and Ògún across the diaspora, all without a source. It has been rewritten from the texts above.</p>
+  </div>
+</details>
+
+<tradition-source title="Crowther, Johnson and Ellis on Ògún" cite="Samuel Crowther, A Vocabulary of the Yoruba Language (1852), p. 209; Samuel Johnson, The History of the Yorubas (1921), pp. 27–28, 143; A. B. Ellis, The Yoruba-Speaking Peoples (1894), pp. 67–68, an outsider’s record. Shortened; tone marks are lost in Crowther’s scan.">
+Crowther: Ogun, s. that which is obtained by inheritance, bequest.
+
+Ogun, the god supposed to preside over iron, implements of war, and hunting.
+
+Ogun, s. medicine; poison.
+
+Ogun, s. sweat, perspiration.
+
+Ogun, s. army, war, battle. — “(As) a street-quarrel will prove fatal to a man afraid of being thought a coward, so will war kill a man renowned for valour.”
+
+Johnson: Ogun. This is the god of war, and all instruments made of iron are consecrated to it, hence Ogun is the blacksmiths’ god. The representing image is the silk cotton tree specially planted, beneath which is placed a piece of granite on which palm oil is poured.
+
+Johnson, p. 143: Olokun, i.e. the goddess of the ocean, was the wife of Oduduwa, Oranmiyan and Isedale their children, and Ogun a grand-child.
+
+Ellis: Ogun is the god of iron and of war, and, like Shango, is also a patron of hunters. Iron is sacred to him, and when swearing by Ogun it is usual to touch an iron implement with the tongue. He is specially worshipped by blacksmiths, and by those who make use of iron weapons or tools. Any piece of iron can be used as a symbol of Ogun, and the ground is sacred to him because iron ore is found in it.
+
+Ellis: A proverb says, “An old dog must be sacrificed to Ogun,” meaning that Ogun claims the best.
+</tradition-source>
+
+<tradition-source title="Johnson on the shrine of Ògún" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 45, 47–48; J. O. George, Historical Notes on the Yoruba Country (1895), p. 64. Shortened.">
+On the fifth day after this, he proceeds to the shrine of Oranyan, here the Great Sword or Sword of Justice brought from Ile Ife is placed in his hands, without which he can have no authority to order an execution.
+
+After another interval of five days, he proceeds to the shrine of Ogun the god of war, and there offers a propitiatory sacrifice for a peaceful reign. The offerings consist of a cow, a ram, and a dog; this last being indispensable in any sacrifice to the god of war.
+
+From the shrine of Ogun, the procession goes straight on to the palace, entering now for the first time by the main gate opened for him, the former opening through the outer wall to the temporary chambers being quickly walled up. Thus he enters the palace proper as The King.
+
+These festivals have certain features in common, although each has its own marked characteristics. They are all preceded by the worship of Ogun.
+
+George (Oke’s note): Ogun is now worshipped as god of war. He is always represented by metallic implements, such as guns, swords, axes, matchets etc. Sending for Ogun’s assistance means deciding for war.
+</tradition-source>
+
+<tradition-source title="Johnson on the names and the lines" cite="Samuel Johnson, The History of the Yorubas (1921), pp. 42, 83, 86. Shortened.">
+p. 42: The nominators … have to submit or suggest the names to the noblemen for election, but the Basorun’s voice is paramount to accept or to reject.
+
+p. 83: Some names are compounded with fetish names showing the deity worshipped in the family:
+Sangobunmi: Sango (the god of thunder and lightning) gave me this.
+Ogundipe: Ogun (the god of war) consoles me with this.
+Ogunseye: Ogun has done the becoming thing.
+
+p. 86: The following are some distinguished Totems:
+Erin, the elephant, the totem of the original line of the Kings.
+Ogun, the god of war, the totem of the original line of the Basoruns.
+Both were merged in King Abiodun, who chose to adopt his mother’s totem, the Basoruns being pre-eminent in those days. Hence the present line of Alafins is Ogun.
+</tradition-source>
+
+<tradition-source title="Malo on the ax and the canoe" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), translated by Nathaniel B. Emerson (Honolulu, 1903), ch. XVII, §§1, 6–8, pp. 76–77; ch. XXIII, §8, p. 112; ch. XXXIV, §§2, 7, pp. 164, 168–169. Shortened.">
+Ch. XVII. 1. The ax of the Hawaiians was of stone. The art of making it was handed down from remote ages. Ax-makers were a greatly esteemed class in Hawaii nei.
+
+6. There were a few axes made from (scraps of) iron, but the amount of iron in their possession was small. It was with such tools as these that the Hawaiians hewed out their canoes, house-timber and did a great variety of wood-work. The ax was by the ancients reckoned an article of great value.
+
+7. Now come new kinds of axes from the lands of the white man. But iron had reached Hawaii before the arrival of the foreigner, a jetsam iron which the chiefs declared sacred to the gods. (He hao pae … ; the rest of the Hawaiian is unclear in the scan.)
+
+8. There was, however, very little iron here in those old times.
+
+Ch. XXIII. 8. Of gods that were worshipped by the people and not by the chiefs the following are such as were worshipped by those who went up into the mountains to hew out canoes and timber: Ku-pulupulu, Ku-ala-na-wao, Ku-moku-halii, Ku-pepeiao-loa, Ku-pepeiao-poko, Ku-ka-ieie, Ku-palalake, Ku-ka-ohia-laka. Lea, though a female deity, was worshipped alike by women and canoe-makers.
+
+Ch. XXXIV. 2. The building of a canoe was an affair of religion.
+
+7. Then the kahuna took the ax of stone and called upon the gods: “O Ku-pulupulu, Ku-ala-na-wao, Ku-moku-halii, Ku-ka-ieie, Ku-palalake, Ku-ka-ohia-laka.” These were the male deities. Then he called upon the female deities: “O Lea and Ka-pua-o-alakai, listen now to the ax. This is the ax that is to fell the tree for the canoe.”
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"yoruba","name":"Over iron, war and hunting","note":"Crowther: the god supposed to preside over iron, implements of war, and hunting.","refs":["crowther-1852"]},
+ {"kind":"yoruba","name":"Every iron tool consecrated","note":"Johnson: all instruments of iron are his; the smiths’ god.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"A planted tree and a stone","note":"His image: a silk-cotton tree with granite at its foot.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"Peace asked of the god of war","note":"A new Aláàfin’s last stop is Ògún’s shrine, for a peaceful reign; every festival begins with him.","refs":["johnson-1921"],"links":["yo-ase"]},
+ {"kind":"yoruba","name":"Deciding for war","note":"Oke: sending for Ògún’s help means deciding for war; in the Odù he could not mend Ifẹ̀.","refs":["george-1895"],"links":["yo-ifa"]},
+ {"kind":"yoruba","name":"Ògún in names and lines","note":"Ògúndípẹ̀, Ògúnṣẹ̀yẹ; the Ògún line of the Basọ̀rún and, through a mother, of the kings.","refs":["johnson-1921"]},
+ {"kind":"yoruba","name":"Grandchild of land and ocean","note":"Johnson: Ògún the grandchild of Odùduwà and Olókun.","refs":["johnson-1921"],"links":["yo-ile-ife"]},
+ {"kind":"tradition","name":"The oath on iron","note":"Ellis: swearing by Ògún, one touches iron with the tongue.","refs":["ellis-1894"]},
+ {"kind":"hawaiian","name":"Jetsam iron sacred to the gods","note":"Malo: iron reached Hawaiʻi before the foreigner; the chiefs declared it sacred.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"Listen now to the ax","note":"Malo: the kahuna introduces the stone ax to Kū-pulupulu and Lea before felling the koa.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"Ax-makers esteemed","note":"Malo: the stone ax handed down from remote ages; its makers a valued class.","refs":["malo-emerson-1903"]},
+ {"kind":"physics","name":"Iron made in stars","note":"Iron is forged near the end of fusion in big stars.","refs":["burbidge-1957"]},
+ {"kind":"history","name":"Where African iron-smelting began","note":"Still argued: invented in Africa or learned.","refs":["alpern-2005"]}
+]}</kumu-connections>
 `
             },
             {
