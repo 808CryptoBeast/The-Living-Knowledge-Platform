@@ -250,18 +250,232 @@ Malo, ch. II, §1: It is very surprising to hear how contradictory are the accou
             {
               id:       'zh-yinyang',
               num:      'ZH·02',
-              title:    'Yin-Yang & Five Phases — Change as Pattern',
+              title:    'Yīn-Yáng & the Five Phases — Two Sides of One Hill',
               readTime: '13 min',
               content: `
-<p class="lead"><strong>Yin</strong> and <strong>yang</strong> are not good and evil. They are relational tendencies: dark/light, receptive/active, cool/warm, inward/outward, earth/sky, rest/movement. Each contains the seed of the other.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Chinese · Dao, Creation &amp; Harmony · ZH·02</p>
+  <h2 class="kumu-hero__title">Yīn-Yáng &amp; the Five Phases — Two Sides of One Hill</h2>
+  <p class="kumu-hero__subtitle">One yīn, one yáng, and five that move</p>
+</section>
 
-<h4>Dynamic Complementarity</h4>
-<p>Yin-yang thinking trains attention to balance through movement. A situation can become too yang or too yin. Wisdom is not choosing one forever, but discerning the right relation for the moment.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">Yīn and yáng began as two sides of a hill. The oldest Chinese dictionary says so: yīn is the shade, the south bank of a river and the north slope of a mountain; yáng is the high and bright. From two sides of the same hill, Chinese thinkers built a way of seeing everything as a turning between two, and then five phases that move and never stop. The old version of this writing called it change as pattern, which is fair. Here I go to the Chinese texts themselves, and then put the Kumulipo beside them, because our chant is built out of pairs too.</p>
+</section>
 
-<h4>Five Phases</h4>
-<p>The Five Phases — wood, fire, earth, metal, and water — describe cycles of generation and control. They are used in medicine, music, governance, seasonal thinking, and cosmology as a way to track transformation rather than static substance.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<callout type="bridge">This resonates with paired-force systems in Kemet, Māori, Yoruba, and Kanaka Maoli lessons. The point is not sameness; the point is disciplined attention to relation.</callout>
+<p>The Chinese voices are the texts themselves. <strong>Xǔ Shèn</strong> 許慎 made the <em>Shuōwén jiězì</em>, the first great Chinese dictionary, around the year 100. The <em>Xìcí</em> 繫辭, the “Appended Statements” to the <em>Yìjīng</em>, are old commentaries traditionally credited to Kǒngzǐ’s school. The <em>Hóngfàn</em> 洪範, “the Great Plan,” is a chapter of the <em>Shàngshū</em>, the Book of Documents. The <em>Huáinánzǐ</em> 淮南子 was gathered at the court of Liú Ān, king of Huáinán, in the second century BCE. <strong>Zhōu Dūnyí</strong> 周敦頤 (1017–1073) drew the diagram of the Supreme Ultimate. All are quoted in Chinese from Wikisource, with my working English. <strong>James Legge</strong>’s translations of the <em>Yìjīng</em> (1882) and the <em>Shàngshū</em> (1879; second edition 1899) are the outsider’s check. <strong>The Kumulipo</strong> is the Kanaka voice.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Two sides of a hill</h4>
+
+<scripture title="Shuōwén jiězì" cite="Xǔ Shèn, Shuōwén jiězì (c. 100 CE), juàn 14, 阜 radical; my working translation">
+陰：闇也。水之南、山之北也。
+Yīn: dark. The south side of a river, the north side of a mountain.
+陽：高、明也。
+Yáng: high, bright.
+</scripture>
+
+<p>That is all. North of the equator the sun stands to the south, so the north slope of a mountain is in shadow and the south slope is in sun; a river’s north bank faces the sun and its south bank is shaded. The same hill has both. Yīn and yáng aren’t two things fighting. They are the shady side and the sunny side of one thing, and in a day the light moves from one to the other.</p>
+
+<p>Legge, the outsider, thought the words came from the sun and the moon, “bright and dark” (<em>Yi King</em>, intro., pp. 43–44). Xǔ Shèn, the Chinese scholar, puts them on the ground first. I go with Xǔ Shèn.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>One yīn, one yáng</h4>
+
+<scripture title="Xìcí, part one" cite="Yìjīng, Xìcí shàng, chs. 5 and 11; my working translation, checked against Legge (1882), pp. 355, 373">
+一陰一陽之謂道。
+One yīn, one yáng: that is what is called the way.
+生生之謂易。
+Giving birth, and giving birth again: that is what is called change.
+陰陽不測之謂神。
+What can’t be measured in yīn and yáng is called spirit.
+易有太極，是生兩儀，兩儀生四象，四象生八卦。
+In change there is the great ridgepole. It gives birth to the two forms; the two forms give birth to the four images; the four images give birth to the eight trigrams.
+</scripture>
+
+<p>“One yīn, one yáng”: not yīn and yáng side by side, but one and then the other, turning. Legge gives it as “the successive movement of the inactive and active operations” (p. 355), and in his own note he admits they “are really one and the same ether, in a twofold condition, with a twofold action.” The Dào from the last writing (<a href="#zh-dao">ZH·01</a>) is said here to be exactly this turning.</p>
+
+<p>Then 生生 <em>shēngshēng</em>, birth and birth again, which is the definition of change. And 太極 <em>tàijí</em>, which Legge calls “the Grand Terminus.” The 極 is the ridgepole. Xǔ Shèn’s dictionary says 極，棟也, “<em>jí</em> is the ridgepole,” the highest beam of a house that everything else hangs from (as quoted in the Song builders’ manual <em>Yíngzào fǎshì</em>, juàn 2). From it, two; from two, four; from four, eight. It counts the way the <em>Dàodéjīng</em> counts: birth after birth.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the Shuōwén, the Xìcí and Legge</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Clear rises, heavy settles</h4>
+
+<scripture title="Huáinánzǐ, the pattern of heaven" cite="Huáinánzǐ, juàn 3, Tiānwén xùn; my working translation">
+天墬未形，馮馮翼翼，洞洞灟灟，故曰太昭。
+Before heaven and earth had shape, all was drifting and floating, hollow and flowing: so it is called the Great Brightness.
+道始于虛霩，虛霩生宇宙，宇宙生氣。
+The way began in the empty expanse; the empty expanse gave birth to space and time; space and time gave birth to qì.
+清陽者薄靡而為天，重濁者凝滯而為地。
+The clear and bright spread thin and became heaven; the heavy and murky thickened and became earth.
+天地之襲精為陰陽，陰陽之專精為四時，四時之散精為萬物。
+The joined essence of heaven and earth became yīn and yáng; the gathered essence of yīn and yáng became the four seasons; the scattered essence of the four seasons became the ten thousand things.
+</scripture>
+
+<p>The Huáinánzǐ tells the beginning as weather. First nothing with a shape, only drifting. Then space and time, 宇宙 <em>yǔzhòu</em>, which is still the Chinese word for the universe. Then <em>qì</em>, and the light part of it rises and the heavy part sinks, sky above and earth below. Yīn and yáng come out of the two together, and the seasons out of yīn and yáng, and everything living out of the seasons.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Five that move</h4>
+
+<scripture title="The Great Plan" cite="Shàngshū, Hóngfàn; my working translation, checked against Legge, Shu King (1879; 2nd ed. 1899), pp. 139–141">
+鯀陻洪水，汩陳其五行；帝乃震怒，不畀洪範九疇。……天乃錫禹洪範九疇。
+Gǔn dammed up the flood and threw the five phases into disorder. The Lord was angry and did not give him the Great Plan in nine parts. … Heaven gave the Great Plan in nine parts to Yǔ.
+一曰水，二曰火，三曰木，四曰金，五曰土。
+The first is water, the second fire, the third wood, the fourth metal, the fifth earth.
+水曰潤下，火曰炎上，木曰曲直，金曰從革，土爰稼穡。
+Water soaks and goes down. Fire blazes and goes up. Wood bends and straightens. Metal follows and changes. Earth is sowing and harvest.
+</scripture>
+
+<p>This is one of the oldest lists of the five, and look where it starts: with a flood, and a man who got it wrong. Gǔn tried to stop the water by damming it, and that “threw into disorder” the five. His son Yǔ was the one who was given the plan. The story is told elsewhere that Yǔ led the water out instead of walling it in; I don’t have that text in front of me yet. But here already, the first thing the five phases are about is what happens when people fight the way water goes.</p>
+
+<p>And they are verbs. Water <em>soaks and goes down</em>; fire <em>blazes and goes up</em>. The word 行 <em>xíng</em> means to walk, to move. Legge, in a note, quotes the great Kāngxī Dictionary: “The five <em>hsing</em> move and revolve between heaven and earth, without ever ceasing, and hence they are named.” The imperial editors he quotes say, “they are what man’s life depends on, what the people cannot do without.” And then Legge, honestly: “I should still be sorry to be required to say what the five <em>hsing</em> are” (pp. 140–141). That is why I write “phases” and not “elements.” They aren’t stuff. They are ways things move.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read the Huáinánzǐ, the Great Plan and Legge’s note</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The diagram of the Supreme Ultimate</h4>
+
+<scripture title="Tàijítú shuō" cite="Zhōu Dūnyí, Tàijítú shuō (11th c.); my working translation">
+無極而太極。太極動而生陽，動極而靜，靜而生陰，靜極復動。一動一靜，互為其根。
+Without a ridgepole, and yet the great ridgepole. The great ridgepole moves and gives birth to yáng; moving to its limit it becomes still; still, it gives birth to yīn; still to its limit, it moves again. One moving, one still: each is the root of the other.
+陽變陰合，而生水、火、木、金、土。
+Yáng changes and yīn joins, and they give birth to water, fire, wood, metal and earth.
+萬物生生，而變化無窮焉。惟人也，得其秀而最靈。
+The ten thousand things give birth and give birth again, and the changes never end. Only people receive the finest of it, and are the most aware.
+</scripture>
+
+<p>More than a thousand years after the Xìcí, Zhōu Dūnyí put it all in one small text. The line I keep is 互為其根, “each is the root of the other.” Moving grows out of stillness, and stillness out of moving. Neither one is first. And the five phases are just yīn and yáng at work, and yīn and yáng are the one ridgepole, and the ridgepole has no ridgepole: 無極, nothing over it at all.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Zhōu Dūnyí in full</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>In our islands</h4>
+
+<scripture title="Kumulipo, the first wā" cite="Kumulipo, lines 34–38, 41–42, tr. Beckwith (1951)">
+Hānau kāne iā Wai‘ololi, o ka wahine iā Wai‘olola / Born was man for the narrow stream, the woman for the broad stream
+Hānau ka ʻEkaha noho i kai / Born was the Ekaha moss living in the sea
+Kiaʻi ʻia e ka ʻEkahakaha noho i uka / Guarded by the Ekahakaha fern living on land
+He pō uheʻe i ka wawā / Darkness slips into light
+He nuku, he wai ka ʻai a ka lāʻau / Earth and water are the food of the plant
+Hānau ka ʻAkiʻaki noho i kai / Born was the tough seagrass living in the sea
+Kiaʻi ʻia e ka Manienie-ʻakiʻaki noho i uka / Guarded by the tough landgrass living on land
+</scripture>
+
+<p>Our chant is built in pairs the whole way through. Male and female, the narrow stream and the broad. Something born in the sea, and its partner on land guarding it, <em>noho i kai</em>, <em>noho i uka</em>, again and again, the seagrass and the landgrass, the sea moss and the fern. Not enemies, keepers of each other.</p>
+
+<p>And the refrain: <em>he pō uheʻe i ka wawā</em>, Beckwith’s “darkness slips into light.” That is the north slope and the south slope of one hill, in our words. Not night defeated by day, but night sliding into it. One yīn, one yáng.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read the Kumulipo’s pairs</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What I take from it</h4>
+
+<p>Yīn and yáng, in Chinese words, are the shaded and the sunny side of one hill, and the way is the turning between them, one and then the other. Each is the root of the other. Out of them come the seasons and everything living, and five phases that are really five motions: water going down, fire going up, wood bending and straightening, metal changing, earth sowing and harvest. And one of the oldest lists of them begins with a flood and a warning about damming what should flow. Our Kumulipo is built out of the same kind of pairs, sea and land guarding each other, man and woman, and darkness that slips into light.</p>
+
+<p>The next writing is the stories of the beginning: Pángǔ, whose body became the world, and Nǚwā, who mended the sky (<a href="#zh-pangu-nuwa">ZH·03</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the two: opposites that need each other</h4>
+
+<p>In the 1920s physicists found that light and matter behave like waves in some experiments and like particles in others, and never both at once. Niels Bohr argued that this isn’t a contradiction to be fixed. Both pictures are needed for the full description, and each excludes the other in any one look; he called it complementarity (<src ref="bohr-1928">Bohr 1928</src>).</p>
+
+<p>I keep that beside yīn and yáng and no more. Bohr was describing measurements on atoms, not the sunny and shady sides of a hill. But the shape of the thought is close: two that can’t be seen together and can’t be had apart.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Yīn-yáng and the five phases run through Chinese medicine, calendars, music, architecture and ordinary speech, and are understood many ways by Chinese scholars, doctors and practitioners. This writing reads them in the Shuōwén, the Xìcí, the Great Plan, the Huáinánzǐ and Zhōu Dūnyí, in their own Chinese, with the outsider Legge for checking and the Kumulipo for the Kanaka side. It is not the teaching of any school, and the English is a working translation.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Chinese texts first.</strong> <src ref="shuowen">Xǔ Shèn, <em>Shuōwén jiězì</em></src>, juàn 14 (陰, 陽); 極 as ridgepole as quoted in the <em>Yíngzào fǎshì</em>, juàn 2. <src ref="zhouyi-xici">The <em>Xìcí</em> of the <em>Yìjīng</em></src>, part one, chs. 5 and 11. <src ref="shangshu-hongfan">The <em>Shàngshū</em>, Hóngfàn</src>. <src ref="huainanzi">The <em>Huáinánzǐ</em></src>, juàn 3. <src ref="zhou-dunyi-taijitu">Zhōu Dūnyí, <em>Tàijítú shuō</em></src>. All read in Chinese on Wikisource; the English is my working translation.</p>
+    <p><strong>Outsider, beside.</strong> <src ref="legge-1882-yiking">Legge, <em>The Yi King</em> (1882)</src>, intro. pp. 43–44, appendix III pp. 355–356, 373. <src ref="legge-1879-shu">Legge, <em>The Shu King</em> (1879; 2nd ed. 1899)</src>, pp. 139–141, including his note quoting the Kāngxī Dictionary and the imperial editors.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="beckwith-1951">Kumulipo, lines 34–42, Beckwith (1951)</src>.</p>
+    <p><strong>Reading with care.</strong> 五行 is often translated “five elements”; it is translated “five phases” here because 行 means to move, as Legge’s note explains. The dates of the Xìcí and of the Hóngfàn chapter are argued by scholars. Legge thought yīn and yáng came from the sun and moon; Xǔ Shèn’s dictionary gives the shaded and sunny sides of hills and rivers, and that is followed here. The Huáinánzǐ’s same chapter goes on to tell of Gònggōng breaking the pillar of heaven, which belongs to the next writing.</p>
+    <p><strong>Not yet sourced here.</strong> Yǔ leading the flood waters out rather than damming them (told in other texts, not yet read); the generating and overcoming cycles of the five phases (相生, 相剋); the taijitu symbol as drawn today; the five phases in Chinese medicine.</p>
+    <p><strong>Chinese scholars to read next (not consulted).</strong> Hu Shih (1922); Fung Yu-lan, <em>A History of Chinese Philosophy</em>; Joseph Needham’s <em>Science and Civilisation in China</em>, vol. 2, as an outsider beside them.</p>
+    <p><strong>The science, by how settled it is.</strong> Settled: in quantum physics light and matter show two faces, wave and particle, that are never seen in the same experiment and are both needed for a full description; Bohr called this complementarity (<src ref="bohr-1928">Bohr 1928</src>, record only).</p>
+    <p><strong>The recorded texts.</strong> The Shuōwén, the Xìcí and Legge; the Huáinánzǐ, the Great Plan and Legge’s note; Zhōu Dūnyí in full; the Kumulipo’s pairs.</p>
+    <p><strong>Corrections.</strong> The earlier version described yīn-yáng and the five phases in general terms without quoting a text. It has been rewritten from the Chinese.</p>
+  </div>
+</details>
+
+<tradition-source title="The Shuōwén, the Xìcí and Legge" cite="Xǔ Shèn, Shuōwén jiězì, juàn 14; Yìjīng, Xìcí shàng, chs. 1, 5, 11 (Wikisource); James Legge, The Yi King (1882), pp. 43–44, 355–356, 373, an outsider’s translation.">
+說文解字：陰：闇也。水之南、山之北也。陽：高、明也。
+（營造法式 卷二 引說文：極，棟也。棟，屋極也。）
+
+繫辭上 第一章：天尊地卑，乾坤定矣。……剛柔相摩，八卦相荡，鼓之以雷霆，潤之以風雨，日月運行，一寒一暑。乾道成男，坤道成女。
+
+第五章：一陰一陽之謂道：繼之者善也，成之者性也。……富有之謂大業，日新之謂盛德，生生之謂易，成象之謂乾，效法之謂坤，極數知來之謂占，通變之謂事，陰陽不測之謂神。
+
+第十一章：是故易有太極，是生兩儀，兩儀生四象，四象生八卦，八卦定吉凶，吉凶生大業。
+
+Legge, p. 355: The successive movement of the inactive and active operations constitutes what is called the course (of things).
+
+Legge, note, p. 356: It is customary to speak of two forms of an original ether as the two elementary principles, but they are really one and the same ether, in a twofold condition, with a twofold action.
+
+Legge, p. 373: Therefore in (the system of) the Yi there is the Grand Terminus, which produced the two elementary Forms. Those two Forms produced the Four emblematic Symbols, which again produced the eight Trigrams.
+</tradition-source>
+
+<tradition-source title="The Huáinánzǐ, the Great Plan and Legge’s note" cite="Huáinánzǐ, juàn 3, Tiānwén xùn; Shàngshū, Hóngfàn (Wikisource); James Legge, The Shu King (2nd ed. 1899), pp. 139–141, an outsider’s translation and note.">
+淮南子 天文訓：天墬未形，馮馮翼翼，洞洞灟灟，故曰太昭。道始于虛霩，虛霩生宇宙，宇宙生氣。氣有涯垠，清陽者薄靡而為天，重濁者凝滯而為地。清妙之合專易，重濁之凝竭難，故天先成而地後定。天地之襲精為陰陽，陰陽之專精為四時，四時之散精為萬物。積陽之熱氣生火，火氣之精者為日；積陰之寒氣為水，水氣之精者為月。
+
+尚書 洪範：箕子乃言曰：「我聞在昔，鯀陻洪水，汩陳其五行；帝乃震怒，不畀洪範九疇，彝倫攸斁。鯀則殛死，禹乃嗣興，天乃錫禹洪範九疇，彝倫攸敘。」……「一、五行：一曰水，二曰火，三曰木，四曰金，五曰土。水曰潤下，火曰炎上，木曰曲直，金曰從革，土爰稼穡。潤下作鹹，炎上作苦，曲直作酸，從革作辛，稼穡作甘。」
+
+Legge, pp. 139–140: I have heard that in old time Khwan dammed up the inundating waters, and thereby threw into disorder the arrangement of the five elements. God was consequently roused to anger, and did not give him the Great Plan with its nine divisions. … His son Yü rose up (and entered on the same undertaking). To him Heaven gave the Great Plan with its nine divisions.
+
+Legge, p. 141: The first is water; the second is fire; the third, wood; the fourth, metal; and the fifth, earth. (The nature of) water is to soak and descend; of fire, to blaze and ascend; of wood, to be crooked and straight; of metal, to yield and change; while (that of) earth is seen in seed-sowing and in-gathering.
+
+Legge, note, pp. 140–141: The character hsing, meaning ‘to move,’ ‘to be in action,’ shows that the original conception of the Chinese is of a different nature; and it is said in the Khang-hsî Dictionary, ‘The five hsing move and revolve between heaven and earth, without ever ceasing, and hence they are named.’ … ‘If we speak of them in their simplest and most important character, they are what man’s life depends on, what the people cannot do without.’ After all this, I should still be sorry to be required to say what the five hsing are.
+</tradition-source>
+
+<tradition-source title="Zhōu Dūnyí in full" cite="Zhōu Dūnyí, Tàijítú shuō (11th c.), from the Zhōu Yuángōng jí (Wikisource). The whole text.">
+自無極而為太極。太極動而生陽，動極而靜，靜而生陰，靜極復動。一動一靜，互為其根；分陰分陽，兩儀立焉。陽變陰合，而生水、火、木、金、土。五氣順布，四時行焉。五行，一陰陽也；陰陽，一太極也；太極，本無極也。五行之生也，各一其性。無極之真，二五之精，妙合而凝。「乾道成男，坤道成女」，二氣交感，化生萬物。萬物生生，而變化無窮焉。惟人也，得其秀而最靈。形既生矣，神發知矣，五性感動，而善惡分，萬事出矣。聖人定之以中正仁義，而主靜，立人極焉。故「聖人與天地合其德，日月合其明，四時合其序，鬼神合其吉凶」。君子修之吉，小人悖之凶。故曰：「立天之道，曰陰與陽；立地之道，曰柔與剛；立人之道，曰仁與義。」又曰：「原始反終，故知死生之說。」大哉易也，斯其至矣！
+</tradition-source>
+
+<tradition-source title="The Kumulipo’s pairs" cite="Kumulipo, lines 34–54, tr. Martha Warren Beckwith (1951). Shortened.">
+Hānau kāne iā Waiʻololi, o ka wahine iā Waiʻolola / Born was man for the narrow stream, the woman for the broad stream
+Hānau ka ʻEkaha noho i kai / Born was the Ekaha moss living in the sea
+Kiaʻi ʻia e ka ʻEkahakaha noho i uka / Guarded by the Ekahakaha fern living on land
+He pō uheʻe i ka wawā / Darkness slips into light
+He nuku, he wai ka ʻai a ka lāʻau / Earth and water are the food of the plant
+O ke Akua ke komo, ʻaʻoe komo kanaka / The god enters, man can not enter
+O kāne iā Waiʻololi, o ka wahine iā Waiʻolola / Man for the narrow stream, woman for the broad stream
+Hānau ka ʻAkiʻaki noho i kai / Born was the tough seagrass living in the sea
+Kiaʻi ʻia e ka Manienie-ʻakiʻaki noho i uka / Guarded by the tough landgrass living on land
+…
+Hānau ka Manauea noho i kai / Born was the Manauea moss living in the sea
+Kiaʻi ʻia e ke Kalo-manauea noho i uka / Guarded by the Manauea taro plant living on land
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"chinese","name":"Two sides of one hill","note":"Shuōwén: yīn the shaded south bank and north slope; yáng high and bright.","refs":["shuowen"]},
+ {"kind":"chinese","name":"One yīn, one yáng","note":"Xìcí: 一陰一陽之謂道, the turning between them is the way.","refs":["zhouyi-xici","legge-1882-yiking"],"links":["zh-dao"]},
+ {"kind":"chinese","name":"Birth and birth again","note":"Xìcí: 生生之謂易, giving birth and giving birth again is change.","refs":["zhouyi-xici"],"links":["zh-iching"]},
+ {"kind":"chinese","name":"The great ridgepole","note":"太極 gives birth to two forms, four images, eight trigrams; 極 is a ridgepole.","refs":["zhouyi-xici","shuowen"],"links":["zh-iching"]},
+ {"kind":"chinese","name":"Clear rises, heavy settles","note":"Huáinánzǐ: space and time give birth to qì; the clear becomes heaven, the heavy earth.","refs":["huainanzi"],"links":["zh-qi"]},
+ {"kind":"chinese","name":"Five that move","note":"Great Plan: water soaks down, fire blazes up, wood bends, metal changes, earth sows and harvests.","refs":["shangshu-hongfan","legge-1879-shu"]},
+ {"kind":"chinese","name":"The flood that was dammed","note":"Gǔn dammed the flood and threw the five phases into disorder; the plan went to Yǔ.","refs":["shangshu-hongfan"]},
+ {"kind":"chinese","name":"Each is the root of the other","note":"Zhōu Dūnyí: 一動一靜，互為其根, moving and stillness root each other.","refs":["zhou-dunyi-taijitu"]},
+ {"kind":"tradition","name":"Sorry to say what they are","note":"Legge: the five hsing move without ceasing; he would be sorry to define them.","refs":["legge-1879-shu"]},
+ {"kind":"hawaiian","name":"Sea and land keep each other","note":"Kumulipo: born in the sea, guarded by its partner on land.","refs":["beckwith-1951"]},
+ {"kind":"hawaiian","name":"Darkness slips into light","note":"Kumulipo refrain: he pō uheʻe i ka wawā.","refs":["beckwith-1951"],"links":["zh-dao"]},
+ {"kind":"hawaiian","name":"The narrow and the broad stream","note":"Kumulipo: man for the narrow stream, woman for the broad.","refs":["beckwith-1951"]},
+ {"kind":"physics","name":"Complementarity","note":"Bohr: wave and particle, never seen together, both needed.","refs":["bohr-1928"]}
+]}</kumu-connections>
 `
             },
             {
