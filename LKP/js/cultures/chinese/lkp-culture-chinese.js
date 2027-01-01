@@ -481,21 +481,228 @@ Kiaʻi ʻia e ke Kalo-manauea noho i uka / Guarded by the Manauea taro plant liv
             {
               id:       'zh-pangu-nuwa',
               num:      'ZH·03',
-              title:    'Pangu & Nüwa — World Body, Repair, and Human Making',
-              readTime: '12 min',
+              title:    'Pángǔ & Nǚwā — A Body Become the World, and a Sky Mended',
+              readTime: '13 min',
               content: `
-<p class="lead">Chinese mythic traditions include many creation accounts. Two especially important figures are <strong>Pangu</strong>, associated with the separation of heaven and earth and the formation of the world-body, and <strong>Nüwa</strong>, associated with creating humans and repairing the damaged sky.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Chinese · Dao, Creation &amp; Harmony · ZH·03</p>
+  <h2 class="kumu-hero__title">Pángǔ &amp; Nǚwā — A Body Become the World, and a Sky Mended</h2>
+  <p class="kumu-hero__subtitle">An egg of chaos, a broken pillar, and people kneaded from yellow earth</p>
+</section>
 
-<h4>Pangu and Separation</h4>
-<p>In later accounts, Pangu grows within a cosmic egg and separates heaven and earth. When he dies, his body becomes features of the world: breath, wind, voice, thunder, eyes, sun and moon, limbs, mountains, blood, rivers. The cosmos is not dead material; it is body-transformation.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">Two of the best-known Chinese beginnings are about a body and a repair. Pángǔ grows inside an egg of chaos until heaven and earth come apart, and when he dies his body becomes the world. Nǚwā, long before him in the written record, mends a broken sky with stones of five colors and shapes people out of yellow earth. I read them here in the old Chinese texts, and in what Lǔ Xùn, the great modern Chinese writer, said about where they came from. Then I put Malo beside them, because our genealogies also begin with a woman, and with ancestors who came out of the night and out of the cliffs.</p>
+</section>
 
-<h4>Nüwa and Repair</h4>
-<p>Nüwa is remembered for forming humans and for mending the sky after cosmic damage. This matters deeply: creation is not only beginning. Creation includes repair. The world can fracture, and sacred intelligence restores balance.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<reflect>
-What does it mean to treat repair as a sacred act?
-Where does your world need mending rather than conquest?
-</reflect>
+<p>The Pángǔ story is first written down by <strong>Xú Zhěng</strong> 徐整, a scholar of the kingdom of Wú in the third century CE, in the <em>Sānwǔ lìjì</em>, which survives in quotations in later encyclopedias. Nǚwā mending the sky is in the <strong><em>Huáinánzǐ</em></strong> (second century BCE). Nǚwā making people is in <strong>Yìng Shào</strong> 應劭’s <em>Fēngsú tōngyì</em> (late second century CE), kept in the tenth-century encyclopedia <em>Tàipíng yùlǎn</em>. <strong>Lǔ Xùn</strong> 魯迅 (1881–1936) wrote about them in his <em>Brief History of Chinese Fiction</em> (1923–24). All are quoted in Chinese from Wikisource, with my working English. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The egg and the one who grew</h4>
+
+<scripture title="Sānwǔ lìjì" cite="Xú Zhěng, Sānwǔ lìjì (3rd c.), as quoted in the Yìwén lèijù, juàn 1, and the Tàipíng yùlǎn, juàn 2; my working translation">
+天地混沌如雞子，盤古生其中。
+Heaven and earth were chaos, like a hen’s egg, and Pángǔ was born inside it.
+萬八千歲，天地開闢，陽清為天，陰濁為地。
+After eighteen thousand years, heaven and earth opened apart: the clear yáng became heaven, the murky yīn became earth.
+盤古在其中，一日九變，神於天，聖於地。
+Pángǔ was in between, changing nine times a day, spirit toward heaven, sage toward earth.
+天日高一丈，地日厚一丈，盤古日長一丈。
+Each day heaven rose one zhàng higher, the earth grew one zhàng thicker, and Pángǔ grew one zhàng taller.
+如此萬八千歲，天數極高，地數極深，盤古極長。後乃有三皇。
+So it went for eighteen thousand years, until heaven was as high as it goes, earth as deep, and Pángǔ as tall. After that came the Three Sovereigns.
+</scripture>
+
+<p>He doesn’t push the sky up with his hands. He grows. Each day the sky is a little higher and the earth a little thicker and he is a little taller, between them, for eighteen thousand years. The separation is a growing-up. And the clear and the murky are yáng and yīn, the same pair from the last writing (<a href="#zh-yinyang">ZH·02</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The body that became the world</h4>
+
+<scripture title="Wǔyùn lìnián jì" cite="Wǔyùn lìnián jì (attributed to Xú Zhěng), as quoted in the Yúnjí qīqiān, juàn 56, and the Gǔjīn túshū jíchéng; my working translation">
+首生盤古，垂死化身。
+First was born Pángǔ. As he was dying, his body changed.
+氣成風雲，聲為雷霆，左眼為日，右眼為月，
+His breath became wind and cloud, his voice the thunder, his left eye the sun, his right eye the moon,
+四肢五體為四極五嶽，血液為江河，筋脈為地理，肌肉為田土，
+his four limbs and five parts the four corners and five great mountains, his blood the rivers, his sinews and veins the lie of the land, his flesh the fields,
+髮為星辰，皮膚為草木，齒骨為金石，精髓為珠玉，汗流為雨澤，
+his hair the stars, his skin the grass and trees, his teeth and bones metal and stone, his marrow pearls and jade, his sweat the rain,
+身之諸蟲，因風所感，化為黎甿。
+and the little creatures on his body, touched by the wind, became the common people.
+</scripture>
+
+<p>The world is a body that gave itself away. The rivers are his blood, the rain his sweat, the stones his bones. I notice the last line most. People are not the point of it. We are what was living on him, stirred by the wind. That is a humble place to put us.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the Chinese of the Pángǔ texts</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The broken sky</h4>
+
+<scripture title="Gònggōng and the pillar" cite="Huáinánzǐ, juàn 3, Tiānwén xùn; my working translation">
+昔者共工與顓頊爭為帝，怒而觸不周之山，天柱折，地維絕。
+Long ago Gònggōng fought Zhuānxū to be lord, and in his anger he butted the Bùzhōu mountain. The pillar of heaven broke, and the cords of the earth snapped.
+天傾西北，故日月星辰移焉；地不滿東南，故水潦塵埃歸焉。
+Heaven tilted to the northwest, so the sun, moon and stars move that way; the earth sank in the southeast, so the waters and the dust run there.
+</scripture>
+
+<p>The world is broken by someone’s anger in a fight over who would rule. And the break explains what people can see every day: the sun, moon and stars drift toward the northwest, and the waters run off to the southeast. The damage is still visible. It is written into the land.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Nǚwā mends it</h4>
+
+<scripture title="Nǚwā mends the sky" cite="Huáinánzǐ, juàn 6, Lǎnmíng xùn; my working translation">
+往古之時，四極廢，九州裂，天不兼覆，地不周載，火爁炎而不滅，水浩洋而不息，猛獸食顓民，鷙鳥攫老弱。
+In the oldest times the four poles gave way and the nine regions split. Heaven no longer covered everything and the earth no longer held everything up. Fire blazed and would not go out, water flooded and would not stop, wild beasts ate good people, and birds of prey seized the old and the weak.
+於是女媧煉五色石以補蒼天，斷鼇足以立四極，殺黑龍以濟冀州，積蘆灰以止淫水。
+So Nǚwā smelted stones of five colors to patch the blue sky, cut off the legs of the great turtle to stand up the four poles, killed the black dragon to save the central land, and piled up reed ashes to stop the flood.
+蒼天補，四極正，淫水涸，冀州平，狡蟲死，顓民生。
+The blue sky was patched, the four poles stood straight, the flood dried, the central land was at peace, the cruel creatures died, and the good people lived.
+陰陽之所壅沈不通者，竅理之。
+Where yīn and yáng were blocked and could not flow, she opened a way for them.
+然而不彰其功，不揚其聲，隱真人之道，以從天地之固然。
+And yet she did not show off what she had done, or spread her own name. She kept to the hidden way of the true person, following what heaven and earth already are.
+</scripture>
+
+<p>This is what the old version of this writing got right: creation includes repair. But the text says more than that. Nǚwā doesn’t make a new sky. She patches the old one with stone, props it up, stops the flood, and clears the blocked places so yīn and yáng can move again. Then the line I love: she didn’t take credit. She hid her work and followed what heaven and earth already are, 天地之固然, the same “so of itself” as in the Dào (<a href="#zh-dao">ZH·01</a>).</p>
+
+<p>Look at what she uses. The flood is stopped with ashes of reeds, the plant that grows in water. The old commentary kept with it in the <em>Tàipíng yùlǎn</em> explains: reeds grow in water, so their ash holds the water back. She heals the break with what the place already has.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read the Huáinánzǐ on the broken sky and the mending</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>People from yellow earth</h4>
+
+<scripture title="Nǚwā shapes people" cite="Yìng Shào, Fēngsú tōngyì (late 2nd c.), as quoted in the Tàipíng yùlǎn, juàn 78; my working translation">
+俗說天地開闢，未有人民，女媧摶黃土作人。
+People say that when heaven and earth had opened and there were no people yet, Nǚwā kneaded yellow earth and made people.
+劇務，力不暇供，乃引繩于絙泥中，舉以為人。
+The work was heavy and her strength couldn’t keep up, so she dragged a cord through the mud and lifted it, and what fell off became people.
+故富貴者，黃土人也；貧賤凡庸者，絙人也。
+So the rich and honored are the yellow-earth people, and the poor and ordinary are the cord people.
+</scripture>
+
+<p>A woman makes people with her hands out of yellow earth. Then she gets tired and flicks mud off a cord to make the rest. Yìng Shào says it plainly: this is <em>súshuō</em> 俗說, what ordinary people say. And the ending is a story that explains rich and poor, which tells you who was telling it and why. I keep it because it is in the text. I don’t have to agree that the hand-made and the cord-made are worth different things. It is the same earth.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Yìng Shào and Lǔ Xùn</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What Lǔ Xùn saw</h4>
+
+<p>Lǔ Xùn, writing in the 1920s, said that the first people, seeing heaven and earth and everything in it change in ways beyond human power, made up accounts to explain it, “and what they explained, we now call myth.” Myth, he says, is the seed of religion and the source of art and literature. But poets are myth’s enemy, because every retelling polishes it, and the first form is lost. His example is exactly this: “The accounts of the opening of heaven and earth that survive in China already show a higher imagination, and the true colors of the first people can no longer be seen” (<em>Brief History</em>, ch. 2).</p>
+
+<p>Then he says something I want to set beside my own view of akua. As myth develops, “the one at the center comes nearer and nearer to human nature,” and what it tells becomes legend, about “people with something divine in them, or ancient heroes,” whose gifts were beyond ordinary people. That is close to how I read our akua: people of great knowledge and ability, later honored. Lǔ Xùn is describing the way the stories travel, not saying Pángǔ or Nǚwā were people. I keep that difference clear.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>In our islands</h4>
+
+<scripture title="The first people" cite="Davida Malo, Hawaiian Antiquities, ch. II, §5, p. 21; ch. III, §§2, 5–6, pp. 23–24, tr. Emerson (1903)">
+In the genealogy of Wakea it is said that Papa gave birth to these Islands.
+In the genealogy called Kumu-lipo it is said that the first human being was a woman named La’ila’i and that her ancestors and parents were of the night (he po wale no), that she was the progenitor of the (Hawaiian) race.
+Wakea had a wife named Haumea, who was the same as Papa. In the genealogy called Pali-ku it is said that the parents and ancestors of Haumea the wife of Wakea were pali, i.e., precipices. With her the race of men was definitely established.
+These are the only people spoken of in the Hawaiian genealogies; they are therefore presumably the earliest progenitors of the Hawaiian race. It is not stated that they were born here in Hawaii.
+</scripture>
+
+<p>Our first human, in the Kumulipo line, is a woman, Laʻilaʻi, whose parents were the night. Papa, who is Haumea, gave birth to the islands, and her own ancestors were the cliffs, <em>pali</em>, and “with her the race of men was definitely established.” Like Nǚwā, it is a woman at the start of the people, and the land and the people share a body: islands born of Papa, rivers from Pángǔ’s blood.</p>
+
+<p>And Malo reads these first ancestors the way I do. They were people, “probably all of these persons named were born in foreign lands, while their genealogies were preserved here” (ch. III, §6). Wākea and Papa as people whose names the genealogies kept.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Malo on the first people</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What I take from it</h4>
+
+<p>Pángǔ, in the Chinese texts, grows between heaven and earth until they stand apart, and when he dies his body becomes the world: breath the wind, blood the rivers, bones the stone, and the little creatures living on him the people. Nǚwā, older in the written record, finds the world broken by someone’s anger and mends it with stone and reed ash, opens the blocked places so yīn and yáng can move, and then hides her work. She shapes people from yellow earth. Lǔ Xùn warns that what survives is already polished and the first voices are gone, and that stories move, over time, toward human heroes. Malo gives our first person as a woman of the night, and Papa, whose parents were the cliffs, as the one with whom the people were established, and he reads them as people whose names were kept.</p>
+
+<p>The next writing turns from the beginning to people living together: Kǒngzǐ and <em>rén</em>, being humane (<a href="#zh-confucius">ZH·04</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the body: bones, stones and stars</h4>
+
+<p>Pángǔ’s teeth and bones became metal and stone. Physics tells it the other way round. The calcium in our bones, the iron in our blood, and the metals and stone of the earth were all made inside stars, built up by fusion and scattered when those stars died, before the earth existed (<src ref="burbidge-1957">Burbidge et al. 1957</src>). The same stuff is in the mountain and in the body.</p>
+
+<p>I keep that beside Pángǔ and no more. Physics says where the atoms came from. It doesn’t say the world was once a person, or that it wasn’t. What it does say is what the story says too: the land and our bodies are made of the same things.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Pángǔ and Nǚwā are told in many versions across China and among its many peoples,. This writing reads them in the oldest Chinese texts that survive, with Lǔ Xùn’s reading beside them and Malo for the Kanaka side. It does not claim to give the stories as any one community tells them now, and the English is a working translation.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Chinese texts first.</strong> <src ref="sanwu-liji">Xú Zhěng, <em>Sānwǔ lìjì</em></src> (3rd c.), as quoted in the <em>Yìwén lèijù</em>, juàn 1, and the <em>Tàipíng yùlǎn</em>, juàn 2. <src ref="wuyun-linianji"><em>Wǔyùn lìnián jì</em></src>, as quoted in the <em>Yúnjí qīqiān</em>, juàn 56, and the <em>Gǔjīn túshū jíchéng</em>. <src ref="huainanzi"><em>Huáinánzǐ</em></src>, juàn 3 (Gònggōng) and juàn 6 (Nǚwā). <src ref="fengsu-tongyi">Yìng Shào, <em>Fēngsú tōngyì</em></src>, as quoted in the <em>Tàipíng yùlǎn</em>, juàn 78, with the old commentary on the reed ashes. <src ref="luxun-1924">Lǔ Xùn, <em>Zhōngguó xiǎoshuō shǐlüè</em></src>, ch. 2. All read in Chinese on Wikisource; the English is my working translation.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>: ch. II, §5, p. 21; ch. III, §§2–7, pp. 23–24.</p>
+    <p><strong>Reading with care.</strong> The Pángǔ body passage is often quoted together with the <em>Sānwǔ lìjì</em> (as on Wikisource) but comes from the <em>Wǔyùn lìnián jì</em>; both survive only as quotations in later collections, and their wording varies slightly between them. Pángǔ appears in writing centuries after Nǚwā. The <em>Fēngsú tōngyì</em> passage calls itself 俗說, a popular saying, and its rich-and-poor ending is quoted as it stands, not endorsed. Lǔ Xùn also quotes the <em>Lièzǐ</em> on Nǚwā and Gònggōng; that text was not read separately here.</p>
+    <p><strong>Not yet sourced here.</strong> Nǚwā and Fúxī as a pair with serpent bodies; Nǚwā as the one who set up marriage; Pángǔ in the stories of southern Chinese peoples; Nǚwā temples and worship today.</p>
+    <p><strong>Chinese scholars to read next (not consulted).</strong> Yuán Kē 袁珂, <em>Zhōngguó gǔdài shénhuà</em> (Ancient Chinese Myths); Wén Yīduō 聞一多 on Fúxī and Nǚwā.</p>
+    <p><strong>The science, by how settled it is.</strong> Settled: the calcium in bones, the iron in blood and the metals and stone of the earth were made inside stars and scattered when they died (<src ref="burbidge-1957">Burbidge et al. 1957</src>).</p>
+    <p><strong>The recorded texts.</strong> The Chinese of the Pángǔ texts; the Huáinánzǐ on the broken sky and the mending; Yìng Shào and Lǔ Xùn; Malo on the first people.</p>
+    <p><strong>Corrections.</strong> The earlier version summarized both stories and asked reflective questions without quoting any text. It has been rewritten from the Chinese.</p>
+  </div>
+</details>
+
+<tradition-source title="The Chinese of the Pángǔ texts" cite="Xú Zhěng, Sānwǔ lìjì (3rd c.), as quoted in the Yìwén lèijù, juàn 1, and the Tàipíng yùlǎn, juàn 2; Wǔyùn lìnián jì, as quoted in the Yúnjí qīqiān, juàn 56 (Wikisource).">
+三五曆紀：天地渾沌如雞子，盤古生其中，萬八千歲。天地開闢，陽清為天，陰濁為地，盤古在其中，一日九變，神於天，聖於地。天日高一丈，地日厚一丈，盤古日長一丈。如此萬八千歲，天數極高，地數極深，盤古極長，後乃有三皇。
+
+五運歷年紀：元氣鴻濛，萌芽滋始，遂分天地，肇立乾坤，啟陰感陽，分布元氣，乃孕中和，是為人也。首生盤古，垂死化身，氣成風雲，聲為雷霆，左眼為日，右眼為月，四肢五體為四極五嶽，血液為江河，筋脈為地理，肌肉為田土，髮髭為星辰，皮毛為草木，齒骨為金石，精髓為珠玉，汗流為雨澤，身之諸蟲，因風所感，化為黎甿。
+</tradition-source>
+
+<tradition-source title="The Huáinánzǐ on the broken sky and the mending" cite="Huáinánzǐ, juàn 3, Tiānwén xùn, and juàn 6, Lǎnmíng xùn (Wikisource). Shortened.">
+天文訓：昔者共工與顓頊爭為帝，怒而觸不周之山，天柱折，地維絕。天傾西北，故日月星辰移焉；地不滿東南，故水潦塵埃歸焉。
+
+覽冥訓：往古之時，四極廢，九州裂，天不兼覆，地不周載，火爁炎而不滅，水浩洋而不息，猛獸食顓民，鷙鳥攫老弱，於是女媧煉五色石以補蒼天，斷鼇足以立四極。殺黑龍以濟冀州，積蘆灰以止淫水。蒼天補，四極正，淫水涸，冀州平，狡蟲死，顓民生。背方州，抱圓天，和春陽夏，殺秋約冬，枕方寢繩，陰陽之所壅沈不通者，竅理之；逆氣戾物，傷民厚積者，絕止之。……考其功烈，上際九天，下契黃壚，名聲被後世，光暉重萬物。……然而不彰其功，不揚其聲，隱真人之道，以從天地之固然。何則？道德上通，而智故消滅也。
+
+太平御覽 卷七十八 所引舊注：蘆，葦也。葦生於水，故積聚其灰以止於水。
+</tradition-source>
+
+<tradition-source title="Yìng Shào and Lǔ Xùn" cite="Yìng Shào, Fēngsú tōngyì (late 2nd c.), as quoted in the Tàipíng yùlǎn, juàn 78; Lǔ Xùn, Zhōngguó xiǎoshuō shǐlüè (A Brief History of Chinese Fiction, 1923–24), ch. 2 (Wikisource). Shortened.">
+風俗通：俗說天地開闢，未有人民，女媧摶黃土作人，劇務，力不暇供，乃引繩于絙泥中，舉以為人。故富貴者，黃土人也；貧賤凡庸者，絙人也。
+
+魯迅《中國小說史略》第二篇：昔者初民，見天地萬物，變異不常，其諸現象，又出於人力所能以上，則自造眾說以解釋之：凡所解釋，今謂之神話。……故神話不特為宗教之萌芽，美術所由起，且實為文章之淵源。惟神話雖生文章，而詩人則為神話之仇敵，蓋當歌頌記敘之際，每不免有所粉飾，失其本來……如天地開闢之說，在中國所留遺者，已設想較高，而初民之本色不可見，即其例矣。
+
+迨神話演進，則為中樞者漸近於人性，凡所敘述，今謂之傳說。傳說之所道，或為神性之人，或為古英雄，其奇才異能神勇為凡人所不及。
+</tradition-source>
+
+<tradition-source title="Malo on the first people" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), translated by Nathaniel B. Emerson (Honolulu, 1903), ch. II, §5, p. 21; ch. III, §§1–7, pp. 23–24. Shortened.">
+Ch. II, §5: In the genealogy of Wakea it is said that Papa gave birth to these Islands. Another account has it that this group of islands were not begotten, but really made by the hands of Wakea himself.
+
+Ch. III, §1: In Hawaiian ancestral genealogies it is said that the earliest inhabitants of these Islands were the progenitors of all the Hawaiian people.
+
+§2: In the genealogy called Kumu-lipo it is said that the first human being was a woman named La’ila’i and that her ancestors and parents were of the night (he po wale no), that she was the progenitor of the (Hawaiian) race.
+
+§4: In the genealogy called Lolo the first native Hawaiian (kanaka) was a man named Kahiko. His ancestry and parentage are given, but without defining their character; it is only said he was a human being (kanaka).
+
+§5: Kupulanakehau was the name of Kahiko’s wife; they begot Lihauula and Wakea. Wakea had a wife named Haumea, who was the same as Papa. In the genealogy called Pali-ku it is said that the parents and ancestors of Haumea the wife of Wakea were pali, i.e., precipices. With her the race of men was definitely established.
+
+§6: These are the only people spoken of in the Hawaiian genealogies; they are therefore presumably the earliest progenitors of the Hawaiian race. It is not stated that they were born here in Hawaii. Probably all of these persons named were born in foreign lands, while their genealogies were preserved here in Hawaii.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"chinese","name":"An egg of chaos","note":"Xú Zhěng: heaven and earth were like a hen’s egg, and Pángǔ was born inside.","refs":["sanwu-liji"]},
+ {"kind":"chinese","name":"Growing them apart","note":"Each day heaven rose, earth thickened, and Pángǔ grew, for eighteen thousand years.","refs":["sanwu-liji"],"links":["zh-yinyang"]},
+ {"kind":"chinese","name":"The body became the world","note":"Breath the wind, blood the rivers, bones metal and stone, hair the stars.","refs":["wuyun-linianji"]},
+ {"kind":"chinese","name":"People from the creatures on him","note":"The small creatures on Pángǔ’s body, stirred by wind, became the common people.","refs":["wuyun-linianji"]},
+ {"kind":"chinese","name":"The pillar broken in anger","note":"Gònggōng butted Bùzhōu; heaven tilted northwest, earth sank southeast.","refs":["huainanzi"]},
+ {"kind":"chinese","name":"Nǚwā mends the sky","note":"Five-colored stones, turtle legs for pillars, reed ash to stop the flood.","refs":["huainanzi"]},
+ {"kind":"chinese","name":"She hid her work","note":"不彰其功，不揚其聲: she did not show her merit or spread her name.","refs":["huainanzi"],"links":["zh-dao"]},
+ {"kind":"chinese","name":"People from yellow earth","note":"Yìng Shào: Nǚwā kneaded yellow earth into people, then flicked mud from a cord.","refs":["fengsu-tongyi"]},
+ {"kind":"chinese","name":"Myth polished into legend","note":"Lǔ Xùn: the first voices are lost in polishing; myth moves toward human heroes.","refs":["luxun-1924"]},
+ {"kind":"hawaiian","name":"A woman of the night first","note":"Malo: in the Kumulipo line the first human was Laʻilaʻi, whose parents were the night.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"Papa, born of the cliffs","note":"Malo: Haumea, who was Papa, descended from pali; with her the people were established.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"Ancestors who were people","note":"Malo: the first progenitors were probably born in foreign lands; their genealogies kept.","refs":["malo-emerson-1903"]},
+ {"kind":"physics","name":"Bones and stones from stars","note":"The elements of bones, blood and rock were made in stars.","refs":["burbidge-1957"]}
+]}</kumu-connections>
 `
             }
           ]
