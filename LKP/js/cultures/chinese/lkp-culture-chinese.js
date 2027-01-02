@@ -942,24 +942,240 @@ Ch. LXIV, §§23–24: In the battle with Kukona, king of Kauai, Kalaunuiohua wa
             {
               id:       'zh-iching',
               num:      'ZH·05',
-              title:    'I Ching — Change, Divination, and the 64 Hexagrams',
-              readTime: '14 min',
+              title:    'Yìjīng — Frost Underfoot, the Book of Change',
+              readTime: '13 min',
               content: `
-<p class="lead">The <strong>I Ching</strong> (Yìjīng — Book of Changes) is one of the oldest Chinese classical texts: a divination system, a cosmological map, and a guide to navigating change. Its 64 hexagrams describe every possible configuration of transition between yin and yang.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Chinese · Ethics, Qì &amp; Heaven · ZH·05</p>
+  <h2 class="kumu-hero__title">Yìjīng — Frost Underfoot, the Book of Change</h2>
+  <p class="kumu-hero__subtitle">Looking up and looking down, six dragons, and an answer like an echo</p>
+</section>
 
-<h4>Structure of Change</h4>
-<p>Each hexagram is built from six lines — broken (yin) or unbroken (yang). The 64 combinations are not fortune-telling in the Western sense. They are a map of situations: their character, their movement, their likely transitions. Consulting the I Ching is a practice of disciplined attention to pattern.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">The <em>Yìjīng</em> 易經, the Book of Change, is sixty-four figures of six lines each, whole lines and broken lines, with a few old sentences under each one. People have read it for well over two thousand years to ask what is coming and what to do. The old version of this writing called it change, divination and the sixty-four hexagrams, which is what it is. Here I go to the text itself in Chinese: how it says the figures were first made, by someone looking up at the sky and down at the ground; what the first two figures say; and what it says about watching for small signs. Then Malo, because our people read the clouds and the heavens the same way, to know what was coming.</p>
+</section>
 
-<h4>Change as the Constant</h4>
-<p>The central teaching is that change is the only constant. The hexagram you receive is not permanent — it is already in the process of becoming something else. Wisdom is not about fixing things but reading their motion and responding with appropriate timing.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>Commentary Traditions</h4>
-<p>The I Ching accumulated layers of commentary across centuries, including the Ten Wings attributed to Confucian tradition. These commentaries turned a divinatory text into a philosophical one, exploring fate, character, heaven, earth, and the proper response of the cultivated person.</p>
+<p>The oldest layer is the figures with their short texts, traditionally said to come from King Wén and the Duke of Zhōu at the start of the Zhōu dynasty (Legge marks them that way in his translation). Around them grew the “Ten Wings” of commentary, including the <em>Xìcí</em> already read in <a href="#zh-yinyang">ZH·02</a>, the <em>Wényán</em> on the first two figures, and the <em>Shuōguà</em> on the eight trigrams; they are traditionally credited to Kǒngzǐ and his school. All are quoted in Chinese from Wikisource with my working English. <strong>James Legge</strong>’s 1882 translation is the outsider’s check. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
 
-<reflect>
-What situation in your life feels like a moment of transition?
-What would it mean to read the pattern of that change rather than resist it?
-</reflect>
+<section class="kumu-section kumu-reveal">
+<h4>Looking up, looking down</h4>
+
+<scripture title="How the trigrams were made" cite="Yìjīng, Xìcí xià, ch. 2; my working translation, checked against Legge (1882), p. 382">
+古者包犧氏之王天下也，仰則觀象於天，俯則觀法於地，
+In ancient times, when Bāoxī ruled all under heaven, he looked up and watched the images in the sky, and looked down and watched the patterns on the earth;
+觀鳥獸之文，與地之宜，近取諸身，遠取諸物；於是始作八卦。
+he watched the markings of birds and animals and what each place was good for; near at hand he took from his own body, far off he took from things. And then he first made the eight trigrams.
+作結繩而為罔罟，以佃以漁。
+He knotted cords and made nets, for hunting and for fishing.
+</scripture>
+
+<p>Bāoxī is Fúxī; the old commentary kept in the <em>Tàipíng yùlǎn</em> calls Nǚwā the one who helped him rule (<a href="#zh-pangu-nuwa">ZH·03</a>). The book says its own beginning was observation. Not a voice from the sky. Someone looking up at the stars, down at the land, at the tracks and feathers of animals, at what grows where, at his own body, and then making eight small figures of three lines to hold what he saw. In the same breath he knots the first nets. The signs and the fishing net come from the same hands.</p>
+
+<p>Legge gives it: “looking up, he contemplated the brilliant forms exhibited in the sky, and looking down he surveyed the patterns shown on the earth” (p. 382).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The eight</h4>
+
+<scripture title="Shuōguà, the trigrams" cite="Yìjīng, Shuōguà, chs. 3, 7, 10; my working translation, checked against Legge (1882), p. 424">
+天地定位，山澤通氣，雷風相薄，水火不相射。
+Heaven and earth set their places; mountain and marsh trade their breath; thunder and wind press on each other; water and fire do not shoot at each other.
+乾，健也。坤，順也。震，動也。巽，入也。坎，陷也。離，麗也。艮，止也。兌，說也。
+Qián is strength. Kūn is yielding. Zhèn is moving. Xùn is entering. Kǎn is falling in. Lí is clinging. Gèn is stopping. Duì is joy.
+乾，天也，故稱乎父；坤，地也，故稱乎母。
+Qián is heaven, so it is called father; Kūn is earth, so it is called mother.
+</scripture>
+
+<p>The eight come in four pairs, and the pairs don’t fight: mountain and marsh breathe into each other, water and fire hold back. Each has a nature, and each is also a family member. Heaven is the father and earth the mother, and the other six are their three sons and three daughters (ch. 10). The whole world as one household.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the Chinese and Legge on how the figures were made</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Six dragons</h4>
+
+<scripture title="Qián, the first figure" cite="Yìjīng, hexagram 1, Qián, with the Xiàng and Wényán; my working translation, checked against Legge (1882), pp. 57–58">
+乾：元亨。利貞。
+Qián: great, getting through; it pays to be firm and true.
+初九：潛龍勿用。
+First line: a dragon hidden in the deep. Don’t act.
+九二：見龍在田，利見大人。
+Second line: the dragon appears in the field. It pays to see the great person.
+九五：飛龍在天，利見大人。
+Fifth line: a flying dragon in the sky. It pays to see the great person.
+上九：亢龍，有悔。
+Top line: the dragon that went too high. There is regret.
+用九：見羣龍无首，吉。
+All lines moving: a flock of dragons with no head. Good fortune.
+象曰：天行健，君子以自強不息。
+The Image: heaven moves with strength; the noble person makes himself strong and does not stop.
+</scripture>
+
+<p>The first figure is six whole lines, all yáng, and the text reads it as a dragon climbing. Hidden at the bottom, not yet time. Then showing in the field, then flying. And then at the top, too high, 亢 <em>kàng</em>, and regret. The <em>Wényán</em> says why: “noble but with no position, high but with no people” (貴而无位，高而无民). It went up so far that it left everyone behind.</p>
+
+<p>And then the surprising last line: a flock of dragons and none of them at the head, and that is good fortune. Legge found it strange too: “If the host of dragons (thus) appearing were to divest themselves of their heads, there would be good fortune” (p. 58). The strongest figure in the book ends with strength that no single one is leading.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Frost underfoot</h4>
+
+<scripture title="Kūn, the second figure" cite="Yìjīng, hexagram 2, Kūn, with the Xiàng and Wényán; my working translation, checked against Legge (1882), p. 59">
+坤：元亨，利牝馬之貞。
+Kūn: great, getting through; it pays to be true like a mare.
+初六：履霜，堅冰至。
+First line: treading on frost. Hard ice is coming.
+象曰：地勢坤，君子以厚德載物。
+The Image: the lie of the earth is Kūn; the noble person carries things with deep goodness.
+文言曰：積善之家，必有餘慶；積不善之家，必有餘殃。……其所由來者漸矣，由辨之不早辨也。
+The Wényán says: A family that gathers good will have blessings to spare; a family that gathers what is not good will have troubles to spare. … What comes has been coming little by little; it came because no one saw it early enough.
+</scripture>
+
+<p>The second figure is six broken lines, all yīn: the earth, the mare, carrying everything. Its first line is one of the most useful sentences in the book. You feel frost under your feet, and you know the hard ice is on its way. The <em>Wényán</em> turns it into a warning about families and kingdoms: nothing falls apart in a morning or an evening; it comes slowly, and the trouble is not seeing it early. Reading small signs before they are large is the whole point.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read the Chinese and Legge on Qián and Kūn</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Asking, and counting the stalks</h4>
+
+<scripture title="The stalks, and the answer" cite="Yìjīng, Xìcí shàng, chs. 9–10; Xìcí xià, ch. 2; my working translation">
+大衍之數五十，其用四十有九，分而為二以象兩，掛一以象三，揲之以四以象四時。
+The great expansion number is fifty; forty-nine are used. Divide them into two to image the two; hang one to image the three; count them off by fours to image the four seasons.
+君子將有為也，將有行也，問焉而以言，其受命也如響。
+When the noble person is about to do something, about to go, he asks it, and speaks; it takes the question and answers like an echo.
+易，无思也，无為也，寂然不動，感而遂通天下之故。
+The Change has no thoughts and does nothing. It is still and unmoving, and when it is touched it gets through to every cause under heaven.
+易窮則變，變則通，通則久。
+When change runs to its end, it changes; changing, it gets through; getting through, it lasts.
+</scripture>
+
+<p>This is how the asking was done. Fifty yarrow stalks, one set aside, the rest divided and counted by fours, over and over, until each of the six lines comes out whole or broken, still or moving. The counting itself is made to image the world: two, three, the four seasons. You ask about something you are about to do, and the answer comes back “like an echo.”</p>
+
+<p>And then the line that is the whole book in six characters: 窮則變，變則通, when a thing runs out, it changes; when it changes, it gets through. Nothing in it stays put, and that isn’t a threat. It is why things last.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read the Xìcí on asking and on change</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>In our islands</h4>
+
+<scripture title="Reading the clouds" cite="Davida Malo, Hawaiian Antiquities, ch. VI, §§5–7, p. 33; ch. XX, §26, p. 105, tr. Emerson (1903)">
+If a cloud was narrow and long, hanging low in the horizon, it was termed opua. … If the leaves of the opua pointed downwards it might indicate wind or storm, but if the leaves pointed upwards, calm weather.
+If the sky in the western horizon was blue-black, uli-uli, at sunset it was said to be pa-uli and was regarded as prognosticating a high surf, kai-koo.
+When the clouds in the eastern heavens were red in patches before sunrise it was called kahea (a call) and was a sign of rain.
+The astrologers, or kilo-lani, whose office it was to observe the heavens and declare the day that would bring victory in battle, were a class of men highly esteemed.
+</scripture>
+
+<p>Our people read what was coming from small signs, the same way. The leaves of the <em>ʻōpua</em> cloud pointing down: wind or storm. A blue-black western sky at sunset: high surf coming. Red patches in the east before sunrise, <em>kāhea</em>, “a call”: rain. That is <em>履霜，堅冰至</em>, frost underfoot and the ice on its way, in Hawaiian. And like Bāoxī looking up and looking down, we had the <em>kilo lani</em>, whose work was to watch the heavens and say what day to act.</p>
+
+<p>The difference is worth saying. Malo’s signs are the sky itself, read directly. The Yìjīng turns what was seen into figures of lines that can be carried anywhere and asked about anything. But both begin in the same place: someone watching carefully, and taking the small thing seriously before it is big.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Malo on the clouds and the kilo lani</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What I take from it</h4>
+
+<p>The Yìjīng, in its own words, began with someone looking up at the sky and down at the earth, at the markings of animals and at his own body, and making eight small figures to hold it, in the same hands that knotted the first nets. Its eight trigrams are a household of heaven, earth and their six children, in pairs that feed each other. Its first figure is a dragon that rises, and regrets going too high, and ends as a flock with no head. Its second says: when you feel frost underfoot, the ice is coming, and trouble comes slowly to those who don’t see it early. You ask it before you act, and it answers like an echo, and its deepest line is that when a thing runs out it changes, and changing is how it lasts. Malo’s people read the clouds the same way, the leaves of the ʻōpua and the red call before sunrise, and honored the kilo lani who watched the heavens.</p>
+
+<p>The next writing is the breath that runs through everything: qì (<a href="#zh-qi">ZH·06</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the lines: two marks, sixty-four figures</h4>
+
+<p>Each line of a figure is one of two kinds, whole or broken. With six lines that gives 2 × 2 × 2 × 2 × 2 × 2 = 64 possible figures, no more and no fewer, which is why the book has sixty-four. It is counting in twos.</p>
+
+<p>In 1703 the German mathematician Gottfried Leibniz wrote up a way of doing arithmetic with only two digits, 0 and 1, and in the same paper connected it to “the ancient Chinese figures of Fuxi,” after letters back and forth with Joachim Bouvet, a Jesuit in China. Binary is now how every computer counts (<src ref="leibniz-binary">Strickland &amp; Lewis 2022</src>).</p>
+
+<p>I keep that beside the Yìjīng and no more. The arithmetic says how many figures there can be. It doesn’t say what any of them means. That meaning came from people looking up, looking down, and watching for frost.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">The Yìjīng is read in many ways, as a book of divination, of wisdom, of philosophy and of government, by Chinese scholars, diviners and ordinary readers, and across East Asia. This writing reads its text and commentaries in Chinese, with the outsider Legge for checking and Malo for the Kanaka side. It does not teach divination, and the English is a working translation.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Chinese text first.</strong> <src ref="zhouyi">The <em>Zhōuyì</em> (Yìjīng)</src>: hexagrams 1 Qián and 2 Kūn with their Tuàn, Xiàng and Wényán; <src ref="zhouyi-xici">the Xìcí</src>, part one chs. 9–10 and part two ch. 2; the Shuōguà, chs. 3, 7, 10. All read in Chinese on Wikisource; the English is my working translation.</p>
+    <p><strong>Outsider, beside.</strong> <src ref="legge-1882-yiking">Legge, <em>The Yi King</em> (1882)</src>: Qián pp. 57–58; Kūn p. 59; Xìcí part two ch. 2, p. 382; Shuōguà ch. 3, p. 424.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>: ch. VI, §§5–7, p. 33; ch. XX, §26, p. 105.</p>
+    <p><strong>Reading with care.</strong> The dates of the Yìjīng’s layers are argued by scholars; the traditional authors (Fúxī for the trigrams, King Wén and the Duke of Zhōu for the texts, Kǒngzǐ for the commentaries) are given as tradition. 貞 is translated “firm and true” here; it is also read as “divining.” The yarrow method is described only as far as the Xìcí describes it. Emerson translates <em>kilo lani</em> as “astrologers”; the word means sky-watchers.</p>
+    <p><strong>Not yet sourced here.</strong> The full list and order of the sixty-four; the later coin method; the Yìjīng in Chinese medicine and geomancy; the bronze-age oracle bones that came before it.</p>
+    <p><strong>Chinese scholars to read next (not consulted).</strong> Wáng Bì’s <em>Zhōuyì zhù</em> and Kǒng Yǐngdá’s <em>Zhōuyì zhèngyì</em>; Zhū Xī’s <em>Zhōuyì běnyì</em>; Gāo Hēng on the early meanings.</p>
+    <p><strong>The science, by how settled it is.</strong> Settled: six lines that are each one of two kinds make 2 × 2 × 2 × 2 × 2 × 2 = 64 figures, which is why there are sixty-four. History: in 1703 Gottfried Leibniz wrote up binary arithmetic, counting with only 0 and 1, and connected it to “the ancient Chinese figures of Fuxi” (<src ref="leibniz-binary">Strickland &amp; Lewis, <em>Leibniz on Binary</em>, 2022</src>, recorded by title, not yet read).</p>
+    <p><strong>The recorded texts.</strong> The Chinese and Legge on how the figures were made; the Chinese and Legge on Qián and Kūn; the Xìcí on asking and on change; Malo on the clouds and the kilo lani.</p>
+    <p><strong>Corrections.</strong> The earlier version described change, divination and the sixty-four in general terms without quoting the text. It has been rewritten from the Chinese.</p>
+  </div>
+</details>
+
+<tradition-source title="The Chinese and Legge on how the figures were made" cite="Yìjīng, Xìcí xià ch. 2 and Shuōguà chs. 3, 7, 10 (Wikisource); James Legge, The Yi King (1882), pp. 382, 424, an outsider’s translation. Shortened.">
+繫辭下 第二章：古者包犧氏之王天下也，仰則觀象於天，俯則觀法於地，觀鳥獸之文，與地之宜，近取諸身，遠取諸物；於是始作八卦，以通神明之德，以類萬物之情。作結繩而為罔罟，以佃以漁，蓋取諸離。
+
+說卦 第三章：天地定位，山澤通氣，雷風相薄，水火不相射。八卦相錯，數往者順，知來者逆。
+
+第七章：乾，健也。坤，順也。震，動也。巽，入也。坎，陷也。離，麗也。艮，止也。兌，說也。
+
+第十章：乾，天也，故稱乎父；坤，地也，故稱乎母；震一索而得男，故謂之長男；巽一索而得女，故謂之長女；坎再索而得男，故謂之中男；離再索而得女，故謂之中女；艮三索而得男，故謂之少男；兌三索而得女，故謂之少女。
+
+Legge, p. 382: Anciently, when Pâo-hsî had come to the rule of all under heaven, looking up, he contemplated the brilliant forms exhibited in the sky, and looking down he surveyed the patterns shown on the earth. He contemplated the ornamental appearances of birds and beasts and the (different) suitabilities of the soil. Near at hand, in his own person, he found things for consideration, and the same at a distance, in things in general. On this he devised the eight trigrams.
+
+Legge, p. 424: (The symbols of) heaven and earth received their determinate positions; (those for) mountains and collections of water interchanged their influences; (those for) thunder and wind excited each other the more; and (those for) water and fire did each other no harm.
+</tradition-source>
+
+<tradition-source title="The Chinese and Legge on Qián and Kūn" cite="Yìjīng, hexagrams 1 and 2, with the Xiàng and Wényán (Wikisource); James Legge, The Yi King (1882), pp. 57–59, an outsider’s translation. Shortened.">
+乾：元亨。利貞。初九：潛龍勿用。九二：見龍在田，利見大人。九三：君子終日乾乾，夕惕若；厲，无咎。九四：或躍在淵，无咎。九五：飛龍在天，利見大人。上九：亢龍，有悔。用九：見羣龍无首，吉。
+象曰：天行健，君子以自強不息。
+文言曰：上九曰：「亢龍，有悔。」何謂也？子曰：「貴而无位，高而无民，賢人在下位而无輔，是以動而有悔也。」
+
+坤：元亨，利牝馬之貞。……初六：履霜，堅冰至。
+象曰：地勢坤，君子以厚德載物。
+文言曰：積善之家，必有餘慶；積不善之家，必有餘殃。臣弒其君，子弒其父，非一朝一夕之故，其所由來者漸矣。由辨之不早辨也。易曰：「履霜，堅冰至。」蓋言順也。
+
+Legge, pp. 57–58: In the first (or lowest) line, undivided, (we see its subject as) the dragon lying hid (in the deep). It is not the time for active doing. … In the sixth (or topmost) line, undivided, (we see its subject as) the dragon exceeding the proper limits. There will be occasion for repentance. … If the host of dragons (thus) appearing were to divest themselves of their heads, there would be good fortune.
+
+Legge, p. 59: In the first line, divided, (we see its subject) treading on hoarfrost. The strong ice will come (by and by).
+</tradition-source>
+
+<tradition-source title="The Xìcí on asking and on change" cite="Yìjīng, Xìcí shàng chs. 9–10 and Xìcí xià ch. 2 (Wikisource). Shortened.">
+繫辭上 第九章：大衍之數五十，其用四十有九，分而為二以象兩，掛一以象三，揲之以四以象四時，歸奇於扐以象閏，五歲再閏，故再扐而後掛。……是故四營而成易，十有八變而成卦，八卦而小成；引而伸之，觸類而長之，天下之能事畢矣。
+
+第十章：是以君子將有為也，將有行也，問焉而以言，其受命也如響，无有遠近幽深，遂知來物。……易，无思也，无為也，寂然不動，感而遂通天下之故。非天下之至神，其孰能與於此！
+
+繫辭下 第二章：神農氏沒，黃帝、堯、舜氏作，通其變，使民不倦；神而化之，使民宜之；易窮則變，變則通，通則久；是以自天祐之，吉无不利。
+</tradition-source>
+
+<tradition-source title="Malo on the clouds and the kilo lani" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), translated by Nathaniel B. Emerson (Honolulu, 1903), ch. VI, §§5–8, p. 33; ch. XX, §26, p. 105. Shortened.">
+Ch. VI, §5: If a cloud was narrow and long, hanging low in the horizon, it was termed opua, a bunch or cluster. There were many kinds of opua each being named according to its appearance. If the leaves of the opua pointed downwards it might indicate wind or storm, but if the leaves pointed upwards, calm weather. If the cloud was yellowish and hung low in the horizon it was called newe-newe, plump, and was a sign of very calm weather.
+
+§6: If the sky in the western horizon was blue-black, uli-uli, at sunset it was said to be pa-uli and was regarded as prognosticating a high surf, kai-koo. If there was an opening in the cloud, like the jaw of the a’u, (sword fish), it was called ena and was considered a sign of rain.
+
+§7: When the clouds in the eastern heavens were red in patches before sunrise it was called kahea (a call) and was a sign of rain. If the cloud lay smooth over the mountains in the morning it was termed papala and foretokened rain. … There were many other signs that betokened rain.
+
+§8: If the clouds that covered the sky were exceedingly black it was thought that Ku-lani-ha-koi was in them, the place whence came thunder, lightning, wind, rain, violent storms.
+
+Ch. XX, §26: The astrologers, or kilo-lani, whose office it was to observe the heavens and declare the day that would bring victory in battle, were a class of men highly esteemed.
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"chinese","name":"Looking up, looking down","note":"Xìcí: Bāoxī watched the sky, the earth, animal markings and his own body, and made the eight trigrams.","refs":["zhouyi-xici","legge-1882-yiking"]},
+ {"kind":"chinese","name":"Signs and nets from the same hands","note":"In the same passage he knots the first nets for hunting and fishing.","refs":["zhouyi-xici"]},
+ {"kind":"chinese","name":"A household of eight","note":"Shuōguà: heaven the father, earth the mother, and six children.","refs":["zhouyi"]},
+ {"kind":"chinese","name":"Pairs that feed each other","note":"Mountain and marsh trade breath; water and fire do not attack each other.","refs":["zhouyi","legge-1882-yiking"],"links":["zh-yinyang"]},
+ {"kind":"chinese","name":"The dragon that went too high","note":"Qián, top line: 亢龍有悔, noble but without position, high but without people.","refs":["zhouyi","legge-1882-yiking"]},
+ {"kind":"chinese","name":"A flock with no head","note":"Qián: 見羣龍无首，吉, a flock of dragons with no leader is good fortune.","refs":["zhouyi"]},
+ {"kind":"chinese","name":"Frost underfoot","note":"Kūn: 履霜，堅冰至; trouble comes slowly to those who don’t see it early.","refs":["zhouyi","legge-1882-yiking"]},
+ {"kind":"chinese","name":"An answer like an echo","note":"Xìcí: asked before acting, it answers 如響, like an echo.","refs":["zhouyi-xici"]},
+ {"kind":"chinese","name":"When it runs out, it changes","note":"Xìcí: 窮則變，變則通，通則久.","refs":["zhouyi-xici"]},
+ {"kind":"hawaiian","name":"Reading the clouds","note":"Malo: ʻōpua leaves pointing down mean storm; red patches before sunrise, kāhea, mean rain.","refs":["malo-emerson-1903"]},
+ {"kind":"hawaiian","name":"The kilo lani","note":"Malo: those who watched the heavens to say what day to act were highly esteemed.","refs":["malo-emerson-1903"]},
+ {"kind":"physics","name":"Sixty-four from two","note":"Six lines of two kinds make 2⁶ = 64 figures; Leibniz linked binary to Fúxī’s figures.","refs":["leibniz-binary"]}
+]}</kumu-connections>
 `
             },
             {
