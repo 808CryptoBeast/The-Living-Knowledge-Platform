@@ -717,21 +717,226 @@ Ch. III, §1: In Hawaiian ancestral genealogies it is said that the earliest inh
             {
               id:       'zh-confucius',
               num:      'ZH·04',
-              title:    'Kǒngzǐ & Rén — Humaneness, Ritual, and Relational Ethics',
+              title:    'Kǒngzǐ & Rén — Love People',
               readTime: '13 min',
               content: `
-<p class="lead"><strong>Kǒngzǐ</strong> (Confucius) taught that the foundation of good society is not law or force but cultivated character. At the center of his teaching is <strong>rén</strong> — humaneness, benevolence, and the capacity to genuinely feel the humanity of others.</p>
+<section class="kumu-hero kumu-reveal">
+  <p class="kumu-hero__eyebrow">Chinese · Ethics, Qì &amp; Heaven · ZH·04</p>
+  <h2 class="kumu-hero__title">Kǒngzǐ &amp; Rén — Love People</h2>
+  <p class="kumu-hero__subtitle">A person and two, a heart extended, and a child at the well</p>
+</section>
 
-<h4>Rén and Lǐ</h4>
-<p><strong>Rén</strong> is the inner virtue; <strong>lǐ</strong> is its outer expression in ritual, ceremony, and proper conduct. Neither alone is sufficient. Inner goodness without form lacks direction. Ritual without genuine feeling becomes hollow performance. The two must move together.</p>
+<section class="kumu-section kumu-reveal">
+<p class="lead">A student asked Kǒngzǐ what <em>rén</em> 仁 was. He answered in two characters: 愛人, “love people.” The character itself is a person, 人, beside the number two, 二; the old dictionary says 仁，親也，从人从二, “rén is closeness; it is made of person and two.” It is the word for what happens between people. The old version of this writing called it humaneness and relational ethics, which is right. Here I let the <em>Lúnyǔ</em>, the Analects, say it in Chinese, with the English of a Chinese translator, Ku Hung-ming, who in 1898 set out to correct how the West had read his people. Then I put Malo beside them: a king named benevolent because he looked after the people, and a king who set his captives free because one of them returned kindness for kindness.</p>
+</section>
 
-<h4>Self-Cultivation and Relationship</h4>
-<p>For Kǒngzǐ, the self is not isolated. It is constituted through relationships: parent and child, ruler and minister, husband and wife, elder and younger sibling, friend and friend. Ethics is always relational. To cultivate yourself is to cultivate your relationships.</p>
+<section class="kumu-section kumu-reveal">
+<h4>Whose words these are</h4>
 
-<h4>The Rectification of Names</h4>
-<p>One of Confucius's most important teachings is <em>zhèngmíng</em> — the rectification of names. Things must be called what they are. A ruler who does not govern should not be called a ruler. When names are wrong, language fails, and social order unravels. This is a teaching about honesty with deep political implications.</p>
+<p>The <strong><em>Lúnyǔ</em></strong> 論語 is the collection of Kǒngzǐ’s sayings and conversations put together by his students and their students after his death (by tradition he lived 551–479 BCE). <strong>Mèngzǐ</strong> 孟子, a century and more later, carried the teaching forward. Both are quoted in Chinese from Wikisource. The English beside them is mine, checked against <strong>Ku Hung-ming</strong> 辜鴻銘, a Chinese scholar with an Edinburgh degree, whose <em>Discourses and Sayings of Confucius</em> came out in Shanghai in 1898. <strong>Davida Malo</strong> is the Kanaka voice.</p>
+</section>
 
-<callout type="bridge">Confucian relational ethics finds resonance with Yoruba community obligation, Māori whakapapa, and Kanaka Maoli aloha. Each insists that the self is always already embedded in relation.</callout>
+<section class="kumu-section kumu-reveal">
+<h4>A Chinese translator answers the missionary</h4>
+
+<p>Ku Hung-ming opened his translation by taking on James Legge, the missionary whose English I used as the outsider’s check in the first two writings. Legge, he says, was “really nothing more than a great sinologue, that is to say, a pundit with a very learned but dead knowledge of Chinese books.” Reading Legge, the Chinese mind “must appear as strange and grotesque” to an English reader “as … the Chinaman’s costume.” He wrote his own version hoping English readers would “reconsider their hitherto foregone conceptions of the Chinese people” (preface, pp. vii–x).</p>
+
+<p>He made choices I should be honest about. He took out most Chinese names so English readers wouldn’t stumble, and added quotations from Goethe and other Europeans in the notes. He was translating <em>for</em> the English, to win them over. I keep his English because it is a Chinese voice speaking back, and I keep the Chinese beside it so nothing is lost.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Love people</h4>
+
+<scripture title="What rén is" cite="Lúnyǔ 12.22, 12.1, 7.29; my working translation, checked against Ku Hung-ming (1898), pp. 95, 104">
+樊遲問仁。子曰：「愛人。」
+Fán Chí asked about rén. The Master said, “Love people.”
+顏淵問仁。子曰：「克己復禮爲仁。……爲仁由己，而由人乎哉？」
+Yán Yuān asked about rén. The Master said, “Master yourself and return to the rites: that is rén. … Being rén comes from yourself. How could it come from others?”
+子曰：「仁遠乎哉？我欲仁，斯仁至矣。」
+The Master said, “Is rén far away? I want rén, and here it is.”
+</scripture>
+
+<p>Three answers, three students, and they don’t contradict. Love people. Get hold of yourself and come back to the forms of respect that let people live together. And it isn’t far off. Ku Hung-ming puts the first as “The moral life of a man consists in loving men” (p. 104), and the second as “Renounce yourself and conform to the ideal of decency and good sense … To be moral, a man depends entirely upon himself and not upon others” (p. 95).</p>
+
+<p>禮 <em>lǐ</em>, the rites, is the part English readers often misread as stiff ceremony. In the Analects it is the whole set of forms by which people show each other respect: how you greet, how you mourn, how you serve your parents in life and bury them in death (2.5). Ku’s “decency and good sense” is his way of saying it isn’t empty form. You return to it after mastering yourself.</p>
+
+<p>The Qing scholar Ruǎn Yuán 阮元, writing on that old dictionary entry, put it sharply: the sages’ rén “can only be seen when there is another person” (必偶於人而始可見). A monk who sits facing a wall for years with a heart full of compassion, he says, has not yet done rén. It has to happen between two (<em>Yánjīngshì jí</em>, first collection, juàn 8).</p>
+
+<button type="button" class="trad-goto" data-trad-goto="1">Read the Chinese and Ku Hung-ming on rén</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>One word for a whole life</h4>
+
+<scripture title="Shù, and standing others up" cite="Lúnyǔ 15.23, 6.28; my working translation, checked against Ku Hung-ming (1898), p. 178">
+子貢問曰：「有一言而可以終身行之者乎？」子曰：「其恕乎！己所不欲，勿施於人。」
+Zǐgòng asked, “Is there one word you can live by your whole life?” The Master said, “Isn’t it shù? What you don’t want for yourself, don’t do to others.”
+夫仁者，己欲立而立人，己欲達而達人。能近取譬，可謂仁之方也已。
+A person of rén, wanting to stand, helps others stand; wanting to get through, helps others get through. To take what is close at hand as your measure: that is the way of rén.
+</scripture>
+
+<p>The one word is 恕 <em>shù</em>. It is written with 如, “like,” over 心, “heart.” The Yuan scholar Wú Chéng 吳澄 explained it in six characters: 推己待人謂之恕, “to extend yourself in treating others is called shù” (<em>Wú Wénzhèng jí</em>, juàn 41). Ku Hung-ming translates it “charity,” and the rule after it as “What you do not wish others to do unto you, do not do unto them” (p. 178). The Analects gives it twice, here and when another student asks about rén (12.2), so it mattered.</p>
+
+<p>The second saying turns it forward. Not only don’t do harm; if you want to stand up in the world, stand others up too. And the measure is “what is close at hand,” 能近取譬, your own wanting. You know what others want because you know what you want.</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>It starts at home</h4>
+
+<scripture title="The root" cite="Lúnyǔ 1.2, 12.5; my working translation, checked against Ku Hung-ming (1898), pp. 2, 97">
+君子務本，本立而道生；孝弟也者，其爲仁之本與？
+The noble person works at the root. When the root is set, the way grows. Being a good child and a good younger brother: isn’t that the root of rén?
+四海之內，皆兄弟也，君子何患乎無兄弟也！
+Within the four seas all are brothers. Why should a noble person worry that he has no brothers?
+</scripture>
+
+<p>Rén is learned in the family first, by being a good son or daughter, a good younger brother or sister. Ku puts it in his own words, “to be a good son and a good citizen—do not these form the foundation of a moral life?” (p. 2). And then it doesn’t stay in the family. A student grieves that he has no brothers, and another tells him: treat people with respect and “all men within the corners of the Earth” are your brothers (Ku, p. 97).</p>
+
+<button type="button" class="trad-goto" data-trad-goto="2">Read the Chinese and Ku Hung-ming on shù and the root</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>The child at the well</h4>
+
+<scripture title="Mèngzǐ on the four sprouts" cite="Mèngzǐ, Gōngsūn Chǒu I, 6; my working translation">
+人皆有不忍人之心。
+Everyone has a heart that can’t bear to see others suffer.
+今人乍見孺子將入於井，皆有怵惕惻隱之心；
+Now if anyone suddenly sees a small child about to fall into a well, they will all feel alarm and pity,
+非所以內交於孺子之父母也，非所以要譽於鄉黨朋友也，非惡其聲而然也。
+not to get in good with the child’s parents, not to win praise from neighbors and friends, not because they dislike the sound of its crying.
+惻隱之心，仁之端也。……人之有是四端也，猶其有四體也。
+The heart of pity is the sprout of rén. … People have these four sprouts the way they have four limbs.
+</scripture>
+
+<p>Mèngzǐ’s argument is a picture anyone can test. You see a child about to fall into a well, and before you think anything, your heart jumps. Not for a reward, not for your reputation. That jump is 端 <em>duān</em>, the first tip of a sprout coming out of the ground. Rén isn’t put into people from outside. It is already there, the way arms and legs are, and it has to be grown.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="3">Read Mèngzǐ on the four sprouts</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>In our islands</h4>
+
+<scripture title="The benevolent man, and kindness returned" cite="Davida Malo, Hawaiian Antiquities, ch. LXI, §§3–6, pp. 320–321; ch. LXIV, §§24, 26, 28–29, pp. 331–332, tr. Emerson (1903)">
+A voice came from it, uttering the words, “What king on the earth below lives an honest life?” The answer returned was “Kahiko.”
+“Kahiko is well skilled in all the departments of the government; he is priest and diviner; he looks after the people in his government; Kahiko is patient and forbearing.”
+Thereupon the voice from the portent said, “Then it is Kahiko who is the righteous, the benevolent man.”
+Kamaluohua, the king of Maui, said, “Let us do no hurt to Kukona, because he has been kind to us. Here we are in his hands, but he has not put us to death. Let us then treat him kindly.”
+“Because Kamaluohua did right, I now declare all of you free to return to your homes … Your lands shall be your own to live in as before.”
+</scripture>
+
+<p>Malo tells of a voice from the sky asking which king lives honestly, and the people answer Kahiko, because he knows his work, “looks after the people,” and is “patient and forbearing.” That is what makes him “the righteous, the benevolent man.” The Chinese word for that is rén.</p>
+
+<p>And Kūkona, king of Kauaʻi, defeated the other island kings and then treated them “with all kindness.” When they plotted against him, one of them, Kamaluohua of Maui, said no: he has been kind to us, so we treat him kindly. Kūkona heard it and set them all free, with their canoes and their lands. That is 恕, a heart like the other’s, in a Hawaiian story. Kindness answered with kindness, and it turned into peace.</p>
+
+<button type="button" class="trad-goto" data-trad-goto="4">Read Malo on Kahiko and Kūkona</button>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>What I take from it</h4>
+
+<p>Rén, in the Analects, is “love people.” The character is a person and the number two, and a Qing scholar says it can only be seen when there is another person. It comes from yourself, and it isn’t far away: want it, and it is here. It is learned first at home, as a good child and sibling, and then reaches until everyone within the four seas is family. Its one word for a whole life is shù, extending yourself to others: don’t do to them what you wouldn’t want, and help them stand where you want to stand. Mèngzǐ says the sprout of it jumps in anyone who sees a child about to fall into a well. Ku Hung-ming put it into English to change how the West saw his people. Malo gives us Kahiko, named the benevolent man because he looked after the people, and Kamaluohua, whose kindness to the king who had been kind to them set everyone free.</p>
+
+<p>The next writing is the book of change, the <em>Yìjīng</em> (<a href="#zh-iching">ZH·05</a>).</p>
+</section>
+
+<section class="kumu-section kumu-reveal">
+<h4>Beside the sprout: small children who help</h4>
+
+<p>Mèngzǐ said the heart that can’t bear others’ suffering is already in everyone, like arms and legs. Psychologists have tested something close to that. In experiments, “children as young as 18 months of age (prelinguistic or just-linguistic) quite readily help others to achieve their goals in a variety of different situations,” even when they get nothing for it. Young chimpanzees did some of the same, less strongly (<src ref="warneken-2006">Warneken &amp; Tomasello 2006</src>).</p>
+
+<p>I keep that beside Mèngzǐ and no more. A lab can show that very small children help. It doesn’t show what rén is, or how to grow it into a whole life. That is what the Analects is for.</p>
+</section>
+
+<section class="kumu-section kumu-section--compact kumu-reveal">
+<callout type="gold">Kǒngzǐ’s teaching has been carried for more than two thousand years by Chinese families, schools and states, and across East Asia, and it is read many ways. This writing reads the Analects and Mèngzǐ in Chinese, with Ku Hung-ming’s 1898 English and the commentary of later Chinese scholars beside them, and Malo for the Kanaka side. It is not the teaching of any school, and the English is a working translation.</callout>
+</section>
+
+<details class="kumu-research">
+  <summary>Research notes, sources and corrections</summary>
+  <div class="kumu-research__body">
+    <p><strong>Chinese texts and writers first.</strong> <src ref="lunyu">The <em>Lúnyǔ</em></src>, 1.2, 2.5, 6.28, 7.29, 12.1, 12.2, 12.5, 12.22, 15.23, in Chinese from Wikisource. <src ref="mengzi">The <em>Mèngzǐ</em></src>, Gōngsūn Chǒu I, 6. <src ref="shuowen">Xǔ Shèn, <em>Shuōwén jiězì</em></src>, juàn 8 (仁). Ruǎn Yuán 阮元, <em>Yánjīngshì jí</em>, first collection, juàn 8, on 仁 as 相人偶; Wú Chéng 吳澄, <em>Wú Wénzhèng jí</em>, juàn 41, on 恕 (both read on Wikisource). <src ref="ku-1898">Ku Hung-ming, <em>The Discourses and Sayings of Confucius</em> (Shanghai, 1898)</src>: preface pp. vii–x; 1.2 p. 2; 12.1 p. 95; 12.5 p. 97; 12.22 p. 104; 15.23 p. 178. The English is my working translation unless marked as Ku’s.</p>
+    <p><strong>Kanaka voice.</strong> <src ref="malo-emerson-1903">Malo, Hawaiian Antiquities, tr. Emerson (1903)</src>: ch. LXI, §§3–6, pp. 320–321; ch. LXIV, §§23–29, pp. 331–332.</p>
+    <p><strong>Reading with care.</strong> Ku Hung-ming removed most Chinese names from his translation and added quotations from Goethe and other European writers; his renderings (“moral life,” “charity”) are his choices for an English audience. His opinion of Legge is his own. The Analects was compiled after Kǒngzǐ’s death, and its layers are dated differently by scholars. 君子 is translated “noble person” here; in the text it is usually a man.</p>
+    <p><strong>Not yet sourced here.</strong> The five relationships as a set; filial piety in the <em>Xiàojīng</em>; Confucian teaching on women and family order, and the criticism of it by Chinese writers in the twentieth century; Kǒngzǐ’s life from the <em>Shǐjì</em>.</p>
+    <p><strong>Chinese scholars to read next (not consulted).</strong> Ku Hung-ming, <em>The Spirit of the Chinese People</em> (1915); Fung Yu-lan; Tu Wei-ming on rén.</p>
+    <p><strong>The science, by how settled it is.</strong> Studied: children as young as eighteen months “quite readily help others to achieve their goals,” before they have much language (<src ref="warneken-2006">Warneken &amp; Tomasello 2006</src>, abstract read).</p>
+    <p><strong>The recorded texts.</strong> The Chinese and Ku Hung-ming on rén; the Chinese and Ku on shù and the root; Mèngzǐ on the four sprouts; Malo on Kahiko and Kūkona.</p>
+    <p><strong>Corrections.</strong> The earlier version described rén, ritual and relational ethics in general terms without quoting the text. It has been rewritten from the Chinese.</p>
+  </div>
+</details>
+
+<tradition-source title="The Chinese and Ku Hung-ming on rén" cite="Lúnyǔ 12.1, 12.22, 7.29 (Wikisource); Shuōwén jiězì, juàn 8; Ruǎn Yuán, Yánjīngshì jí, first collection, juàn 8; Ku Hung-ming, The Discourses and Sayings of Confucius (Shanghai, 1898), preface and pp. 95, 104. Shortened.">
+說文解字：仁，親也。从人从二。
+
+論語 顏淵第十二 之一：顏淵問「仁」。子曰：「克己復禮爲仁。一日克己復禮，天下歸仁焉，爲仁由己，而由人乎哉？」顏淵曰：「請問其目。」子曰：「非禮勿視，非禮勿聽，非禮勿言，非禮勿動。」
+
+之二二：樊遲問「仁」。子曰：「愛人。」問「知」。子曰：「知人。」
+
+述而第七 之二九：子曰：「仁遠乎哉？我欲仁，斯仁至矣。」
+
+阮元：聖賢之仁必偶於人而始可見。……若心無所著便可言仁，是老僧面壁多年但有一片慈悲心便可畢仁之事，有是道乎？
+
+Ku Hung-ming, preface: Dr. Legge … was really nothing more than a great sinologue, that is to say, a pundit with a very learned but dead knowledge of Chinese books. … We will only here express the hope that educated and thinking Englishmen who will take the trouble to read this translation of ours, may, after reading it, be led to reconsider their hitherto foregone conceptions of the Chinese people.
+
+Ku, p. 95: A disciple of Confucius, the favourite Yen Hui, enquired what constituted a moral life. Confucius answered, “Renounce yourself and conform to the ideal of decency and good sense. If one could only live a moral life, renouncing himself and conforming to the ideal of decency and good sense for one single day, the world would become moral. To be moral, a man depends entirely upon himself and not upon others.”
+
+Ku, p. 104: The same disciple mentioned above asked, “What does a moral life consist in?” “The moral life of a man,” answered Confucius, “consists in loving men.”
+</tradition-source>
+
+<tradition-source title="The Chinese and Ku Hung-ming on shù and the root" cite="Lúnyǔ 1.2, 6.28, 12.2, 12.5, 15.23 (Wikisource); Wú Chéng, Wú Wénzhèng jí, juàn 41; Ku Hung-ming (1898), pp. 2, 97, 178. Shortened.">
+學而第一 之二：有子曰：「其爲人也孝弟，而好犯上者，鮮矣；不好犯上，而好作亂者，未之有也。君子務本，本立而道生；孝弟也者，其爲仁之本與？」
+
+雍也第六 之二八：子貢曰：「如有博施於民，而能濟眾，何如？可謂仁乎？」子曰：「何事於仁，必也聖乎？堯舜其猶病諸！夫仁者，己欲立而立人，己欲達而達人。能近取譬，可謂仁之方也已。」
+
+顏淵第十二 之二：仲弓問「仁」。子曰：「出門如見大賓，使民如承大祭，己所不欲，勿施於人。在邦無怨，在家無怨。」
+
+之五：司馬牛憂曰：「人皆有兄弟，我獨亡！」子夏曰：「商聞之矣：『死生有命，富貴在天』君子敬而無失，與人恭而有禮，四海之內，皆兄弟也，君子何患乎無兄弟也！」
+
+衞靈公第十五 之二三：子貢問曰：「有一言而可以終身行之者乎？」子曰：「其恕乎！己所不欲，勿施於人。」
+
+吳澄：盡心為人謂之忠，推己待人謂之恕。
+
+Ku, p. 2: Now, to be a good son and a good citizen—do not these form the foundation of a moral life?
+
+Ku, p. 97: A good and wise man is serious and without blame. In his conduct towards others he behaves with earnestness, and with judgment and good sense. In that way he will find all men within the corners of the Earth his brothers.
+
+Ku, p. 178: Confucius answered, “The word ‘charity’ is perhaps the word. What you do not wish others to do unto you, do not do unto them.”
+</tradition-source>
+
+<tradition-source title="Mèngzǐ on the four sprouts" cite="Mèngzǐ, Gōngsūn Chǒu I, 6 (Wikisource).">
+孟子曰：「人皆有不忍人之心。先王有不忍人之心，斯有不忍人之政矣。以不忍人之心，行不忍人之政，治天下可運之掌上。所以謂人皆有不忍人之心者，今人乍見孺子將入於井，皆有怵惕惻隱之心；非所以內交於孺子之父母也，非所以要譽於鄉黨朋友也，非惡其聲而然也。由是觀之，無惻隱之心，非人也。無羞惡之心，非人也。無辭讓之心，非人也。無是非之心，非人也。惻隱之心，仁之端也；羞惡之心，義之端也；辭讓之心，禮之端也；是非之心，智之端也。人之有是四端也，猶其有四體也。」
+</tradition-source>
+
+<tradition-source title="Malo on Kahiko and Kūkona" cite="Davida Malo, Hawaiian Antiquities (Moolelo Hawaii), translated by Nathaniel B. Emerson (Honolulu, 1903), ch. LXI, §§3–6, pp. 320–321; ch. LXIV, §§23–29, pp. 331–332. Shortened.">
+Ch. LXI, §§3–4: It is said that during Waia’s reign a portent was seen in the heavens, a head without a body, and a voice came from it, uttering the words, “What king on the earth below lives an honest life?” The answer returned was “Kahiko.” Then the voice came a second time from the head and asked the question, “What good has Kahiko done?”
+
+§5: Again came the answer from below, “Kahiko is well skilled in all the departments of the government; he is priest and diviner; he looks after the people in his government; Kahiko is patient and forbearing.”
+
+§6: Thereupon the voice from the portent said, “Then it is Kahiko who is the righteous, the benevolent man.”
+
+Ch. LXIV, §§23–24: In the battle with Kukona, king of Kauai, Kalaunuiohua was defeated, but his life and the lives of his allies, the Huas, were spared. Kalaunuiohua and the other Huas lived peacefully on Kauai with Kukona and were treated by him with all kindness.
+
+§26: But Kamaluohua, the king of Maui, said, “Let us do no hurt to Kukona, because he has been kind to us. Here we are in his hands, but he has not put us to death. Let us then treat him kindly.”
+
+§§28–29: “Because, however, of Kamaluohua’s kindness,” continued Kukona, “and because of his determination that no evil should be done to me; because he appreciated that life and the enjoyment of peace were great blessings, I will not trouble you. Because Kamaluohua did right, I now declare all of you free to return to your homes with the honors of war, taking your own canoes with you. Do not think I shall oppress you in your own lands. Your lands shall be your own to live in as before.”
+</tradition-source>
+
+<kumu-connections>{"concepts":[
+ {"kind":"chinese","name":"Love people","note":"Analects 12.22: asked about rén, the Master said 愛人.","refs":["lunyu","ku-1898"]},
+ {"kind":"chinese","name":"A person and two","note":"Shuōwén: 仁，親也，从人从二; Ruǎn Yuán: rén is seen only with another person.","refs":["shuowen"]},
+ {"kind":"chinese","name":"It comes from yourself","note":"12.1: master yourself and return to the rites; rén comes from oneself.","refs":["lunyu","ku-1898"]},
+ {"kind":"chinese","name":"Want it, and it is here","note":"7.29: 仁遠乎哉？我欲仁，斯仁至矣.","refs":["lunyu"]},
+ {"kind":"chinese","name":"Shù, one word for life","note":"15.23: what you don’t want for yourself, don’t do to others.","refs":["lunyu","ku-1898"]},
+ {"kind":"chinese","name":"Standing others up","note":"6.28: wanting to stand, help others stand; take what is close as your measure.","refs":["lunyu"]},
+ {"kind":"chinese","name":"The root at home","note":"1.2: being a good child and sibling is the root of rén.","refs":["lunyu","ku-1898"]},
+ {"kind":"chinese","name":"All within the four seas","note":"12.5: all within the four seas are brothers.","refs":["lunyu","ku-1898"]},
+ {"kind":"chinese","name":"The child at the well","note":"Mèngzǐ: anyone seeing a child about to fall feels pity; the sprout of rén.","refs":["mengzi"]},
+ {"kind":"tradition","name":"A Chinese translator answers back","note":"Ku Hung-ming (1898) translated to change how the West saw the Chinese people.","refs":["ku-1898"]},
+ {"kind":"hawaiian","name":"The benevolent man","note":"Malo: Kahiko, who looked after the people and was patient, named righteous and benevolent.","refs":["malo-emerson-1903"],"links":["zh-tianming"]},
+ {"kind":"hawaiian","name":"Kindness answered with kindness","note":"Malo: Kamaluohua refused to harm Kūkona, who had been kind; Kūkona freed them all.","refs":["malo-emerson-1903"]},
+ {"kind":"biology","name":"Infants who help","note":"Eighteen-month-olds readily help others reach their goals.","refs":["warneken-2006"]}
+]}</kumu-connections>
 `
             },
             {
